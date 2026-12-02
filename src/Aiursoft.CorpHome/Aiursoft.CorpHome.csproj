@@ -28,6 +28,10 @@
     <PackageReference Include="SkiaSharp.NativeAssets.Linux.NoDependencies" Version="4.158.0" />
   </ItemGroup>
   <ItemGroup>
+    <Content Remove="wwwroot/.well-known/**/*" />
+    <Content Include="wwwroot/.well-known/**/*" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
     <ProjectReference Include="..\Aiursoft.CorpHome.InMemory\Aiursoft.CorpHome.InMemory.csproj" />
     <ProjectReference Include="..\Aiursoft.CorpHome.MySql\Aiursoft.CorpHome.MySql.csproj" />
     <ProjectReference Include="..\Aiursoft.CorpHome.Sqlite\Aiursoft.CorpHome.Sqlite.csproj" />
