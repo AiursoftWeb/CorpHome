@@ -43,6 +43,7 @@ public static class ContactIncidentReport
             Level = "sev3",
             OccurredAtUtc = occurredAt,
             Content = prefix + inquiry + footer,
+            ReferenceUrl = "https://worknote.aiursoft.com/AlertRunbooks/CorpHomeCustomerInquiries.html",
             Context = new JObject
             {
                 ["source"] = "CorpHome.ContactSubmission",
