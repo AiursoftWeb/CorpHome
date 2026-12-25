@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name=".aosproj replaces a dozen arcane Debian files with a single declarative manifest. If you know .csproj, you know packaging." xml:space="preserve">
-    <value>.aosproj, एकल घोषणात्मक मैनिफेस्ट के साथ दशकों के रहस्यमय डेबियन फाइलों को बदल देता है। यदि आप को .csproj जानते हैं, तो आप पैकेजिंग को जानते हैं।</value>
+    <value>.aosproj एक दर्जन जटिल Debian फ़ाइलों को एकल घोषणात्मक मैनिफ़ेस्ट से बदल देता है। यदि आप .csproj को जानते हैं, तो आप पैकेजिंग जानते हैं।</value>
   </data>
   <data name="27 inch" xml:space="preserve">
     <value>27 इंच</value>
@@ -46,7 +46,7 @@
     <value>AnduinOS एंटरप्राइज़</value>
   </data>
   <data name="AnduinOS Enterprise is backed by our 7x24 on-call support team. From initial deployment to ongoing operations, we ensure your fleet stays secure, updated, and running smoothly." xml:space="preserve">
-    <value>AnduinOS Enterprise हमारी 7x24 ऑन-कोल सपोर्ट टीम द्वारा संचालित है। प्रारंभिक कार्यान्वयन से लेकर निरंतर संचालन तक, हम सुनिश्चित करते हैं कि आपकी फ्लीट सुरक्षित, अपडेटेड और सहजता से चलती रहे।</value>
+    <value>AnduinOS Enterprise हमारी 7x24 ऑन-कॉल सपोर्ट टीम द्वारा समर्थित है। प्रारंभिक तैनाती से लेकर निरंतर संचालन तक, हम सुनिश्चित करते हैं कि आपकी फ़्लीट सुरक्षित, अपडेटेड और सहजता से चलती रहे।</value>
   </data>
   <data name="AnduinOS Enterprise provides brand customisation, enabling you to replace the system logo with your own." xml:space="preserve">
     <value>AnduinOS Enterprise ब्रांड कस्टमाइजेशन प्रदान करता है, जिससे आप सिस्टम लोगो को अपने लोगो से बदल सकते हैं।</value>
@@ -88,10 +88,10 @@
     <value>आर्किटेक्चर</value>
   </data>
   <data name="At just 2.54 GB, the ISO is lightweight and fast to deploy across your fleet. The live environment lets your IT team quickly boot, repair, and diagnose systems without installing." xml:space="preserve">
-    <value>केवल 2.4 जीबी में, आईएसओ हल्का और आपकी फ्लीट में तेजी से तैनात करने के लिए है। लाइव वातावरण आपके आईटी टीम को बिना स्थापित किए सिस्टम को तेजी से बूट, मरम्मत और निदान करने की अनुमति देता है।</value>
+    <value>केवल 2.54 GB में, ISO हल्का है और आपकी फ़्लीट में तेज़ी से तैनात किया जा सकता है। लाइव वातावरण आपकी IT टीम को बिना इंस्टॉल किए सिस्टम को तेज़ी से बूट, मरम्मत और निदान करने की अनुमति देता है।</value>
   </data>
   <data name="Atomic Snapshots" xml:space="preserve">
-    <value>परमाणु 스냅शॉट</value>
+    <value>एटॉमिक स्नैपशॉट</value>
   </data>
   <data name="Auto Updates on Reboot" xml:space="preserve">
     <value>रीबूट पर स्वचालित अपडेट</value>
@@ -112,7 +112,7 @@
     <value>ठोस नींव पर बना। उद्यमों के लिए डिज़ाइन किया गया।</value>
   </data>
   <data name="Built on the same infrastructure that powers AnduinOS package delivery. Push updates to your entire fleet with a single command." xml:space="preserve">
-    <value>AnduinOS पैकेज डिलीवरी को संचालित करने वाले same बुनियादी ढांचे पर निर्मित। एक ही कमांड के साथ अपने पूरे फ्लीट को अपडेट भेजें।</value>
+    <value>AnduinOS पैकेज डिलीवरी को संचालित करने वाले उसी बुनियादी ढाँचे पर निर्मित। एक ही कमांड से अपनी पूरी फ़्लीट में अपडेट भेजें।</value>
   </data>
   <data name="Bulk operations across your entire fleet" xml:space="preserve">
     <value>आपकी पूरी फ्लीट में बल्क ऑपरेशन</value>
@@ -151,7 +151,7 @@
     <value>स्केल के लिए बनाए गए एंटरप्राइज़ टूल्स के साथ हज़ारों डिवाइसों को नियंत्रित, कस्टमाइज़ और सुरक्षित करें।</value>
   </data>
   <data name="Curated internal software catalog" xml:space="preserve">
-    <value>दोस्ती की आंतरिक सॉफ्टवेयर कैटालॉग</value>
+    <value>क्यूरेटेड आंतरिक सॉफ़्टवेयर कैटलॉग</value>
   </data>
   <data name="Custom default wallpaper and themes" xml:space="preserve">
     <value>कस्टम डिफ़ॉल्ट वॉलपेपर और थीम</value>
@@ -163,7 +163,7 @@
     <value>घोषणात्मक निर्माण</value>
   </data>
   <data name="Declarative Packaging" xml:space="preserve">
-    <value>ख्यात्मक पैकेजिंग</value>
+    <value>घोषणात्मक पैकेजिंग</value>
   </data>
   <data name="Default Browser" xml:space="preserve">
     <value>डिफ़ॉल्ट ब्राउज़र</value>
@@ -178,7 +178,7 @@
     <value>मानक पीसी हार्डवेयर पर इंटरैक्टिव कियोस्क, सूचना प्रदर्शन और सेल्फ-सेवा टर्मिनल तैनात करें।</value>
   </data>
   <data name="Deployment" xml:space="preserve">
-    <value>संचालन</value>
+    <value>परिनियोजन</value>
   </data>
   <data name="Desktop Environment" xml:space="preserve">
     <value>डेस्कटॉप एनवायरनमेंट</value>
@@ -394,7 +394,7 @@
     <value>मूल्य निर्धारण</value>
   </data>
   <data name="Privacy is no longer optional. It&apos;s essential. AnduinOS is designed to gather nothing from you. We don&apos;t track you. We don&apos;t profile you. We don&apos;t target you. You remain anonymous to the system." xml:space="preserve">
-    <value>गोपनीयता अब वैकल्पिक नहीं रही है। यह आवश्यक है। AnduinOS का डिज़ाइन आपके बारे में कुछ भी एकत्र नहीं करने के लिए है। हम आपको ट्रैक नहीं करते हैं। हम आपका प्रोफ़ाइल नहीं बनाते हैं। हमारा आप पर टारगेटिंग नहीं होता है। सिस्टम के लिए आप रहस्यमय बने रहते हैं।</value>
+    <value>गोपनीयता अब वैकल्पिक नहीं रही है। यह आवश्यक है। AnduinOS को इस तरह डिज़ाइन किया गया है कि वह आपके बारे में कुछ भी एकत्र न करे। हम आपको ट्रैक नहीं करते। हम आपकी प्रोफ़ाइल नहीं बनाते। हम आपको लक्षित नहीं करते। सिस्टम के लिए आप अनाम बने रहते हैं।</value>
   </data>
   <data name="Processor" xml:space="preserve">
     <value>प्रोसेसर</value>
@@ -496,7 +496,7 @@
     <value>सिस्टम आवश्यकताएं</value>
   </data>
   <data name="System updates apply automatically when you restart. Zero maintenance windows — just reboot, and you&apos;re on the latest version." xml:space="preserve">
-    <value>सिस्टम अपडेट स्वचालित रूप से लागू होते हैं जब आप पुनः आरंभ करते हैं। शून्य रखरखाव खिड़कियां - बस पुनः आरंभ करें, और आप नवीनतम संस्करण पर हैं।</value>
+    <value>जब आप पुनः आरंभ करते हैं तो सिस्टम अपडेट स्वचालित रूप से लागू होते हैं। कोई रखरखाव समय-सीमा नहीं — बस रीबूट करें, और आप नवीनतम संस्करण पर हैं।</value>
   </data>
   <data name="Technical Specifications" xml:space="preserve">
     <value>तकनीकी विशिष्टताएं</value>
@@ -517,10 +517,10 @@
     <value>क्या धीमी OS से परेशान हैं जो आपकी गति को कम कर रही है? तुरंत गति और निर्बाध प्रदर्शन के लिए AnduinOS पर स्विच करें।</value>
   </data>
   <data name="Transform any PC into a secure, managed kiosk. Our in-house kiosk content management suite is available now — try it today." xml:space="preserve">
-    <value>किसी भी पीसी को सुरक्षित और प्रबंधित कियोस्क में बदलें। हमारा स्वयं विकसित कियोस्क सामग्री प्रबंधन सुट अभी उपलब्ध है — आज ही आज़माएं।</value>
+    <value>किसी भी पीसी को सुरक्षित और प्रबंधित कियोस्क में बदलें। हमारा स्वयं विकसित कियोस्क सामग्री प्रबंधन सूट अभी उपलब्ध है — आज ही आज़माएँ।</value>
   </data>
   <data name="Turn any screen into a kiosk" xml:space="preserve">
-    <value>किसी भी स्क्रीन को कायस्क में बदलें</value>
+    <value>किसी भी स्क्रीन को कियोस्क में बदलें</value>
   </data>
   <data name="UI Toolkit" xml:space="preserve">
     <value>यूआई टूलकिट</value>
@@ -532,7 +532,7 @@
     <value>आपकी तैनाती के लिए अपडेट और रीस्टार्ट नीतियाँ कॉन्फ़िगर की गई हैं। रोलआउट से पहले रिलीज़ का परीक्षण करें और जिन बदलावों के लिए डाउनटाइम आवश्यक है, उनके लिए रखरखाव का समय निर्धारित करें।</value>
   </data>
   <data name="Update content, push configurations, and monitor device health — all from the cloud. No need for on-site visits." xml:space="preserve">
-    <value>कंटेंट अपडेट करें, कॉन्फ़िगरेशन पश करें, और डिव़ाइस हेल्थ मॉनिटर करें — सब कुछ क्लाउड से। ओन-साइट विज़िट की कोई ज़रूरत नहीं।</value>
+    <value>कंटेंट अपडेट करें, कॉन्फ़िगरेशन पुश करें, और डिवाइस हेल्थ मॉनिटर करें — सब कुछ क्लाउड से। ऑन-साइट विज़िट की कोई ज़रूरत नहीं।</value>
   </data>
   <data name="Version pinning and controlled rollouts" xml:space="preserve">
     <value>संस्करण निश्चित करना और नियंत्रित रूप से उपलब्ध कराना</value>
@@ -544,7 +544,7 @@
     <value>वेयलैंड के लिए तैयार</value>
   </data>
   <data name="Why choose AnduinOS Enterprise Edition?" xml:space="preserve">
-    <value>एंटरप्राइज़ एडिशन क्यों चुनें AnduinOS?</value>
+    <value>AnduinOS एंटरप्राइज़ एडिशन क्यों चुनें?</value>
   </data>
   <data name="Why choose AnduinOS?" xml:space="preserve">
     <value>AnduinOS क्यों चुनें?</value>

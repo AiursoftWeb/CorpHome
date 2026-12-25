@@ -142,7 +142,7 @@
     <value>การติดตั้งอัตโนมัติ</value>
   </data>
   <data name="Automatic AI translation into 28 languages." xml:space="preserve">
-    <value>การแปลอัตโนมัติด้วยปัญญาประดิษฐ์เป็นภาษา 28 ภาษา</value>
+    <value>การแปลอัตโนมัติด้วยปัญญาประดิษฐ์เป็น 28 ภาษา</value>
   </data>
   <data name="Automatic Dark Mode" xml:space="preserve">
     <value>โหมดมืดอัตโนมัติ</value>
@@ -163,7 +163,7 @@
     <value>การแปลอัตโนมัติ ด้วยปัญญาประดิษฐ์ แบบรองรับ 28 ภาษา</value>
   </data>
   <data name="Automatically deploy to Docker Swarm or Kubernetes clusters." xml:space="preserve">
-    <value>เริ่มใช้งานโดยอัตโนมัติไปยังกลุ่ม Docker Swarm หรือ Kubernetes</value>
+    <value>ปรับใช้ไปยังคลัสเตอร์ Docker Swarm หรือ Kubernetes โดยอัตโนมัติ</value>
   </data>
   <data name="Automatically sync OpenID roles. Unified Rule management." xml:space="preserve">
     <value>ซิงค์บทบาท OpenID โดยอัตโนมัติ การจัดการกฎแบบรวมศูนย์</value>
@@ -304,7 +304,7 @@
     <value>การควบคุมข้อมูล</value>
   </data>
   <data name="Day 1 Compliance &amp; Security." xml:space="preserve">
-    <value>วันที่ 1 ความสอดคล้องและด้านความปลอดภัย</value>
+    <value>การปฏิบัติตามข้อกำหนดและความปลอดภัยตั้งแต่วันแรก</value>
   </data>
   <data name="Day 1 Ready" xml:space="preserve">
     <value>พร้อมใช้งานตั้งแต่วันแรก</value>
@@ -325,7 +325,7 @@
     <value>ออกแบบมาเพื่อทุกคน ตั้งแต่มือใหม่จนถึงผู้เชี่ยวชาญ</value>
   </data>
   <data name="Designed for the container era. Includes pre-configured CI/CD pipelines for GitLab. Push code, pass strictly linting, auto-test, and deploy to Docker Swarm or Kubernetes automatically." xml:space="preserve">
-    <value>ออกแบบมาสำหรับยุคของคอนเทนเนอร์ รวมถึงการกำหนดค่า CI/CD ล่วงหน้าสำหรับ GitLab การอัปโหลดโค้ด ผ่านการตรวจสอบลินติงอย่างเข้มงวด ทดสอบอัตโนมัติ และจัดส่งไปยัง Docker Swarm หรือ Kubernetes โดยอัตโนมัติ</value>
+    <value>ออกแบบมาสำหรับยุคของคอนเทนเนอร์ มาพร้อมไปป์ไลน์ CI/CD ที่ตั้งค่าไว้ล่วงหน้าสำหรับ GitLab เพียงพุชโค้ด ผ่านการตรวจสอบลินต์อย่างเข้มงวด ทดสอบอัตโนมัติ และปรับใช้ไปยัง Docker Swarm หรือ Kubernetes โดยอัตโนมัติ</value>
   </data>
   <data name="Designed to run offline. Perfect for high-security environments with no internet dependency." xml:space="preserve">
     <value>ออกแบบมาเพื่อทำงานแบบออฟไลน์ สมบูรณ์แบบสำหรับสภาพแวดล้อมที่มีความปลอดภัยสูงโดยไม่ต้องพึ่งพาอินเทอร์เน็ต</value>
@@ -349,7 +349,7 @@
     <value>หน้าห้องสนทนา</value>
   </data>
   <data name="Docker Native" xml:space="preserve">
-    <value>Docker Native</value>
+    <value>Docker แบบเนทีฟ</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>แพ็คเกจด้วย Docker สำหรับการปรับใช้งาน</value>
@@ -460,7 +460,7 @@
     <value>RBAC ครบถ้วน</value>
   </data>
   <data name="Full Stack Open Source" xml:space="preserve">
-    <value>เปิดตัวแบบครบวงจร</value>
+    <value>โอเพนซอร์สแบบฟูลสแตก (Full Stack)</value>
   </data>
   <data name="Full stack open source. Completely free software, no paid features. Built entirely on open standards." xml:space="preserve">
     <value>ระบบเปิดทั้งหมด โอเพนซอร์ส ซอฟต์แวร์ฟรีทั้งหมด ไม่มีฟีเจอร์เสียค่าใช้จ่าย สร้างขึ้นบนมาตรฐานโอเพนซอร์สทั้งหมด</value>
@@ -484,7 +484,7 @@
     <value>GitLab CI</value>
   </data>
   <data name="Global Scale" xml:space="preserve">
-    <value>ขนาดทั่วโลก</value>
+    <value>รองรับการขยายระดับโลก</value>
   </data>
   <data name="Go global without extra effort." xml:space="preserve">
     <value>ขยายสู่ระดับโลกโดยไม่ต้องใช้ความพยายามเพิ่มเติม</value>
@@ -508,7 +508,7 @@
     <value>นี่คือบางส่วนของคำตอบที่คุณอาจกำลังมองหา</value>
   </data>
   <data name="Here&apos;s what developers from our community have to say." xml:space="preserve">
-    <value>นี่คือสิ่งที่นักพัฒนาจากชุมชนของเรามีจะบอก</value>
+    <value>นี่คือสิ่งที่นักพัฒนาจากชุมชนของเราพูดถึงเรา</value>
   </data>
   <data name="High Quality" xml:space="preserve">
     <value>คุณภาพสูง</value>
@@ -523,7 +523,7 @@
     <value>ฉันจะปรับใช้แอปพลิเคชันของฉันได้อย่างไร?</value>
   </data>
   <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a template; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
-    <value>ฉันสร้าง Aiursoft Template เพราะรู้สึกเบื่อหน่ายกับการตั้งค่า pipelines ด้าน Auth, Log, และ CI/CD เดียวกันทุกครั้งสำหรับโครงการองค์กรใหม่ทุกโครงการ นี่ไม่ใช่แค่เทมเพลตเท่านั้น แต่เป็นหลักปฏิบัติที่ดีที่สุดที่ถูกถ่ายทอดมาจากประสบการณ์การใช้งานในสภาพแวดล้อมผลิตภัณฑ์ที่มีความหนาแน่นสูงหลายปี ช่วยให้ทีมของฉันสามารถข้ามขั้นตอนการตั้งค่าที่น่าเบื่อหน่ายและเริ่มทำงานกับตรรกะทางธุรกิจได้ทันที</value>
+    <value>ฉันสร้าง Aiursoft Template เพราะเบื่อหน่ายกับการต้องตั้งค่าระบบ Auth, Log และไปป์ไลน์ CI/CD แบบเดิมซ้ำๆ ในทุกโครงการระดับองค์กรใหม่ นี่ไม่ใช่แค่เทมเพลต แต่เป็นแนวทางปฏิบัติที่ดีที่สุดที่กลั่นกรองมาจากประสบการณ์หลายปีในสภาพแวดล้อมการใช้งานจริงที่มีการรองรับการทำงานพร้อมกันสูง ช่วยให้ทีมของฉันข้ามขั้นตอนการตั้งค่าที่น่าเบื่อและเริ่มพัฒนาตรรกะทางธุรกิจได้ทันที</value>
   </data>
   <data name="IDE Support" xml:space="preserve">
     <value>การรองรับ IDE</value>
@@ -574,7 +574,7 @@
     <value>ตรวจสอบลินต์</value>
   </data>
   <data name="Live Demo" xml:space="preserve">
-    <value>ดемोสด</value>
+    <value>เดโมสด</value>
   </data>
   <data name="Local LLM Deployment" xml:space="preserve">
     <value>การติดตั้ง LLM แบบท้องถิ่น</value>
@@ -586,7 +586,7 @@
     <value>สัญญาอนุญาต MIT</value>
   </data>
   <data name="MIT License" xml:space="preserve">
-    <value>MIT License</value>
+    <value>สัญญาอนุญาต MIT</value>
   </data>
   <data name="Maintain High Code Quality" xml:space="preserve">
     <value>รักษาคุณภาพโค้ดให้อยู่ในระดับสูง</value>
@@ -637,7 +637,7 @@
     <value>Ollama Gateway</value>
   </data>
   <data name="OllamaGateway has been officially tested and is fully compatible with popular ecosystem tools including Open-WebUI, Opencode, and Roocode. Its robust API translation makes it the ideal choice for deploying autonomous AI agents." xml:space="preserve">
-    <value>OllamaGateway ได้รับการทดสอบอย่างเป็นทางการแล้วและมีความเข้ากันได้เต็มที่กับเครื่องมือในนิเวศน์ยอดนิยม ได้แก่ Open-WebUI, Opencode และ Roocode การแปล API ที่แข็งแกร่งของ使它เหมาะอย่างยิ่งสำหรับการปรับใช้เอเจนต์ AI แบบอัตโนมัติ</value>
+    <value>OllamaGateway ได้รับการทดสอบอย่างเป็นทางการแล้วและเข้ากันได้อย่างสมบูรณ์กับเครื่องมือยอดนิยมในระบบนิเวศ ได้แก่ Open-WebUI, Opencode และ Roocode การแปล API ที่แข็งแกร่งทำให้เหมาะอย่างยิ่งสำหรับการปรับใช้เอเจนต์ AI แบบอัตโนมัติ</value>
   </data>
   <data name="On-premise offline deployment" xml:space="preserve">
     <value>การติดตั้งแบบออฟไลน์ภายในสถานที่</value>
@@ -682,10 +682,10 @@
     <value>กำลังเปิดทางให้ธุรกิจของคุณ</value>
   </data>
   <data name="Polls" xml:space="preserve">
-    <value>Polls</value>
+    <value>แบบสำรวจ</value>
   </data>
   <data name="Pre-configured CI/CD pipelines specifically for GitLab." xml:space="preserve">
-    <value>พื้นที่ที่ตั้งค่าล่วงหน้าสำหรับการจัดการ CI/CD โดยเฉพาะสำหรับ GitLab</value>
+    <value>ไปป์ไลน์ CI/CD ที่ตั้งค่าไว้ล่วงหน้าสำหรับ GitLab โดยเฉพาะ</value>
   </data>
   <data name="Pricing" xml:space="preserve">
     <value>ราคา</value>
@@ -697,7 +697,7 @@
     <value>ซื้อเลย</value>
   </data>
   <data name="Quality Gate" xml:space="preserve">
-    <value>เกตเวย์คุณภาพ</value>
+    <value>เกณฑ์ควบคุมคุณภาพ (Quality Gate)</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
     <value>การอนุญาตตามบทบาท RBAC</value>
@@ -748,7 +748,7 @@
     <value>ง่ายและสะดวก</value>
   </data>
   <data name="Single Container" xml:space="preserve">
-    <value>Single Container</value>
+    <value>คอนเทนเนอร์เดียว</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
     <value>การแทนที่การตั้งค่าที่ชาญฉลาด</value>
@@ -766,7 +766,7 @@
     <value>ค่าใช้จ่ายเฉพาะเจาะจงจำเป็นต้องพูดคุยกับทีมสถาปัตยกรรมของเราเพื่อตัดสินใจวิธีการสร้างระบบที่เหมาะสมกับองค์กรของคุณ</value>
   </data>
   <data name="Standard OpenID" xml:space="preserve">
-    <value>Standard OpenID</value>
+    <value>OpenID มาตรฐาน</value>
   </data>
   <data name="Standard implementation. Switch providers without compilation." xml:space="preserve">
     <value>การใช้งานมาตรฐาน สามารถสลับผู้ให้บริการได้โดยไม่ต้องคอมไพล์</value>
@@ -847,10 +847,10 @@
     <value>ปรัชญา</value>
   </data>
   <data name="The Turnkey Enterprise Foundation" xml:space="preserve">
-    <value>สถาบันพื้นฐานองค์กรแบบครบวงจร</value>
+    <value>รากฐานองค์กรแบบครบวงจร</value>
   </data>
   <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
-    <value>พื้นฐานองค์กร .NET ที่เป็นที่สุดและผ่านการทดสอบในสนามรบแล้ว ตั้งแต่การยืนยันตัวตน (Auth) ไปจนถึงปัญญาประดิษฐ์ (AI) เราได้แก้ปัญหาที่ยากลำบากแล้ว เพื่อให้คุณไม่ต้องทำเอง</value>
+    <value>รากฐาน .NET ระดับองค์กรที่สมบูรณ์แบบและผ่านการพิสูจน์จากการใช้งานจริงแล้ว ตั้งแต่การยืนยันตัวตน (Auth) ไปจนถึง AI เราได้แก้ปัญหาส่วนที่ยากไว้ให้แล้ว เพื่อให้คุณไม่ต้องทำเอง</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
     <value>แถบนำทางจะปรับเปลี่ยนโดยอัตโนมัติตามบทบาทและสิทธิ์ของผู้ใช้</value>
@@ -874,13 +874,13 @@
     <value>ได้รับความไว้วางใจจากผู้นำในอุตสาหกรรม</value>
   </data>
   <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
-    <value>ได้รับการไว้วางใจจากแอปพลิเคชันระดับการผลิต รวมถึง AnduinOS, StatHub, และ Warp เรายังไม่เพียงแค่แบ่งปันโค้ดเท่านั้น แต่เราใช้โค้ดนี้ในการดำเนินธุรกิจทั้งหมดของเรา</value>
+    <value>ได้รับความไว้วางใจจากแอปพลิเคชันระดับการใช้งานจริง รวมถึง AnduinOS, StatHub และ Warp เราไม่ได้แค่แบ่งปันโค้ดนี้ แต่เราใช้มันขับเคลื่อนธุรกิจทั้งหมดของเรา</value>
   </data>
   <data name="Unified Env" xml:space="preserve">
-    <value>Unified Env</value>
+    <value>สภาพแวดล้อมแบบรวมศูนย์</value>
   </data>
   <data name="Unified Identity" xml:space="preserve">
-    <value>เอกลักษณ์ที่เป็นหนึ่งเดียว</value>
+    <value>ระบบยืนยันตัวตนแบบรวมศูนย์</value>
   </data>
   <data name="Usage" xml:space="preserve">
     <value>การใช้งาน</value>
@@ -895,7 +895,7 @@
     <value>Voxihost</value>
   </data>
   <data name="Voxihost Cloud Infrastructure" xml:space="preserve">
-    <value>Voxihost Cloud Infrastructure</value>
+    <value>โครงสร้างพื้นฐานคลาวด์ Voxihost</value>
   </data>
   <data name="Voxihost offers transparent, cost-effective cloud and generously sponsors Aiursoft&apos;s Open-source work." xml:space="preserve">
     <value>Voxihost ให้บริการคลาวด์ที่โปร่งใสและมีต้นทุนต่ำ และสนับสนุนโครงการโอเพนซอร์สของ Aiursoft อย่างเต็มที่</value>
@@ -961,7 +961,7 @@
     <value>ยูบิคีย์สำหรับทุกลูกค้า</value>
   </data>
   <data name="Zero Configuration" xml:space="preserve">
-    <value>การตั้งค่าศูนย์</value>
+    <value>ไม่ต้องตั้งค่า</value>
   </data>
   <data name="Zero Trust Architecture" xml:space="preserve">
     <value>สถาปัตยกรรมแบบศูนย์ความเชื่อถือ</value>
@@ -985,7 +985,7 @@
     <value>ในยุคปัญญาประดิษฐ์</value>
   </data>
   <data name="is Free Software" xml:space="preserve">
-    <value>เป็นซอฟต์แวร์เปิด</value>
+    <value>เป็นซอฟต์แวร์เสรี</value>
   </data>
   <data name="with Open-Source Infrastructure." xml:space="preserve">
     <value>พร้อมโครงสร้างพื้นฐานแบบโอเพนซอร์ส</value>

@@ -49,7 +49,7 @@
     <value>AnduinOS 企業版</value>
   </data>
   <data name="AnduinOS Enterprise is backed by our 7x24 on-call support team. From initial deployment to ongoing operations, we ensure your fleet stays secure, updated, and running smoothly." xml:space="preserve">
-    <value>AnduinOS Enterprise 由我們 7x24 小時待命支援團隊提供支援。從初始部署到持續營運，我們確保您的設備艦隊保持安全、更新且順暢運行。</value>
+    <value>AnduinOS Enterprise 由我們 7x24 小時待命支援團隊提供支援。從初始部署到持續營運，我們確保您的裝置群保持安全、更新且順暢運行。</value>
   </data>
   <data name="AnduinOS Enterprise provides brand customisation, enabling you to replace the system logo with your own." xml:space="preserve">
     <value>AnduinOS Enterprise 提供品牌客製化功能，讓您能以自家標誌替換系統預設標誌。</value>
@@ -64,7 +64,7 @@
     <value>AnduinOS 裝置</value>
   </data>
   <data name="AnduinOS fleet" xml:space="preserve">
-    <value>AnduinOS 機隊</value>
+    <value>AnduinOS 裝置群</value>
   </data>
   <data name="AnduinOS is a custom Ubuntu-based Linux distribution that offers a familiar and easy-to-use experience for anyone moving to Linux." xml:space="preserve">
     <value>AnduinOS 是一個以 Ubuntu 為基礎的客製化 Linux 發行版，為任何轉向使用 Linux 的使用者提供熟悉且易於上手的體驗。</value>
@@ -85,7 +85,7 @@
     <value>Apkg 儀表板螢幕截圖</value>
   </data>
   <data name="Apkg is a declarative APT repository platform that lets you host signed Debian repositories, mirror upstream archives, and publish your own .apkg packages — all fully on-premise. Integrates seamlessly with AnduinOS for painless apt update &amp;&amp; apt install workflows across your entire fleet." xml:space="preserve">
-    <value>Apkg 是一個宣告式 APT 儲存庫平台，讓您能夠託管已簽章的 Debian 儲存庫、鏡像上游封存檔案，以及發布您自訂的 .apkg 套件——所有流程皆為完全本地部署。與 AnduinOS 無縫整合，讓您能在整個機隊中輕鬆執行 apt update &amp;&amp; apt install 工作流。</value>
+    <value>Apkg 是一個宣告式 APT 儲存庫平台，讓您能夠託管已簽章的 Debian 儲存庫、鏡像上游封存檔案，以及發布您自訂的 .apkg 套件——所有流程皆為完全本地部署。與 AnduinOS 無縫整合，讓您能在整個裝置群中輕鬆執行 apt update &amp;&amp; apt install 工作流程。</value>
   </data>
   <data name="April" xml:space="preserve">
     <value>4 月</value>
@@ -121,7 +121,7 @@
     <value>建構於驅動 AnduinOS 套件交付的相同基礎設施之上。只需單一指令，即可向整個設備群推送更新。</value>
   </data>
   <data name="Bulk operations across your entire fleet" xml:space="preserve">
-    <value>全機隊批量操作</value>
+    <value>全裝置群批次操作</value>
   </data>
   <data name="Bulk operations for supported devices and integrations" xml:space="preserve">
     <value>支援的裝置與整合項目的批次操作</value>
@@ -157,7 +157,7 @@
     <value>透過單一儀表板，高效管控與設定成千上萬的裝置與政策。</value>
   </data>
   <data name="Control, customize, and secure thousands of devices with enterprise tools built for scale." xml:space="preserve">
-    <value>運用專為規模化設計的企业級工具，控制、客製化並保護數以千計的設備。</value>
+    <value>運用專為規模化設計的企業級工具，控制、客製化並保護數以千計的裝置。</value>
   </data>
   <data name="Curated internal software catalog" xml:space="preserve">
     <value>精選的內部軟體目錄</value>
@@ -250,7 +250,7 @@
     <value>企業級</value>
   </data>
   <data name="Enterprise-grade management for your fleet" xml:space="preserve">
-    <value>企業級機隊管理</value>
+    <value>企業級裝置群管理</value>
   </data>
   <data name="Explore Apkg" xml:space="preserve">
     <value>探索 Apkg</value>
@@ -298,7 +298,7 @@
     <value>在防火牆後方架設專屬的內部 Apkg 套件庫。透過區域網路散布經核准的更新與內部開發軟體。隔離部署環境需將套件更新匯入內部套件庫。</value>
   </data>
   <data name="Host your own internal Apkg repository behind your firewall. Selectively push updates, enforce compliance policies, and distribute custom in-house software — all while keeping every device consistently up to date, fully offline." xml:space="preserve">
-    <value>在防火牆後方建立您專屬的內部 Apkg 儲存庫。選擇性地推送更新、執行合規策略，並分发自訂的內部軟體，同時確保所有裝置在完全離線的狀態下持續保持最新。</value>
+    <value>在防火牆後方建立您專屬的內部 Apkg 儲存庫。選擇性地推送更新、執行合規策略，並分發自訂的內部軟體，同時確保所有裝置在完全離線的狀態下持續保持最新。</value>
   </data>
   <data name="Image Size" xml:space="preserve">
     <value>映像檔大小</value>
@@ -586,7 +586,7 @@
     <value>ext4 可選</value>
   </data>
   <data name="management for your fleet" xml:space="preserve">
-    <value>機隊管理</value>
+    <value>裝置群管理</value>
   </data>
   <data name="or" xml:space="preserve">
     <value>或</value>

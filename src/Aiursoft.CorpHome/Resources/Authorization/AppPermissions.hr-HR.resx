@@ -43,7 +43,7 @@
     <value>Omogućuje pregled i izmjenu globalnih postavki aplikacije.</value>
   </data>
   <data name="Allows viewing submitted contact forms." xml:space="preserve">
-    <value>Omogućuje pregled poslatih obrazaca za kontakt.</value>
+    <value>Omogućuje pregled poslanih obrazaca za kontakt.</value>
   </data>
   <data name="Allows viewing system-level information and settings." xml:space="preserve">
     <value>Omogućuje pregled informacija i postavki na razini sustava.</value>
@@ -52,7 +52,7 @@
     <value>Omogućuje pregled nadzorne ploče pozadinskih poslova i upravljanje poslovima.</value>
   </data>
   <data name="Allows viewing the list of all permissions and their assignments to roles and users." xml:space="preserve">
-    <value>Omogućuje pregled popisa svih dopuštenja i njihovih dodijela ulogama i korisnicima.</value>
+    <value>Omogućuje pregled popisa svih dopuštenja i njihovih dodjela ulogama i korisnicima.</value>
   </data>
   <data name="Allows viewing the list of all users." xml:space="preserve">
     <value>Omogućuje pregled popisa svih korisnika.</value>
@@ -82,7 +82,7 @@
     <value>Odobrava dopuštenje za kreiranje novih korisničkih računa.</value>
   </data>
   <data name="Grants permission to restart the application instance. May cause availability interruptions but all settings and cache will be reloaded." xml:space="preserve">
-    <value>Daje dopuštenje za ponovno pokretanje instance aplikacije. Može uzrokovati prekide dostupnosti, ali će se svi postavke i keš ponovno učitati.</value>
+    <value>Daje dopuštenje za ponovno pokretanje instance aplikacije. Može uzrokovati prekide dostupnosti, ali će se sve postavke i predmemorija ponovno učitati.</value>
   </data>
   <data name="Manage Global Settings" xml:space="preserve">
     <value>Upravljanje globalnim postavkama</value>

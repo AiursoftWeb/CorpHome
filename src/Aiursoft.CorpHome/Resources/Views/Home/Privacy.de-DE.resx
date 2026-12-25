@@ -73,7 +73,7 @@
     <value>Wesentliche Hinweise: AIURSOFT LIMITED sammelt, verarbeitet oder speichert Ihre vollständigen Kreditkartennummern oder sensiblen Finanzinstrumente nicht auf unseren Servern. Alle Zahlungstransaktionen werden sicher durch unseren Drittanbieter-Zahlungsprozessor Stripe, Inc. gemäß PCI-DSS-Vorgaben abgewickelt. Wir erhalten und speichern lediglich nicht-sensible Rechnungsdaten von Stripe, wie beispielsweise Ihre Rechnungsadresse, Ihren Abonnementstatus und die letzten vier Ziffern Ihrer Zahlungskarte, ausschließlich zu Zwecken der Rechnungsstellung, der Verwaltung Ihrer aktiven Abonnements und der Einhaltung gesetzlicher Aufzeichnungspflichten.</value>
   </data>
   <data name="During Active Subscription:" xml:space="preserve">
-    <value>Während aktiver Abonnement:</value>
+    <value>Während eines aktiven Abonnements:</value>
   </data>
   <data name="Email:" xml:space="preserve">
     <value>E-Mail:</value>
@@ -121,7 +121,7 @@
     <value>Minimale Datenerhebung:</value>
   </data>
   <data name="No Data Selling:" xml:space="preserve">
-    <value>Keine Datenverkauf:</value>
+    <value>Kein Datenverkauf:</value>
   </data>
   <data name="No Hidden Telemetry:" xml:space="preserve">
     <value>Keine versteckten Telemetriedaten:</value>
@@ -142,7 +142,7 @@
     <value>Bereitstellung der Dienste:</value>
   </data>
   <data name="Strict Prohibition on AI Training:" xml:space="preserve">
-    <value>Strenge Verbote für die KI-Training:</value>
+    <value>Striktes Verbot von KI-Training:</value>
   </data>
   <data name="Stripe, Inc.:" xml:space="preserve">
     <value>Stripe, Inc.:</value>
@@ -184,7 +184,7 @@
     <value>Voxihost:</value>
   </data>
   <data name="We are unequivocally committed to the following principles:" xml:space="preserve">
-    <value>Wir sind uneingeschränkt verpflichtet, den folgenden Prinzipien:</value>
+    <value>Wir verpflichten uns uneingeschränkt den folgenden Grundsätzen:</value>
   </data>
   <data name="We categorically state that your private data, documents, and communications are never used to train our AI models or any third-party Large Language Models (LLMs). Our AI solutions, particularly in the Custom Enterprise tier, are designed to run locally and train exclusively on data you explicitly provide within your secure environment." xml:space="preserve">
     <value>Wir erklären ausdrücklich, dass Ihre privaten Daten, Dokumente und Mitteilungen niemals zum Trainieren unserer KI-Modelle oder der großen Sprachmodelle (LLMs) Dritter verwendet werden. Unsere KI-Lösungen, insbesondere im Custom-Enterprise-Tarif, sind für den lokalen Betrieb ausgelegt und werden ausschließlich mit Daten trainiert, die Sie in Ihrer sicheren Umgebung ausdrücklich bereitstellen.</value>

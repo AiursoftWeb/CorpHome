@@ -25,10 +25,10 @@
     <value>Una clave de aplicación específica de CorpHome con permiso para crear incidencias; el seguimiento por correo electrónico también requiere permisos para consultar y mitigar.</value>
   </data>
   <data name="A dummy choice for testing." xml:space="preserve">
-    <value>Una opción de prueba para pruebas.</value>
+    <value>Una opción ficticia para pruebas.</value>
   </data>
   <data name="A dummy number for testing." xml:space="preserve">
-    <value>Un número de prueba para pruebas.</value>
+    <value>Un número ficticio para pruebas.</value>
   </data>
   <data name="A staff email mitigates all matching earlier submissions within this window (1–30 days). Later submissions require a new follow-up." xml:space="preserve">
     <value>Un correo electrónico del personal mitiga todos los envíos anteriores coincidentes dentro de este plazo (de 1 a 30 días). Los envíos posteriores requieren un nuevo seguimiento.</value>
@@ -172,7 +172,7 @@
     <value>URL base HTTP(S) de AlertCenter.</value>
   </data>
   <data name="The ICP license number for China mainland users. Leave empty to hide." xml:space="preserve">
-    <value>El número de licencia ICP para usuarios de la región principal de China. Deje en blanco para ocultarlo.</value>
+    <value>El número de licencia ICP para usuarios de China continental. Déjelo en blanco para ocultarlo.</value>
   </data>
   <data name="The brand name displayed in the footer." xml:space="preserve">
     <value>El nombre de la marca mostrado en el pie de página.</value>

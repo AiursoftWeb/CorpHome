@@ -100,10 +100,10 @@
     <value>文件存儲</value>
   </data>
   <data name="Fleet device policy management" xml:space="preserve">
-    <value>fleets 裝置策略管理</value>
+    <value>裝置群策略管理</value>
   </data>
   <data name="GitLab is a trademark of GitLab Inc. Aiursoft provides deployment, hosting, and integration services for GitLab — we are not affiliated with or endorsed by GitLab Inc. The GitLab Community Edition (CE) is MIT-licensed and can be deployed freely. The GitLab Enterprise Edition (EE) requires a separate license purchased from GitLab Inc. We can assist you with procuring the appropriate GitLab EE license, or you may choose to remove this item from your plan." xml:space="preserve">
-    <value>GitLab 係 GitLab Inc. 嘅商標。Aiursoft 為 GitLab 提供部署、託管同整合服務 — 我哋與 GitLab Inc. 冇任何從屬關係，亦未獲得佢哋嘅認可。GitLab 社區版（CE）採用 MIT 授權，可以自由部署。GitLab 企業版（EE）則需要另行向 GitLab Inc. 購買授權。我哋可以協助你採購適當嘅 GitLab EE 授權，或者你可以選擇將呢項服務從方案中移除。</value>
+    <value>GitLab 是 GitLab Inc. 的商標。Aiursoft 為 GitLab 提供部署、託管及整合服務——我們與 GitLab Inc. 並無任何從屬關係，亦未獲其認可。GitLab 社區版（CE）採用 MIT 授權，可自由部署。GitLab 企業版（EE）則需另行向 GitLab Inc. 購買授權。我們可協助您採購適當的 GitLab EE 授權，您亦可選擇將此項目從方案中移除。</value>
   </data>
   <data name="HR &amp; Org Portal" xml:space="preserve">
     <value>人力資源與組織門戶</value>
@@ -139,7 +139,7 @@
     <value>受管端作業系統</value>
   </data>
   <data name="Managed, zero-ops" xml:space="preserve">
-    <value>托管式，零运维</value>
+    <value>託管式，零運維</value>
   </data>
   <data name="Max User Accounts" xml:space="preserve">
     <value>最大用戶賬戶數</value>
@@ -151,7 +151,7 @@
     <value>支援多站點及高可用性</value>
   </data>
   <data name="Nextcloud is a trademark of Nextcloud GmbH. Aiursoft is an independent integration provider. To ensure enterprise-grade stability and strict adherence to the AGPL-3.0 license, we deploy the official, unmodified Nextcloud releases and seamlessly connect your stack via standard APIs, OIDC/SAML, and official plugins." xml:space="preserve">
-    <value>Nextcloud 係 Nextcloud GmbH 嘅商標。Aiursoft 係獨立嘅整合服務供應商。為確保企業級嘅穩定性及嚴格遵守 AGPL-3.0 授權條款，我哋會部署官方未經修改嘅 Nextcloud 版本，並透過標準 API、OIDC/SAML 同官方插件，將你嘅系統無縫連接。</value>
+    <value>Nextcloud 是 Nextcloud GmbH 的商標。Aiursoft 是獨立的整合服務供應商。為確保企業級的穩定性及嚴格遵守 AGPL-3.0 授權條款，我們會部署官方未經修改的 Nextcloud 版本，並透過標準 API、OIDC/SAML 及官方插件，將您的系統無縫連接。</value>
   </data>
   <data name="Not included" xml:space="preserve">
     <value>不屬於此範圍</value>
@@ -160,10 +160,10 @@
     <value>不屬於核心套件</value>
   </data>
   <data name="Not included in Startup" xml:space="preserve">
-    <value>未包含於啟動項目</value>
+    <value>未包含於初創版</value>
   </data>
   <data name="On-premise / Air-gapped Deployment" xml:space="preserve">
-    <value>本機部署 / 空閘部署</value>
+    <value>本機部署 / 物理隔離部署</value>
   </data>
   <data name="On-premises APT Repository" xml:space="preserve">
     <value>本地 APT 軟件庫</value>
@@ -232,7 +232,7 @@
     <value>為您的技術棧量身打造</value>
   </data>
   <data name="Talk to an Architect" xml:space="preserve">
-    <value>與建築師洽談</value>
+    <value>與架構師洽談</value>
   </data>
   <data name="Team Blog" xml:space="preserve">
     <value>團隊部落格</value>

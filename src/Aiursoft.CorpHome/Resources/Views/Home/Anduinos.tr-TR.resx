@@ -88,7 +88,7 @@
     <value>Mimari</value>
   </data>
   <data name="At just 2.54 GB, the ISO is lightweight and fast to deploy across your fleet. The live environment lets your IT team quickly boot, repair, and diagnose systems without installing." xml:space="preserve">
-    <value>Sadece 2,4 GB ile ISO hafiftir ve donanım envanterinizde hızlıca dağıtılabilir. Canlı ortam, BT ekibinizin sistemleri yüklemeden hızlı şekilde açmasını, tamir etmesini ve teşhisini yapmasını sağlar.</value>
+    <value>Sadece 2,54 GB ile ISO hafiftir ve donanım envanterinizde hızlıca dağıtılabilir. Canlı ortam, BT ekibinizin sistemleri yüklemeden hızlı şekilde açmasını, tamir etmesini ve teşhisini yapmasını sağlar.</value>
   </data>
   <data name="Atomic Snapshots" xml:space="preserve">
     <value>Atomik Anlık Görüntüler</value>
@@ -106,7 +106,7 @@
     <value>Marka Özelleştirme</value>
   </data>
   <data name="Built for business. Air-gapped by design." xml:space="preserve">
-    <value>İşler için tasarlandı. Tasarım gereği hava boşluğunda.</value>
+    <value>İş dünyası için geliştirildi. Tasarım gereği ağdan yalıtılmış.</value>
   </data>
   <data name="Built on a rock-solid foundation. Designed for the enterprise." xml:space="preserve">
     <value>Sağlam bir temele inşa edildi. Kurumsal kullanım için tasarlandı.</value>
@@ -247,10 +247,10 @@
     <value>StatHub&apos;ı Keşfet</value>
   </data>
   <data name="Familiar UX" xml:space="preserve">
-    <value>Araşınmış UX</value>
+    <value>Tanıdık UX</value>
   </data>
   <data name="Firmware" xml:space="preserve">
-    <value>Güncelleme Yazılımı</value>
+    <value>Donanım Yazılımı (Firmware)</value>
   </data>
   <data name="Flash" xml:space="preserve">
     <value>Flash&apos;la Yaz</value>
@@ -289,7 +289,7 @@
     <value>Güvenlik duvarınızın arkasında kendi dahili Apkg paket depolamanızı barındırın. Güncellemeleri seçici şekilde dağıtın, uyumluluk politikalarını uygulayın ve özel iç yazılımları dağıtın; tüm bunları, her cihazı tamamen çevrimdışıyken bile sürekli güncel tutarak yapın.</value>
   </data>
   <data name="Image Size" xml:space="preserve">
-    <value>Görsel Boyutu</value>
+    <value>Kalıp Boyutu</value>
   </data>
   <data name="Init System" xml:space="preserve">
     <value>Başlatma Sistemi</value>
@@ -307,7 +307,7 @@
     <value>İnternet erişimi</value>
   </data>
   <data name="Kiosk &amp; Digital Signage" xml:space="preserve">
-    <value>Kiosk ve Dijital Bilgisayar</value>
+    <value>Kiosk ve Dijital Tabela</value>
   </data>
   <data name="Kiosk mode prevents unauthorized access. Users can only interact with your approved application, keeping your deployment secure." xml:space="preserve">
     <value>Kiosk modu yetkisiz erişimi engeller. Kullanıcılar yalnızca onayladığınız uygulama ile etkileşimde bulunabilir, bu sayede dağıtımınız güvenli kalır.</value>
@@ -328,7 +328,7 @@
     <value>Kilitli ve bozulmaz</value>
   </data>
   <data name="Love AnduinOS?" xml:space="preserve">
-    <value>AnduinOS&apos;u sevin mi?</value>
+    <value>AnduinOS'u beğendiniz mi?</value>
   </data>
   <data name="Low-overhead agents collect metrics without impacting your AnduinOS devices&apos; performance. Deploy in seconds with Docker." xml:space="preserve">
     <value>Düşük kaynak tüketimli ajanlar, AnduinOS cihazlarınızın performansını etkilemeden metrikleri toplar. Docker ile saniyeler içinde dağıtın.</value>
@@ -370,7 +370,7 @@
     <value>Ağdan izole networklar için çevrimdışı depo aynaları</value>
   </data>
   <data name="On-premises Apkg" xml:space="preserve">
-    <value>Mekansal Apkg</value>
+    <value>Yerel (On-premises) Apkg</value>
   </data>
   <data name="Open Source" xml:space="preserve">
     <value>Açık Kaynak</value>
@@ -391,7 +391,7 @@
     <value>Cihaz Filonuzu Planlayın ve Dağıtın</value>
   </data>
   <data name="Ports" xml:space="preserve">
-    <value>Girişimler</value>
+    <value>Bağlantı Noktaları</value>
   </data>
   <data name="Pre-install company software packages" xml:space="preserve">
     <value>Kurumsal yazılım paketlerini önceden yükle</value>
@@ -400,7 +400,7 @@
     <value>Fiyatlandırma</value>
   </data>
   <data name="Privacy is no longer optional. It&apos;s essential. AnduinOS is designed to gather nothing from you. We don&apos;t track you. We don&apos;t profile you. We don&apos;t target you. You remain anonymous to the system." xml:space="preserve">
-    <value>Gizlilik artık bir seçenek değil. Bir zorunluluk. AnduinOS, sizden hiçbir bilgi toplaması tasarlanmıştır. Sizizi izlemiyoruz. Profil oluşturmuyoruz. Size yönelik hedeflemiyoruz. Sisteme karşı anonim kalırsınız.</value>
+    <value>Gizlilik artık bir seçenek değil, bir zorunluluktur. AnduinOS, sizden hiçbir bilgi toplamayacak şekilde tasarlanmıştır. Sizi izlemiyoruz. Profilinizi oluşturmuyoruz. Sizi hedeflemiyoruz. Sisteme karşı anonim kalırsınız.</value>
   </data>
   <data name="Processor" xml:space="preserve">
     <value>İşlemci</value>
@@ -472,7 +472,7 @@
     <value>Sisteminizi 5 dakikadan kısa sürede kurun</value>
   </data>
   <data name="Ship software to every" xml:space="preserve">
-    <value>Yazılımı her ...&apos;e gönderin</value>
+    <value>Yazılımı her</value>
   </data>
   <data name="Simple, user-friendly. Broad compatibility with virtually all PC hardware." xml:space="preserve">
     <value>Basit, kullanıcı dostu. Neredeyse tüm PC donanımlarıyla geniş uyumluluk.</value>
@@ -517,7 +517,7 @@
     <value>için ideal çözüm</value>
   </data>
   <data name="The operating system your enterprise needs — familiar, beautiful, stable, mature, and easy to manage. AnduinOS Enterprise is built on Linux 7.0, GNOME 50, and Ubuntu 26.04, keeping your team in a comfortable, productive environment." xml:space="preserve">
-    <value>İşletiminizin ihtiyacı olan işletim sistemi — tanıdık, güzel, kararlı, olgun ve yönetimi kolay. AnduinOS Enterprise, Linux 7.0, GNOME 50 ve Ubuntu 26.04 üzerine inşa edilmiştir; ekibinizi rahat ve verimli bir ortamda tutar.</value>
+    <value>İşletmenizin ihtiyacı olan işletim sistemi — tanıdık, güzel, kararlı, olgun ve yönetimi kolay. AnduinOS Enterprise, Linux 7.0, GNOME 50 ve Ubuntu 26.04 üzerine inşa edilmiştir; ekibinizi rahat ve verimli bir ortamda tutar.</value>
   </data>
   <data name="Tired of your sluggish OS slowing you down? Switch to AnduinOS for instant speed and seamless performance." xml:space="preserve">
     <value>Yavaş işleyen işletim sisteminizden yoruldunuz mu? Anında hız ve kusursuz performans için AnduinOS&apos;a geçin.</value>
@@ -562,10 +562,10 @@
     <value>Snap Yok</value>
   </data>
   <data name="Write the image to a USB drive" xml:space="preserve">
-    <value>Görseli bir USB sürücüye yazın</value>
+    <value>Kalıbı bir USB sürücüye yazın</value>
   </data>
   <data name="digital signage and kiosk terminals" xml:space="preserve">
-    <value>dijital bilgi panoları ve kiosksa terminali</value>
+    <value>dijital bilgi panoları ve kiosk terminalleri</value>
   </data>
   <data name="ext4 optional" xml:space="preserve">
     <value>ext4 isteğe bağlı</value>

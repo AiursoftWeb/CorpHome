@@ -100,7 +100,7 @@
     <value>檔案儲存</value>
   </data>
   <data name="Fleet device policy management" xml:space="preserve">
-    <value>fleet 裝置政策管理</value>
+    <value>裝置群政策管理</value>
   </data>
   <data name="GitLab is a trademark of GitLab Inc. Aiursoft provides deployment, hosting, and integration services for GitLab — we are not affiliated with or endorsed by GitLab Inc. The GitLab Community Edition (CE) is MIT-licensed and can be deployed freely. The GitLab Enterprise Edition (EE) requires a separate license purchased from GitLab Inc. We can assist you with procuring the appropriate GitLab EE license, or you may choose to remove this item from your plan." xml:space="preserve">
     <value>GitLab 是 GitLab Inc. 的商標。Aiursoft 提供 GitLab 的部署、託管及整合服務——我們與 GitLab Inc. 無從屬關係，亦未獲其授權認可。GitLab Community Edition (CE) 採用 MIT 授權協議，可免費部署。GitLab Enterprise Edition (EE) 需另行向 GitLab Inc. 購買授權。我們可協助您採購合適的 GitLab EE 授權，您亦可選擇將此項目從方案中移除。</value>
@@ -139,7 +139,7 @@
     <value>受控端點作業系統</value>
   </data>
   <data name="Managed, zero-ops" xml:space="preserve">
-    <value>托管，零运维</value>
+    <value>託管，零維運</value>
   </data>
   <data name="Max User Accounts" xml:space="preserve">
     <value>最大使用者帳戶數</value>
@@ -160,10 +160,10 @@
     <value>未包含於核心版本</value>
   </data>
   <data name="Not included in Startup" xml:space="preserve">
-    <value>未包含於啟動項目</value>
+    <value>未包含於初創版</value>
   </data>
   <data name="On-premise / Air-gapped Deployment" xml:space="preserve">
-    <value>本機部署 / 空閘部署</value>
+    <value>本機部署 / 實體隔離部署</value>
   </data>
   <data name="On-premises APT Repository" xml:space="preserve">
     <value>本機 APT 套件庫</value>
@@ -175,7 +175,7 @@
     <value>PDF 處理與向量資料庫</value>
   </data>
   <data name="PDF ingestion &amp; vector store construction via PaddleOCR" xml:space="preserve">
-    <value>透過 PaddleOCR 進行 PDF  ingestion 與向量儲存庫建構</value>
+    <value>透過 PaddleOCR 進行 PDF 擷取匯入與向量儲存庫建構</value>
   </data>
   <data name="PaddleOCR-based" xml:space="preserve">
     <value>基於 PaddleOCR</value>

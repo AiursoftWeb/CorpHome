@@ -19,13 +19,13 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name=" The link to the brand&apos;s home page." xml:space="preserve">
-    <value>品牌主頁的連結</value>
+    <value>品牌主頁的連結。</value>
   </data>
   <data name="A dedicated CorpHome application key with create incident permission; email follow-up also requires query and mitigate permissions." xml:space="preserve">
     <value>具有建立事件權限的 CorpHome 專用應用程式金鑰；電郵跟進亦需要查詢及緩解權限。</value>
   </data>
   <data name="A dummy choice for testing." xml:space="preserve">
-    <value>測試用的虛擬選擇</value>
+    <value>測試用的虛擬選項。</value>
   </data>
   <data name="A dummy number for testing." xml:space="preserve">
     <value>一個用於測試的虛擬數字。</value>
@@ -133,7 +133,7 @@
     <value>在受信夥伴部分顯示 Chopinsight。</value>
   </data>
   <data name="Show Egret in the trusted partners section." xml:space="preserve">
-    <value>在受信任合作夥伴區段顯示 Egret</value>
+    <value>在受信任合作夥伴區段顯示 Egret。</value>
   </data>
   <data name="Show Moog in the trusted partners section." xml:space="preserve">
     <value>在受信任的合作夥伴區段顯示 Moog。</value>
@@ -166,7 +166,7 @@
     <value>在受信合作夥伴專區顯示 Voxihost。</value>
   </data>
   <data name="Show the Voxihost partnership section on the home page." xml:space="preserve">
-    <value>喺主頁顯示 Voxihost 合作夥伴部分。</value>
+    <value>在主頁顯示 Voxihost 合作夥伴部分。</value>
   </data>
   <data name="The HTTP(S) base URL of AlertCenter." xml:space="preserve">
     <value>AlertCenter 的 HTTP(S) 基本網址。</value>
@@ -175,7 +175,7 @@
     <value>適用於中國內地用戶的ICP許可證編號。留空則隱藏。</value>
   </data>
   <data name="The brand name displayed in the footer." xml:space="preserve">
-    <value>顯示於頁尾的品牌名稱</value>
+    <value>顯示於頁尾的品牌名稱。</value>
   </data>
   <data name="The company name displayed when the page language is Simplified Chinese. Leave empty to use the default brand name." xml:space="preserve">
     <value>頁面語言為簡體中文時顯示的公司名稱。如保留空白，則使用預設品牌名稱。</value>

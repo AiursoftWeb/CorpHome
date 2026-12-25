@@ -70,7 +70,7 @@
     <value>AnduinOS 是一個基於 Ubuntu 的定制 Linux 發行版，為任何轉向 Linux 的用戶提供熟悉且易用的體驗。</value>
   </data>
   <data name="AnduinOS is an open-source project under the GPL-v3 license — you can view, modify, and redistribute the source code freely. The Enterprise Edition charges only for services and licensing, never restricting your access to the source." xml:space="preserve">
-    <value>AnduinOS 係一個基於 GPL-v3 授權嘅開源項目——你可以自由瀏覽、修改同重新分發源碼。企業版僅就服務同授權收費，絕不限制你存取源碼。</value>
+    <value>AnduinOS 是一個基於 GPL-v3 授權的開源項目——您可以自由瀏覽、修改及重新分發源碼。企業版僅就服務及授權收費，絕不限制您存取源碼。</value>
   </data>
   <data name="AnduinOS is an open-source project. Following the GPL-v3 license, you can view the source code, modify it, and redistribute it. It&apos;s free and will always be free." xml:space="preserve">
     <value>AnduinOS 是一個開源項目。遵循 GPL-v3 授權協議，您可以查看、修改並重新分發源代碼。它完全免費，且將永遠保持免費。</value>
@@ -79,7 +79,7 @@
     <value>AnduinOS 基於 Ubuntu 的套件庫。它能兼容 Ubuntu 的大多數 apt 套件。這將使用體驗與生態系統完美結合。</value>
   </data>
   <data name="AnduinOS wakes up almost as fast as you can blink. Wait time? What&apos;s that? Lightning-fast start-up on any hardware." xml:space="preserve">
-    <value>AnduinOS 啟動速度快過你眨眼嘅速度。需要等？乜嘢嚟架？無論咩硬件都閃電般快速開機。</value>
+    <value>AnduinOS 的啟動速度幾乎與眨眼無異。等待時間？那是什麼？無論任何硬件皆可實現閃電般的快速開機。</value>
   </data>
   <data name="Apkg Dashboard Screenshot" xml:space="preserve">
     <value>Apkg 儀表板截圖</value>
@@ -118,10 +118,10 @@
     <value>基於穩固基礎，專為企業打造。</value>
   </data>
   <data name="Built on the same infrastructure that powers AnduinOS package delivery. Push updates to your entire fleet with a single command." xml:space="preserve">
-    <value>建立在為 AnduinOS 軟體套件提供支援的相同基礎設施之上。只需一個指令，即可向整個車隊推送更新。</value>
+    <value>建立在驅動 AnduinOS 軟件套件分發的相同基礎設施之上。只需一個指令，即可向整個裝置群推送更新。</value>
   </data>
   <data name="Bulk operations across your entire fleet" xml:space="preserve">
-    <value>對整個車隊進行批量操作</value>
+    <value>對整個裝置群進行批量操作</value>
   </data>
   <data name="Bulk operations for supported devices and integrations" xml:space="preserve">
     <value>適用於支援裝置及整合的批次操作</value>
@@ -157,7 +157,7 @@
     <value>透過單一儀表板高效管控及設定成千上萬台裝置與政策。</value>
   </data>
   <data name="Control, customize, and secure thousands of devices with enterprise tools built for scale." xml:space="preserve">
-    <value>運用專為大規模設計的企业級工具，控制、定製及保障數千部裝置。</value>
+    <value>運用專為大規模設計的企業級工具，控制、定製及保障數千部裝置。</value>
   </data>
   <data name="Curated internal software catalog" xml:space="preserve">
     <value>精心策劃的內部軟件目錄</value>
@@ -250,7 +250,7 @@
     <value>企業級</value>
   </data>
   <data name="Enterprise-grade management for your fleet" xml:space="preserve">
-    <value>企業級車隊管理</value>
+    <value>企業級裝置群管理</value>
   </data>
   <data name="Explore Apkg" xml:space="preserve">
     <value>探索 Apkg</value>
@@ -508,7 +508,7 @@
     <value>StatHub 控制面板截圖</value>
   </data>
   <data name="StatHub is a simple, real-time server monitoring system designed for local deployment. Keep an eye on your entire AnduinOS infrastructure with intuitive dashboards and detailed metrics — all from a single pane of glass." xml:space="preserve">
-    <value>StatHub 係一個簡單嘅實時伺服器監控系統，專為本地部署而設計。透過直觀嘅儀表板同詳細嘅指標，一覽無餘咁監察你嘅 AnduinOS 整個基礎設施。</value>
+    <value>StatHub 是一個簡潔的實時伺服器監控系統，專為本地部署而設計。透過直觀的儀表板及詳細的指標，於單一介面全面監察您的整個 AnduinOS 基礎設施。</value>
   </data>
   <data name="Sync, sign, and promote atomically via rename(2). APT clients never see half-written metadata — only consistent, signed snapshots." xml:space="preserve">
     <value>透過 rename(2) 以原子方式同步、簽署及推廣。APT 用戶端絕不會看到未寫完的元數據——只會看到一致且已簽署的快照。</value>
@@ -529,7 +529,7 @@
     <value>ISO 檔案僅 2.4GB。與 Ubuntu 一樣，安裝簡便，無需額外設定或繁複操作即可滿足日常需求。</value>
   </data>
   <data name="The ideal solution for" xml:space="preserve">
-    <value>理想之选，專為</value>
+    <value>理想之選，專為</value>
   </data>
   <data name="The operating system your enterprise needs — familiar, beautiful, stable, mature, and easy to manage. AnduinOS Enterprise is built on Linux 7.0, GNOME 50, and Ubuntu 26.04, keeping your team in a comfortable, productive environment." xml:space="preserve">
     <value>您企業所需之作業系統——熟悉、美觀、穩定、成熟且易於管理。AnduinOS Enterprise 基於 Linux 7.0、GNOME 50 及 Ubuntu 26.04 建構，讓您的團隊處於舒適、高效的工作環境。</value>
@@ -565,10 +565,10 @@
     <value>支援 Wayland</value>
   </data>
   <data name="Why choose AnduinOS Enterprise Edition?" xml:space="preserve">
-    <value>點解要揀 AnduinOS 企業版？</value>
+    <value>為何選擇 AnduinOS 企業版？</value>
   </data>
   <data name="Why choose AnduinOS?" xml:space="preserve">
-    <value>點解要揀 AnduinOS？</value>
+    <value>為何選擇 AnduinOS？</value>
   </data>
   <data name="With just a few clicks, you can have AnduinOS running on any machine. Enjoy automatic updates, built-in security, and remote management from the cloud — so once deployed, it just works." xml:space="preserve">
     <value>只需輕點幾下，即可在任何裝置上運行 AnduinOS。享受自動更新、內建安全功能及雲端遠端管理——一旦部署完成，系統即可即時運作。</value>
@@ -586,7 +586,7 @@
     <value>ext4 可選</value>
   </data>
   <data name="management for your fleet" xml:space="preserve">
-    <value>车队管理</value>
+    <value>裝置群管理</value>
   </data>
   <data name="or" xml:space="preserve">
     <value>或</value>

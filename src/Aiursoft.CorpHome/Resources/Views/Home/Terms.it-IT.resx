@@ -64,7 +64,7 @@
     <value>Il software Aiursoft, inclusi gli script di distribuzione e il codice di orchestrazione dei Template, è fornito secondo le licenze open source pubblicate. La titolarità del copyright non limita i diritti concessi da tali licenze. Il software di terze parti resta soggetto alle rispettive licenze. I nomi, i loghi e il marchio Aiursoft sono separati dalle licenze del software; le distribuzioni modificate non devono essere presentate come prodotti ufficiali.</value>
   </data>
   <data name="All fees are exclusive of applicable taxes, levies, or duties imposed by taxing authorities, and you shall be responsible for payment of all such taxes." xml:space="preserve">
-    <value>Tutti i costi sono esclusi delle tasse, imposte o dazi applicabili stabiliti dalle autorità fiscali, e l&apos;utente è responsabile del pagamento di tali tasse.</value>
+    <value>Tutte le tariffe si intendono al netto di tasse, imposte o dazi applicabili stabiliti dalle autorità fiscali, e l'utente è responsabile del pagamento di tali imposte.</value>
   </data>
   <data name="All payments are securely processed by our third-party payment gateway, Stripe. Aiursoft does not collect, process, or store your full credit card information on our servers." xml:space="preserve">
     <value>Tutti i pagamenti vengono elaborati in modo sicuro tramite il nostro gateway di pagamento di terze parti, Stripe. Aiursoft non raccoglie, elabora né memorizza le informazioni complete della tua carta di credito sui nostri server.</value>
@@ -94,7 +94,7 @@
     <value>Azienda:</value>
   </data>
   <data name="Data loss due to hardware failure on your self-hosted infrastructure." xml:space="preserve">
-    <value>Perdita di dati dovuta a un guasto hardware sul tuo infrastruttura self-hosted.</value>
+    <value>Perdita di dati dovuta a un guasto hardware sulla tua infrastruttura self-hosted.</value>
   </data>
   <data name="Effect of Cancellation:" xml:space="preserve">
     <value>Effetto dell&apos;annullamento:</value>
@@ -136,7 +136,7 @@
     <value>Piani On-Premise (ad esempio, Startup, Impresa Personalizzata):</value>
   </data>
   <data name="One-Time Setup Fees:" xml:space="preserve">
-    <value>Tariffe di Configurazione Una Volta:</value>
+    <value>Tariffe di configurazione una tantum:</value>
   </data>
   <data name="Payment Processing:" xml:space="preserve">
     <value>Elaborazione Pagamenti:</value>
@@ -163,7 +163,7 @@
     <value>Il software è gratuito:</value>
   </data>
   <data name="The software is deployed on your local servers or private cloud. You retain absolute physical control and ownership of your data (&quot;Own Your Data&quot;). Consequently, you are solely responsible for your underlying hardware, local network security, physical access control, and disaster recovery backups. Aiursoft&apos;s responsibility is limited to software-level maintenance, container updates, and technical support as defined in your plan." xml:space="preserve">
-    <value>Il software viene distribuito sui tuoi server locali o su una cloud privata. Ti conservi il controllo fisico assoluto e la proprietà dei tuoi dati (&quot;Possiedi i tuoi dati&quot;). Di conseguenza, sei esclusivamente responsabile per l&apos;hardware sottostante, la sicurezza della rete locale, il controllo di accesso fisico e i backup di ripristino in caso di disastro. La responsabilità di Aiursoft è limitata alla manutenzione a livello software, agli aggiornamenti dei container e al supporto tecnico come definito nel tuo piano.</value>
+    <value>Il software viene distribuito sui tuoi server locali o su un cloud privato. Conservi il controllo fisico assoluto e la proprietà dei tuoi dati ("Possiedi i tuoi dati"). Di conseguenza, sei esclusivamente responsabile per l'hardware sottostante, la sicurezza della rete locale, il controllo di accesso fisico e i backup di ripristino in caso di disastro. La responsabilità di Aiursoft è limitata alla manutenzione a livello software, agli aggiornamenti dei container e al supporto tecnico come definito nel tuo piano.</value>
   </data>
   <data name="The underlying open-source codes are subject to their respective licenses (e.g., MIT, GPL). You are free to inspect, modify, and distribute the code as permitted by those licenses." xml:space="preserve">
     <value>Il codice open-source sottostante è soggetto alle rispettive licenze (ad esempio, MIT, GPL). Hai libertà di ispezionare, modificare e distribuire il codice come consentito da tali licenze.</value>
@@ -172,7 +172,7 @@
     <value>Questi Termini di Servizio (&quot;Termini&quot;) regolano l&apos;accesso e l&apos;utilizzo del sito web, dei prodotti e dei servizi di sottoscrizione di Aiursoft, inclusi ma non limitati a Aiursoft Substrate (piani Core, Startup ed Enterprise) (collettivamente, i &quot;Servizi&quot;). Registrandoti a un account o acquistando una sottoscrizione, accetti di essere vincolato da questi Termini.</value>
   </data>
   <data name="These Terms of Service (&quot;Terms&quot;) govern your access to and use of the Aiursoft website, products, and subscription services, including but not limited to Aiursoft Substratum (Core, Startup, and Enterprise plans) (collectively, the &quot;Services&quot;). By registering for an account or purchasing a subscription, you agree to be bound by these Terms." xml:space="preserve">
-    <value>I presenti Termini di Servizio (&quot;Termini&quot;) regolano il tuo accesso e l&apos;utilizzo del sito web, dei prodotti e dei servizi in abbonamento di Aiursoft, inclusi ma non limitati a Aiursoft Substratum (piani Core, Startup ed Enterprise) (collectivamente, i &quot;Servizi&quot;). Registrandoti per un account o acquistando un abbonamento, acconsenti a essere vincolato da questi Termini.</value>
+    <value>I presenti Termini di Servizio ("Termini") regolano il tuo accesso e l'utilizzo del sito web, dei prodotti e dei servizi in abbonamento di Aiursoft, inclusi ma non limitati a Aiursoft Substratum (piani Core, Startup ed Enterprise) (collettivamente, i "Servizi"). Registrandoti per un account o acquistando un abbonamento, acconsenti a essere vincolato da questi Termini.</value>
   </data>
   <data name="These Terms shall be governed by and construed in accordance with the laws of the Hong Kong Special Administrative Region, without regard to its conflict of law provisions." xml:space="preserve">
     <value>Questi Termini sono soggetti alle leggi della Regione Amministrativa Speciale di Hong Kong, senza considerare le relative disposizioni sul conflitto di leggi.</value>
@@ -187,13 +187,13 @@
     <value>In misura massima consentita dalla legge, Aiursoft Limited non potrà essere ritenuta responsabile per danni indiretti, incidentali, speciali, conseguenti o punitivi, né per qualsiasi perdita di profitti o ricavi, sia direttamente che indirettamente, né per qualsiasi perdita di dati, uso, buona reputazione o altri danni intangibili, derivanti da:</value>
   </data>
   <data name="Use our Cloud-Hosted email services (Mailcow) to send unsolicited spam or conduct phishing campaigns. Violation of this rule will result in immediate account termination without refund." xml:space="preserve">
-    <value>Utilizza i nostri servizi di posta elettronica ospitati in cloud (Mailcow) per inviare spam non sollecitato o condurre campagne di phishing. La violazione di questa regola comporterà la chiusura immediata dell&apos;account senza rimborso.</value>
+    <value>Utilizzare i nostri servizi di posta elettronica ospitati in cloud (Mailcow) per inviare spam non sollecitato o condurre campagne di phishing. La violazione di questa regola comporterà la chiusura immediata dell'account senza rimborso.</value>
   </data>
   <data name="Use the Services to conduct any illegal, fraudulent, or malicious activities." xml:space="preserve">
-    <value>Non utilizzare i Servizi per condurre attività illegali, fraudolente o maliziose.</value>
+    <value>Utilizzare i Servizi per condurre attività illegali, fraudolente o malevole.</value>
   </data>
   <data name="We do not provide refunds or credits for any partial-month subscription periods, or for user accounts that were provisioned but remained inactive." xml:space="preserve">
-    <value>Non forniamo rimborsi o crediti per periodi di sottoscrizione parziali, né per account utente che sono stati provisioning ma rimasti inattivi.</value>
+    <value>Non forniamo rimborsi o crediti per periodi di sottoscrizione parziali, né per account utente che sono stati attivati ma sono rimasti inattivi.</value>
   </data>
   <data name="We may revise these Terms from time to time to better reflect changes to the law, new regulatory requirements, or improvements made to our Services. If an update affects your use of the Services or your legal rights as a user of our Services, we’ll notify you prior to the update&apos;s effective date by sending an email to the account owner." xml:space="preserve">
     <value>Possiamo aggiornare questi Termini di volta in volta per riflettere meglio i cambiamenti nella legge, nuove richieste regolatorie o miglioramenti apportati ai nostri Servizi. Se un aggiornamento influisce sul tuo utilizzo dei Servizi o sui tuoi diritti legali come utente dei Servizi, ti avviseremo prima della data di efficacia dell&apos;aggiornamento inviandoti un&apos;email all&apos;indirizzo del proprietario dell&apos;account.</value>

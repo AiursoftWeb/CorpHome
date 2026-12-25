@@ -31,7 +31,7 @@
     <value>Anulat</value>
   </data>
   <data name="Creates test jobs in different queues (15-30s sleep, 10% failure rate). Jobs in different queues run in parallel." xml:space="preserve">
-    <value>Creează sarcini de test în cozi diferite (somn de 15-30 secunde, rată de eșec de 10%). Sarcinile din cozi diferite se execută în paralel.</value>
+    <value>Creează sarcini de test în cozi diferite (pauză de 15-30s, rată de eșec de 10%). Sarcinile din cozi diferite se execută în paralel.</value>
   </data>
   <data name="Failed" xml:space="preserve">
     <value>Eșuat</value>
@@ -46,7 +46,7 @@
     <value>Ultima execuție</value>
   </data>
   <data name="Monitor and manage background job queues and their execution status." xml:space="preserve">
-    <value>Monitorizați și gestionați coziile de sarcini în fundal și starea de execuție a acestora.</value>
+    <value>Monitorizați și gestionați cozile de sarcini în fundal și starea de execuție a acestora.</value>
   </data>
   <data name="Monitor and manage background job queues. Trigger any registered job manually or let the scheduler run it automatically." xml:space="preserve">
     <value>Monitorizați și gestionați cozile de job-uri în fundal. Declanșați manual orice job înregistrat sau lăsați programatorul să îl ruleze automat.</value>

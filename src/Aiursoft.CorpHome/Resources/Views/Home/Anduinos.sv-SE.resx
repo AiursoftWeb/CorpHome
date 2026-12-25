@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name=".aosproj replaces a dozen arcane Debian files with a single declarative manifest. If you know .csproj, you know packaging." xml:space="preserve">
-    <value>.aosproj ersätter en dussintal oklara Debian-filer med en enda deklarativ manifestfil. Om du känner till .csproj, vet du hur packning fungerar.</value>
+    <value>.aosproj ersätter ett dussintal svårförståeliga Debian-filer med en enda deklarativ manifestfil. Om du känner till .csproj kan du redan paketering.</value>
   </data>
   <data name="27 inch" xml:space="preserve">
     <value>27 tum</value>
@@ -88,7 +88,7 @@
     <value>Arkitektur</value>
   </data>
   <data name="At just 2.54 GB, the ISO is lightweight and fast to deploy across your fleet. The live environment lets your IT team quickly boot, repair, and diagnose systems without installing." xml:space="preserve">
-    <value>Med endast 2,4 GB är ISO-filen lättviktig och snabb att distribuera över hela din enhetsflotta. Den live-miljö som erbjuds gör det möjligt för ditt IT-team att snabbt starta, reparerar och diagnostisera system utan installation.</value>
+    <value>Med endast 2,54 GB är ISO-filen lättviktig och snabb att distribuera över hela din enhetsflotta. Live-miljön gör det möjligt för ditt IT-team att snabbt starta, reparera och diagnostisera system utan installation.</value>
   </data>
   <data name="Atomic Snapshots" xml:space="preserve">
     <value>Atomiska ögonblicksbilder</value>
@@ -106,7 +106,7 @@
     <value>Varumärkesanpassning</value>
   </data>
   <data name="Built for business. Air-gapped by design." xml:space="preserve">
-    <value>Skapad för företag. Luftkluven av design.</value>
+    <value>Skapad för företag. Designad för isolerade nätverk (air-gap).</value>
   </data>
   <data name="Built on a rock-solid foundation. Designed for the enterprise." xml:space="preserve">
     <value>Byggt på en stabil grund. Utformad för företag.</value>
@@ -121,7 +121,7 @@
     <value>Massåtgärder för enheter och integrationer som stöds</value>
   </data>
   <data name="Community Site" xml:space="preserve">
-    <value>Samhällssida</value>
+    <value>Communitysida</value>
   </data>
   <data name="Compatible with most x86 PCs and ARM64 UEFI devices." xml:space="preserve">
     <value>Kompatibel med de flesta x86-datorer och ARM64-UEFI-enheter.</value>
@@ -139,13 +139,13 @@
     <value>Kontakta försäljningen</value>
   </data>
   <data name="Containerized" xml:space="preserve">
-    <value>Behållariserad</value>
+    <value>Containeriserad</value>
   </data>
   <data name="Content updates and device monitoring use the management service selected for your deployment. Cloud management requires connectivity; some maintenance may require on-site access." xml:space="preserve">
     <value>Innehållsuppdateringar och enhetsövervakning använder den hanteringstjänst som valts för din driftsättning. Molnhantering kräver internetanslutning; visst underhåll kan kräva åtkomst på plats.</value>
   </data>
   <data name="Control and configure thousands of devices and policies efficiently from a single dashboard." xml:space="preserve">
-    <value>Styra och konfigurera tusentals enheter ochpolicyer effektivt från en enda dashboard.</value>
+    <value>Styr och konfigurera tusentals enheter och policyer effektivt från en enda instrumentpanel.</value>
   </data>
   <data name="Control, customize, and secure thousands of devices with enterprise tools built for scale." xml:space="preserve">
     <value>Styr, anpassa och säkra tusentals enheter med företagstools skapade för skala.</value>
@@ -154,7 +154,7 @@
     <value>Granskad intern mjukvarukatalog</value>
   </data>
   <data name="Custom default wallpaper and themes" xml:space="preserve">
-    <value>Eget standardsbakgrund och teman</value>
+    <value>Anpassad standardbakgrund och egna teman</value>
   </data>
   <data name="Data stays on your servers. Authentication and authorization ensure only your team can access your metrics." xml:space="preserve">
     <value>Data hålls på dina servrar. Autentisering och behörighetskontroll säkerställer att endast ditt team kan komma åt dina mått.</value>
@@ -175,7 +175,7 @@
     <value>Distribuerar i stor skala, hanterar centralt, njut av enterprise-utgåvan!</value>
   </data>
   <data name="Deploy interactive kiosks, information displays, and self-service terminals on standard PC hardware." xml:space="preserve">
-    <value>Installera interaktiva informationsdisplays, informationskärl och självbetjäningsterminaler på vanlig PC-hårdvara.</value>
+    <value>Distribuera interaktiva kiosker, informationsskärmar och självbetjäningsterminaler på vanlig PC-hårdvara.</value>
   </data>
   <data name="Deployment" xml:space="preserve">
     <value>Idrifttagning</value>
@@ -205,7 +205,7 @@
     <value>Ladda ner AnduinOS</value>
   </data>
   <data name="Ecological perfection" xml:space="preserve">
-    <value>Ekologisk perfektion</value>
+    <value>Perfekt ekosystem</value>
   </data>
   <data name="Edge AI" xml:space="preserve">
     <value>Edge AI</value>
@@ -250,10 +250,10 @@
     <value>Känd användarupplevelse</value>
   </data>
   <data name="Firmware" xml:space="preserve">
-    <value>Mjukvara</value>
+    <value>Fast programvara</value>
   </data>
   <data name="Flash" xml:space="preserve">
-    <value>Skriver om</value>
+    <value>Flasha</value>
   </data>
   <data name="Free" xml:space="preserve">
     <value>Gratis</value>
@@ -286,7 +286,7 @@
     <value>Värd för ett eget internt Apkg-arkiv bakom er brandvägg. Distribuera godkända uppdateringar och egenutvecklad programvara i ert lokala nätverk. I isolerade driftsmiljöer måste paketuppdateringar importeras till det interna arkivet.</value>
   </data>
   <data name="Host your own internal Apkg repository behind your firewall. Selectively push updates, enforce compliance policies, and distribute custom in-house software — all while keeping every device consistently up to date, fully offline." xml:space="preserve">
-    <value>Värd ditt eget interna Apkg-repo bakom din brandvägg. Pusha uppdateringar selektivt, genomför efterlevnadspolicyer och distribuera anpassad intern programvara – allt samtidigt som du håller varje enhet konsekvent uppdaterad, helt offline.</value>
+    <value>Hosta ditt eget interna Apkg-arkiv bakom din brandvägg. Pusha uppdateringar selektivt, tillämpa efterlevnadspolicyer och distribuera anpassad intern programvara – samtidigt som varje enhet hålls konsekvent uppdaterad, helt offline.</value>
   </data>
   <data name="Image Size" xml:space="preserve">
     <value>Bildstorlek</value>
@@ -316,7 +316,7 @@
     <value>LTS-stöd</value>
   </data>
   <data name="Lightweight Agents" xml:space="preserve">
-    <value>Lättviktsgenter</value>
+    <value>Lättviktsagenter</value>
   </data>
   <data name="Linux Kernel" xml:space="preserve">
     <value>Linuxkärna</value>
@@ -325,7 +325,7 @@
     <value>Live Boot</value>
   </data>
   <data name="Locked-down &amp; tamper-proof" xml:space="preserve">
-    <value>Säkrad &amp; fuskfritt</value>
+    <value>Låst &amp; manipulationssäker</value>
   </data>
   <data name="Love AnduinOS?" xml:space="preserve">
     <value>Älskar du AnduinOS?</value>
@@ -340,13 +340,13 @@
     <value>Minneskomprimering</value>
   </data>
   <data name="Minimal maintenance. Maximum stability." xml:space="preserve">
-    <value>Minimal underhåll. Maximal stabilitet.</value>
+    <value>Minimalt underhåll. Maximal stabilitet.</value>
   </data>
   <data name="Minimum" xml:space="preserve">
     <value>Minimal</value>
   </data>
   <data name="Monitor thousands of AnduinOS devices from a single centralized dashboard. Scale as your fleet grows." xml:space="preserve">
-    <value>Övervaka tusentals AnduinOS-enheter från ett centralt instrumentpanel. Skala upp när din flotta växer.</value>
+    <value>Övervaka tusentals AnduinOS-enheter från en central instrumentpanel. Skala upp i takt med att din flotta växer.</value>
   </data>
   <data name="Monitor your entire" xml:space="preserve">
     <value>Övervaka hela din</value>
@@ -358,7 +358,7 @@
     <value>Övervakning, fjärrkonfiguration och policytillämpning är separata integrationer. I ert driftsättningsförslag anges vilka enheter som stöds och vilka funktioner som ingår.</value>
   </data>
   <data name="Multi-Node" xml:space="preserve">
-    <value>Flerknutspåverkan</value>
+    <value>Flernodsstöd</value>
   </data>
   <data name="NVIDIA Graphics Support" xml:space="preserve">
     <value>NVIDIA GPU-stöd</value>
@@ -391,7 +391,7 @@
     <value>Portar</value>
   </data>
   <data name="Pre-install company software packages" xml:space="preserve">
-    <value>Förinstalla företagsmjukvarupaket</value>
+    <value>Förinstallera företagets programpaket</value>
   </data>
   <data name="Pricing" xml:space="preserve">
     <value>Pris</value>
@@ -493,7 +493,7 @@
     <value>StatHub är ett enkelt system för serverövervakning i realtid som är utformat för lokal installation. Håll koll på hela din AnduinOS-infrastruktur med intuitiva instrumentpaneler och detaljerad statistik — allt från en och samma skärm.</value>
   </data>
   <data name="Sync, sign, and promote atomically via rename(2). APT clients never see half-written metadata — only consistent, signed snapshots." xml:space="preserve">
-    <value>Synkronisera, signera och förfrämja atomistiskt via rename(2). APT-klienter ser aldrig halvfärdiga metadata – bara konsekventa, signerade ögonblicksbilder.</value>
+    <value>Synkronisera, signera och publicera atomärt via rename(2). APT-klienter ser aldrig halvfärdiga metadata – bara konsekventa, signerade ögonblicksbilder.</value>
   </data>
   <data name="System Requirements" xml:space="preserve">
     <value>Systemkrav</value>
@@ -517,7 +517,7 @@
     <value>Operativsystemet ditt företag behöver – bekant, vackert, stabilt, mogen och enkelt att hantera. AnduinOS Enterprise är byggt på Linux 7.0, GNOME 50 och Ubuntu 26.04, vilket håller ditt team i en bekväm och produktiv miljö.</value>
   </data>
   <data name="Tired of your sluggish OS slowing you down? Switch to AnduinOS for instant speed and seamless performance." xml:space="preserve">
-    <value>Trött på att din sega operativsystem håller dig tillbaka? Byt till AnduinOS för omedelbar hastighet och sömlös prestanda.</value>
+    <value>Trött på att ditt sega operativsystem bromsar dig? Byt till AnduinOS för omedelbar hastighet och sömlös prestanda.</value>
   </data>
   <data name="Transform any PC into a secure, managed kiosk. Our in-house kiosk content management suite is available now — try it today." xml:space="preserve">
     <value>Omvandla valfri dator till en säker och hanterad kiosk. Vårt egenutvecklade innehållshanteringssystem för kiosker finns tillgängligt nu – prova det idag.</value>
@@ -538,7 +538,7 @@
     <value>Uppdatera innehåll, distribuera konfigurationer och övervaka enhetshälsa – allt från molnet. Inget behov av platsbesök.</value>
   </data>
   <data name="Version pinning and controlled rollouts" xml:space="preserve">
-    <value>Versionspinnning och kontrollerade lanseringar</value>
+    <value>Versionslåsning och kontrollerade utrullningar</value>
   </data>
   <data name="Visit Community Site" xml:space="preserve">
     <value>Besök communityns webbplats</value>
@@ -562,13 +562,13 @@
     <value>Skriv avbilden till en USB-enhet</value>
   </data>
   <data name="digital signage and kiosk terminals" xml:space="preserve">
-    <value>digital skyltar och kioskterminaler</value>
+    <value>digitala skyltar och kioskterminaler</value>
   </data>
   <data name="ext4 optional" xml:space="preserve">
     <value>ext4 valfritt</value>
   </data>
   <data name="management for your fleet" xml:space="preserve">
-    <value>hantering av din fordonsflotta</value>
+    <value>hantering av din enhetsflotta</value>
   </data>
   <data name="or" xml:space="preserve">
     <value>eller</value>

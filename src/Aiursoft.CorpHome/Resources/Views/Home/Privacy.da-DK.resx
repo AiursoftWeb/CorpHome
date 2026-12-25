@@ -46,7 +46,7 @@
     <value>AIURSOFT LIMITED</value>
   </data>
   <data name="Account Information:" xml:space="preserve">
-    <value>Kontopoplysninger:</value>
+    <value>Kontooplysninger:</value>
   </data>
   <data name="Aiursoft Privacy Policy" xml:space="preserve">
     <value>Aiursoft Privatlivspolitik</value>
@@ -55,7 +55,7 @@
     <value>Hos Aiursoft er vores grundlæggende mission at bringe ånden fra open source og fri software ud til alle virksomheder og enkeltpersoner. Denne forpligtelse til frihed omfatter naturligt også dit privatliv og din datasuverænitet. Vi mener, at dine data udelukkende tilhører dig.</value>
   </data>
   <data name="Beyond these essential operational partners, Aiursoft will never disclose your data to any third party, including government entities, unless legally compelled to do so by a valid, binding court order or subpoena originating from a competent jurisdiction." xml:space="preserve">
-    <value>Ud over disse essentielle driftspartnere vil Aiursoft aldrig afsløre dine data til tredjeparter, herunder myndigheder, medmindre det er påkrævet ved lov gennem en gyldig, bindende domstolskendelse eller en underkendelse udstedt af en kompetent jurisdiktion.</value>
+    <value>Ud over disse essentielle driftspartnere vil Aiursoft aldrig udlevere dine data til tredjeparter, herunder myndigheder, medmindre det er påkrævet ved lov gennem en gyldig, bindende domstolskendelse eller et retsligt pålæg udstedt af en kompetent jurisdiktion.</value>
   </data>
   <data name="Billing and Payment Data:" xml:space="preserve">
     <value>Fakturering og betalingsdata:</value>
@@ -73,7 +73,7 @@
     <value>Vigtigt indsamler, behandler eller opbevarer AIURSOFT LIMITED ikke dine fulde kreditkortnumre eller følsomme finansielle instrumenter på vores servere. Alle betalingstransaktioner håndteres sikkert af vores PCI-DSS-konforme tredjeparts betalingsprocessor, Stripe, Inc. Vi modtager og opbevarer kun ikke-følsomme faktureringsoplysninger fra Stripe, såsom din faktureringsadresse, abonnementsstatus og de sidste fire cifre på dit betalingskort, udelukkende med henblik på udstedelse af fakturaer, styring af dine aktive abonnementer og overholdelse af love om bogføring af finansielle poster.</value>
   </data>
   <data name="During Active Subscription:" xml:space="preserve">
-    <value>Under aktiv abonnement:</value>
+    <value>Under aktivt abonnement:</value>
   </data>
   <data name="Email:" xml:space="preserve">
     <value>E-mail:</value>
@@ -82,7 +82,7 @@
     <value>Udelukkende til sikker betalingsbehandling og abonnementshåndtering.</value>
   </data>
   <data name="For Cloud-Hosted Plans (e.g., Aiursoft Substrate S1 Core):" xml:space="preserve">
-    <value>For Cloud-Hosted Plans (e.g., Aiursoft Substrate S1 Core):</value>
+    <value>For cloud-hostede planer (f.eks. Aiursoft Substrate S1 Core):</value>
   </data>
   <data name="For Cloud-Hosted Plans (e.g., Aiursoft Substratum Core):" xml:space="preserve">
     <value>For cloud-hostede abonnementer (f.eks. Aiursoft Substratum Core):</value>
@@ -136,7 +136,7 @@
     <value>Ret til sletning (retten til at blive glemt):</value>
   </data>
   <data name="Right to Rectification:" xml:space="preserve">
-    <value>Ret til retelse:</value>
+    <value>Ret til berigtigelse:</value>
   </data>
   <data name="Service Provisioning:" xml:space="preserve">
     <value>Tilvejebringelse af service:</value>
@@ -214,7 +214,7 @@
     <value>Når du benytter vores cloud-hostede infrastruktur (såsom Mailcow-, Nextcloud- eller Authentik-instanser, der administreres på vores servere), fungerer AIURSOFT LIMITED som databehandler. Du forbliver dataansvarlig. Infrastrukturadministratorer kan have teknisk adgang til hostede systemer, databaser og sikkerhedskopier. Vi begrænser adgangen til autoriseret personale og arbejdsopgaver, der vedrører tjenesten. Adgang til forretningsindhold i forbindelse med en supportanmodning kræver din udtrykkelige tilladelse, begrænses til den pågældende anmodning og tilbagekaldes, når arbejdet er afsluttet.</value>
   </data>
   <data name="When you utilize our cloud-hosted infrastructure (such as Mailcow, Nextcloud, or Authentik instances managed on our servers), AIURSOFT LIMITED acts as a Data Processor. You remain the Data Controller. We host and maintain the infrastructure to ensure uptime and security, but our personnel possess absolutely zero access to your underlying business data (e.g., the contents of your emails, your stored files, or your internal chat logs) unless you explicitly grant us temporary, revocable access for the sole purpose of resolving a technical support ticket you have initiated." xml:space="preserve">
-    <value>Når du benytter vores cloud-hostede infrastruktur (såsom Mailcow, Nextcloud eller Authentik-instanser, der administreres på vores servere), fungerer AIURSOFT LIMITED som en databehandler. Du forbliver databehandleren. Vi hoster og vedligeholder infrastrukturen for at sikre driftstid og sikkerhed, men vores personale har absolut nul adgang til dine underliggende forretningsdata (f.eks. indholdet af dine e-mails, dine lagrede filer eller dine interne chatlogs), medmindre du eksplicitt giver os midlertidig, tilbagekaldelig adgang med det ene formål at løse en teknisk supportanmodning, du har initieret.</value>
+    <value>Når du benytter vores cloud-hostede infrastruktur (såsom Mailcow-, Nextcloud- eller Authentik-instanser, der administreres på vores servere), fungerer AIURSOFT LIMITED som databehandler. Du forbliver dataansvarlig. Vi hoster og vedligeholder infrastrukturen for at sikre oppetid og sikkerhed, men vores personale har absolut ingen adgang til dine underliggende forretningsdata (f.eks. indholdet af dine e-mails, dine lagrede filer eller dine interne chatlogs), medmindre du udtrykkeligt giver os midlertidig, tilbagekaldelig adgang med det ene formål at løse en teknisk supportanmodning, du har oprettet.</value>
   </data>
   <data name="When you visit our public-facing websites (e.g., aiursoft.com), our web servers automatically log standard technical information, such as your IP address, browser type, and access times. This data is utilized exclusively for security monitoring (e.g., preventing DDoS attacks), ensuring the stability of our web infrastructure, and basic, anonymized traffic analysis. We do not employ invasive third-party tracking cookies for behavioral advertising." xml:space="preserve">
     <value>Når du besøger vores offentlige websteder (f.eks. aiursoft.com), logger vores webserverer automatisk standard teknisk information, såsom din IP-adresse, browsertype og adgangstider. Disse data bruges udelukkende til sikkerhedsovervågning (f.eks. forebyggelse af DDoS-angreb), sikring af stabiliteten i vores webinfrastruktur og grundlæggende, anonymiseret trafikanalyse. Vi bruger ikke invasive tredjepartssporingscookies til adfærdsmæssig reklame.</value>

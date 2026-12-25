@@ -55,7 +55,7 @@
     <value>AnduinOS Kiosk</value>
   </data>
   <data name="AnduinOS Management Cloud" xml:space="preserve">
-    <value>Noroc Cloud de gestionare AnduinOS</value>
+    <value>AnduinOS Management Cloud</value>
   </data>
   <data name="AnduinOS device" xml:space="preserve">
     <value>dispozitiv AnduinOS</value>
@@ -88,7 +88,7 @@
     <value>Arhitectură</value>
   </data>
   <data name="At just 2.54 GB, the ISO is lightweight and fast to deploy across your fleet. The live environment lets your IT team quickly boot, repair, and diagnose systems without installing." xml:space="preserve">
-    <value>Cu doar 2,4 GB, imaginea ISO este ușoară și se implementează rapid pe întreaga flotă. Mediul live permite echipei IT să repornească, reparați și diagnosticați sistemele rapid, fără a fi nevoie de instalare.</value>
+    <value>Cu doar 2,54 GB, imaginea ISO este ușoară și se implementează rapid pe întreaga flotă. Mediul live permite echipei IT să pornească, să repare și să diagnosticheze sistemele rapid, fără a fi nevoie de instalare.</value>
   </data>
   <data name="Atomic Snapshots" xml:space="preserve">
     <value>Instantanee Atomice</value>
@@ -130,7 +130,7 @@
     <value>Compatibil cu majoritatea PC-urilor x86 produse în ultima decadă.</value>
   </data>
   <data name="Compliance-ready default configurations" xml:space="preserve">
-    <value>Configurații implicente conforme cu reglementările</value>
+    <value>Configurații implicite conforme cu reglementările</value>
   </data>
   <data name="Contact Enterprise Sales" xml:space="preserve">
     <value>Contactați echipa de vânzări pentru întreprinderi</value>
@@ -163,7 +163,7 @@
     <value>Construcție declarativă</value>
   </data>
   <data name="Declarative Packaging" xml:space="preserve">
-    <value>Pachetarea declarativă</value>
+    <value>Împachetare declarativă</value>
   </data>
   <data name="Default Browser" xml:space="preserve">
     <value>Browser implicit</value>
@@ -193,7 +193,7 @@
     <value>Server grafic</value>
   </data>
   <data name="Distribute your own software packages internally via standard apt protocol. Take control of your enterprise package ecosystem." xml:space="preserve">
-    <value>Distribuți pachetele dvs. de software intern prin protocolul apt standard. Preluați controlul asupra ecosistemului dvs. de pachete enterprise.</value>
+    <value>Distribuiți pachetele dvs. de software intern prin protocolul apt standard. Preluați controlul asupra ecosistemului dvs. de pachete enterprise.</value>
   </data>
   <data name="Docs" xml:space="preserve">
     <value>Documentație</value>
@@ -208,7 +208,7 @@
     <value>Echilibru ecologic</value>
   </data>
   <data name="Edge AI" xml:space="preserve">
-    <value>IA la margine</value>
+    <value>Edge AI</value>
   </data>
   <data name="End of Standard Support" xml:space="preserve">
     <value>Sfârșitul perioadei de asistență standard</value>
@@ -250,7 +250,7 @@
     <value>Firmware</value>
   </data>
   <data name="Flash" xml:space="preserve">
-    <value>Flășare</value>
+    <value>Scriere pe USB</value>
   </data>
   <data name="Free" xml:space="preserve">
     <value>Gratuit</value>
@@ -283,7 +283,7 @@
     <value>Găzduiți propriul depozit intern Apkg în spatele firewallului. Distribuiți actualizările aprobate și software-ul dezvoltat intern prin rețeaua locală. În cazul implementărilor izolate, actualizările pachetelor trebuie importate în depozitul intern.</value>
   </data>
   <data name="Host your own internal Apkg repository behind your firewall. Selectively push updates, enforce compliance policies, and distribute custom in-house software — all while keeping every device consistently up to date, fully offline." xml:space="preserve">
-    <value>Găzduiți-vă propriul depozit intern Apkg în spatele firewall-ului. Împingeți selective actualizările, impuneți politici de conformitate și distribuiți software personalizat creat intern – totul menținând fiecare dispozitiv constant actualizat, complet offline.</value>
+    <value>Găzduiți propriul depozit intern Apkg în spatele firewall-ului. Distribuiți selectiv actualizările, impuneți politici de conformitate și distribuiți software personalizat creat intern – totul menținând fiecare dispozitiv constant actualizat, complet offline.</value>
   </data>
   <data name="Image Size" xml:space="preserve">
     <value>Dimensiunea imaginii</value>
@@ -343,10 +343,10 @@
     <value>Minim</value>
   </data>
   <data name="Monitor thousands of AnduinOS devices from a single centralized dashboard. Scale as your fleet grows." xml:space="preserve">
-    <value>Monitorati mii de dispozitive AnduinOS de pe un singur tablou de bord centralizat. Scalati o masura ce flota creste.</value>
+    <value>Monitorizați mii de dispozitive AnduinOS de pe un singur tablou de bord centralizat. Scalați pe măsură ce flota crește.</value>
   </data>
   <data name="Monitor your entire" xml:space="preserve">
-    <value>Monitoră întreaga</value>
+    <value>Monitorizați întreaga</value>
   </data>
   <data name="Monitoring" xml:space="preserve">
     <value>Monitorizare</value>
@@ -394,7 +394,7 @@
     <value>Prețuri</value>
   </data>
   <data name="Privacy is no longer optional. It&apos;s essential. AnduinOS is designed to gather nothing from you. We don&apos;t track you. We don&apos;t profile you. We don&apos;t target you. You remain anonymous to the system." xml:space="preserve">
-    <value>Confidențialitatea nu mai este opțională. Este esențială. AnduinOS este conceput să nu colecteze nimic de la tine. Nu te urmărим. Nu te profilăm. Nu ți se adresează conținut țintit. Rămâi anonim pentru sistem.</value>
+    <value>Confidențialitatea nu mai este opțională. Este esențială. AnduinOS este conceput să nu colecteze nimic de la tine. Nu te urmărim. Nu te profilăm. Nu te vizăm cu reclame. Rămâi anonim pentru sistem.</value>
   </data>
   <data name="Processor" xml:space="preserve">
     <value>Procesor</value>
@@ -442,10 +442,10 @@
     <value>Root și intimitate</value>
   </data>
   <data name="Run your own APT infrastructure behind the firewall. No external dependencies, no proprietary agents — just standard apt." xml:space="preserve">
-    <value>Executați propria infrastructură APT în spatele firewall-ului. Nicio dependență externă, nicio agenție proprietară — doar apt standard.</value>
+    <value>Executați propria infrastructură APT în spatele firewall-ului. Nicio dependență externă, niciun agent proprietar — doar apt standard.</value>
   </data>
   <data name="Runs smoothly on older devices. Extends hardware lifespan by being resource-efficient, so you don&apos;t need to buy new machines." xml:space="preserve">
-    <value>Rulează fără probleme pe dispozitive mai vechi. Prolungește durata de viață a hardware-ului datorită eficienței în utilizarea resurselor, astfel încât nu veți fi nevoiți să cumpărați echipamente noi.</value>
+    <value>Rulează fără probleme pe dispozitive mai vechi. Prelungește durata de viață a hardware-ului datorită eficienței în utilizarea resurselor, astfel încât nu veți fi nevoiți să cumpărați echipamente noi.</value>
   </data>
   <data name="Screen" xml:space="preserve">
     <value>Ecran</value>
@@ -511,10 +511,10 @@
     <value>Soluția ideală pentru</value>
   </data>
   <data name="The operating system your enterprise needs — familiar, beautiful, stable, mature, and easy to manage. AnduinOS Enterprise is built on Linux 7.0, GNOME 50, and Ubuntu 26.04, keeping your team in a comfortable, productive environment." xml:space="preserve">
-    <value>Sistemul de operare de care are nevoie afacerea dumneavoastră — familiar, atractiv, stabil, matur și ușor de administrat. AnduinOS Enterprise este construit pe Linux 7.0, GNOME 50 și Ubuntu 26.04, oferindu-vă echipei un mediu confortabil și productiv.</value>
+    <value>Sistemul de operare de care are nevoie afacerea dumneavoastră — familiar, atractiv, stabil, matur și ușor de administrat. AnduinOS Enterprise este construit pe Linux 7.0, GNOME 50 și Ubuntu 26.04, oferind echipei dumneavoastră un mediu confortabil și productiv.</value>
   </data>
   <data name="Tired of your sluggish OS slowing you down? Switch to AnduinOS for instant speed and seamless performance." xml:space="preserve">
-    <value>Te sătură sistemul de operare lent care îți încetinește munca? Treci la AnduinOS pentru o viteză instantanee și o performanță fluidă.</value>
+    <value>Te-ai săturat de sistemul de operare lent care îți încetinește munca? Treci la AnduinOS pentru o viteză instantanee și o performanță fluidă.</value>
   </data>
   <data name="Transform any PC into a secure, managed kiosk. Our in-house kiosk content management suite is available now — try it today." xml:space="preserve">
     <value>Transformați orice PC într-un chioșc securizat și gestionat. Suita noastră internă de gestionare a conținutului pentru chioșcuri este disponibilă acum — încercați-o astăzi.</value>
@@ -550,7 +550,7 @@
     <value>De ce să alegeți AnduinOS?</value>
   </data>
   <data name="With just a few clicks, you can have AnduinOS running on any machine. Enjoy automatic updates, built-in security, and remote management from the cloud — so once deployed, it just works." xml:space="preserve">
-    <value>Cu doar câțiva clițuri, puteți rula AnduinOS pe orice computer. Bucurați-vă de actualizări automate, securitate integrată și management de la distanță din cloud — astfel, odată instalat, funcționează perfect.</value>
+    <value>Cu doar câteva clicuri, puteți rula AnduinOS pe orice computer. Bucurați-vă de actualizări automate, securitate integrată și management de la distanță din cloud — astfel, odată instalat, funcționează perfect.</value>
   </data>
   <data name="Without Snap" xml:space="preserve">
     <value>Fără Snap</value>

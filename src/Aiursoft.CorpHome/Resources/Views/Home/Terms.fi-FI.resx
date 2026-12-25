@@ -76,7 +76,7 @@
     <value>Mikä tahansa luvaton pääsy paikallisempiin palvelimiisi (Startup- ja Enterprise-suunnitelmille).</value>
   </data>
   <data name="Attempt to bypass or compromise any security measure implemented by Aiursoft on Cloud-Hosted plans." xml:space="preserve">
-    <value>Yritä kiertää tai kompromissoida Aiursoftin Cloud-Hosted -suunnitelmiin toteuttamia turvallisuusmittareita.</value>
+    <value>Yrittää kiertää tai vaarantaa mitään Aiursoftin pilvipohjaisissa paketeissa toteuttamia turvatoimia.</value>
   </data>
   <data name="Automatic Renewal:" xml:space="preserve">
     <value>Automaattinen uusiutuminen:</value>
@@ -106,7 +106,7 @@
     <value>Yrityspalvelut eivät automaattisesti pidennä käyttöjärjestelmäversion julkaistua tietoturvapäivitysten elinkaarta. AnduinOS 2.0:n perustuki päättyy huhtikuussa 2031. Palvelusopimuksessa määritellään sopimukseen sisältyvät järjestelmät, tuetut laitteet, hallintaintegraatiot, ylläpitovastuut ja palvelun kesto.</value>
   </data>
   <data name="For On-Premise plans requiring a One-Time Setup Fee, this fee covers the manual labor of our architects (e.g., network configuration, Docker deployment, Yubikey integration). Setup fees are strictly non-refundable once the deployment and configuration process has commenced." xml:space="preserve">
-    <value>On-Premise -suunnille, jotka vaativat kertamaksun, tämä maksu kattaa arkkitehtiemme käsityön (esim. verkkokonfiguraatio, Docker-käyttöönotto, Yubikey-integraatio). Asennusmaksuja ei voida koskaan palauttaa, kun käyttöönotto- ja konfiguraatioprosessi on aloitettu.</value>
+    <value>On-Premise-paketeissa, jotka edellyttävät kertaluonteista asennusmaksua, tämä maksu kattaa arkkitehtiemme manuaalisen työn (esim. verkkokonfiguraatio, Docker-käyttöönotto, Yubikey-integraatio). Asennusmaksuja ei palauteta sen jälkeen, kun käyttöönotto- ja konfiguraatioprosessi on aloitettu.</value>
   </data>
   <data name="How to Cancel:" xml:space="preserve">
     <value>Miten peruuttaa:</value>
@@ -151,7 +151,7 @@
     <value>Verot:</value>
   </data>
   <data name="Terms of Service &amp; Subscription Agreement" xml:space="preserve">
-    <value>Käyttöehdot ja tilaus sopimus</value>
+    <value>Käyttöehdot ja tilaussopimus</value>
   </data>
   <data name="The Aiursoft brand, logos, website design, and proprietary deployment scripts (e.g., Aiursoft Template orchestrations) are the intellectual property of AIURSOFT LIMITED. The underlying open-source software remains the property of their respective creators and is provided to you under their specific open-source licenses." xml:space="preserve">
     <value>Aiursoft-merkki, logot, verkkosivuston suunnittelu ja omistusoikeudelliset asennusohjelmat (esim. Aiursoft Template -orkestroinnit) ovat AIURSOFT LIMITED -yhtiön tekijänoikeudellista omaisuutta. Perustana oleva avoimen lähdekoodin ohjelmisto pysyy sen vastaavien luojien omaisuutena ja sitä tarjotaan sinulle niiden omien avoimen lähdekoodin lisenssien mukaisesti.</value>
@@ -163,7 +163,7 @@
     <value>Ohjelmisto on ilmaista:</value>
   </data>
   <data name="The software is deployed on your local servers or private cloud. You retain absolute physical control and ownership of your data (&quot;Own Your Data&quot;). Consequently, you are solely responsible for your underlying hardware, local network security, physical access control, and disaster recovery backups. Aiursoft&apos;s responsibility is limited to software-level maintenance, container updates, and technical support as defined in your plan." xml:space="preserve">
-    <value>Ohjelmisto on otettu käyttöön paikallisissa palvelimissasi tai yksityisessä pilvessäsi. Säilytät täyden fyysisen hallinnan ja omistusoikeuden tietoihisi (&quot;Own Your Data&quot;). Tämän vuoksi olet ainoastaan vastuussa alustavasta laitteistostasi, paikallisesta verkon turvallisuudesta, fyysisestä pääsykontrollista ja katastrofipalautusvarmuuskopioista. Aiursoftin vastuu on rajoitettu ohjelmistotasolla tapahtuvaan ylläpitoon, konttieri päivityksiin ja suunnitelmassasi määriteltyyn tekniseen tukeen.</value>
+    <value>Ohjelmisto otetaan käyttöön paikallisilla palvelimillasi tai yksityisessä pilvessäsi. Säilytät täyden fyysisen hallinnan ja omistusoikeuden tietoihisi ("Own Your Data"). Tämän vuoksi olet yksin vastuussa taustalla olevasta laitteistostasi, paikallisesta verkkoturvallisuudesta, fyysisestä pääsynhallinnasta ja katastrofipalautusvarmuuskopioista. Aiursoftin vastuu rajoittuu ohjelmistotason ylläpitoon, konttipäivityksiin ja sopimuksessasi määriteltyyn tekniseen tukeen.</value>
   </data>
   <data name="The underlying open-source codes are subject to their respective licenses (e.g., MIT, GPL). You are free to inspect, modify, and distribute the code as permitted by those licenses." xml:space="preserve">
     <value>Perustana olevat avoimen lähdekoodin koodit noudattavat omia lisenssejään (esim. MIT, GPL). Voit tarkistaa, muokata ja jakaa koodin näiden lisenssien sallimalla tavalla.</value>
@@ -178,7 +178,7 @@
     <value>Nämä ehdot ovat sovellettavissa ja niitä on tulkittava Hong Kongin erityishallintoalueen lakien mukaisesti, ottamatta huomioon sen lainvalintaa koskevia määräyksiä.</value>
   </data>
   <data name="These cancellation and non-refund rules apply to voluntary cancellation. They do not exclude remedies for our failure to provide the agreed services, override the specific commitments in an applicable service agreement, or limit rights that cannot be excluded under applicable law." xml:space="preserve">
-    <value>Nämä peruutuksen ja ei-palautuksen säännöt koskevat vapaaehtoista peruuttamista. Ne eivät sulje pois korvausvaatimuksia, joita meidän epäonnistumisksemme sopimusmukaisten palvelujen tarjoamisessa voi aiheuttaa, ei ohita sovellettavan palvelusopimuksen erikoissitoumuksia eikä rajoita oikeuksia, joita sovellettavan lainsäädännön mukaan ei voida sulkea pois.</value>
+    <value>Nämä peruutus- ja palautuskäytännöt koskevat vapaaehtoista peruuttamista. Ne eivät sulje pois oikeussuojakeinoja, jos emme toimita sovittuja palveluja, eivät kumoa sovellettavan palvelusopimuksen erityissitoumuksia eivätkä rajoita oikeuksia, joita ei voida sovellettavan lainsäädännön mukaan sulkea pois.</value>
   </data>
   <data name="To ensure uninterrupted service, our commercial plans operate on a recurring subscription basis." xml:space="preserve">
     <value>Varmistaaksemme keskeytymättömän palvelun, kaupalliset suunnitelmamme perustuvat toistuvaan tilausmaksuun.</value>
@@ -202,7 +202,7 @@
     <value>Tarjoamme erilaisia käyttöönottojen tasoja vastaamaan liiketoimintatarpeitasi:</value>
   </data>
   <data name="Welcome to Aiursoft. We are dedicated to bringing the spirit of open-source and free software to every enterprise and individual." xml:space="preserve">
-    <value>Tervetuloa Aiursoftiin. Olemme sitoutuneet tuomaan avoimen lähdekoodin ja vapaan ohjelmiston henki jokaiseen yritykseen ja yksityishenkilöön.</value>
+    <value>Tervetuloa Aiursoftiin. Olemme sitoutuneet tuomaan avoimen lähdekoodin ja vapaan ohjelmiston hengen jokaiseen yritykseen ja yksityishenkilölle.</value>
   </data>
   <data name="What you are purchasing from Aiursoft is the hosting, automated deployment, maintenance, priority support, and enterprise integration of these tools." xml:space="preserve">
     <value>Aiursoftista ostamasi palvelut ovat näiden työkalujen isäntäpalvelu, automatisoitu käyttöönotto, ylläpito, prioriteettituki ja yritystason integraatio.</value>
@@ -211,7 +211,7 @@
     <value>Jos sopimukseen sisältyy 7×24-päivystystuki, se tarkoittaa häiriöilmoitusten vastaanottamista ja eskalointia. Palvelusopimuksessa määritellään häiriöiden vakavuusluokat, vasteajatavoitteet, tukikanavat, huoltoikkunat ja poikkeukset. Se ei takaa häiriöiden välitöntä korjaamista eikä palvelun keskeytymätöntä saatavuutta.</value>
   </data>
   <data name="You agree not to misuse the Services or help anyone else to do so. You must not:" xml:space="preserve">
-    <value>Sopimus sit, ettet väärinkäytä Palveluita tai auta ketään muuta tekemään niin. Et saa:</value>
+    <value>Sitoudut olemaan väärinkäyttämättä Palveluita tai auttamatta ketään muuta tekemään niin. Et saa:</value>
   </data>
   <data name="You may cancel your subscription at any time through your Aiursoft Billing Dashboard or by contacting our support team." xml:space="preserve">
     <value>Voit peruuttaa tilauksesi milloin tahansa Aiursoft-laskutuspaneelista tai ottamalla yhteyttä tukitiimiimme.</value>
@@ -220,7 +220,7 @@
     <value>Palveluiden käyttöönotto tai käyttö tai palveluiden käyttämättä jättäminen.</value>
   </data>
   <data name="Your subscription will automatically renew at the end of each billing cycle (monthly or annually) unless you cancel it prior to the renewal date. You authorize us (via Stripe) to charge the applicable subscription fees to your payment method on file." xml:space="preserve">
-    <value>Tilauksesi uusiutuu automaattisesti jokaisen laskutusjakson (kuukausittain tai vuosittain) päätyttyä, elle peruuta sitä ennen uusimispäivämäärää. Valtuutat meidät (Stripe-palvelun kautta) veloittamaan soveltuva tilausmaksu tiliisi tallennetusta maksutavasta.</value>
+    <value>Tilauksesi uusiutuu automaattisesti jokaisen laskutusjakson (kuukausittain tai vuosittain) päätyttyä, ellet peruuta sitä ennen uusimispäivämäärää. Valtuutat meidät (Stripen kautta) veloittamaan sovellettavat tilausmaksut tallennetulta maksutavaltasi.</value>
   </data>
 
 </root>

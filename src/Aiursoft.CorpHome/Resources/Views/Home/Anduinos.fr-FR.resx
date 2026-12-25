@@ -40,7 +40,7 @@
     <value>Convenez du nombre d’appareils, des plateformes prises en charge, des intégrations de gestion et des critères d’acceptation avant le déploiement.</value>
   </data>
   <data name="All the power of open-source, backed by enterprise-grade support, management tools, and customisation capabilities." xml:space="preserve">
-    <value>Toute la puissance du open-source, renforcée par un support, des outils de gestion et des capacités de personnalisation de niveau entreprise.</value>
+    <value>Toute la puissance de l'open source, renforcée par un support, des outils de gestion et des capacités de personnalisation de niveau entreprise.</value>
   </data>
   <data name="AnduinOS 2.0 standard support ends in April 2031, as for the community edition. Enterprise services do not extend this release&apos;s security-update lifecycle. Service scope and subscription duration are specified in your agreement." xml:space="preserve">
     <value>La prise en charge standard d’AnduinOS 2.0 prend fin en avril 2031, comme pour l’édition communautaire. Les services Enterprise ne prolongent pas la durée de vie des mises à jour de sécurité de cette version. Le périmètre des services et la durée de l’abonnement sont précisés dans votre contrat.</value>
@@ -49,7 +49,7 @@
     <value>AnduinOS Enterprise</value>
   </data>
   <data name="AnduinOS Enterprise is backed by our 7x24 on-call support team. From initial deployment to ongoing operations, we ensure your fleet stays secure, updated, and running smoothly." xml:space="preserve">
-    <value>AnduinOS Enterprise est soutenu par notre équipe de support disponible 24h/24 et 7j/7. De la déploiement initial aux opérations en cours, nous nous assurons que votre flotte reste sécurisée, à jour et fonctionne sans encombre.</value>
+    <value>AnduinOS Enterprise est soutenu par notre équipe de support disponible 24h/24 et 7j/7. Du déploiement initial aux opérations en cours, nous nous assurons que votre flotte reste sécurisée, à jour et fonctionne sans encombre.</value>
   </data>
   <data name="AnduinOS Enterprise provides brand customisation, enabling you to replace the system logo with your own." xml:space="preserve">
     <value>AnduinOS Enterprise propose une personnalisation de la marque, vous permettant de remplacer le logo du système par le vôtre.</value>
@@ -79,13 +79,13 @@
     <value>AnduinOS est basé sur la base de packages d&apos;Ubuntu. Il est compatible avec la plupart des packages apt d&apos;Ubuntu. C&apos;est une combinaison parfaite d&apos;expérience et d&apos;écosystème.</value>
   </data>
   <data name="AnduinOS wakes up almost as fast as you can blink. Wait time? What&apos;s that? Lightning-fast start-up on any hardware." xml:space="preserve">
-    <value>AnduinOS démarre aussi vite qu’un clignement de yeux. Temps d’attente ? C’est quoi ce truc ? Un démarrage à la vitesse de l’éclair sur tout matériel.</value>
+    <value>AnduinOS démarre aussi vite qu’un clignement d’yeux. Temps d’attente ? C’est quoi ça ? Un démarrage à la vitesse de l’éclair sur tout matériel.</value>
   </data>
   <data name="Apkg Dashboard Screenshot" xml:space="preserve">
     <value>Capture d&apos;écran du tableau de bord Apkg</value>
   </data>
   <data name="Apkg is a declarative APT repository platform that lets you host signed Debian repositories, mirror upstream archives, and publish your own .apkg packages — all fully on-premise. Integrates seamlessly with AnduinOS for painless apt update &amp;&amp; apt install workflows across your entire fleet." xml:space="preserve">
-    <value>Apkg est une plateforme de référentiel APT déclarative qui vous permet d&apos;héberger des référentiels Debian signés, de miroir les archives en amont et de publier vos propres packages .apkg — le tout entièrement en interne. Il s&apos;intègre parfaitement avec AnduinOS pour des workflows apt update &amp;&amp; apt install sans effort sur l&apos;ensemble de votre flotte.</value>
+    <value>Apkg est une plateforme de référentiel APT déclarative qui vous permet d'héberger des référentiels Debian signés, de mettre en miroir les archives en amont et de publier vos propres packages .apkg — le tout entièrement en interne. Elle s'intègre parfaitement avec AnduinOS pour des workflows apt update &amp;&amp; apt install sans effort sur l'ensemble de votre flotte.</value>
   </data>
   <data name="April" xml:space="preserve">
     <value>avril</value>
@@ -94,7 +94,7 @@
     <value>Architecture</value>
   </data>
   <data name="At just 2.54 GB, the ISO is lightweight and fast to deploy across your fleet. The live environment lets your IT team quickly boot, repair, and diagnose systems without installing." xml:space="preserve">
-    <value>Ne faisant que 2,4 Go, l&apos;image ISO est légère et se déploie rapidement sur l&apos;ensemble de votre parc informatique. L&apos;environnement live permet à votre équipe informatique de démarrer, réparer et diagnostiquer les systèmes rapidement, sans installation.</value>
+    <value>Ne faisant que 2,54 Go, l'image ISO est légère et se déploie rapidement sur l'ensemble de votre parc informatique. L'environnement live permet à votre équipe informatique de démarrer, réparer et diagnostiquer les systèmes rapidement, sans installation.</value>
   </data>
   <data name="Atomic Snapshots" xml:space="preserve">
     <value>Instantanés atomiques</value>
@@ -163,7 +163,7 @@
     <value>Fond d’écran et thèmes par défaut personnalisés</value>
   </data>
   <data name="Data stays on your servers. Authentication and authorization ensure only your team can access your metrics." xml:space="preserve">
-    <value>Les données restent sur vos serveurs. L&apos;authentification et l&apos;autorisation garantissent que seul votre équipe peut accéder à vos métriques.</value>
+    <value>Les données restent sur vos serveurs. L'authentification et l'autorisation garantissent que seule votre équipe peut accéder à vos métriques.</value>
   </data>
   <data name="Declarative Built" xml:space="preserve">
     <value>Conception déclarative</value>
@@ -295,7 +295,7 @@
     <value>Hébergez votre propre dépôt Apkg interne derrière votre pare-feu. Distribuez les mises à jour approuvées et les logiciels développés en interne sur votre réseau local. Dans les environnements isolés, les mises à jour des paquets doivent être importées dans le dépôt interne.</value>
   </data>
   <data name="Host your own internal Apkg repository behind your firewall. Selectively push updates, enforce compliance policies, and distribute custom in-house software — all while keeping every device consistently up to date, fully offline." xml:space="preserve">
-    <value>Hébergez votre propre dépôt Apkg interne derrière votre pare-feu. Pouvez les mises à jour de manière sélective, appliquez des politiques de conformité et distribuez des logiciels personnalisés internes, tout en maintenant tous les appareils régulièrement à jour, en mode entièrement hors ligne.</value>
+    <value>Hébergez votre propre dépôt Apkg interne derrière votre pare-feu. Déployez les mises à jour de manière sélective, appliquez des politiques de conformité et distribuez des logiciels personnalisés internes, tout en maintenant tous les appareils régulièrement à jour, en mode entièrement hors ligne.</value>
   </data>
   <data name="Image Size" xml:space="preserve">
     <value>Taille de l&apos;image</value>
@@ -355,7 +355,7 @@
     <value>Minimum</value>
   </data>
   <data name="Monitor thousands of AnduinOS devices from a single centralized dashboard. Scale as your fleet grows." xml:space="preserve">
-    <value>Surveillez des milliers d&apos;appareils AnduinOS à partir d&apos;un tableau de bord centralisé unique. Évitez les limites à mesure que votre flotte s&apos;agrandit.</value>
+    <value>Surveillez des milliers d'appareils AnduinOS à partir d'un tableau de bord centralisé unique. Évoluez à mesure que votre flotte s'agrandit.</value>
   </data>
   <data name="Monitor your entire" xml:space="preserve">
     <value>Surveillez votre</value>
@@ -379,7 +379,7 @@
     <value>Apkg local</value>
   </data>
   <data name="Open Source" xml:space="preserve">
-    <value>Code source</value>
+    <value>Open source</value>
   </data>
   <data name="Package Distribution" xml:space="preserve">
     <value>Distribution de packages</value>

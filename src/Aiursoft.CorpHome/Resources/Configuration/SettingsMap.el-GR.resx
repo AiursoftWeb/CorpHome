@@ -40,7 +40,7 @@
     <value>Τελικό σημείο του AlertCenter</value>
   </data>
   <data name="Allow User Adjust Nickname" xml:space="preserve">
-    <value>Επιτρέψτε στον Χρήστη να Τροποποιήσει το Παρασκήνιο Όνομα</value>
+    <value>Να Επιτρέπεται στον Χρήστη η Αλλαγή Ψευδωνύμου</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
     <value>Επιτρέψτε στους χρήστες να τροποποιήσουν το ψευδώνυμό τους στη σελίδα διαχείρισης προφίλ.</value>
@@ -91,16 +91,16 @@
     <value>Ειδικό γραμματοκιβώτιο που περιλαμβάνεται στην ομάδα CC του προσωπικού σας ή στο οποίο γίνεται ρητή κοινοποίηση απαντήσεων προς πελάτες.</value>
   </data>
   <data name="Dummy Choice" xml:space="preserve">
-    <value>Προσχέδιο Επιλογής</value>
+    <value>Δοκιμαστική Επιλογή</value>
   </data>
   <data name="Dummy Number" xml:space="preserve">
-    <value>Τυχαίος Αριθμός</value>
+    <value>Δοκιμαστικός Αριθμός</value>
   </data>
   <data name="Enable AlertCenter integration" xml:space="preserve">
     <value>Ενεργοποίηση ενσωμάτωσης με το AlertCenter</value>
   </data>
   <data name="ICP Number" xml:space="preserve">
-    <value>Αριθμός ΕΙΠ</value>
+    <value>Αριθμός ICP</value>
   </data>
   <data name="IMAP folder to inspect. Messages are never marked as read, moved or deleted." xml:space="preserve">
     <value>Φάκελος IMAP προς έλεγχο. Τα μηνύματα δεν επισημαίνονται ποτέ ως αναγνωσμένα, δεν μετακινούνται ούτε διαγράφονται.</value>
@@ -175,16 +175,16 @@
     <value>Ο αριθμός άδειας ICP για χρήστες της κυρίως Κίνας. Αφήστε κενό για να κρυφτεί.</value>
   </data>
   <data name="The brand name displayed in the footer." xml:space="preserve">
-    <value>Το όνομα της εταιρείας που εμφανίζεται στον ποδόσκαλο.</value>
+    <value>Το όνομα της εταιρείας που εμφανίζεται στο υποσέλιδο.</value>
   </data>
   <data name="The company name displayed when the page language is Simplified Chinese. Leave empty to use the default brand name." xml:space="preserve">
     <value>Το όνομα της εταιρείας που εμφανίζεται όταν η γλώσσα της σελίδας είναι Απλοποιημένα Κινέζικα. Αφήστε το κενό για να χρησιμοποιήσετε το προεπιλεγμένο όνομα μάρκας.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
-    <value>Το λογότυπο του έργου που εμφανίζεται στην ναβιγατόρια και τον ποδοσκαλο. Υποστήριξη jpg, png, svg.</value>
+    <value>Το λογότυπο του έργου που εμφανίζεται στη γραμμή πλοήγησης και στο υποσέλιδο. Υποστηρίζει jpg, png, svg.</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
-    <value>Το όνομα του έργου που εμφανίζεται στον προβολέα</value>
+    <value>Το όνομα του έργου που εμφανίζεται στο frontend.</value>
   </data>
   <data name="The public HTTP(S) base URL used for contact follow-up links." xml:space="preserve">
     <value>Η δημόσια βασική διεύθυνση URL HTTP(S) που χρησιμοποιείται για συνδέσμους επικοινωνίας για μεταγενέστερη επικοινωνία.</value>

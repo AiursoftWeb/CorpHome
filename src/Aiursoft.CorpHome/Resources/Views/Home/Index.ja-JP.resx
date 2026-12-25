@@ -61,7 +61,7 @@
     <value>AI知識ベース構築</value>
   </data>
   <data name="AI Readable" xml:space="preserve">
-    <value>AIで読み取り可能な</value>
+    <value>AIで読み取り可能</value>
   </data>
   <data name="AI Translation" xml:space="preserve">
     <value>AI翻訳</value>
@@ -160,7 +160,7 @@
     <value>AIによる自動翻訳で28言語に対応し、グローバルな展開を実現します。</value>
   </data>
   <data name="Automatic, AI-driven translation into 28 languages." xml:space="preserve">
-    <value>28か国語への自動的、AI駆動型の翻訳。</value>
+    <value>AIによる28言語への自動翻訳。</value>
   </data>
   <data name="Automatically deploy to Docker Swarm or Kubernetes clusters." xml:space="preserve">
     <value>Docker Swarm または Kubernetes クラスタに自動的にデプロイする。</value>
@@ -193,7 +193,7 @@
     <value>一度構築すれば、どこでも実行可能。完全にコンテナ化されたアーキテクチャ。</value>
   </data>
   <data name="Build your next big thing," xml:space="preserve">
-    <value>次の大きなプロジェクトを構築しよう、</value>
+    <value>次の大きなプロジェクトを構築しましょう、</value>
   </data>
   <data name="Build your own intranet software sources to accelerate compliance and reduce patching turnaround time." xml:space="preserve">
     <value>自己のイントラネットソフトウェアソースを構築して、コンプライアンスを促進し、パッチ適用のタイムラグを短縮します。</value>
@@ -202,7 +202,7 @@
     <value>堅固なエンタープライズの構築</value>
   </data>
   <data name="Built for engineers who care about quality." xml:space="preserve">
-    <value>品質を気にするエンジニアのために設計されています。</value>
+    <value>品質を重視するエンジニアのために構築されています。</value>
   </data>
   <data name="Built on open standards. Migrate in or out anytime with full data portability and transparency." xml:space="preserve">
     <value>オープン・スタンダードに基づいて構築されています。いつでもデータのポータビリティと透明性を確保して、移行（イン・アウト）が可能です。</value>
@@ -304,10 +304,10 @@
     <value>データ主権</value>
   </data>
   <data name="Day 1 Compliance &amp; Security." xml:space="preserve">
-    <value>Day 1 コンプライアンス &amp; セキュリティ。</value>
+    <value>初日からのコンプライアンスとセキュリティ。</value>
   </data>
   <data name="Day 1 Ready" xml:space="preserve">
-    <value>Day 1 Ready</value>
+    <value>初日から利用可能</value>
   </data>
   <data name="Deep Collaboration" xml:space="preserve">
     <value>深層的な協働</value>
@@ -388,7 +388,7 @@
     <value>エンタープライズ</value>
   </data>
   <data name="Enterprise C#" xml:space="preserve">
-    <value>Enterprise C#</value>
+    <value>エンタープライズ C#</value>
   </data>
   <data name="Enterprise Ready" xml:space="preserve">
     <value>エンタープライズ対応</value>
@@ -397,7 +397,7 @@
     <value>エンタープライズセキュリティ</value>
   </data>
   <data name="Enterprise business framework for the" xml:space="preserve">
-    <value>エンタープライズビジネスフレームワーク for the</value>
+    <value>エンタープライズビジネスフレームワーク —</value>
   </data>
   <data name="Enterprise customers get round-the-clock telephone support, ensuring critical issues are addressed immediately." xml:space="preserve">
     <value>エンタープライズ向けの顧客は、24時間365日対応可能な電話サポートを受けることができ、重要な問題が即座に解決されることを保証します。</value>
@@ -433,7 +433,7 @@
     <value>柔軟なAPI</value>
   </data>
   <data name="Founder &amp; Architect at Aiursoft" xml:space="preserve">
-    <value>Founder &amp; Architect at Aiursoft</value>
+    <value>Aiursoft 創設者 兼 アーキテクト</value>
   </data>
   <data name="Free" xml:space="preserve">
     <value>無料</value>
@@ -664,7 +664,7 @@
     <value>オープンソースソリューション</value>
   </data>
   <data name="Open-source &amp; AI era." xml:space="preserve">
-    <value>オープンソース &amp; AI エラ。</value>
+    <value>オープンソース &amp; AI 時代。</value>
   </data>
   <data name="OpenID Connect" xml:space="preserve">
     <value>OpenID Connect</value>
@@ -742,7 +742,7 @@
     <value>セキュリティ最優先</value>
   </data>
   <data name="Shift with confidence" xml:space="preserve">
-    <value>自信を持ってシフト</value>
+    <value>自信を持って移行</value>
   </data>
   <data name="Simple &amp; Easy" xml:space="preserve">
     <value>シンプルで簡単</value>
@@ -766,13 +766,13 @@
     <value>特定の費用については、お客様の企業向けにどのように構築するかを決定するために、当社のアーキテクチャチームと相談する必要があります。</value>
   </data>
   <data name="Standard OpenID" xml:space="preserve">
-    <value>Standard OpenID</value>
+    <value>標準 OpenID</value>
   </data>
   <data name="Standard implementation. Switch providers without compilation." xml:space="preserve">
     <value>標準実装。コンパイルなしでプロバイダを切り替えられます。</value>
   </data>
   <data name="Start Shipping Value." xml:space="preserve">
-    <value>価値を迅速に提供し始めましょう。</value>
+    <value>価値の提供を始めましょう。</value>
   </data>
   <data name="Start a new project" xml:space="preserve">
     <value>新規プロジェクトを開始</value>
@@ -787,7 +787,7 @@
     <value>StatHub</value>
   </data>
   <data name="Stop Coding Boilerplate." xml:space="preserve">
-    <value>ボイラープレートのコーディングをやめよう。</value>
+    <value>ボイラープレートのコーディングはやめましょう。</value>
   </data>
   <data name="Strategic Partner" xml:space="preserve">
     <value>戦略的パートナー</value>
@@ -850,7 +850,7 @@
     <value>ターンキーエンタープライズファウンデーション</value>
   </data>
   <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
-    <value>決定的な、実戦で検証された .NET エンタープライズ基盤。認証から AI まで、難しい部分はすべて解決済みなので、あなたはそれらを心配する必要がありません。</value>
+    <value>実戦で検証された決定版の .NET エンタープライズ基盤。認証から AI まで、難しい部分はすべて解決済みなので、煩わしい作業は不要です。</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
     <value>ナビゲーションバーは、ユーザーの役割と権限に基づいて自動的に調整されます。</value>
@@ -862,7 +862,7 @@
     <value>これはテンプレートプロジェクトです</value>
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
-    <value>これはテンプレートプロジェクトであり、ここからボイジャーの旅が始まります...</value>
+    <value>これはテンプレートプロジェクトです。ここから航海が始まります...</value>
   </data>
   <data name="To build your offline AI knowledge base, you may need to purchase an NVIDIA GPU. This may require additional payment to NVIDIA corporation." xml:space="preserve">
     <value>オフラインのAI知識ベースを構築するには、NVIDIA GPUを購入する必要がある場合があります。これはNVIDIA社への追加料金を必要とする場合があります。</value>
@@ -967,7 +967,7 @@
     <value>ゼロトラストアーキテクチャ</value>
   </data>
   <data name="Zero Trust Security with Yubikey" xml:space="preserve">
-    <value>ゼロトラストセキュリティ with Yubikey</value>
+    <value>Yubikey によるゼロトラストセキュリティ</value>
   </data>
   <data name="Zero Trust Yubikey Auth" xml:space="preserve">
     <value>ゼロトラスト Yubikey 認証</value>
@@ -979,7 +979,7 @@
     <value>より迅速に</value>
   </data>
   <data name="for any inquiries or to report issues." xml:space="preserve">
-    <value>お問い合わせや問題の報告はこちらへ。</value>
+    <value>にアクセスして、お問い合わせや問題の報告を行ってください。</value>
   </data>
   <data name="in the AI Era." xml:space="preserve">
     <value>AI時代において</value>

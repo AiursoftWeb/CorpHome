@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name=".aosproj replaces a dozen arcane Debian files with a single declarative manifest. If you know .csproj, you know packaging." xml:space="preserve">
-    <value>.aosproj заміняє десятку заплутаних файлів Debian одним декларативним маніфестом. Якщо ви знайомі з .csproj, ви зрозумієте упаковку пакетів.</value>
+    <value>.aosproj замінює десяток заплутаних файлів Debian одним декларативним маніфестом. Якщо ви знайомі з .csproj, ви зрозумієте пакування пакетів.</value>
   </data>
   <data name="27 inch" xml:space="preserve">
     <value>27 дюймів</value>
@@ -46,13 +46,13 @@
     <value>AnduinOS Enterprise</value>
   </data>
   <data name="AnduinOS Enterprise is backed by our 7x24 on-call support team. From initial deployment to ongoing operations, we ensure your fleet stays secure, updated, and running smoothly." xml:space="preserve">
-    <value>AnduinOS Enterprise підтримується нашою командою служби підтримки, доступною 24/7. Від початкового розгортання до поточної експлуатації ми гарантуємо, що ваш автопарк залишатиметься безпечним, оновленим та стабільно працюватиме.</value>
+    <value>AnduinOS Enterprise підтримується нашою командою служби підтримки, доступною 24/7. Від початкового розгортання до поточної експлуатації ми гарантуємо, що ваш парк пристроїв залишатиметься безпечним, оновленим та стабільно працюватиме.</value>
   </data>
   <data name="AnduinOS Enterprise provides brand customisation, enabling you to replace the system logo with your own." xml:space="preserve">
     <value>AnduinOS Enterprise пропонує налаштування бренду, що дозволяє замінити системний логотип на власний.</value>
   </data>
   <data name="AnduinOS Kiosk" xml:space="preserve">
-    <value>Киоск AnduinOS</value>
+    <value>AnduinOS Kiosk</value>
   </data>
   <data name="AnduinOS Management Cloud" xml:space="preserve">
     <value>Хмарна консоль управління AnduinOS</value>
@@ -88,7 +88,7 @@
     <value>Архітектура</value>
   </data>
   <data name="At just 2.54 GB, the ISO is lightweight and fast to deploy across your fleet. The live environment lets your IT team quickly boot, repair, and diagnose systems without installing." xml:space="preserve">
-    <value>Об&apos;єм ISO всього 2,4 ГБ, тому він є легким та швидко впроваджується у вашому парку комп&apos;ютерів. Живе середовище дозволяє вашій IT-команді швидко завантажувати, відновлювати та діагностувати системи без встановлення.</value>
+    <value>Об'єм ISO всього 2,54 ГБ, тому він є легким та швидко впроваджується у вашому парку комп'ютерів. Живе середовище дозволяє вашій IT-команді швидко завантажувати, відновлювати та діагностувати системи без встановлення.</value>
   </data>
   <data name="Atomic Snapshots" xml:space="preserve">
     <value>Атомарні миттєві знімки</value>
@@ -100,7 +100,7 @@
     <value>Запуск та налаштування</value>
   </data>
   <data name="Boot from USB and auto-configure" xml:space="preserve">
-    <value>Загрузка з USB та автоматична конфігурація</value>
+    <value>Завантаження з USB та автоматичне налаштування</value>
   </data>
   <data name="Brand Customisation" xml:space="preserve">
     <value>Налаштування брендування</value>
@@ -112,7 +112,7 @@
     <value>Побудований на міцній основі. Розроблений для підприємств.</value>
   </data>
   <data name="Built on the same infrastructure that powers AnduinOS package delivery. Push updates to your entire fleet with a single command." xml:space="preserve">
-    <value>Побудовано на тій самій інфраструктурі, яка забезпечує доставку пакетів AnduinOS. Розгортайте оновлення на всій флоті пристроїв однією командою.</value>
+    <value>Побудовано на тій самій інфраструктурі, яка забезпечує доставку пакетів AnduinOS. Розгортайте оновлення на всьому парку пристроїв однією командою.</value>
   </data>
   <data name="Bulk operations across your entire fleet" xml:space="preserve">
     <value>Масові операції для всього парку пристроїв</value>
@@ -247,7 +247,7 @@
     <value>Зрозумілий інтерфейс</value>
   </data>
   <data name="Firmware" xml:space="preserve">
-    <value>Прошива</value>
+    <value>Прошивка</value>
   </data>
   <data name="Flash" xml:space="preserve">
     <value>Запис</value>
@@ -388,7 +388,7 @@
     <value>Порти</value>
   </data>
   <data name="Pre-install company software packages" xml:space="preserve">
-    <value>Попередня встановлення програмних пакетів компанії</value>
+    <value>Попереднє встановлення програмних пакетів компанії</value>
   </data>
   <data name="Pricing" xml:space="preserve">
     <value>Ціноутворення</value>
@@ -442,7 +442,7 @@
     <value>Root та конфіденційність</value>
   </data>
   <data name="Run your own APT infrastructure behind the firewall. No external dependencies, no proprietary agents — just standard apt." xml:space="preserve">
-    <value>Запустіть власну APT-інфраструктуру за межами файрволу. Без зовнішніх залежностей, без пропріетарних агентів — лише стандартний apt.</value>
+    <value>Запустіть власну APT-інфраструктуру за брандмауером. Без зовнішніх залежностей, без пропрієтарних агентів — лише стандартний apt.</value>
   </data>
   <data name="Runs smoothly on older devices. Extends hardware lifespan by being resource-efficient, so you don&apos;t need to buy new machines." xml:space="preserve">
     <value>Плавна робота на старих пристроях. Економічне споживання ресурсів продовжує термін служби обладнання, тому вам не потрібно купувати нові комп’ютери.</value>
@@ -457,7 +457,7 @@
     <value>Безпечний</value>
   </data>
   <data name="Secure Boot" xml:space="preserve">
-    <value>Безпечний завантаження</value>
+    <value>Безпечне завантаження</value>
   </data>
   <data name="Serve packages internally using standard apt. Isolated networks require upstream packages and updates to be imported into the local repository." xml:space="preserve">
     <value>Розміщуйте пакети у внутрішньому репозиторії за допомогою стандартного apt. Для ізольованих мереж потрібно імпортувати пакети з upstream-репозиторіїв і оновлення до локального репозиторію.</value>
@@ -511,7 +511,7 @@
     <value>Ідеальне рішення для</value>
   </data>
   <data name="The operating system your enterprise needs — familiar, beautiful, stable, mature, and easy to manage. AnduinOS Enterprise is built on Linux 7.0, GNOME 50, and Ubuntu 26.04, keeping your team in a comfortable, productive environment." xml:space="preserve">
-    <value>Оперативна система, необхідна вашому бізнесу: зрозуміла, красива, стабільна, перевірена часом та проста в управлінні. AnduinOS Enterprise побудована на основі Linux 7.0, GNOME 50 та Ubuntu 26.04, забезпечуючи вашій команді комфортне та продуктивне робоче середовище.</value>
+    <value>Операційна система, необхідна вашому бізнесу: зрозуміла, красива, стабільна, перевірена часом та проста в управлінні. AnduinOS Enterprise побудована на основі Linux 7.0, GNOME 50 та Ubuntu 26.04, забезпечуючи вашій команді комфортне та продуктивне робоче середовище.</value>
   </data>
   <data name="Tired of your sluggish OS slowing you down? Switch to AnduinOS for instant speed and seamless performance." xml:space="preserve">
     <value>Втомилися від повільної ОС, яка уповільнює вашу роботу? Перейдіть на AnduinOS, щоб отримати миттєву швидкість та бездоганну продуктивність.</value>
@@ -565,7 +565,7 @@
     <value>ext4 як опція</value>
   </data>
   <data name="management for your fleet" xml:space="preserve">
-    <value>управління для вашого автопарку</value>
+    <value>керування вашим парком пристроїв</value>
   </data>
   <data name="or" xml:space="preserve">
     <value>або</value>

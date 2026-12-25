@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name=".aosproj replaces a dozen arcane Debian files with a single declarative manifest. If you know .csproj, you know packaging." xml:space="preserve">
-    <value>.aosproj는 난해한 Debian 파일 열여섯 개를 하나의 선언적 매니페스트로 대체합니다. .csproj를 알고 있다면 패키징도 알고 있는 셈입니다.</value>
+    <value>.aosproj는 난해한 Debian 파일 십여 개를 하나의 선언적 매니페스트로 대체합니다. .csproj를 알고 있다면 패키징도 알고 있는 셈입니다.</value>
   </data>
   <data name="10-Second Boot" xml:space="preserve">
     <value>10초 부팅</value>
@@ -49,7 +49,7 @@
     <value>AnduinOS Enterprise</value>
   </data>
   <data name="AnduinOS Enterprise is backed by our 7x24 on-call support team. From initial deployment to ongoing operations, we ensure your fleet stays secure, updated, and running smoothly." xml:space="preserve">
-    <value>AnduinOS Enterprise는 24시간 365일 대응 가능한 지원 팀의 지원을 받아야 합니다. 초기 배포부터 지속적인 운영에 이르기까지 귀사의 함대가 안전하게 유지되고 업데이트되며 원활하게 실행되도록 보장합니다.</value>
+    <value>AnduinOS Enterprise는 연중무휴 24시간 온콜 지원 팀의 지원을 받습니다. 초기 배포부터 지속적인 운영에 이르기까지 귀사의 모든 기기가 안전하게 유지되고 최신 상태로 업데이트되며 원활하게 실행되도록 보장합니다.</value>
   </data>
   <data name="AnduinOS Enterprise provides brand customisation, enabling you to replace the system logo with your own." xml:space="preserve">
     <value>AnduinOS Enterprise는 브랜드 커스터마이징을 제공하여 시스템 로고를 자체 로고로 교체할 수 있습니다.</value>
@@ -64,7 +64,7 @@
     <value>AnduinOS 디바이스</value>
   </data>
   <data name="AnduinOS fleet" xml:space="preserve">
-    <value>AnduinOS 기지</value>
+    <value>AnduinOS 기기군</value>
   </data>
   <data name="AnduinOS is a custom Ubuntu-based Linux distribution that offers a familiar and easy-to-use experience for anyone moving to Linux." xml:space="preserve">
     <value>AnduinOS는 Ubuntu 기반의 커스텀 Linux 배포판으로, Linux로 전환하는 모든 사용자에게 익숙하고 사용하기 쉬운 환경을 제공합니다.</value>
@@ -94,7 +94,7 @@
     <value>아키텍처</value>
   </data>
   <data name="At just 2.54 GB, the ISO is lightweight and fast to deploy across your fleet. The live environment lets your IT team quickly boot, repair, and diagnose systems without installing." xml:space="preserve">
-    <value>mere 2.4GB의 ISO는 경량이며 그룹 전체에 빠르게 배포할 수 있습니다. 라이브 환경은 IT팀이 설치 없이 시스템을 빠르게 부팅하고 복구 및 진단할 수 있게 해줍니다.</value>
+    <value>불과 2.54 GB의 ISO는 가볍고 전체 기기군에 빠르게 배포할 수 있습니다. 라이브 환경을 통해 IT 팀은 설치 없이도 시스템을 빠르게 부팅하고 복구 및 진단할 수 있습니다.</value>
   </data>
   <data name="Atomic Snapshots" xml:space="preserve">
     <value>원자적 스냅샷</value>
@@ -157,7 +157,7 @@
     <value>단일 대시보드에서 수천 대의 장치 및 정책을 효율적으로 제어하고 구성하세요.</value>
   </data>
   <data name="Control, customize, and secure thousands of devices with enterprise tools built for scale." xml:space="preserve">
-    <value>규모에 맞게 설계된 엔터프라이즈 도구를 수천 대의 장치를 제어, 사용자 정의 및 보호하세요.</value>
+    <value>규모에 맞게 설계된 엔터프라이즈 도구로 수천 대의 장치를 제어, 사용자 지정 및 보호하세요.</value>
   </data>
   <data name="Curated internal software catalog" xml:space="preserve">
     <value>선별된 내부 소프트웨어 카탈로그</value>
@@ -166,7 +166,7 @@
     <value>기본 배경 화면 및 테마 사용자 정의</value>
   </data>
   <data name="Data stays on your servers. Authentication and authorization ensure only your team can access your metrics." xml:space="preserve">
-    <value>데이터는 당사 서버에 유지됩니다. 인증 및 인증을 통해 귀하의 팀만 측정 기준에 액세스할 수 있습니다.</value>
+    <value>데이터는 귀사의 서버에 유지됩니다. 인증 및 권한 부여를 통해 귀사의 팀만 지표를 확인할 수 있습니다.</value>
   </data>
   <data name="Declarative Built" xml:space="preserve">
     <value>선언적 빌드</value>
@@ -322,7 +322,7 @@
     <value>키오스크 및 디지털 사이니지</value>
   </data>
   <data name="Kiosk mode prevents unauthorized access. Users can only interact with your approved application, keeping your deployment secure." xml:space="preserve">
-    <value>키오크 모드는 무단 접근을 방지합니다. 사용자는 승인된 애플리케이션과만 상호 작용할 수 있어 배포 환경의 보안이 유지됩니다.</value>
+    <value>키오스크 모드는 무단 접근을 방지합니다. 사용자는 승인된 애플리케이션과만 상호 작용할 수 있어 배포 환경의 보안이 유지됩니다.</value>
   </data>
   <data name="LTS Support" xml:space="preserve">
     <value>LTS 지원</value>
@@ -358,7 +358,7 @@
     <value>최소</value>
   </data>
   <data name="Monitor thousands of AnduinOS devices from a single centralized dashboard. Scale as your fleet grows." xml:space="preserve">
-    <value>중앙 집중식 대시보드 하나에서 수천 대의 AnduinOS 장치를 모니터링하세요. 기지 규모가 확장됨에 따라 유연하게 대응하세요.</value>
+    <value>중앙 집중식 대시보드 하나에서 수천 대의 AnduinOS 장치를 모니터링하세요. 기기 규모가 확장됨에 따라 손쉽게 확장할 수 있습니다.</value>
   </data>
   <data name="Monitor your entire" xml:space="preserve">
     <value>전체를 모니터링하세요</value>
@@ -400,7 +400,7 @@
     <value>성능</value>
   </data>
   <data name="Plan and Deploy Your Fleet" xml:space="preserve">
-    <value>기기 fleet을 계획하고 배포하세요</value>
+    <value>기기군 계획 및 배포</value>
   </data>
   <data name="Ports" xml:space="preserve">
     <value>포트</value>
@@ -529,7 +529,7 @@
     <value>ISO 크기는 단 2.4GB입니다. Ubuntu와 마찬가지로 설치가 간단하여 추가 설정이나 복잡한 조작 없이 일상적인 필요를 충족할 수 있습니다.</value>
   </data>
   <data name="The ideal solution for" xml:space="preserve">
-    <value>디지털 사이니지 및 키오크 단말기를 위한 이상적인 솔루션</value>
+    <value>다음 용도에 이상적인 솔루션:</value>
   </data>
   <data name="The operating system your enterprise needs — familiar, beautiful, stable, mature, and easy to manage. AnduinOS Enterprise is built on Linux 7.0, GNOME 50, and Ubuntu 26.04, keeping your team in a comfortable, productive environment." xml:space="preserve">
     <value>기업이 필요로 하는 운영 체제 — 친숙하고, 아름다우며, 안정적이고, 성숙하며, 관리가 쉽습니다. AnduinOS Enterprise는 Linux 7.0, GNOME 50, Ubuntu 26.04를 기반으로 하여 팀이 편안하고 생산적인 환경에서 작업할 수 있도록 지원합니다.</value>
@@ -541,7 +541,7 @@
     <value>모든 PC를 안전하고 관리 가능한 키오스크로 전환하세요. 당사 자체 개발 키오스크 콘텐츠 관리 스위트가 지금 바로 이용 가능합니다 — 오늘 바로 사용해 보세요.</value>
   </data>
   <data name="Turn any screen into a kiosk" xml:space="preserve">
-    <value>모든 화면을 키오스로 전환하세요</value>
+    <value>모든 화면을 키오스크로 전환하세요</value>
   </data>
   <data name="UI Toolkit" xml:space="preserve">
     <value>UI 킷</value>
@@ -592,7 +592,7 @@
     <value>또는</value>
   </data>
   <data name="quad-core" xml:space="preserve">
-    <value>quad-core</value>
+    <value>쿼드코어</value>
   </data>
   <data name="with Apkg" xml:space="preserve">
     <value>Apkg로</value>

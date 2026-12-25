@@ -289,7 +289,7 @@
     <value>Branding personalizzato</value>
   </data>
   <data name="Custom Development Fee" xml:space="preserve">
-    <value>Tassa di sviluppo personalizzato</value>
+    <value>Tariffa di sviluppo personalizzato</value>
   </data>
   <data name="Custom container development" xml:space="preserve">
     <value>Sviluppo personalizzato di container</value>
@@ -298,7 +298,7 @@
     <value>Personalizzato per la tua azienda</value>
   </data>
   <data name="Dashboard Website" xml:space="preserve">
-    <value>Sito Web del Cruscotto</value>
+    <value>Sito web della dashboard</value>
   </data>
   <data name="Data Sovereignty" xml:space="preserve">
     <value>Sovranità dei dati</value>
@@ -316,7 +316,7 @@
     <value>Test di integrazione approfonditi con Authentik. Compatibile con Okta.</value>
   </data>
   <data name="Default SQLite database, no configuration needed." xml:space="preserve">
-    <value>Database SQLite predefinita, nessuna configurazione necessaria.</value>
+    <value>Database SQLite predefinito, nessuna configurazione necessaria.</value>
   </data>
   <data name="Deploy models and agents on your own infrastructure. External model providers and hosted integrations are optional and require an agreed data flow." xml:space="preserve">
     <value>Distribuisci modelli e agenti sulla tua infrastruttura. I provider di modelli esterni e le integrazioni ospitate sono opzionali e richiedono un flusso di dati concordato.</value>
@@ -370,7 +370,7 @@
     <value>Passa facilmente tra provider come SQLite, MySQL, SQL Server e un database in memoria per i test.</value>
   </data>
   <data name="Effortlessly write integration tests using in-memory databases, temporary file systems, built-in mocking, and real-world HTTP request simulation." xml:space="preserve">
-    <value>Scritta facilmente test di integrazione utilizzando database in memoria, sistemi di file temporanei, mock integrati e simulazione di richieste HTTP reali.</value>
+    <value>Scrivi facilmente test di integrazione utilizzando database in memoria, file system temporanei, mock integrati e simulazione di richieste HTTP reali.</value>
   </data>
   <data name="Employee Center" xml:space="preserve">
     <value>Centro dipendenti</value>
@@ -397,7 +397,7 @@
     <value>Sicurezza aziendale</value>
   </data>
   <data name="Enterprise business framework for the" xml:space="preserve">
-    <value>Framework aziendale per l&apos;impresa per l&apos;</value>
+    <value>Framework aziendale per l'</value>
   </data>
   <data name="Enterprise customers get round-the-clock telephone support, ensuring critical issues are addressed immediately." xml:space="preserve">
     <value>I clienti enterprise ricevono supporto telefonico continuativo, garantendo che gli incidenti critici vengano risolti immediatamente.</value>
@@ -487,7 +487,7 @@
     <value>Scala Globale</value>
   </data>
   <data name="Go global without extra effort." xml:space="preserve">
-    <value>Vai globali senza sforzo aggiuntivo.</value>
+    <value>Espanditi a livello globale senza sforzo aggiuntivo.</value>
   </data>
   <data name="Go to Dashboard" xml:space="preserve">
     <value>Vai alla dashboard</value>
@@ -523,7 +523,7 @@
     <value>Come posso distribuire la mia applicazione?</value>
   </data>
   <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a template; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
-    <value>Ho creato Aiursoft Template perché ero stanco di configurare gli stessi pipeline di Auth, Log e CI/CD per ogni nuovo progetto aziendale. Questo non è solo un modello; è l&apos;essenza delle migliori pratiche maturate negli anni in ambienti di produzione ad alta concorrenza. Permette al mio team di saltare la noiosa configurazione e passare direttamente alla logica aziendale.</value>
+    <value>Ho creato Aiursoft Template perché ero stanco di configurare le stesse pipeline di Auth, Log e CI/CD per ogni nuovo progetto aziendale. Questo non è solo un modello; è l'essenza delle migliori pratiche maturate negli anni in ambienti di produzione ad alta concorrenza. Permette al mio team di saltare la noiosa configurazione e passare direttamente alla logica di business.</value>
   </data>
   <data name="IDE Support" xml:space="preserve">
     <value>Supporto IDE</value>
@@ -610,7 +610,7 @@
     <value>Multi-Database</value>
   </data>
   <data name="Multiple Database Provider Support" xml:space="preserve">
-    <value>Support per più provider di database</value>
+    <value>Supporto per più provider di database</value>
   </data>
   <data name="Multiple Database Support" xml:space="preserve">
     <value>Supporto per Database Multipli</value>
@@ -646,7 +646,7 @@
     <value>Avvio con un clic</value>
   </data>
   <data name="One-time Setup Fee" xml:space="preserve">
-    <value>Tassa di configurazione una tantum</value>
+    <value>Tariffa di configurazione una tantum</value>
   </data>
   <data name="One-time setup fee needs to be discussed based on your deployment mode, generally around {0}." xml:space="preserve">
     <value>La tariffa di configurazione una tantum deve essere discussa in base alla modalità di implementazione, generalmente intorno a {0}.</value>
@@ -685,7 +685,7 @@
     <value>Polls</value>
   </data>
   <data name="Pre-configured CI/CD pipelines specifically for GitLab." xml:space="preserve">
-    <value>Pipeline CI/CD preconfigurati specificamente per GitLab.</value>
+    <value>Pipeline CI/CD preconfigurate specificamente per GitLab.</value>
   </data>
   <data name="Pricing" xml:space="preserve">
     <value>Prezzi</value>
@@ -820,7 +820,7 @@
     <value>Supporta JetBrains Rider per correggere facilmente lo stile del codice.</value>
   </data>
   <data name="Supports both environment variables and database-backed settings, with automatic priority given to environment variables for seamless overrides." xml:space="preserve">
-    <value>Supporta sia le variabili di ambiente che le impostazioni basate sul database, con priorità automatica alle variabili di ambiente per sovrascritture seamless.</value>
+    <value>Supporta sia le variabili d'ambiente che le impostazioni basate sul database, con priorità automatica alle variabili d'ambiente per sovrascritture trasparenti.</value>
   </data>
   <data name="Supports local operation; configured external integrations require network access." xml:space="preserve">
     <value>Supporta l’utilizzo in locale; le integrazioni esterne configurate richiedono l’accesso alla rete.</value>
@@ -847,7 +847,7 @@
     <value>La Filosofia</value>
   </data>
   <data name="The Turnkey Enterprise Foundation" xml:space="preserve">
-    <value>La Fondazione Turnkey Enterprise</value>
+    <value>La base aziendale chiavi in mano</value>
   </data>
   <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
     <value>La fondazione aziendale .NET definitiva e collaudata. Da Auth a AI, abbiamo risolto le parti difficili così che tu non debba farlo.</value>
@@ -895,7 +895,7 @@
     <value>Voxihost</value>
   </data>
   <data name="Voxihost Cloud Infrastructure" xml:space="preserve">
-    <value>Voxihost Cloud Infrastructure</value>
+    <value>Infrastruttura cloud Voxihost</value>
   </data>
   <data name="Voxihost offers transparent, cost-effective cloud and generously sponsors Aiursoft&apos;s Open-source work." xml:space="preserve">
     <value>Voxihost offre un cloud trasparente ed economicamente efficiente e sponsorizza generosamente il lavoro open-source di Aiursoft.</value>
@@ -904,7 +904,7 @@
     <value>Noi subiamo il primo colpo.</value>
   </data>
   <data name="We audit and integrate Open-source code, respect GPL, compile components, and contribute upstream." xml:space="preserve">
-    <value>Auditiamo e integreremo il codice Open-source, rispettiamo GPL, compiliamo i componenti e contribuiamo in upstream.</value>
+    <value>Esaminiamo e integriamo il codice open-source, rispettiamo la GPL, compiliamo i componenti e contribuiamo upstream.</value>
   </data>
   <data name="We configure authentication, encrypted service connections, and audit logging for the services included in your deployment. Coverage and retention are agreed during design." xml:space="preserve">
     <value>Configuriamo l’autenticazione, le connessioni cifrate tra i servizi e la registrazione degli eventi di audit per i servizi inclusi nella distribuzione. In fase di progettazione si concordano l’ambito della copertura e i tempi di conservazione.</value>

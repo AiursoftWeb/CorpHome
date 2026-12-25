@@ -67,7 +67,7 @@
     <value>Todos os encargos são excluídos de impostos, taxas ou direitos aplicáveis impostos por autoridades tributárias, e você será responsável pelo pagamento de todos esses impostos.</value>
   </data>
   <data name="All payments are securely processed by our third-party payment gateway, Stripe. Aiursoft does not collect, process, or store your full credit card information on our servers." xml:space="preserve">
-    <value>Todos os pagamentos são processados com segurança por nossa gateway de pagamento terceirizado, Stripe. Aiursoft não coleta, processa nem armazena suas informações completas do cartão de crédito em nossos servidores.</value>
+    <value>Todos os pagamentos são processados com segurança pelo nosso gateway de pagamento terceirizado, Stripe. A Aiursoft não coleta, processa nem armazena suas informações completas do cartão de crédito em nossos servidores.</value>
   </data>
   <data name="An isolated deployment requires local packages, models, identity services, and other dependencies. Hosted email, cloud management, and external model APIs require connectivity and are outside the isolated environment. These services and their data flows must be agreed before activation." xml:space="preserve">
     <value>Uma implantação isolada requer pacotes locais, modelos, serviços de identidade e outras dependências. O e-mail hospedado, o gerenciamento na nuvem e as APIs externas de modelos exigem conectividade e ficam fora do ambiente isolado. Esses serviços e seus fluxos de dados devem ser acordados antes da ativação.</value>
@@ -97,7 +97,7 @@
     <value>Perda de dados devido a falha de hardware na sua infraestrutura auto-hospedada.</value>
   </data>
   <data name="Effect of Cancellation:" xml:space="preserve">
-    <value>Efeito da Cancelamento:</value>
+    <value>Efeito do Cancelamento:</value>
   </data>
   <data name="Email:" xml:space="preserve">
     <value>E-mail:</value>
@@ -145,7 +145,7 @@
     <value>Cobrança por Usuário:</value>
   </data>
   <data name="Subscription fees are calculated based on the number of active users/accounts managed within your Aiursoft Identity Gateway per billing cycle." xml:space="preserve">
-    <value>As taxas de assinatura são calculadas com base no número de usuários/ativos gerenciados dentro do seu Gateway de Identidade Aiursoft por ciclo de faturamento.</value>
+    <value>As taxas de assinatura são calculadas com base no número de usuários/contas ativos gerenciados dentro do seu Gateway de Identidade Aiursoft por ciclo de faturamento.</value>
   </data>
   <data name="Taxes:" xml:space="preserve">
     <value>Impostos:</value>
@@ -187,10 +187,10 @@
     <value>Na extensão máxima permitida por lei, a Aiursoft Limited não será responsabilizada por quaisquer danos indiretos, incidentais, especiais, consequenciais ou punitivos, ou por qualquer perda de lucros ou receitas, seja diretamente ou indiretamente incorridos, ou por qualquer perda de dados, uso, boa vontade ou outras perdas intangíveis, decorrentes de:</value>
   </data>
   <data name="Use our Cloud-Hosted email services (Mailcow) to send unsolicited spam or conduct phishing campaigns. Violation of this rule will result in immediate account termination without refund." xml:space="preserve">
-    <value>Use nossos serviços de e-mail hospedados em nuvem (Mailcow) para enviar spam não solicitado ou realizar campanhas de phishing. A violação desta regra resultará na suspensão imediata da conta sem reembolso.</value>
+    <value>Usar nossos serviços de e-mail hospedados em nuvem (Mailcow) para enviar spam não solicitado ou realizar campanhas de phishing. A violação desta regra resultará no encerramento imediato da conta sem reembolso.</value>
   </data>
   <data name="Use the Services to conduct any illegal, fraudulent, or malicious activities." xml:space="preserve">
-    <value>Use os Serviços para realizar quaisquer atividades ilegais, fraudulentas ou maliciosas.</value>
+    <value>Usar os Serviços para realizar quaisquer atividades ilegais, fraudulentas ou maliciosas.</value>
   </data>
   <data name="We do not provide refunds or credits for any partial-month subscription periods, or for user accounts that were provisioned but remained inactive." xml:space="preserve">
     <value>Nós não fornecemos reembolsos ou créditos para quaisquer períodos parciais de assinatura mensal, ou para contas de usuário que foram provisionadas, mas permaneceram inativas.</value>
@@ -205,7 +205,7 @@
     <value>Bem-vindo ao Aiursoft. Estamos dedicados a trazer o espírito do software livre e de código aberto para cada empresa e indivíduo.</value>
   </data>
   <data name="What you are purchasing from Aiursoft is the hosting, automated deployment, maintenance, priority support, and enterprise integration of these tools." xml:space="preserve">
-    <value>O que você está adquirindo da Aiursoft é o hospedagem, implantação automatizada, manutenção, suporte prioritário e integração empresarial dessas ferramentas.</value>
+    <value>O que você está adquirindo da Aiursoft é a hospedagem, implantação automatizada, manutenção, suporte prioritário e integração empresarial dessas ferramentas.</value>
   </data>
   <data name="Where a plan includes 7×24 on-call support, this means incident intake and escalation. The service agreement defines incident severity, response targets, support channels, maintenance windows, and exclusions. It does not guarantee immediate resolution or uninterrupted availability." xml:space="preserve">
     <value>Quando um plano inclui suporte de plantão 24 horas por dia, 7 dias por semana, isso significa o recebimento e o escalonamento de incidentes. O contrato de serviço define a gravidade dos incidentes, os prazos de resposta, os canais de suporte, as janelas de manutenção e as exclusões. Ele não garante a resolução imediata nem a disponibilidade ininterrupta.</value>

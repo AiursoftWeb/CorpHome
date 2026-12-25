@@ -103,7 +103,7 @@
     <value>För tjänster som driftsätts på era servrar eller i ert privata moln kontrollerar ni infrastrukturen och åtkomstbehörigheterna. Aiursoft får åtkomst till dessa system endast inom ramen för det tillstånd ni ger för driftsättning, underhåll eller support. Ni kan återkalla åtkomsten. Separat valda driftade tjänster omfattas fortfarande av villkoren för molntjänster.</value>
   </data>
   <data name="If you choose to cancel a Cloud-Hosted subscription, your account will remain active until the end of the current billing cycle. Following the expiration of your subscription, we observe a strict 30-day grace period. After this 30-day period, all of your associated business data (emails, files, databases) will be permanently, irreversibly, and securely hard-deleted from our hosting infrastructure. We cannot recover data once this deletion process has occurred." xml:space="preserve">
-    <value>Om du väljer att avsluta en molnhostad prenumeration kommer ditt konto att förbli aktiva till slutet av den nuvarande faktureringsperioden. Efter att din prenumeration har löpt ut tillämpar vi en strikt 30-dagars övergångsperiod. Efter denna 30-dagarsperiod kommer all din relaterade affärsdata (e-postmeddelanden, filer, databaser) permanent, oåterkalleligt och säkert hårdtas från vårt värdsystem. Vi kan inte återställa data efter att denna borttagningsprocess har genomförts.</value>
+    <value>Om du väljer att avsluta en molnhostad prenumeration förblir ditt konto aktivt till slutet av den aktuella faktureringsperioden. Efter att din prenumeration har löpt ut tillämpar vi en strikt 30-dagars respitperiod. Efter denna 30-dagarsperiod raderas all din tillhörande företagsdata (e-postmeddelanden, filer, databaser) permanent, oåterkalleligt och säkert från vår hostinginfrastruktur. Vi kan inte återställa data när denna raderingsprocess väl har genomförts.</value>
   </data>
   <data name="If you have any questions, concerns, or requests regarding this Privacy Policy or our data handling practices, please contact our executive team:" xml:space="preserve">
     <value>Om du har några frågor, bekymmer eller förfrågningar angående denna integritetspolicy eller våra hantering av data, vänligen kontakta vårt exekutiva team:</value>
@@ -136,7 +136,7 @@
     <value>Rätt till radering (Rätten att vara glömd)</value>
   </data>
   <data name="Right to Rectification:" xml:space="preserve">
-    <value>Rätt att korrigering:</value>
+    <value>Rätt till rättelse:</value>
   </data>
   <data name="Service Provisioning:" xml:space="preserve">
     <value>Tillhandahållande av tjänster:</value>
@@ -175,7 +175,7 @@
     <value>Transaktionsbearbetning:</value>
   </data>
   <data name="Upon Cancellation (Cloud-Hosted Plans):" xml:space="preserve">
-    <value>Vid avslutat (molnhostade planer):</value>
+    <value>Vid uppsägning (molnhostade planer):</value>
   </data>
   <data name="Upon Cancellation (On-Premise Plans):" xml:space="preserve">
     <value>Vid avbeställning (lokala planer):</value>
@@ -208,13 +208,13 @@
     <value>När du väljer att distribuera våra lösningar på dina egna lokala servrar eller privata molnmiljöer har du fullständig kontroll. I dessa distributioner har Aiursoft noll tillgång till dina fysiska servrar, nätverk, filer, e-postmeddelanden eller lokalt byggda kunskapsbas för AI. Eftersom datan fysiskt finns inom ditt område kan vi inte samla in, visa eller bearbeta den. Din integritet garanteras genom fysisk och nätverksisolering.</value>
   </data>
   <data name="When you register for an Aiursoft commercial account or engage with our sales team, we collect necessary contact details, including your name, your work email address, and your company name. This information is used strictly for account administration and communication." xml:space="preserve">
-    <value>När du registrerar dig för ett Aiursoft-kommerkonto eller tar kontakt med vårt försäljningsteam samlar vi in nödvändiga kontaktuppgifter, inklusive ditt namn, ditt arbetsmailadress och ditt företagsnamn. Denna information används strikt för kontoadministration och kommunikation.</value>
+    <value>När du registrerar dig för ett kommersiellt Aiursoft-konto eller tar kontakt med vårt försäljningsteam samlar vi in nödvändiga kontaktuppgifter, inklusive ditt namn, din e-postadress i arbetet och ditt företagsnamn. Denna information används uteslutande för kontoadministration och kommunikation.</value>
   </data>
   <data name="When you utilize our cloud-hosted infrastructure (such as Mailcow, Nextcloud, or Authentik instances managed on our servers), AIURSOFT LIMITED acts as a Data Processor. You remain the Data Controller. Infrastructure administrators may have technical access to hosted systems, databases, and backups. We restrict access to authorized personnel and service duties. Access to business content for a support request requires your explicit authorization, is limited to that request, and is revoked when the work ends." xml:space="preserve">
     <value>När du använder vår molnbaserade infrastruktur (till exempel instanser av Mailcow, Nextcloud eller Authentik som hanteras på våra servrar) agerar AIURSOFT LIMITED som personuppgiftsbiträde. Du förblir personuppgiftsansvarig. Infrastrukturadministratörer kan ha teknisk åtkomst till driftade system, databaser och säkerhetskopior. Vi begränsar åtkomsten till behörig personal och uppgifter som krävs för att tillhandahålla tjänsten. Åtkomst till verksamhetsinnehåll i samband med en supportbegäran kräver ditt uttryckliga godkännande, begränsas till den aktuella begäran och återkallas när arbetet är slutfört.</value>
   </data>
   <data name="When you utilize our cloud-hosted infrastructure (such as Mailcow, Nextcloud, or Authentik instances managed on our servers), AIURSOFT LIMITED acts as a Data Processor. You remain the Data Controller. We host and maintain the infrastructure to ensure uptime and security, but our personnel possess absolutely zero access to your underlying business data (e.g., the contents of your emails, your stored files, or your internal chat logs) unless you explicitly grant us temporary, revocable access for the sole purpose of resolving a technical support ticket you have initiated." xml:space="preserve">
-    <value>När du använder vår molnhostade infrastruktur (t.ex. Mailcow, Nextcloud eller Authentik-instanser som hanteras på våra servrar), fungerar AIURSOFT LIMITED som en datatjänsteanvändare. Du förblir datatjänstansvarig. Vi värdar och underhåller infrastrukturen för att säkerställa upptid och säkerhet, men våra medarbetare har absolut inget tillgång till dina underliggande affärsdata (t.ex. innehållet i dina e-postmeddelanden, dina sparade filer eller dina interna chattloggar) utom om du uttryckligen ger oss tillfällig, återkallbar tillgång för enbart syftet att lösa ett tekniskt supportärende du har initierat.</value>
+    <value>När du använder vår molnhostade infrastruktur (t.ex. Mailcow-, Nextcloud- eller Authentik-instanser som hanteras på våra servrar) agerar AIURSOFT LIMITED som personuppgiftsbiträde. Du förblir personuppgiftsansvarig. Vi driftar och underhåller infrastrukturen för att säkerställa upptid och säkerhet, men vår personal har absolut ingen åtkomst till dina underliggande företagsdata (t.ex. innehållet i dina e-postmeddelanden, dina sparade filer eller dina interna chattloggar), såvida du inte uttryckligen ger oss tillfällig, återkallbar åtkomst i det enda syftet att lösa ett tekniskt supportärende som du har initierat.</value>
   </data>
   <data name="When you visit our public-facing websites (e.g., aiursoft.com), our web servers automatically log standard technical information, such as your IP address, browser type, and access times. This data is utilized exclusively for security monitoring (e.g., preventing DDoS attacks), ensuring the stability of our web infrastructure, and basic, anonymized traffic analysis. We do not employ invasive third-party tracking cookies for behavioral advertising." xml:space="preserve">
     <value>När du besöker våra offentliga webbplatser (t.ex. aiursoft.com), loggar våra webbserver automatiskt standardteknisk information, såsom ditt IP-adress, webbläsartyp och tillgångstider. Denna data används uteslutande för säkerhetsövervakning (t.ex. för att förhindra DDoS-attacker), att säkerställa stabiliteten i vår webbinfrastruktur och grundläggande anonymiserad trafikanalys. Vi använder inte invasiva tredjeparts spårningscookies för beteendeorienterad reklam.</value>

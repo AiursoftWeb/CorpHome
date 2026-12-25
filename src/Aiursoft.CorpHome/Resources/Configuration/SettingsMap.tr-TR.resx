@@ -40,7 +40,7 @@
     <value>AlertCenter uç noktası</value>
   </data>
   <data name="Allow User Adjust Nickname" xml:space="preserve">
-    <value>Kullanıcı Adını Ayarlamaya İzin Ver</value>
+    <value>Kullanıcının Takma Adını Değiştirmesine İzin Ver</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
     <value>Kullanıcıların profil yönetimi sayfasında takma isimlerini ayarlamasına izin ver.</value>
@@ -49,7 +49,7 @@
     <value>İletişim takibi için izin verilen gönderenler</value>
   </data>
   <data name="Automatically mitigate contacts after email follow-up" xml:space="preserve">
-    <value>E-posta takibinden sonra kişileri otomatik olarak iyileştir</value>
+    <value>E-posta takibinden sonra iletişim kayıtlarını otomatik olarak gider</value>
   </data>
   <data name="Baidu Verification Key" xml:space="preserve">
     <value>Baidu Doğrulama Anahtarı</value>
@@ -91,10 +91,10 @@
     <value>Personelinizin CC grubuna eklenmiş veya müşterilere verilen yanıtlarda açıkça CC&apos;ye eklenmiş özel bir posta kutusu.</value>
   </data>
   <data name="Dummy Choice" xml:space="preserve">
-    <value>Yanlış Seçim</value>
+    <value>Test Seçeneği</value>
   </data>
   <data name="Dummy Number" xml:space="preserve">
-    <value>Yanlış Numara</value>
+    <value>Test Sayısı</value>
   </data>
   <data name="Enable AlertCenter integration" xml:space="preserve">
     <value>AlertCenter entegrasyonunu etkinleştir</value>
@@ -142,7 +142,7 @@
     <value>Ortak Göster: Aoji Airlines</value>
   </data>
   <data name="Show Partner: Chopinsight" xml:space="preserve">
-    <value>Ortakı Göster: Chopinsight</value>
+    <value>Ortağı Göster: Chopinsight</value>
   </data>
   <data name="Show Partner: Egret" xml:space="preserve">
     <value>Ortak Göster: Egret</value>
@@ -172,7 +172,7 @@
     <value>AlertCenter&apos;ın HTTP(S) temel URL&apos;si.</value>
   </data>
   <data name="The ICP license number for China mainland users. Leave empty to hide." xml:space="preserve">
-    <value>Çin ana karasında kullanıcılar için ICP lisans numarası. Gizlemek için boş bırakın.</value>
+    <value>Çin ana karasındaki kullanıcılar için ICP lisans numarası. Gizlemek için boş bırakın.</value>
   </data>
   <data name="The brand name displayed in the footer." xml:space="preserve">
     <value>Footer&apos;da gösterilen marka adı.</value>
@@ -184,7 +184,7 @@
     <value>Projenin logosu navbar ve footer&apos;da gösterilir. jpg, png, svg desteklenir.</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
-    <value>Frontende görüntülenen proje adı.</value>
+    <value>Frontend'de görüntülenen proje adı.</value>
   </data>
   <data name="The public HTTP(S) base URL used for contact follow-up links." xml:space="preserve">
     <value>İletişim sonrası takip bağlantılarında kullanılan herkese açık HTTP(S) temel URL’si.</value>

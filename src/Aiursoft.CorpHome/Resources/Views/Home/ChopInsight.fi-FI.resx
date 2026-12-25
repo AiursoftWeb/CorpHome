@@ -34,13 +34,13 @@
     <value>AI-pääsy</value>
   </data>
   <data name="AI access governed" xml:space="preserve">
-    <value>Tehokkuus hallittu</value>
+    <value>Hallittu tekoälypääsy</value>
   </data>
   <data name="AI as a governed enterprise capability" xml:space="preserve">
-    <value>TÄI hallittuna yrityksen kyvykkyytenä</value>
+    <value>Tekoäly hallittuna yrityksen kyvykkyytenä</value>
   </data>
   <data name="AI introduced a second, closely related challenge. Suitable computing resources could be expensive and complex to specify. ChopInsight needed to avoid hardware that might later prove unsuitable for its software or operational requirements, while simply replacing equipment would have ignored the value of its existing servers." xml:space="preserve">
-    <value>AI toi toisen, läheisesti liittyvän haasteen. Sopivien laskentavälineiden hankinta voisi olla kalliista ja monimutkaista määritellä. ChopInsightin piti välttää laitteistoa, joka saattaisi osoittautua myöhemmin sopimattomaksi sen ohjelmistolle tai toimintavaatimuksille, sillä pelkkä laitteiston vaihtaminen olisi ohjannut olemassa olevien palvelimien arvon.</value>
+    <value>Tekoäly toi toisen, läheisesti liittyvän haasteen. Sopivien laskentaresurssien määrittely saattoi olla kallista ja monimutkaista. ChopInsightin piti välttää laitteistoa, joka saattaisi myöhemmin osoittautua sopimattomaksi sen ohjelmistolle tai toimintavaatimuksille, kun taas pelkkä laitteiston vaihtaminen olisi jättänyt huomiotta olemassa olevien palvelimien arvon.</value>
   </data>
   <data name="About ChopInsight" xml:space="preserve">
     <value>ChopInsightista</value>
@@ -64,10 +64,10 @@
     <value>Sovellukset voivat käyttää paikallisia ja yhteensopivia ulkoisia malliresursseja johdonmukaisen yritystason kyvyn kautta.</value>
   </data>
   <data name="Applications were typically deployed and maintained by their respective software suppliers. That approach worked while the estate was small, but became difficult to sustain as applications accumulated different runtime environments, deployment methods and operational practices. Accounts and permissions were managed separately, dependencies were difficult to understand, and operational information was scattered across multiple systems." xml:space="preserve">
-    <value>Sovellukset asennettiin ja ylläpidettiin tyypillisesti niiden omien ohjelmistotoimittajien toimesta. Tämä lähestymistapa toimi, kun ympäristö oli pieni, mutta se alkoi muuttua ylläpidettävämmäksi, kun sovellukset kerryttivät erilaisia suoritusympäristöjä, asennusmenetelmiä ja toimintatapoja. Tilit ja oikeudet hoidettiin erikseen, riippuvuudet olivat vaikeita hahmottaa, ja toiminnallista tietoa oli hajallaan useiden järjestelmien kesken.</value>
+    <value>Sovellukset asennettiin ja ylläpidettiin tyypillisesti niiden omien ohjelmistotoimittajien toimesta. Tämä lähestymistapa toimi, kun ympäristö oli pieni, mutta sitä oli yhä vaikeampi ylläpitää, kun sovellukset kerryttivät erilaisia suoritusympäristöjä, asennusmenetelmiä ja toimintatapoja. Tilit ja oikeudet hoidettiin erikseen, riippuvuudet olivat vaikeita hahmottaa, ja toiminnallista tietoa oli hajallaan useiden järjestelmien kesken.</value>
   </data>
   <data name="As ChopInsight expanded, it introduced knowledge bases, data analytics, AI-assisted question answering, research tools, collaboration services and a growing number of business applications. Each system addressed a real need, but the infrastructure beneath them had not evolved at the same pace." xml:space="preserve">
-    <value>Kun ChopInsight laajeni, se käytti tietokantoja, datanalyysejä, tekoälyn tukemia kysymyksiin vastaavia palveluita, tutkimustyökaluja, yhteistyöpalveluja ja yhä suurempaa määrää liiketoimintaysovelluksia. Jokainen järjestelmä vastasi todelliseen tarpeeseen, mutta niiden alapuolella oleva infrastruktuuri ei ollut kehittynyt samassa tahdissa.</value>
+    <value>Kun ChopInsight laajeni, se otti käyttöön tietämyskantoja, data-analyysejä, tekoälyavusteisia kysymys-vastauspalveluita, tutkimustyökaluja, yhteistyöpalveluja ja yhä suuremman määrän liiketoimintasovelluksia. Jokainen järjestelmä vastasi todelliseen tarpeeseen, mutta niiden alapuolella oleva infrastruktuuri ei ollut kehittynyt samassa tahdissa.</value>
   </data>
   <data name="Breadcrumb" xml:space="preserve">
     <value>Polku</value>
@@ -112,7 +112,7 @@
     <value>Välttämättömien palveluiden tilaa ja toiminnallisia tallenteita voidaan tarkastella myös yhteisestä näkökulmasta. Tiimit voivat tutkia palveluiden välistä toimintaa, ymmärtää kriittisten järjestelmien käyttöä, säilyttää tallenteita pitkän aikavälin tarkastuksia varten ja rakentaa pohjaa tulevaa hälytystä ja toiminnallista analytiikkaa varten — ilman, että asiakkaan yksityiskohtainen sisäinen arkkitehtuuri paljastuu.</value>
   </data>
   <data name="Existing equipment was reused while cost-effective resources were selected and adapted for emerging AI workloads." xml:space="preserve">
-    <value>Olemassa olevaa varustoa hyödynnettiin uudelleen, ja kustannustehokkaita resursseja valittiin ja sovitettiin kehittyviin tekoälyn työmääräisiin.</value>
+    <value>Olemassa olevaa laitteistoa hyödynnettiin uudelleen, ja kustannustehokkaita resursseja valittiin ja sovitettiin uusiin tekoälytyökuormiin.</value>
   </data>
   <data name="Existing servers" xml:space="preserve">
     <value>Olemassa olevat palvelimet</value>
@@ -127,7 +127,7 @@
     <value>Laitteisto ja ohjelmisto suunniteltu yhtenä järjestelmänä</value>
   </data>
   <data name="Highlights" xml:space="preserve">
-    <value>Korkeakohdat</value>
+    <value>Kohokohdat</value>
   </data>
   <data name="Identity" xml:space="preserve">
     <value>Identiteetti</value>
@@ -160,7 +160,7 @@
     <value>Sijoitus suojattu</value>
   </data>
   <data name="Investment research" xml:space="preserve">
-    <value>Sijoitusresearch</value>
+    <value>Sijoitustutkimus</value>
   </data>
   <data name="Its competitive advantage comes from a deep understanding of the business models behind underlying assets, combined with expertise in fundamental research, data science, quantitative finance and large language models. Rather than simply delivering information, ChopInsight is building a new research framework around long-term value, deeper insight and a durable technology advantage." xml:space="preserve">
     <value>Sen kilpailuetu perustuu syvälliseen ymmärrykseen pohjasegmenttien liiketoimintamalleista yhdistettynä asiantuntemukseen perustavan tutkimuksen, tietotieteen, kvantitatiivisen rahoituksen ja suurten kielimallien alalla. ChopInsight ei ainoastaan toimita tietoa, vaan rakentaa uuden tutkimuskehikkeen pitkän aikavälin arvon, syvällisemmän ymmärryksen ja kestäväksi teknologiseksi eduksi.</value>
@@ -181,7 +181,7 @@
     <value>Uudet palvelut voivat hyödyntää yhteisiä käyttöönoton, hallinnan ja toimintaprosessien käytäntöjä sen sijaan, että ne tuottaisivat uuden ympäristön ja ylläpitäjän.</value>
   </data>
   <data name="On this page" xml:space="preserve">
-    <value>Tässä sivussa</value>
+    <value>Tällä sivulla</value>
   </data>
   <data name="One shared platform" xml:space="preserve">
     <value>Yhteinen alusta</value>
@@ -214,7 +214,7 @@
     <value>Resurssisuunnittelu, laitteiston mukauttaminen ja ohjelmistojen toimitus muodostavat nyt yhden ratkaisun, joka tasapainottaa tekoälyn suorituskyvyn, vakauden ja kustannukset.</value>
   </data>
   <data name="Several traditional rack servers operated alongside public cloud and externally hosted resources. Acquired at different times, from different sources and for different purposes, they had never been designed or managed as a single environment." xml:space="preserve">
-    <value>Useissa perinteisissä rack-palvelimissa toimi julkisen pilven ja ulkoisesti isännöityjen resurssien rinnalla. Ne oli hankittu eri aikoina, eri lähteistä ja eri tarkoituksiin, eikä niitä koskaan ollut suunniteltu tai hallittu yhtenäisenä ympäristönä.</value>
+    <value>Useat perinteiset räkkipalvelimet toimivat julkisen pilven ja ulkoisesti isännöityjen resurssien rinnalla. Ne oli hankittu eri aikoina, eri lähteistä ja eri tarkoituksiin, eikä niitä koskaan ollut suunniteltu tai hallittu yhtenäisenä ympäristönä.</value>
   </data>
   <data name="Shanghai ChopInsight Intelligent Technology Co., Ltd. specialises in real estate finance and alternative investments. It provides integrated primary- and secondary-market research services for participants across REITs, private real estate funds, Pre-REITs, holding-type ABS, public REIT issuance and asset management, insurance and insurance asset management." xml:space="preserve">
     <value>Shanghai ChopInsight Intelligent Technology Co., Ltd. erikoistuu kiinteistörahastoihin ja vaihtoehtoisiin sijoituksiin. Se tarjoaa yhdennettyjä ensimarkkinoiden ja toissijaismarkkinoiden tutkimuspalveluja osallistujille, jotka toimivat REIT-rahastoissa, yksityisissä kiinteistösijoitusrahastoissa, Pre-REIT-rahastoissa, holding-tyyppisissä ABS-rahastoissa, julkisissa REIT-julkaisussa ja varanhallinnassa, vakuutuksessa ja vakuutusvarojen hallinnassa.</value>
@@ -244,10 +244,10 @@
     <value>Ratkaisu</value>
   </data>
   <data name="This fragmentation affected day-to-day work. Diagnosing a problem depended heavily on individual experience. Upgrades and migrations often required the original supplier. Some environments became harder to maintain over time, and expanding capacity could mean purchasing more equipment and repeating the same deployment work. When external operations staff changed, valuable knowledge could leave with them." xml:space="preserve">
-    <value>Tämä hajautuminen vaikutti arjen työhön. Ongelman diagnosointi riippui voimakkaasti yksilöllisestä kokemuksesta. Päivitykset ja migraatiot vaativat usein alkuperäisen toimittajan. Osa ympäristöistä muuttui ajan myötä yhä hankalammiksi ylläpitää, ja kapasiteetin laajentaminen saattoi tarkoittaa uuden varusteen hankkimista ja saman asennustyön toistamista. Kun ulkoiset operatiivinen henkilöstö vaihtui, arvokasta tietoa saattoi katoaa heidän mukanaan.</value>
+    <value>Tämä hajanaisuus vaikutti arjen työhön. Ongelman diagnosointi riippui voimakkaasti yksilöllisestä kokemuksesta. Päivitykset ja migraatiot vaativat usein alkuperäisen toimittajan. Osa ympäristöistä muuttui ajan myötä yhä hankalammiksi ylläpitää, ja kapasiteetin laajentaminen saattoi tarkoittaa uuden laitteiston hankkimista ja saman asennustyön toistamista. Kun ulkoinen operatiivinen henkilöstö vaihtui, arvokasta tietoa saattoi kadota heidän mukanaan.</value>
   </data>
   <data name="This separation gave ChopInsight a more flexible foundation. New services no longer had to begin with a standalone environment. Runtime status and upgrades could be managed centrally, and replacing one machine no longer had to become an application-specific infrastructure project." xml:space="preserve">
-    <value>Tämä erottelu antoi ChopInsightille joustavamman perustan. Uusien palveluiden ei enää tarvinnut aloittaa itsenäisestä ympäristöstä. Aikakauden tilaa ja päivityksiä voitiin hallita keskitetysti, eikä yhden koneen korvaaminen enää välttämättä muuttunut sovelluskohtaiseksi infrastruktuurihankkeeksi.</value>
+    <value>Tämä erottelu antoi ChopInsightille joustavamman perustan. Uusien palveluiden ei enää tarvinnut aloittaa erillisestä ympäristöstä. Ajonaikaista tilaa ja päivityksiä voitiin hallita keskitetysti, eikä yhden koneen korvaaminen enää välttämättä muuttunut sovelluskohtaiseksi infrastruktuurihankkeeksi.</value>
   </data>
   <data name="Turn fragmented infrastructure into a foundation for growth." xml:space="preserve">
     <value>Muuta hajanainen infrastruktuuri kasvun pohjaksi.</value>
@@ -256,10 +256,10 @@
     <value>Yhtenäinen identiteetti ja pääsy</value>
   </data>
   <data name="Unified. Stable. Scalable. Governable." xml:space="preserve">
-    <value>Yhdistetty. Vaka. Skaalautuva. Hallittu.</value>
+    <value>Yhtenäinen. Vakaa. Skaalautuva. Hallittava.</value>
   </data>
   <data name="Visit ChopInsight" xml:space="preserve">
-    <value>Käy ChopInsight</value>
+    <value>Tutustu ChopInsightiin</value>
   </data>
   <data name="With suitably adapted local computing resources in place, Aiursoft established a unified entry point for AI services. Users and applications could access model capabilities through consistent rules, while permissions, credentials, usage and service health could be managed centrally." xml:space="preserve">
     <value>Kun paikalliset laskentaresurssit olivat sovitettu sopivasti, Aiursoft loi yhdenmukaisen käyttöliittymän tekoälypalveluille. Käyttäjät ja sovellukset pystyivät hyödyntämään mallien kykyjä johdonmukaisten sääntöjen kautta, kun taas käyttöoikeudet, tunnistetiedot, käyttö ja palvelun toimintatila voitiin hallita keskitetysti.</value>
