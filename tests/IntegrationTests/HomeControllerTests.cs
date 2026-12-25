@@ -1,3 +1,5 @@
+using System.Net;
+
 namespace Aiursoft.CorpHome.Tests.IntegrationTests;
 
 [TestClass]
@@ -9,6 +11,38 @@ public class HomeControllerTests : TestBase
         var url = "/";
         var response = await Http.GetAsync(url);
         response.EnsureSuccessStatusCode();
+    }
+
+    [TestMethod]
+    public async Task GetIndexHeroHeadlineLocalizedWithProperWordOrder()
+    {
+        using var zhRequest = new HttpRequestMessage(HttpMethod.Get, "/");
+        zhRequest.Headers.Add("Cookie", ".AspNetCore.Culture=c=zh-CN|uic=zh-CN");
+        var zhResponse = await Http.SendAsync(zhRequest);
+        zhResponse.EnsureSuccessStatusCode();
+        var zhHtml = WebUtility.HtmlDecode(await zhResponse.Content.ReadAsStringAsync());
+        Assert.Contains("用开源基础设施构建坚如磐石的企业<span class=\"text-primary\">基础架构</span>。", zhHtml);
+
+        using var jaRequest = new HttpRequestMessage(HttpMethod.Get, "/");
+        jaRequest.Headers.Add("Cookie", ".AspNetCore.Culture=c=ja-JP|uic=ja-JP");
+        var jaResponse = await Http.SendAsync(jaRequest);
+        jaResponse.EnsureSuccessStatusCode();
+        var jaHtml = WebUtility.HtmlDecode(await jaResponse.Content.ReadAsStringAsync());
+        Assert.Contains("オープンソースインフラストラクチャで堅牢なエンタープライズ<span class=\"text-primary\">基盤</span>を構築します。", jaHtml);
+    }
+
+    [TestMethod]
+    public async Task GetContactLocalizedInChinese()
+    {
+        using var request = new HttpRequestMessage(HttpMethod.Get, "/Home/Contact");
+        request.Headers.Add("Cookie", ".AspNetCore.Culture=c=zh-CN|uic=zh-CN");
+        var response = await Http.SendAsync(request);
+        response.EnsureSuccessStatusCode();
+        var html = WebUtility.HtmlDecode(await response.Content.ReadAsStringAsync());
+        Assert.Contains("联系我们", html);
+        Assert.Contains("请填写下方表单，我们的团队将尽快与您联系。", html);
+        Assert.Contains("1-49 名员工", html);
+        Assert.Contains("提交", html);
     }
 
     [TestMethod]

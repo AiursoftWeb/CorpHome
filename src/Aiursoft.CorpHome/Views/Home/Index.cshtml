@@ -66,8 +66,11 @@
                 <span class="badge badge-subtle-primary p-1">@Localizer["Open Source"]</span>
                 <span class="badge badge-subtle-primary p-1">@Localizer["Enterprise"]</span>
                 <span class="badge badge-subtle-primary p-1">@Localizer["Security First"]</span>
+                @{
+                    var substrateHighlight = new Microsoft.AspNetCore.Html.HtmlString($"<span class=\"text-primary\">{System.Net.WebUtility.HtmlEncode(Localizer["Substrate"].Value)}</span>");
+                }
                 <h1 id="main-slogan" class="my-4 text-white" style="font-size: 3rem;">
-                    @Localizer["Building Rock-Solid Enterprise"] <span class='text-primary'>@Localizer["Substrate"]</span> @Localizer["with Open-Source Infrastructure."]
+                    @Localizer["Building Rock-Solid Enterprise {0} with Open-Source Infrastructure.", substrateHighlight]
                 </h1>
                 <p class="text-lg text-white-50">@Localizer["Aiursoft is dedicated to bringing the spirit of Open-source and free software to every enterprise and individual."]</p>
                 <div class="my-4">
