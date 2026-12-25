@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="1-49 employees" xml:space="preserve">
+    <value>직원 1-49명</value>
+  </data>
+  <data name="1000+ employees" xml:space="preserve">
+    <value>직원 1000명 이상</value>
+  </data>
+  <data name="250-999 employees" xml:space="preserve">
+    <value>직원 250-999명</value>
+  </data>
+  <data name="50-249 employees" xml:space="preserve">
+    <value>직원 50-249명</value>
+  </data>
+  <data name="Captcha" xml:space="preserve">
+    <value>보안문자</value>
+  </data>
+  <data name="Contact Us" xml:space="preserve">
+    <value>문의하기</value>
+  </data>
+  <data name="Enter code" xml:space="preserve">
+    <value>코드 입력</value>
+  </data>
+  <data name="Please fill out the form below and our team will get back to you shortly." xml:space="preserve">
+    <value>아래 양식을 작성해 주시면 담당 팀이 곧 연락드리겠습니다.</value>
+  </data>
+  <data name="Please select..." xml:space="preserve">
+    <value>선택해 주세요...</value>
+  </data>
+  <data name="Refresh captcha" xml:space="preserve">
+    <value>보안문자 새로고침</value>
+  </data>
+  <data name="Submit" xml:space="preserve">
+    <value>제출</value>
+  </data>
+</root>

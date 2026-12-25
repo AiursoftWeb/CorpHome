@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<root>
+    <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+        <xsd:element name="root" msdata:IsDataSet="true">
+
+        </xsd:element>
+    </xsd:schema>
+    <resheader name="resmimetype">
+        <value>text/microsoft-resx</value>
+    </resheader>
+    <resheader name="version">
+        <value>1.3</value>
+    </resheader>
+    <resheader name="reader">
+        <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+    <resheader name="writer">
+        <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+    </resheader>
+      <data name="1-49 employees" xml:space="preserve">
+    <value>1-49 名员工</value>
+  </data>
+  <data name="1000+ employees" xml:space="preserve">
+    <value>1000 名以上员工</value>
+  </data>
+  <data name="250-999 employees" xml:space="preserve">
+    <value>250-999 名员工</value>
+  </data>
+  <data name="50-249 employees" xml:space="preserve">
+    <value>50-249 名员工</value>
+  </data>
+  <data name="Captcha" xml:space="preserve">
+    <value>验证码</value>
+  </data>
+  <data name="Contact Us" xml:space="preserve">
+    <value>联系我们</value>
+  </data>
+  <data name="Enter code" xml:space="preserve">
+    <value>输入验证码</value>
+  </data>
+  <data name="Please fill out the form below and our team will get back to you shortly." xml:space="preserve">
+    <value>请填写下方表单，我们的团队将尽快与您联系。</value>
+  </data>
+  <data name="Please select..." xml:space="preserve">
+    <value>请选择...</value>
+  </data>
+  <data name="Refresh captcha" xml:space="preserve">
+    <value>刷新验证码</value>
+  </data>
+  <data name="Submit" xml:space="preserve">
+    <value>提交</value>
+  </data>
+</root>
