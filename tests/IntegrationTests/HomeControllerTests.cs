@@ -46,6 +46,20 @@ public class HomeControllerTests : TestBase
     }
 
     [TestMethod]
+    public async Task GetContactSupportsShortRouteAndShowsLegalLinks()
+    {
+        foreach (var path in new[] { "/contact", "/contact.html", "/Home/Contact" })
+        {
+            var response = await Http.GetAsync(path);
+            response.EnsureSuccessStatusCode();
+            var html = await response.Content.ReadAsStringAsync();
+            Assert.Contains("href=\"/terms\"", html);
+            Assert.Contains("href=\"/privacy\"", html);
+            Assert.Contains("target=\"_blank\" rel=\"noopener noreferrer\"", html);
+        }
+    }
+
+    [TestMethod]
     public async Task GetChopInsightCaseStudy()
     {
         var response = await Http.GetAsync("/case-study/chopinsight");

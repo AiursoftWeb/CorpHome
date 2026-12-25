@@ -68,6 +68,9 @@ public class HomeController(TemplateDbContext dbContext, IStatelessCaptcha captc
         return this.SimpleView(new PrivacyViewModel());
     }
 
+    [HttpGet("/contact")]
+    [HttpGet("/contact.html")]
+    [HttpGet("/Home/Contact")]
     public IActionResult Contact()
     {
         return this.SimpleView(new ContactViewModel());
@@ -84,7 +87,9 @@ public class HomeController(TemplateDbContext dbContext, IStatelessCaptcha captc
         });
     }
 
-    [HttpPost]
+    [HttpPost("/contact")]
+    [HttpPost("/contact.html")]
+    [HttpPost("/Home/Contact")]
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Contact(ContactViewModel model)
     {
