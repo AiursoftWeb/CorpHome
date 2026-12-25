@@ -91,6 +91,11 @@
                                     <div class="form-check mt-2">
                                         <input asp-for="AgreeToPrivacy" class="form-check-input" />
                                         <label asp-for="AgreeToPrivacy" class="form-check-label text-muted small"></label>
+                                        <div class="small mt-1">
+                                            <a asp-controller="Home" asp-action="Terms" target="_blank" rel="noopener noreferrer" class="text-decoration-underline">@Localizer["Terms of Service"]</a>
+                                            <span class="text-muted mx-1">&middot;</span>
+                                            <a asp-controller="Home" asp-action="Privacy" target="_blank" rel="noopener noreferrer" class="text-decoration-underline">@Localizer["Privacy Policy"]</a>
+                                        </div>
                                         <span asp-validation-for="AgreeToPrivacy" class="text-danger d-block"></span>
                                     </div>
                                 </div>
