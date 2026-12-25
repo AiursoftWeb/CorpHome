@@ -298,7 +298,7 @@
     <value>Richten Sie Ihr eigenes internes Apkg-Repository hinter Ihrer Firewall ein. Pushen Sie Updates selektiv, erzwingen Sie Compliance-Richtlinien und verteilen Sie maßgeschneiderte interne Software – und behalten Sie dabei jederzeit die Kontrolle über Ihre Geräte. Alle Geräte bleiben vollständig offline und konsistent aktuell.</value>
   </data>
   <data name="Image Size" xml:space="preserve">
-    <value>Bildgröße</value>
+    <value>Image-Größe</value>
   </data>
   <data name="Init System" xml:space="preserve">
     <value>Init-System</value>
@@ -421,7 +421,7 @@
     <value>Bereit zur Nutzung</value>
   </data>
   <data name="Real-time" xml:space="preserve">
-    <value>Echtzeit-</value>
+    <value>Echtzeit</value>
   </data>
   <data name="Real-time device health monitoring" xml:space="preserve">
     <value>Geräteüberwachung in Echtzeit</value>
@@ -598,4 +598,13 @@
     <value>mit StatHub</value>
   </data>
 
+  <data name="The ideal solution for digital signage and kiosk terminals" xml:space="preserve">
+    <value>Die ideale Lösung für Digital Signage und Kioskterminals</value>
+  </data>
+  <data name="Ship software to every AnduinOS device with Apkg" xml:space="preserve">
+    <value>Software mit Apkg auf jedes AnduinOS-Gerät ausrollen</value>
+  </data>
+  <data name="Monitor your entire AnduinOS fleet with StatHub" xml:space="preserve">
+    <value>Überwachen Sie Ihre gesamte AnduinOS-Flotte mit StatHub</value>
+  </data>
 </root>
