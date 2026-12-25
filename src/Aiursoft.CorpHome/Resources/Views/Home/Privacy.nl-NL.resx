@@ -73,7 +73,7 @@
     <value>Cruciaal, AIURSOFT LIMITED verzamelt, verwerkt of bewaart uw volledige creditcardnummers of gevoelige financiële instrumenten niet op onze servers. Alle betalingstransacties worden veilig afgehandeld door onze PCI-DSS-compliant derde-partij betalingsprocessor, Stripe, Inc. Wij ontvangen en bewaren alleen niet-gevoelige factuurinformatie van Stripe, zoals uw factuuradres, abonnementsstatus en de laatste vier cijfers van uw betaalkaart, uitsluitend voor de doeleinden van het uitgeven van facturen, het beheren van uw actieve abonnementen en het voldoen aan wetgeving inzake financiële boekhouding.</value>
   </data>
   <data name="During Active Subscription:" xml:space="preserve">
-    <value>Tijdens actieve abonnement:</value>
+    <value>Tijdens een actief abonnement:</value>
   </data>
   <data name="Email:" xml:space="preserve">
     <value>E-mail:</value>
@@ -103,7 +103,7 @@
     <value>Voor diensten die op uw servers of in uw private cloud worden geïmplementeerd, beheert u de infrastructuur en de toegangsrechten. Aiursoft heeft alleen toegang tot deze systemen binnen de grenzen van de toestemming die u verleent voor implementatie, onderhoud of ondersteuning. U kunt die toegang intrekken. Voor afzonderlijk geselecteerde gehoste diensten blijven de voorwaarden voor cloudhosting van toepassing.</value>
   </data>
   <data name="If you choose to cancel a Cloud-Hosted subscription, your account will remain active until the end of the current billing cycle. Following the expiration of your subscription, we observe a strict 30-day grace period. After this 30-day period, all of your associated business data (emails, files, databases) will be permanently, irreversibly, and securely hard-deleted from our hosting infrastructure. We cannot recover data once this deletion process has occurred." xml:space="preserve">
-    <value>Als u ervoor kiest om een Cloud-gehost abonnement te annuleren, blijft uw account actief tot het einde van de huidige factureringcyclus. Na verloop van uw abonnement houden wij ons aan een strikte graagheidstermijn van 30 dagen. Na deze periode worden al uw geassocieerde zakelijke gegevens (e-mails, bestanden, databases) permanent, onherroepelijk en veilig hardverwijderd uit onze hostinginfrastructuur. We kunnen gegevens niet herstellen nadat dit verwijderingsproces is uitgevoerd.</value>
+    <value>Als u ervoor kiest om een cloud-gehost abonnement op te zeggen, blijft uw account actief tot het einde van de huidige factureringscyclus. Na afloop van uw abonnement hanteren wij een strikte respijtperiode van 30 dagen. Na deze periode van 30 dagen worden al uw bijbehorende zakelijke gegevens (e-mails, bestanden, databases) permanent, onherroepelijk en veilig definitief verwijderd uit onze hostinginfrastructuur. Zodra dit verwijderingsproces is voltooid, kunnen wij geen gegevens meer herstellen.</value>
   </data>
   <data name="If you have any questions, concerns, or requests regarding this Privacy Policy or our data handling practices, please contact our executive team:" xml:space="preserve">
     <value>Als u vragen, bezwaren of verzoeken heeft over dit Privacybeleid of onze manier van omgaan met gegevens, neem dan contact op met ons uitvoerend team:</value>
@@ -199,7 +199,7 @@
     <value>We gebruiken uw privédocumenten of communicatie niet om onze modellen of modellen van derden te trainen. Lokale training op verzoek van de klant vereist uitdrukkelijke toestemming en maakt uitsluitend gebruik van de gegevens die u selecteert. Bij lokale inferentie blijven de invoergegevens voor het model binnen uw implementatie. Als u kiest voor een externe modelaanbieder, worden prompts en geselecteerde inhoud naar die aanbieder verzonden volgens diens voorwaarden; vóór activering moeten de aanbieder en de gegevensstromen worden overeengekomen.</value>
   </data>
   <data name="We do not, and will never, sell, rent, or lease your personal or business data to third parties." xml:space="preserve">
-    <value>Wij verkopen, verhuren of huren uw persoonlijke of zakelijke gegevens nooit aan derden.</value>
+    <value>Wij verkopen, verhuren of leasen uw persoonlijke of zakelijke gegevens nooit aan derden.</value>
   </data>
   <data name="We securely retain your account and hosted data for the duration of your active subscription to ensure continuous service delivery." xml:space="preserve">
     <value>Wij houden uw account en gehoste gegevens veilig voor de duur van uw actieve abonnement om continue servicelevering te waarborgen.</value>

@@ -79,7 +79,7 @@
     <value>AnduinOS basiert auf der Paketbasis von Ubuntu. Es ist mit den meisten apt-Paketen von Ubuntu kompatibel. Es ist eine perfekte Kombination aus Erfahrung und Ökosystem.</value>
   </data>
   <data name="AnduinOS wakes up almost as fast as you can blink. Wait time? What&apos;s that? Lightning-fast start-up on any hardware." xml:space="preserve">
-    <value>AnduinOS startet so schnell, wie Sie blinken können. Wartezeit? Was ist das? Blitzeinschlag-schneller Start auf jeder Hardware.</value>
+    <value>AnduinOS startet fast so schnell, wie Sie blinzeln können. Wartezeit? Was ist das? Blitzschneller Start auf jeder Hardware.</value>
   </data>
   <data name="Apkg Dashboard Screenshot" xml:space="preserve">
     <value>Apkg-Dashboard-Screenshot</value>
@@ -94,7 +94,7 @@
     <value>Architektur</value>
   </data>
   <data name="At just 2.54 GB, the ISO is lightweight and fast to deploy across your fleet. The live environment lets your IT team quickly boot, repair, and diagnose systems without installing." xml:space="preserve">
-    <value>Die ISO-Datei ist mit nur 2,4 GB leichtgewichtig und kann schnell in Ihrer Infrastruktur bereitgestellt werden. Die Live-Umgebung ermöglicht es Ihrem IT-Team, Systeme schnell zu starten, zu reparieren und zu diagnostizieren, ohne sie zu installieren.</value>
+    <value>Die ISO-Datei ist mit nur 2,54 GB leichtgewichtig und kann schnell in Ihrer Flotte bereitgestellt werden. Die Live-Umgebung ermöglicht es Ihrem IT-Team, Systeme schnell zu starten, zu reparieren und zu diagnostizieren, ohne sie zu installieren.</value>
   </data>
   <data name="Atomic Snapshots" xml:space="preserve">
     <value>Atomare Schnappschüsse</value>
@@ -112,7 +112,7 @@
     <value>Markenanpassung</value>
   </data>
   <data name="Built for business. Air-gapped by design." xml:space="preserve">
-    <value>Für Unternehmen gebaut. Per Design luftgetrennt.</value>
+    <value>Für Unternehmen gebaut. Von Grund auf für Air-Gap-Umgebungen konzipiert.</value>
   </data>
   <data name="Built on a rock-solid foundation. Designed for the enterprise." xml:space="preserve">
     <value>Auf einem soliden Fundament aufgebaut. Für Unternehmen entwickelt.</value>
@@ -157,7 +157,7 @@
     <value>Steuern, anpassen und sichern Sie Tausende von Geräten mit skalierbaren Enterprise-Tools.</value>
   </data>
   <data name="Curated internal software catalog" xml:space="preserve">
-    <value>Kuratiertes internes Softwarekatalog</value>
+    <value>Kuratierter interner Softwarekatalog</value>
   </data>
   <data name="Custom default wallpaper and themes" xml:space="preserve">
     <value>Benutzerdefinierte Standardhintergründe und Designs</value>
@@ -169,7 +169,7 @@
     <value>Deklarativ aufgebaut</value>
   </data>
   <data name="Declarative Packaging" xml:space="preserve">
-    <value>Declaratives Packaging</value>
+    <value>Deklarative Paketierung</value>
   </data>
   <data name="Default Browser" xml:space="preserve">
     <value>Standard-Browser</value>
@@ -247,7 +247,7 @@
     <value>Unternehmensreif</value>
   </data>
   <data name="Enterprise-grade management for your fleet" xml:space="preserve">
-    <value>Unternehmensfähige Verwaltung für Ihren Fuhrpark</value>
+    <value>Enterprise-Verwaltung für Ihre Geräteflotte</value>
   </data>
   <data name="Explore Apkg" xml:space="preserve">
     <value>Apkg erkunden</value>
@@ -325,7 +325,7 @@
     <value>LTS-Support</value>
   </data>
   <data name="Lightweight Agents" xml:space="preserve">
-    <value>Leistungsschwache Agenten</value>
+    <value>Leichtgewichtige Agenten</value>
   </data>
   <data name="Linux Kernel" xml:space="preserve">
     <value>Linux-Kernel</value>
@@ -337,10 +337,10 @@
     <value>Abgesichert &amp; manipulationssicher</value>
   </data>
   <data name="Love AnduinOS?" xml:space="preserve">
-    <value>Findet Ihr AnduinOS gut?</value>
+    <value>Gefällt Ihnen AnduinOS?</value>
   </data>
   <data name="Low-overhead agents collect metrics without impacting your AnduinOS devices&apos; performance. Deploy in seconds with Docker." xml:space="preserve">
-    <value>Leistungsschwache Agents sammeln Metriken, ohne die Leistung Ihrer AnduinOS-Geräte zu beeinträchtigen. Starten Sie in Sekunden mit Docker.</value>
+    <value>Ressourcenschonende Agenten sammeln Metriken, ohne die Leistung Ihrer AnduinOS-Geräte zu beeinträchtigen. In Sekunden mit Docker einsatzbereit.</value>
   </data>
   <data name="Managed Update Rollouts" xml:space="preserve">
     <value>Verwaltete Update-Einführungen</value>
@@ -355,7 +355,7 @@
     <value>Minimum</value>
   </data>
   <data name="Monitor thousands of AnduinOS devices from a single centralized dashboard. Scale as your fleet grows." xml:space="preserve">
-    <value>Überwachen Sie Tausende von AnduinOS-Geräten über ein einziges zentrales Dashboard. Skalieren Sie mit Ihrem wachsenden Fuhrpark.</value>
+    <value>Überwachen Sie Tausende von AnduinOS-Geräten über ein einziges zentrales Dashboard. Skalieren Sie mit Ihrer wachsenden Geräteflotte.</value>
   </data>
   <data name="Monitor your entire" xml:space="preserve">
     <value>Überwachen Sie Ihre gesamte</value>
@@ -373,7 +373,7 @@
     <value>Unterstützung für NVIDIA-Grafikkarten</value>
   </data>
   <data name="Offline repository mirrors for air-gapped networks" xml:space="preserve">
-    <value>Offline-Repository-Mirrors für luftgetrennte Netzwerke</value>
+    <value>Offline-Repository-Mirrors für isolierte Netzwerke (Air-Gap)</value>
   </data>
   <data name="On-premises Apkg" xml:space="preserve">
     <value>On-Premises Apkg</value>
@@ -460,7 +460,7 @@
     <value>Betreiben Sie Ihre eigene APT-Infrastruktur hinter der Firewall. Keine externen Abhängigkeiten, keine proprietären Agents – nur standard apt.</value>
   </data>
   <data name="Runs smoothly on older devices. Extends hardware lifespan by being resource-efficient, so you don&apos;t need to buy new machines." xml:space="preserve">
-    <value>Laufet reibungslos auf älteren Geräten. Verlängert die Lebensdauer der Hardware durch ressourcenschonende Arbeitsweise, sodass Sie keine neuen Geräte kaufen müssen.</value>
+    <value>Läuft reibungslos auf älteren Geräten. Verlängert die Lebensdauer der Hardware durch ressourcenschonende Arbeitsweise, sodass Sie keine neuen Geräte kaufen müssen.</value>
   </data>
   <data name="Screen" xml:space="preserve">
     <value>Bildschirm</value>
@@ -505,7 +505,7 @@
     <value>StatHub ist ein einfaches, echtzeitfähiges Server-Monitoring-System, das für den lokalen Einsatz entwickelt wurde. Behalten Sie Ihre gesamte AnduinOS-Infrastruktur dank intuitiver Dashboards und detaillierter Metriken im Blick – alles aus einer einzigen Zentrale heraus.</value>
   </data>
   <data name="Sync, sign, and promote atomically via rename(2). APT clients never see half-written metadata — only consistent, signed snapshots." xml:space="preserve">
-    <value>Synchronisieren, signieren und bereitstellen Sie atomar über rename(2). APT-Clients sehen niemals halbgeschriebene Metadaten – nur konsistente, signierte Snapshots.</value>
+    <value>Atomar über rename(2) synchronisieren, signieren und freigeben. APT-Clients sehen niemals halbgeschriebene Metadaten – nur konsistente, signierte Snapshots.</value>
   </data>
   <data name="System Requirements" xml:space="preserve">
     <value>Systemanforderungen</value>
@@ -565,7 +565,7 @@
     <value>Warum AnduinOS wählen?</value>
   </data>
   <data name="With just a few clicks, you can have AnduinOS running on any machine. Enjoy automatic updates, built-in security, and remote management from the cloud — so once deployed, it just works." xml:space="preserve">
-    <value>Mit nur wenigen Klicks können Sie AnduinOS auf jedem Gerät ausführen. Profite Sie von automatischen Updates, integrierter Sicherheit und Fernverwaltung aus der Cloud – damit funktioniert es, sobald es bereitgestellt ist, einfach von selbst.</value>
+    <value>Mit nur wenigen Klicks können Sie AnduinOS auf jedem Gerät ausführen. Profitieren Sie von automatischen Updates, integrierter Sicherheit und Fernverwaltung aus der Cloud – einmal bereitgestellt, funktioniert es einfach.</value>
   </data>
   <data name="Without Snap" xml:space="preserve">
     <value>Ohne Snap</value>
@@ -574,7 +574,7 @@
     <value>Schreiben Sie das Image auf einen USB-Stick</value>
   </data>
   <data name="digital signage and kiosk terminals" xml:space="preserve">
-    <value>digitale Beschilderung und Kiosktterminals</value>
+    <value>Digital Signage und Kioskterminals</value>
   </data>
   <data name="ext4 optional" xml:space="preserve">
     <value>ext4 optional</value>

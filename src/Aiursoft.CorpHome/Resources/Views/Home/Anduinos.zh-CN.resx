@@ -118,7 +118,7 @@
     <value>基于坚实基础构建。专为企业设计。</value>
   </data>
   <data name="Built on the same infrastructure that powers AnduinOS package delivery. Push updates to your entire fleet with a single command." xml:space="preserve">
-    <value>基于与 AnduinOS 软件包分发相同的基础架构。只需一条命令即可向整个机队推送更新。</value>
+    <value>基于与 AnduinOS 软件包分发相同的基础架构。只需一条命令即可向整个设备集群推送更新。</value>
   </data>
   <data name="Bulk operations across your entire fleet" xml:space="preserve">
     <value>对全体设备进行批量操作</value>
@@ -358,7 +358,7 @@
     <value>最低配置</value>
   </data>
   <data name="Monitor thousands of AnduinOS devices from a single centralized dashboard. Scale as your fleet grows." xml:space="preserve">
-    <value>通过统一的集中式仪表板监控数千台 AnduinOS 设备。随着车队规模的扩大实现弹性扩展。</value>
+    <value>通过统一的集中式仪表板监控数千台 AnduinOS 设备。随着设备集群规模的扩大实现弹性扩展。</value>
   </data>
   <data name="Monitor your entire" xml:space="preserve">
     <value>监控您所有的</value>
@@ -538,7 +538,7 @@
     <value>受够了卡顿的操作系统拖慢您的速度？切换至 AnduinOS，体验极速响应与流畅性能。</value>
   </data>
   <data name="Transform any PC into a secure, managed kiosk. Our in-house kiosk content management suite is available now — try it today." xml:space="preserve">
-    <value>将任何 PC 转变为安全、可管理的 kiosks 模式。我们自研的 Kiosk 内容管理套件现已推出——立即体验。</value>
+    <value>将任何 PC 转变为安全、可管理的信息亭终端。我们自研的信息亭内容管理套件现已推出——立即体验。</value>
   </data>
   <data name="Turn any screen into a kiosk" xml:space="preserve">
     <value>将任意屏幕变为自助终端</value>
@@ -586,7 +586,7 @@
     <value>可选 ext4</value>
   </data>
   <data name="management for your fleet" xml:space="preserve">
-    <value>车队管理</value>
+    <value>设备集群管理</value>
   </data>
   <data name="or" xml:space="preserve">
     <value>或</value>

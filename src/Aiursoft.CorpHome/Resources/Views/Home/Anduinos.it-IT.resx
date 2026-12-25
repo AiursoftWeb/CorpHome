@@ -70,7 +70,7 @@
     <value>AnduinOS è una distribuzione Linux personalizzata basata su Ubuntu che offre un&apos;esperienza familiare e facile da usare per chiunque passi a Linux.</value>
   </data>
   <data name="AnduinOS is an open-source project under the GPL-v3 license — you can view, modify, and redistribute the source code freely. The Enterprise Edition charges only for services and licensing, never restricting your access to the source." xml:space="preserve">
-    <value>AnduinOS è un progetto open-source con licenza GPL-v3: puoi visualizzare, modificare e redistribuire il codice sorgente liberamente. L&apos;Enterprise Edition applica costi solo per i servizi e le licenze, limitando mai il tuo accesso al codice sorgente.</value>
+    <value>AnduinOS è un progetto open-source con licenza GPL-v3: puoi visualizzare, modificare e redistribuire il codice sorgente liberamente. L'Enterprise Edition applica costi solo per i servizi e le licenze, senza mai limitare il tuo accesso al codice sorgente.</value>
   </data>
   <data name="AnduinOS is an open-source project. Following the GPL-v3 license, you can view the source code, modify it, and redistribute it. It&apos;s free and will always be free." xml:space="preserve">
     <value>AnduinOS è un progetto open source. In conformità con la licenza GPL-v3, puoi consultare il codice sorgente, modificarlo e ridistribuirlo. È gratuito e lo sarà sempre.</value>
@@ -94,7 +94,7 @@
     <value>Architettura</value>
   </data>
   <data name="At just 2.54 GB, the ISO is lightweight and fast to deploy across your fleet. The live environment lets your IT team quickly boot, repair, and diagnose systems without installing." xml:space="preserve">
-    <value>Con soli 2,4 GB, l&apos;ISO è leggero e facile da distribuire in tutta la flotta di dispositivi. L&apos;ambiente live consente al team IT di avviare, riparare e diagnosticare i sistemi rapidamente senza eseguire l&apos;installazione.</value>
+    <value>Con soli 2,54 GB, l'ISO è leggera e veloce da distribuire in tutta la flotta di dispositivi. L'ambiente live consente al team IT di avviare, riparare e diagnosticare i sistemi rapidamente senza eseguire l'installazione.</value>
   </data>
   <data name="Atomic Snapshots" xml:space="preserve">
     <value>Istantanee Atomiche</value>
@@ -169,7 +169,7 @@
     <value>Costruzione dichiarativa</value>
   </data>
   <data name="Declarative Packaging" xml:space="preserve">
-    <value>Packaging Dichiarativa</value>
+    <value>Packaging dichiarativo</value>
   </data>
   <data name="Default Browser" xml:space="preserve">
     <value>Browser predefinito</value>
@@ -181,7 +181,7 @@
     <value>Installa AnduinOS nella tua Azienda!</value>
   </data>
   <data name="Deploy at scale, manage centrally, enjoy the enterprise edition!" xml:space="preserve">
-    <value>Deployalo su larga scala, gestiscilo centralmente, goditi l&apos;edizione Enterprise!</value>
+    <value>Distribuiscilo su larga scala, gestiscilo centralmente, goditi l'edizione Enterprise!</value>
   </data>
   <data name="Deploy interactive kiosks, information displays, and self-service terminals on standard PC hardware." xml:space="preserve">
     <value>Distribuisci chioschi interattivi, schermi informativi e terminali self-service su hardware PC standard.</value>
@@ -217,7 +217,7 @@
     <value>Eccellenza ecologica</value>
   </data>
   <data name="Edge AI" xml:space="preserve">
-    <value>AI al bordo</value>
+    <value>Edge AI</value>
   </data>
   <data name="End of Standard Support" xml:space="preserve">
     <value>Fine del supporto standard</value>
@@ -232,7 +232,7 @@
     <value>Iscriviti al servizio di gestione concordato</value>
   </data>
   <data name="Enterprise" xml:space="preserve">
-    <value>Imprenditoriale</value>
+    <value>Enterprise</value>
   </data>
   <data name="Enterprise Package Control" xml:space="preserve">
     <value>Gestione dei pacchetti per l&apos;azienda</value>
@@ -295,7 +295,7 @@
     <value>Ospita il tuo repository Apkg interno dietro il firewall. Distribuisci gli aggiornamenti approvati e il software sviluppato internamente sulla rete locale. Negli ambienti isolati, gli aggiornamenti dei pacchetti devono essere importati nel repository interno.</value>
   </data>
   <data name="Host your own internal Apkg repository behind your firewall. Selectively push updates, enforce compliance policies, and distribute custom in-house software — all while keeping every device consistently up to date, fully offline." xml:space="preserve">
-    <value>Hosta un proprio repository interno Apkg dietro il firewall. Distribuisci aggiornamenti in modo selettivo, applica politiche di conformità e distribuisce software personalizzato interno, mantenendo ogni dispositivo costantemente aggiornato, completamente offline.</value>
+    <value>Ospita il tuo repository interno Apkg dietro il firewall. Distribuisci aggiornamenti in modo selettivo, applica politiche di conformità e distribuisci software personalizzato interno, mantenendo ogni dispositivo costantemente aggiornato, completamente offline.</value>
   </data>
   <data name="Image Size" xml:space="preserve">
     <value>Dimensione dell&apos;immagine</value>
@@ -340,7 +340,7 @@
     <value>Ti piace AnduinOS?</value>
   </data>
   <data name="Low-overhead agents collect metrics without impacting your AnduinOS devices&apos; performance. Deploy in seconds with Docker." xml:space="preserve">
-    <value>Gli agenti a basso overhead raccolgono le metriche senza compromettere le prestazioni dei dispositivi AnduinOS. Distribuisi in pochi secondi con Docker.</value>
+    <value>Gli agenti a basso overhead raccolgono le metriche senza compromettere le prestazioni dei dispositivi AnduinOS. Distribuisci in pochi secondi con Docker.</value>
   </data>
   <data name="Managed Update Rollouts" xml:space="preserve">
     <value>Distribuzione gestita degli aggiornamenti</value>
@@ -406,10 +406,10 @@
     <value>Prezzi</value>
   </data>
   <data name="Privacy is no longer optional. It&apos;s essential. AnduinOS is designed to gather nothing from you. We don&apos;t track you. We don&apos;t profile you. We don&apos;t target you. You remain anonymous to the system." xml:space="preserve">
-    <value>La privacy non è più opzionale. È essenziale. AnduinOS è progettato per non raccogliere alcuno dei tuoi dati. Non ti tracciamo. Non creiamo il tuo profilo. Non ti miriamo. Rimani anonimo per il sistema.</value>
+    <value>La privacy non è più opzionale. È essenziale. AnduinOS è progettato per non raccogliere alcuno dei tuoi dati. Non ti tracciamo. Non creiamo il tuo profilo. Non ti mostriamo annunci mirati. Rimani anonimo per il sistema.</value>
   </data>
   <data name="Private Apkg" xml:space="preserve">
-    <value>Apkg privata</value>
+    <value>Apkg privato</value>
   </data>
   <data name="Processor" xml:space="preserve">
     <value>Processore</value>
@@ -484,7 +484,7 @@
     <value>Distribuisci il software a ogni</value>
   </data>
   <data name="Simple, user-friendly. Broad compatibility with virtually all PC hardware." xml:space="preserve">
-    <value>Semplice e intuitivo. Ampia compatibilità con praticamente tutta l&apos;hardware PC.</value>
+    <value>Semplice e intuitivo. Ampia compatibilità con praticamente tutto l'hardware PC.</value>
   </data>
   <data name="Smaller image, friendly interface, unbeatable performance, safe and secure." xml:space="preserve">
     <value>Immagine più piccola, interfaccia user-friendly, prestazioni imbattibili, sicura e affidabile.</value>
@@ -547,7 +547,7 @@
     <value>Le policy di aggiornamento e riavvio sono configurate per la tua distribuzione. Verifica le nuove versioni prima del rilascio e pianifica la manutenzione per le modifiche che richiedono un&apos;interruzione del servizio.</value>
   </data>
   <data name="Update content, push configurations, and monitor device health — all from the cloud. No need for on-site visits." xml:space="preserve">
-    <value>Aggiorna i contenuti, invia le configurazioni e monitora lo stato dei dispositivi: tutto dalla cloud. Nessun bisogno di visite in loco.</value>
+    <value>Aggiorna i contenuti, invia le configurazioni e monitora lo stato dei dispositivi: tutto dal cloud. Nessun bisogno di visite in loco.</value>
   </data>
   <data name="Version pinning and controlled rollouts" xml:space="preserve">
     <value>Fissaggio delle versioni e distribuzione controllata</value>
@@ -574,7 +574,7 @@
     <value>Scrivi l&apos;immagine su una chiavetta USB</value>
   </data>
   <data name="digital signage and kiosk terminals" xml:space="preserve">
-    <value>videowall e terminal kiosk</value>
+    <value>digital signage e terminali kiosk</value>
   </data>
   <data name="ext4 optional" xml:space="preserve">
     <value>ext4 opzionale</value>

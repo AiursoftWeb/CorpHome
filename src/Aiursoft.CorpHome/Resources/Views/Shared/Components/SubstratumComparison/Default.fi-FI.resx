@@ -76,7 +76,7 @@
     <value>Asennus ja isäntöpalvelu</value>
   </data>
   <data name="DevOps &amp; Engineering" xml:space="preserve">
-    <value>DevOps &amp; Engineering</value>
+    <value>DevOps ja kehitys</value>
   </data>
   <data name="Device policy integration with scope and supported platforms agreed before deployment" xml:space="preserve">
     <value>Laitekäytäntöjen integroinnista, laajuudesta ja tuetuista alustoista sovitaan ennen käyttöönottoa</value>
@@ -103,7 +103,7 @@
     <value>Laajamittainen laitepolitiikan hallinta</value>
   </data>
   <data name="GitLab is a trademark of GitLab Inc. Aiursoft provides deployment, hosting, and integration services for GitLab — we are not affiliated with or endorsed by GitLab Inc. The GitLab Community Edition (CE) is MIT-licensed and can be deployed freely. The GitLab Enterprise Edition (EE) requires a separate license purchased from GitLab Inc. We can assist you with procuring the appropriate GitLab EE license, or you may choose to remove this item from your plan." xml:space="preserve">
-    <value>GitLab on GitLab Inc.:n tavaramerkki. Aiursoft tarjoaa GitLabille asennus-, isännöinti- ja integraatiopalveluja – emme ole yhteydessä GitLab Inc.:ään tai sen suorittama. GitLab Community Edition (CE) on MIT-lisensoitu ja sitä voidaan asentaa vapaasti. GitLab Enterprise Edition (EE) vaatii erillisen lisensointia, joka on ostettava GitLab Inc.:ltä. Voimme auttaa sopivan GitLab EE -lisenssin hankinnassa, tai voit valita tämän kohteen poiston suunnitelmastasi.</value>
+    <value>GitLab on GitLab Inc.:n tavaramerkki. Aiursoft tarjoaa GitLabille käyttöönotto-, isännöinti- ja integraatiopalveluja – emme ole sidoksissa GitLab Inc.:iin emmekä sen tukemia. GitLab Community Edition (CE) on MIT-lisensoitu ja sitä voidaan ottaa käyttöön vapaasti. GitLab Enterprise Edition (EE) vaatii erillisen lisenssin, joka on ostettava GitLab Inc.:ltä. Voimme auttaa sopivan GitLab EE -lisenssin hankinnassa, tai voit poistaa tämän kohteen paketistasi.</value>
   </data>
   <data name="HR &amp; Org Portal" xml:space="preserve">
     <value>HR- ja organisaatioportaali</value>
@@ -145,7 +145,7 @@
     <value>Enintään käyttäjätilit</value>
   </data>
   <data name="Media &amp; Personal" xml:space="preserve">
-    <value>Media &amp; Personal</value>
+    <value>Media ja henkilökohtainen</value>
   </data>
   <data name="Multi-site &amp; HA capable" xml:space="preserve">
     <value>Monipaikkainen ja HA-yhteensopiva</value>
@@ -157,13 +157,13 @@
     <value>Ei sisälly</value>
   </data>
   <data name="Not included in Core" xml:space="preserve">
-    <value>Ei sisälly ytimeen</value>
+    <value>Ei sisälly Core-pakettiin</value>
   </data>
   <data name="Not included in Startup" xml:space="preserve">
-    <value>Ei sisälly käynnistyksessä</value>
+    <value>Ei sisälly Startup-pakettiin</value>
   </data>
   <data name="On-premise / Air-gapped Deployment" xml:space="preserve">
-    <value>Paikallinen asennus / Ilmaistettu asennus</value>
+    <value>Paikallinen / eristetty (air-gapped) käyttöönotto</value>
   </data>
   <data name="On-premises APT Repository" xml:space="preserve">
     <value>Paikallinen APT-varasto</value>
@@ -223,10 +223,10 @@
     <value>Lähdekoodin hallinta &amp; CI/CD</value>
   </data>
   <data name="Startup" xml:space="preserve">
-    <value>Käynnistys</value>
+    <value>Startup</value>
   </data>
   <data name="Tailored to your stack" xml:space="preserve">
-    <value>Räätälöity sinun kasaan</value>
+    <value>Räätälöity teknologiapinoosi</value>
   </data>
   <data name="Talk to an Architect" xml:space="preserve">
     <value>Ota yhteyttä arkkitehtiin</value>
@@ -235,7 +235,7 @@
     <value>Tiimin blogi</value>
   </data>
   <data name="Team Voting" xml:space="preserve">
-    <value>Tiimipalaute</value>
+    <value>Tiimiäänestys</value>
   </data>
   <data name="URL Shortener" xml:space="preserve">
     <value>URL-lyhennin</value>

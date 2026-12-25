@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="24/7 dedicated support line" xml:space="preserve">
-    <value>24/7 dedicated support line</value>
+    <value>สายด่วนสนับสนุนเฉพาะตลอด 24 ชั่วโมงทุกวัน</value>
   </data>
   <data name="24/7 incident intake and escalation where contracted; scope and response targets follow the service agreement" xml:space="preserve">
     <value>รับแจ้งเหตุและยกระดับการจัดการตลอด 24 ชั่วโมงทุกวันตามที่ระบุไว้ในสัญญา โดยขอบเขตบริการและเป้าหมายเวลาตอบสนองเป็นไปตามข้อตกลงการให้บริการ</value>
@@ -28,7 +28,7 @@
     <value>การสนับสนุนแบบออนไลน์ตลอด 24 ชั่วโมง 7 วัน</value>
   </data>
   <data name="AI &amp; Intelligence" xml:space="preserve">
-    <value>AI &amp; Intelligence</value>
+    <value>AI และระบบอัจฉริยะ</value>
   </data>
   <data name="AI Knowledge Base Construction" xml:space="preserve">
     <value>การสร้างฐานความรู้ AI</value>
@@ -61,7 +61,7 @@
     <value>พื้นฐาน</value>
   </data>
   <data name="Custom AI pipeline" xml:space="preserve">
-    <value>Custom AI pipeline</value>
+    <value>ไปป์ไลน์ AI แบบกำหนดเอง</value>
   </data>
   <data name="Custom Container Development" xml:space="preserve">
     <value>การพัฒนาคอนเทนเนอร์ตามความต้องการ</value>
@@ -76,7 +76,7 @@
     <value>การปรับใช้และการโฮสต์</value>
   </data>
   <data name="DevOps &amp; Engineering" xml:space="preserve">
-    <value>DevOps &amp; Engineering</value>
+    <value>DevOps และวิศวกรรม</value>
   </data>
   <data name="Device policy integration with scope and supported platforms agreed before deployment" xml:space="preserve">
     <value>การผสานรวมนโยบายอุปกรณ์ โดยตกลงขอบเขตและแพลตฟอร์มที่รองรับก่อนการนำไปใช้งาน</value>
@@ -100,10 +100,10 @@
     <value>การจัดเก็บไฟล์</value>
   </data>
   <data name="Fleet device policy management" xml:space="preserve">
-    <value>การจัดการนโยบายอุปกรณ์ fleets</value>
+    <value>การจัดการนโยบายชุดอุปกรณ์</value>
   </data>
   <data name="GitLab is a trademark of GitLab Inc. Aiursoft provides deployment, hosting, and integration services for GitLab — we are not affiliated with or endorsed by GitLab Inc. The GitLab Community Edition (CE) is MIT-licensed and can be deployed freely. The GitLab Enterprise Edition (EE) requires a separate license purchased from GitLab Inc. We can assist you with procuring the appropriate GitLab EE license, or you may choose to remove this item from your plan." xml:space="preserve">
-    <value>GitLab เป็นเครื่องหมายการค้าของ GitLab Inc. Aiursoft ให้บริการการติดตั้ง การโฮสต์ และการผสานการทำงานสำหรับ GitLab — เราไม่มีความสัมพันธ์หรือได้รับการรับรองจาก GitLab Inc. GitLab Community Edition (CE) อนุญาตภายใต้ใบอนุญาต MIT และสามารถติดตั้งได้อย่างอิสระ GitLab Enterprise Edition (EE) ต้องการใบอนุญาตแยกต่างหากที่ซื้อจาก GitLab Inc. เราสามารถช่วยเหลือคุณในการจัดหาใบอนุญาต GitLab EE ที่เหมาะสม หรือคุณสามารถ选择不将此项目纳入您的计划。</value>
+    <value>GitLab เป็นเครื่องหมายการค้าของ GitLab Inc. Aiursoft ให้บริการการติดตั้ง การโฮสต์ และการผสานการทำงานสำหรับ GitLab — เราไม่มีความเกี่ยวข้องหรือได้รับการรับรองจาก GitLab Inc. GitLab Community Edition (CE) อยู่ภายใต้สัญญาอนุญาต MIT และสามารถติดตั้งใช้งานได้อย่างอิสระ GitLab Enterprise Edition (EE) ต้องใช้ใบอนุญาตแยกต่างหากที่ซื้อจาก GitLab Inc. เราสามารถช่วยเหลือคุณในการจัดหาใบอนุญาต GitLab EE ที่เหมาะสม หรือคุณสามารถเลือกนำรายการนี้ออกจากแผนของคุณได้</value>
   </data>
   <data name="HR &amp; Org Portal" xml:space="preserve">
     <value>HR &amp; Org Portal</value>
@@ -121,7 +121,7 @@
     <value>โฮสต์โดย Aiursoft ไม่ใช่แบบติดตั้งในองค์กร</value>
   </data>
   <data name="Identity &amp; Security" xml:space="preserve">
-    <value>Identity &amp; Security</value>
+    <value>การระบุตัวตนและความปลอดภัย</value>
   </data>
   <data name="Included" xml:space="preserve">
     <value>สิ่งที่รวมอยู่</value>
@@ -130,7 +130,7 @@
     <value>เกตเวย์ API LLM ท้องถิ่น</value>
   </data>
   <data name="MDM Device Compliance" xml:space="preserve">
-    <value>MDM Device Compliance</value>
+    <value>การปฏิบัติตามข้อกำหนดอุปกรณ์ MDM</value>
   </data>
   <data name="Mailcow is open-source software (GPL-3.0). Aiursoft provides managed hosting, deployment, and integration services. Any custom modifications provided during your on-premise deployment are fully compliant with and distributed under the GPL-3.0 license." xml:space="preserve">
     <value>Mailcow เป็นซอฟต์แวร์โอเพนซอร์ส (GPL-3.0) Aiursoft ให้บริการเช่าโฮสต์แบบบริหารจัดการ การติดตั้ง และบริการบูรณาการ ระบบปรับแต่งใดๆ ที่มอบให้ระหว่างกระบวนการติดตั้งบนเซิร์ฟเวอร์ของคุณนั้น จะสอดคล้องและเผยแพร่ภายใต้ใบอนุญาต GPL-3.0 อย่างสมบูรณ์</value>
@@ -241,7 +241,7 @@
     <value>การโหวตของทีม</value>
   </data>
   <data name="URL Shortener" xml:space="preserve">
-    <value>URL Shortener</value>
+    <value>เครื่องมือย่อ URL</value>
   </data>
   <data name="Unlimited" xml:space="preserve">
     <value>ไม่จำกัด</value>

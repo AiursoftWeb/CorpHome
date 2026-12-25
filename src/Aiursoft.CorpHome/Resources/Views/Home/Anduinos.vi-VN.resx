@@ -64,7 +64,7 @@
     <value>thiết bị AnduinOS</value>
   </data>
   <data name="AnduinOS fleet" xml:space="preserve">
-    <value>hạm máy chủ AnduinOS</value>
+    <value>đội thiết bị AnduinOS</value>
   </data>
   <data name="AnduinOS is a custom Ubuntu-based Linux distribution that offers a familiar and easy-to-use experience for anyone moving to Linux." xml:space="preserve">
     <value>AnduinOS là bản phân phối Linux tùy chỉnh dựa trên Ubuntu, mang đến trải nghiệm quen thuộc và dễ sử dụng cho bất kỳ ai chuyển sang Linux.</value>
@@ -94,10 +94,10 @@
     <value>Kiến trúc</value>
   </data>
   <data name="At just 2.54 GB, the ISO is lightweight and fast to deploy across your fleet. The live environment lets your IT team quickly boot, repair, and diagnose systems without installing." xml:space="preserve">
-    <value>Với dung lượng chỉ 2,4 GB, file ISO nhẹ nhàng và triển khai nhanh chóng trên toàn bộ đội máy tính của bạn. Môi trường Live cho phép đội IT của bạn khởi động, sửa chữa và chẩn đoán hệ thống một cách nhanh chóng mà không cần cài đặt.</value>
+    <value>Với dung lượng chỉ 2,54 GB, tệp ISO gọn nhẹ và triển khai nhanh chóng trên toàn bộ đội thiết bị của bạn. Môi trường Live cho phép đội ngũ IT của bạn khởi động, sửa chữa và chẩn đoán hệ thống nhanh chóng mà không cần cài đặt.</value>
   </data>
   <data name="Atomic Snapshots" xml:space="preserve">
-    <value>Tức thì Chụp Ảnh</value>
+    <value>Ảnh chụp nguyên tử</value>
   </data>
   <data name="Auto Updates on Reboot" xml:space="preserve">
     <value>Tự động cập nhật khi khởi động lại</value>
@@ -298,7 +298,7 @@
     <value>Tự xây dựng kho Apkg nội bộ của bạn sau tường lửa. Đẩy cập nhật có chọn lọc, áp dụng chính sách tuân thủ và phân phối phần mềm nội bộ tùy chỉnh — tất cả trong khi giữ cho mọi thiết bị luôn được cập nhật nhất quán, hoàn toàn ngoại tuyến.</value>
   </data>
   <data name="Image Size" xml:space="preserve">
-    <value>Kích thước镜像</value>
+    <value>Kích thước ảnh ISO</value>
   </data>
   <data name="Init System" xml:space="preserve">
     <value>Hệ thống khởi tạo</value>
@@ -373,7 +373,7 @@
     <value>Hỗ trợ đồ họa NVIDIA</value>
   </data>
   <data name="Offline repository mirrors for air-gapped networks" xml:space="preserve">
-    <value>Gương kho lưu trữ ngoại tuyến cho mạng cách ly vật lý</value>
+    <value>Bản sao kho lưu trữ ngoại tuyến cho mạng cách ly vật lý</value>
   </data>
   <data name="On-premises Apkg" xml:space="preserve">
     <value>Apkg cục bộ</value>
@@ -535,7 +535,7 @@
     <value>Biến bất kỳ PC nào thành một kiosk an toàn, được quản lý. Bộ công cụ quản lý nội dung kiosk nội bộ của chúng tôi đã có sẵn — hãy trải nghiệm ngay hôm nay.</value>
   </data>
   <data name="Turn any screen into a kiosk" xml:space="preserve">
-    <value>Biến bất kỳ màn hình nào thành kios</value>
+    <value>Biến bất kỳ màn hình nào thành kiosk</value>
   </data>
   <data name="UI Toolkit" xml:space="preserve">
     <value>Bộ công cụ giao diện người dùng</value>
@@ -571,7 +571,7 @@
     <value>Không sử dụng Snap</value>
   </data>
   <data name="Write the image to a USB drive" xml:space="preserve">
-    <value>Đặt hình ảnh vào một ổ USB</value>
+    <value>Ghi ảnh hệ điều hành vào ổ USB</value>
   </data>
   <data name="digital signage and kiosk terminals" xml:space="preserve">
     <value>màn hình hiển thị kỹ thuật số và thiết bị đầu cuối kiosk</value>

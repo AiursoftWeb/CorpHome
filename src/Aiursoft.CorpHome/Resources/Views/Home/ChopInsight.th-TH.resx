@@ -52,7 +52,7 @@
     <value>Aiursoft ได้นำโครงสร้างพื้นฐานที่มีอยู่ของ ChopInsight ข้อกำหนดด้าน AI ที่เกิดขึ้นใหม่ และแอปพลิเคชันทางธุรกิจมารวมอยู่ในแพลตฟอร์มเดียวที่เสถียรและสามารถปรับขนาดได้—ปกป้องการลงทุนในอดีตขณะเตรียมความพร้อมให้ธุรกิจสำหรับการนำ AI ไปใช้ต่อไป</value>
   </data>
   <data name="Aiursoft introduced a unified identity layer and connected relevant internal services to it. Users, organisational relationships and access policies could be managed through a common framework, reducing duplicate accounts while establishing a foundation for consistent access governance, service auditing and secure use of internal applications." xml:space="preserve">
-    <value>Aiursoft ได้แนะนำชั้นอัตลักษณ์แบบรวมศูนย์และเชื่อมต่อบริการภายในที่เกี่ยวข้องกับชั้นดังกล่าว ผู้ใช้ ความสัมพันธ์ทางองค์กร และนโยบายการเข้าถึงสามารถจัดการผ่านกรอบงานร่วมกัน ซึ่งช่วยลดบัญชีซ้ำซ้อน whilst สร้างรากฐานสำหรับการกำกับดูแลการเข้าถึงที่สอดคล้องกัน การตรวจสอบบริการ และการใช้งานแอปพลิเคชันภายในอย่างปลอดภัย</value>
+    <value>Aiursoft ได้นำชั้นการจัดการตัวตนแบบรวมศูนย์มาใช้และเชื่อมต่อบริการภายในที่เกี่ยวข้องเข้าด้วยกัน ผู้ใช้ ความสัมพันธ์ทางองค์กร และนโยบายการเข้าถึงสามารถจัดการผ่านกรอบงานร่วมกัน ซึ่งช่วยลดบัญชีซ้ำซ้อน พร้อมสร้างรากฐานสำหรับการกำกับดูแลการเข้าถึงที่สอดคล้องกัน การตรวจสอบบริการ และการใช้งานแอปพลิเคชันภายในอย่างปลอดภัย</value>
   </data>
   <data name="Aiursoft managed platform" xml:space="preserve">
     <value>แพลตฟอร์มที่ Aiursoft จัดการดูแล</value>
@@ -82,7 +82,7 @@
     <value>ChopInsight สร้างแพลตฟอร์มการวิจัยที่พร้อมใช้งานกับ AI</value>
   </data>
   <data name="ChopInsight can now balance performance, availability and cost without forcing every application to implement those decisions independently. The technology underneath can change without requiring every consuming application to be redesigned." xml:space="preserve">
-    <value>ChopInsight สามารถปรับสมดุลระหว่างประสิทธิภาพ ความพร้อมใช้งาน และต้นทุนได้ โดยไม่ต้องบังคับให้แต่ละแอปพลิเคชันนำการตัดสินใจเหล่านั้นไปปฏิบัติด้วยตนเอง เทคโนโลยีที่อยู่เบื้องหลังสามารถเปลี่ยนแปลงได้ โดยไม่จำเป็นต้องให้อาอปพลิเคชันที่ใช้บริการทั้งหมดต้องออกแบบใหม่</value>
+    <value>ChopInsight สามารถปรับสมดุลระหว่างประสิทธิภาพ ความพร้อมใช้งาน และต้นทุนได้ โดยไม่ต้องบังคับให้แต่ละแอปพลิเคชันนำการตัดสินใจเหล่านั้นไปปฏิบัติด้วยตนเอง เทคโนโลยีที่อยู่เบื้องหลังสามารถเปลี่ยนแปลงได้ โดยไม่จำเป็นต้องให้แอปพลิเคชันที่ใช้บริการทั้งหมดต้องออกแบบใหม่</value>
   </data>
   <data name="ChopInsight needed a platform, not another isolated server." xml:space="preserve">
     <value>ChopInsight ต้องการแพลตฟอร์ม ไม่ใช่เซิร์ฟเวอร์ที่แยกขาดอีกตัวหนึ่ง</value>
@@ -130,7 +130,7 @@
     <value>จุดเด่นสำคัญ</value>
   </data>
   <data name="Identity" xml:space="preserve">
-    <value>เอกลักษณ์</value>
+    <value>การระบุตัวตน</value>
   </data>
   <data name="Identity and AI are shared capabilities" xml:space="preserve">
     <value>การจัดการอัตลักษณ์และ AI เป็นความสามารถที่ใช้ร่วมกัน</value>
@@ -247,7 +247,7 @@
     <value>ความแยกส่วนนี้ส่งผลกระทบต่อการทำงานประจำวัน การวินิจฉัยปัญหามักขึ้นอยู่กับประสบการณ์ส่วนบุคคลอย่างมาก การอัปเกรดและการโยกย้ายระบบมักต้องพึ่งพาผู้ขายดั้งเดิม สภาพแวดล้อมบางแห่งดูแลรักษายากขึ้นตามกาลเวลา และการขยายความจุอาจหมายถึงการซื้ออุปกรณ์เพิ่มเติมและทำขั้นตอนการติดตั้งซ้ำแบบเดิม เมื่อพนักงานปฏิบัติการจากภายนอกเปลี่ยนมือ ความรู้ที่มีค่าอาจหายไปด้วยเช่นกัน</value>
   </data>
   <data name="This separation gave ChopInsight a more flexible foundation. New services no longer had to begin with a standalone environment. Runtime status and upgrades could be managed centrally, and replacing one machine no longer had to become an application-specific infrastructure project." xml:space="preserve">
-    <value>การแยกส่วนนี้ออกทำให้ ChopInsight มีรากฐานที่ยืดหยุ่นมากขึ้น บริการใหม่ไม่จำเป็นต้องเริ่มต้นด้วยสภาพแวดล้อมแบบスタンドอแลนอีกต่อไป สถานะขณะทำงานและการอัปเกรดสามารถจัดการจากส่วนกลางได้ และการแทนที่เครื่องหนึ่งไม่ต้องกลายเป็นโครงการโครงสร้างพื้นฐานเฉพาะแอปพลิเคชันอีกต่อไป</value>
+    <value>การแยกส่วนนี้ทำให้ ChopInsight มีรากฐานที่ยืดหยุ่นมากขึ้น บริการใหม่ไม่จำเป็นต้องเริ่มต้นด้วยสภาพแวดล้อมแบบสแตนด์อโลนอีกต่อไป สถานะขณะทำงานและการอัปเกรดสามารถจัดการจากส่วนกลางได้ และการเปลี่ยนเครื่องหนึ่งเครื่องไม่ต้องกลายเป็นโครงการโครงสร้างพื้นฐานเฉพาะแอปพลิเคชันอีกต่อไป</value>
   </data>
   <data name="Turn fragmented infrastructure into a foundation for growth." xml:space="preserve">
     <value>เปลี่ยนโครงสร้างพื้นฐานที่กระจายตัวให้กลายเป็นรากฐานสำหรับการเติบโต</value>
@@ -262,7 +262,7 @@
     <value>เยี่ยมชม ChopInsight</value>
   </data>
   <data name="With suitably adapted local computing resources in place, Aiursoft established a unified entry point for AI services. Users and applications could access model capabilities through consistent rules, while permissions, credentials, usage and service health could be managed centrally." xml:space="preserve">
-    <value>ด้วยทรัพยากรการประมวลผลภายในประเทศที่ปรับให้เหมาะสมแล้ว Aiursoft ได้สร้างจุดเข้าใช้งานแบบรวมศูนย์สำหรับบริการ AI ผู้ใช้และแอปพลิเคชันสามารถเข้าถึงความสามารถของโมเดลผ่านกฎเกณฑ์ที่เป็นมาตรฐานเดียวกัน ในขณะที่สิทธิ์การเข้าถึง ข้อมูลประจำตัว การใช้งาน และสถานะสุขภาพของบริการสามารถบริหารจัดการได้จากส่วนกลาง</value>
+    <value>ด้วยทรัพยากรการประมวลผลภายในองค์กรที่ปรับให้เหมาะสมแล้ว Aiursoft ได้สร้างจุดเข้าใช้งานแบบรวมศูนย์สำหรับบริการ AI ผู้ใช้และแอปพลิเคชันสามารถเข้าถึงความสามารถของโมเดลผ่านกฎเกณฑ์ที่เป็นมาตรฐานเดียวกัน ในขณะที่สิทธิ์การเข้าถึง ข้อมูลประจำตัว การใช้งาน และสถานะของบริการสามารถบริหารจัดการได้จากส่วนกลาง</value>
   </data>
 
 </root>

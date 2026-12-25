@@ -55,7 +55,7 @@
     <value>AIURSOFT LIMITED</value>
   </data>
   <data name="Aiursoft hosts the infrastructure on our secured servers. We are responsible for server uptime, standard backups, and basic network security." xml:space="preserve">
-    <value>Aiursoft 在我們的保安伺服器上主機基礎設施。我們負責伺服器的穩定運作、標準備份及基本網絡安全。</value>
+    <value>Aiursoft 在我們的安全伺服器上託管基礎設施。我們負責伺服器的穩定運作、標準備份及基本網絡安全。</value>
   </data>
   <data name="Aiursoft provides enterprise IT infrastructure solutions built upon open-source technologies (e.g., Linux, Nextcloud, Mailcow, Authentik, GitLab)." xml:space="preserve">
     <value>Aiursoft 提供基於開源技術（例如：Linux、Nextcloud、Mailcow、Authentik、GitLab）的企業級 IT 基礎設施解決方案。</value>
@@ -184,7 +184,7 @@
     <value>為確保服務不中斷，我們的商業計劃採用定期訂閱模式運作。</value>
   </data>
   <data name="To the maximum extent permitted by law, Aiursoft Limited shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits or revenues, whether incurred directly or indirectly, or any loss of data, use, goodwill, or other intangible losses, resulting from:" xml:space="preserve">
-    <value>根據法律允許的最大限度，Aiursoft Limited 對任何間接、偶然、特殊、後果性或懲罰性損失，或任何利潤或收入的損失（無論直接或間接產生），或任何數據、使用、商譽或其他無形損失的損失，均不承擔責任，該等損失由以下原因引致：</value>
+    <value>在法律允許的最大範圍內，Aiursoft Limited 對任何間接、偶然、特殊、後果性或懲罰性損害，或任何利潤或收入的損失（無論直接或間接產生），或任何數據、使用權、商譽或其他無形損失，均不承擔責任，該等損失由以下原因引致：</value>
   </data>
   <data name="Use our Cloud-Hosted email services (Mailcow) to send unsolicited spam or conduct phishing campaigns. Violation of this rule will result in immediate account termination without refund." xml:space="preserve">
     <value>不得使用我們的雲端主機電郵服務（Mailcow）發送未經請求的垃圾電郵或進行釣魚活動。違反此規則將導致賬戶立即終止，且不提供退款。</value>
@@ -193,7 +193,7 @@
     <value>不得使用本服務進行任何非法、欺詐或惡意活動。</value>
   </data>
   <data name="We do not provide refunds or credits for any partial-month subscription periods, or for user accounts that were provisioned but remained inactive." xml:space="preserve">
-    <value>我們不會為任何部分月份的訂閱期，或已設置但一直未使用的用戶帳戶提供退款或信貸。</value>
+    <value>我們不會為任何部分月份的訂閱期，或已設置但一直未使用的用戶帳戶提供退款或抵免額。</value>
   </data>
   <data name="We may revise these Terms from time to time to better reflect changes to the law, new regulatory requirements, or improvements made to our Services. If an update affects your use of the Services or your legal rights as a user of our Services, we’ll notify you prior to the update&apos;s effective date by sending an email to the account owner." xml:space="preserve">
     <value>我們可能會不時修訂這些條款，以更好地反映法律變更、新的法規要求或我們服務的改進。若更新影響您使用服務或作為服務用戶的法律權益，我們會在更新生效日期前，透過電郵通知帳戶擁有者。</value>
@@ -217,7 +217,7 @@
     <value>您可隨時透過您的 Aiursoft Billing Dashboard 取消訂閱，或聯絡我們的支援團隊。</value>
   </data>
   <data name="Your access to or use of or inability to access or use the Services." xml:space="preserve">
-    <value>您使用或無法使用本服務的權利</value>
+    <value>您存取或使用本服務，或無法存取或使用本服務。</value>
   </data>
   <data name="Your subscription will automatically renew at the end of each billing cycle (monthly or annually) unless you cancel it prior to the renewal date. You authorize us (via Stripe) to charge the applicable subscription fees to your payment method on file." xml:space="preserve">
     <value>您的訂閱會在每個計費週期（每月或每年）結束時自動續期，除非您在續期日期前取消。您授權我們（透過 Stripe）向您儲存的付款方式收取相應的訂閱費用。</value>

@@ -67,7 +67,7 @@
     <value>Το AnduinOS είναι μια προσαρμοσμένη διανομή Linux βασισμένη στο Ubuntu, η οποία προσφέρει μια οικεία και εύχρηστη εμπειρία σε όσους μεταβαίνουν στο Linux.</value>
   </data>
   <data name="AnduinOS is an open-source project under the GPL-v3 license — you can view, modify, and redistribute the source code freely. The Enterprise Edition charges only for services and licensing, never restricting your access to the source." xml:space="preserve">
-    <value>Το AnduinOS είναι ένα έργο ανοιχτού κώδικα υπό την άδεια GPL-v3 — μπορείτε να προσβάλετε, να τροποποιείτε και να αναδιανέμετε τον πηγαίο κώδικα ελεύθερα. Η Εκδοχή Επιχειρήσεων χρεώνει μόνο για υπηρεσίες και άδειες, χωρίς ποτέ να περιορίζει την πρόσβασή σας στον πηγαίο κώδικα.</value>
+    <value>Το AnduinOS είναι ένα έργο ανοιχτού κώδικα υπό την άδεια GPL-v3 — μπορείτε να προβάλετε, να τροποποιείτε και να αναδιανέμετε τον πηγαίο κώδικα ελεύθερα. Η έκδοση Enterprise χρεώνει μόνο για υπηρεσίες και άδειες, χωρίς ποτέ να περιορίζει την πρόσβασή σας στον πηγαίο κώδικα.</value>
   </data>
   <data name="AnduinOS is an open-source project. Following the GPL-v3 license, you can view the source code, modify it, and redistribute it. It&apos;s free and will always be free." xml:space="preserve">
     <value>Το AnduinOS είναι ένα έργο ανοιχτού κώδικα. Σύμφωνα με την άδεια GPL-v3, μπορείτε να δείτε τον πηγαίο κώδικα, να τον τροποποιήσετε και να τον αναδιανείμετε. Είναι δωρεάν και θα παραμείνει δωρεάν.</value>
@@ -79,7 +79,7 @@
     <value>Εικόνα οθόνης πίνακα ελέγχου Apkg</value>
   </data>
   <data name="Apkg is a declarative APT repository platform that lets you host signed Debian repositories, mirror upstream archives, and publish your own .apkg packages — all fully on-premise. Integrates seamlessly with AnduinOS for painless apt update &amp;&amp; apt install workflows across your entire fleet." xml:space="preserve">
-    <value>Το Apkg είναι μια δηλωτική πλατφόρμα αποθετηρίων APT που σας επιτρέπει να φιλοξενείτε υπογεγραμμένα αποθετήρια Debian, να καθρεπτίζετε αρχεία προέλευσης και να δημοσιεύετε τις δικές σας πακέτα .apkg — όλα εξ ολοκλήρου on-premise. Ολοκληρώνεται αβίαστα με το AnduinOS για άνετες ροές εργασιών apt update &amp;&amp; apt install σε ολόκληρο το σύνολο συσκευών σας.</value>
+    <value>Το Apkg είναι μια δηλωτική πλατφόρμα αποθετηρίων APT που σας επιτρέπει να φιλοξενείτε υπογεγραμμένα αποθετήρια Debian, να καθρεπτίζετε αρχεία προέλευσης και να δημοσιεύετε τα δικά σας πακέτα .apkg — όλα εξ ολοκλήρου on-premise. Ολοκληρώνεται αβίαστα με το AnduinOS για άνετες ροές εργασιών apt update &amp;&amp; apt install σε ολόκληρο τον στόλο συσκευών σας.</value>
   </data>
   <data name="April" xml:space="preserve">
     <value>Απρίλιο</value>
@@ -88,7 +88,7 @@
     <value>Αρχιτεκτονική</value>
   </data>
   <data name="At just 2.54 GB, the ISO is lightweight and fast to deploy across your fleet. The live environment lets your IT team quickly boot, repair, and diagnose systems without installing." xml:space="preserve">
-    <value>Με μέγεθος μόλις 2,4 GB, το ISO είναι ελαφρύ και γρήγορο στην εξυπηρέτηση σε όλο το δίκτυο συστημάτων. Το περιβάλλον ζωντανής εκτέλεσης επιτρέπει στην ομάδα IT σας να εκκινεί, να επισκευάζει και να διαγιγνώσκει συστήματα γρήγορα, χωρίς εγκατάσταση.</value>
+    <value>Με μέγεθος μόλις 2,54 GB, το ISO είναι ελαφρύ και γρήγορο στην ανάπτυξη σε ολόκληρο τον στόλο συσκευών σας. Το περιβάλλον ζωντανής εκτέλεσης επιτρέπει στην ομάδα IT σας να εκκινεί, να επισκευάζει και να διαγιγνώσκει συστήματα γρήγορα, χωρίς εγκατάσταση.</value>
   </data>
   <data name="Atomic Snapshots" xml:space="preserve">
     <value>Ατομικά στιγμιότυπα</value>
@@ -106,7 +106,7 @@
     <value>Εξατομίκευση Εμπορικού Σήματος</value>
   </data>
   <data name="Built for business. Air-gapped by design." xml:space="preserve">
-    <value>Σχεδιασμένο για επιχειρήσεις. Απομονωμένο από τον κώδικα.</value>
+    <value>Σχεδιασμένο για επιχειρήσεις. Απομονωμένο από το δίκτυο εκ κατασκευής.</value>
   </data>
   <data name="Built on a rock-solid foundation. Designed for the enterprise." xml:space="preserve">
     <value>Δημιουργημένο πάνω σε μια αξεπέραστη βάση. Σχεδιασμένο για τις επιχειρήσεις.</value>
@@ -115,7 +115,7 @@
     <value>Δημιουργημένο στη ίδια υποδομή που υποστηρίζει την παράδοση πακέτων του AnduinOS. Αναπτύξτε ενημερώσεις σε όλο το στόλο σας με μία εντολή.</value>
   </data>
   <data name="Bulk operations across your entire fleet" xml:space="preserve">
-    <value>Μαζικές λειτουργίες σε όλο το σύγγραμμα συσκευών σας</value>
+    <value>Μαζικές λειτουργίες σε ολόκληρο τον στόλο συσκευών σας</value>
   </data>
   <data name="Bulk operations for supported devices and integrations" xml:space="preserve">
     <value>Μαζικές ενέργειες για υποστηριζόμενες συσκευές και ενσωματώσεις</value>
@@ -139,7 +139,7 @@
     <value>Επικοινωνήστε με τις Πωλήσεις</value>
   </data>
   <data name="Containerized" xml:space="preserve">
-    <value>Συμβατικοποιημένο</value>
+    <value>Σε κοντέινερ</value>
   </data>
   <data name="Content updates and device monitoring use the management service selected for your deployment. Cloud management requires connectivity; some maintenance may require on-site access." xml:space="preserve">
     <value>Οι ενημερώσεις περιεχομένου και η παρακολούθηση συσκευών χρησιμοποιούν την υπηρεσία διαχείρισης που έχει επιλεγεί για την εγκατάστασή σας. Η διαχείριση μέσω cloud απαιτεί σύνδεση στο διαδίκτυο· ορισμένες εργασίες συντήρησης ενδέχεται να απαιτούν επιτόπια πρόσβαση.</value>
@@ -157,7 +157,7 @@
     <value>Εξατομικευμένα προεπιλεγμένα φόντα οθόνης και θέματα</value>
   </data>
   <data name="Data stays on your servers. Authentication and authorization ensure only your team can access your metrics." xml:space="preserve">
-    <value>Τα δεδομένα παραμένουν στους διακομιστές σας. Η πιστοποίηση και η εξουσιοδότηση διασφαλίζουν ότι μόνο η ομάδα σας μπορεί να αποκτήσει πρόσβαση στα μετρήσεις σας.</value>
+    <value>Τα δεδομένα παραμένουν στους διακομιστές σας. Η πιστοποίηση και η εξουσιοδότηση διασφαλίζουν ότι μόνο η ομάδα σας μπορεί να αποκτήσει πρόσβαση στις μετρήσεις σας.</value>
   </data>
   <data name="Declarative Built" xml:space="preserve">
     <value>Δηλωτική Κατασκευή</value>
@@ -172,10 +172,10 @@
     <value>Προεπιλεγμένο Σύστημα Αρχείων</value>
   </data>
   <data name="Deploy at scale, manage centrally, enjoy the enterprise edition!" xml:space="preserve">
-    <value>Επιployment σε μεγάλη κλίμακα, κεντρική διαχείριση, απολαύστε την έκδοση enterprise!</value>
+    <value>Ανάπτυξη σε μεγάλη κλίμακα, κεντρική διαχείριση, απολαύστε την έκδοση Enterprise!</value>
   </data>
   <data name="Deploy interactive kiosks, information displays, and self-service terminals on standard PC hardware." xml:space="preserve">
-    <value>Εγκαταστήστε διαδραστικούς περίπτερα, οθόνες πληροφοριών και τερματικά αυτο εξυπηρέτησης σε στάνταρ υλικό PC.</value>
+    <value>Εγκαταστήστε διαδραστικά περίπτερα, οθόνες πληροφοριών και τερματικά αυτοεξυπηρέτησης σε στάνταρ υλικό PC.</value>
   </data>
   <data name="Deployment" xml:space="preserve">
     <value>Εγκατάσταση</value>
@@ -247,7 +247,7 @@
     <value>Ξεκάθαρο περιβάλλον χρήστη</value>
   </data>
   <data name="Firmware" xml:space="preserve">
-    <value>Λογισμικό firmaware</value>
+    <value>Υλικολογισμικό (Firmware)</value>
   </data>
   <data name="Flash" xml:space="preserve">
     <value>Εγγραφή</value>
@@ -283,7 +283,7 @@
     <value>Φιλοξενήστε το δικό σας εσωτερικό αποθετήριο Apkg πίσω από το τείχος προστασίας σας. Διανείμετε εγκεκριμένες ενημερώσεις και λογισμικό που αναπτύσσεται εσωτερικά στο τοπικό σας δίκτυο. Σε απομονωμένες εγκαταστάσεις, οι ενημερώσεις πακέτων πρέπει να εισάγονται στο εσωτερικό αποθετήριο.</value>
   </data>
   <data name="Host your own internal Apkg repository behind your firewall. Selectively push updates, enforce compliance policies, and distribute custom in-house software — all while keeping every device consistently up to date, fully offline." xml:space="preserve">
-    <value>Φιλοξενήστε το δικό σας εσωτερικό αποθετήριο Apkg πίσω από το τείχος προστασίας σας. Αναβάθετε εκλεκτικά, επιβάλτε πολιτικές συμμόρφωσης και κατανείμετε προσαρμοσμένο λογισμικό εσωτερικής χρήσης — διατηρώντας παράλληλα κάθε συσκευή συνεχώς ενημερωμένη, πλήρως εκτός σύνδεσης.</value>
+    <value>Φιλοξενήστε το δικό σας εσωτερικό αποθετήριο Apkg πίσω από το τείχος προστασίας σας. Προωθήστε ενημερώσεις επιλεκτικά, επιβάλτε πολιτικές συμμόρφωσης και διανείμετε προσαρμοσμένο εσωτερικό λογισμικό — διατηρώντας παράλληλα κάθε συσκευή συνεχώς ενημερωμένη, πλήρως εκτός σύνδεσης.</value>
   </data>
   <data name="Image Size" xml:space="preserve">
     <value>Μέγεθος εικόνας</value>
@@ -406,7 +406,7 @@
     <value>Έτοιμο για χρήση</value>
   </data>
   <data name="Real-time" xml:space="preserve">
-    <value>Ενός λεπτού</value>
+    <value>Σε πραγματικό χρόνο</value>
   </data>
   <data name="Real-time device health monitoring" xml:space="preserve">
     <value>Παρακολούθηση υγείας συσκευών σε πραγματικό χρόνο</value>
@@ -418,7 +418,7 @@
     <value>Συνιστάται</value>
   </data>
   <data name="Release Date" xml:space="preserve">
-    <value>Ημερομηνία Αποστολής</value>
+    <value>Ημερομηνία Κυκλοφορίας</value>
   </data>
   <data name="Remote configuration and policy enforcement" xml:space="preserve">
     <value>Απομακρυσμένη διαμόρφωση και επιβολή πολιτικών</value>
@@ -442,7 +442,7 @@
     <value>Root και απορρήτου</value>
   </data>
   <data name="Run your own APT infrastructure behind the firewall. No external dependencies, no proprietary agents — just standard apt." xml:space="preserve">
-    <value>Διαχειριστείτε τη δική σας υποδομή APT πίσω από το firewall. Χωρίς εξωτερικές εξαρτήσεις, χωρίς προπληρωμένους πράκτορες — μόνο το τυπικό apt.</value>
+    <value>Λειτουργήστε τη δική σας υποδομή APT πίσω από το firewall. Χωρίς εξωτερικές εξαρτήσεις, χωρίς ιδιόκτητους πράκτορες — μόνο το τυπικό apt.</value>
   </data>
   <data name="Runs smoothly on older devices. Extends hardware lifespan by being resource-efficient, so you don&apos;t need to buy new machines." xml:space="preserve">
     <value>Λειτουργεί ομαλά σε παλαιότερες συσκευές. Αποδίδει μεγαλύτερη διάρκεια ζωής στο υλικό, καθώς είναι αποδοτικό ως προς τους πόρους, ώστε να μην χρειάζεται να αγοράσετε καινούργιες μηχανές.</value>
@@ -469,7 +469,7 @@
     <value>Διανέμεις λογισμικό σε κάθε</value>
   </data>
   <data name="Simple, user-friendly. Broad compatibility with virtually all PC hardware." xml:space="preserve">
-    <value>Απλό, φιλικό προς τον χρήστη. Ευρεία συμβατότητα με σχεδόν όλα τα υλικολογισμικά PC.</value>
+    <value>Απλό, φιλικό προς τον χρήστη. Ευρεία συμβατότητα με σχεδόν όλο το υλικό PC.</value>
   </data>
   <data name="Smaller image, friendly interface, unbeatable performance, safe and secure." xml:space="preserve">
     <value>Μικρότερη εικόνα, φιλικό περιβάλλον, απαράμιλλη απόδοση, ασφαλές και αξιόπιστο.</value>
@@ -478,7 +478,7 @@
     <value>Πηγαίος Κώδικας</value>
   </data>
   <data name="Speedy Makeover" xml:space="preserve">
-    <value>Αυτοσυμπληρωμένο Επανασχεδιασμός</value>
+    <value>Γρήγορη Μεταμόρφωση</value>
   </data>
   <data name="Stable &amp; Modern" xml:space="preserve">
     <value>Σταθερό &amp; Σύγχρονο</value>
@@ -487,7 +487,7 @@
     <value>Εικόνα οθόνης πίνακα ελέγχου StatHub</value>
   </data>
   <data name="StatHub is a simple, real-time server monitoring system designed for local deployment. Keep an eye on your entire AnduinOS infrastructure with intuitive dashboards and detailed metrics — all from a single pane of glass." xml:space="preserve">
-    <value>Το StatHub είναι ένα απλό σύστημα παρακολούθησης διακομιστών σε πραγματικό χρόνο, σχεδιασμένο για τοπική εγκατάσταση. Παρακολουθείτε ολόκληρη την υποδομή AnduinOS σας με διαισθητικά πίνακες ελέγχου και αναλυτικές μετρικές — όλα από ένα ενιαίο σημείο ελέγχου.</value>
+    <value>Το StatHub είναι ένα απλό σύστημα παρακολούθησης διακομιστών σε πραγματικό χρόνο, σχεδιασμένο για τοπική εγκατάσταση. Παρακολουθήστε ολόκληρη την υποδομή AnduinOS σας με διαισθητικούς πίνακες ελέγχου και αναλυτικές μετρικές — όλα από ένα ενιαίο σημείο ελέγχου.</value>
   </data>
   <data name="Sync, sign, and promote atomically via rename(2). APT clients never see half-written metadata — only consistent, signed snapshots." xml:space="preserve">
     <value>Συγχρονισμός, υπογραφή και προαγωγή ατομικά μέσω rename(2). Οι πελάτες APT δεν βλέπουν ποτέ μισογραφημένα metadata — μόνο σταθερά, υπογεγραμμένα στιγμιότυπα.</value>
@@ -496,13 +496,13 @@
     <value>Απαιτήσεις Συστήματος</value>
   </data>
   <data name="System updates apply automatically when you restart. Zero maintenance windows — just reboot, and you&apos;re on the latest version." xml:space="preserve">
-    <value>Τα αναβαθμίσεις συστήματος εφαρμόζονται αυτόματα όταν επανεκκινείτε. Μηδενικά παράθυρα συντήρησης — απλώς επανεκκινήστε και θα είστε στην τελευταία έκδοση.</value>
+    <value>Οι ενημερώσεις συστήματος εφαρμόζονται αυτόματα όταν επανεκκινείτε. Μηδενικά παράθυρα συντήρησης — απλώς επανεκκινήστε και θα είστε στην τελευταία έκδοση.</value>
   </data>
   <data name="Technical Specifications" xml:space="preserve">
     <value>Τεχνικά Χαρακτηριστικά</value>
   </data>
   <data name="The GNOME-based desktop environment has beautiful interfaces and human-computer interactions that fit user habits, allowing you to quickly get started with AnduinOS without too much learning cost." xml:space="preserve">
-    <value>Το περιβάλλον εργασίας βασισμένο στο GNOME διαθέτει όμορφες διεπαφές και αλληλεπιδράσεις ανθρώπου-η υπολογιστή που ταιριάζουν στις συνήθειες των χρηστών, επιτρέποντάς σας να ξεκινήσετε γρήγορα με το AnduinOS χωρίς μεγάλο κόστος εκμάθησης.</value>
+    <value>Το περιβάλλον εργασίας βασισμένο στο GNOME διαθέτει όμορφες διεπαφές και αλληλεπιδράσεις ανθρώπου-υπολογιστή που ταιριάζουν στις συνήθειες των χρηστών, επιτρέποντάς σας να ξεκινήσετε γρήγορα με το AnduinOS χωρίς μεγάλο κόστος εκμάθησης.</value>
   </data>
   <data name="The ISO is just 2.4GB in size. Similar to Ubuntu, it is simple to install and can meet your daily needs without additional configuration or complicated operations." xml:space="preserve">
     <value>Το ISO έχει μέγεθος μόνο 2,4 GB. Όπως και το Ubuntu, είναι απλό στην εγκατάσταση και μπορεί να καλύψει τις καθημερινές σας ανάγκες χωρίς επιπλέον διαμόρφωση ή περίπλοκες διαδικασίες.</value>
@@ -514,7 +514,7 @@
     <value>Το λειτουργικό σύστημα που χρειάζεται η επιχείρησή σας — οικείο, όμορφο, σταθερό, ώριμο και εύκολο στη διαχείριση. Το AnduinOS Enterprise βασίζεται στο Linux 7.0, το GNOME 50 και το Ubuntu 26.04, διατηρώντας την ομάδα σας σε ένα άνετο και παραγωγικό περιβάλλον.</value>
   </data>
   <data name="Tired of your sluggish OS slowing you down? Switch to AnduinOS for instant speed and seamless performance." xml:space="preserve">
-    <value>Κοπιώσατε από το αργό λειτουργικό σας σύστημα που σας φρενάρει; Περνάτε στο AnduinOS για άμεση ταχύτητα και αβίαστη απόδοση.</value>
+    <value>Κουραστήκατε από το αργό λειτουργικό σας σύστημα που σας φρενάρει; Μεταβείτε στο AnduinOS για άμεση ταχύτητα και αβίαστη απόδοση.</value>
   </data>
   <data name="Transform any PC into a secure, managed kiosk. Our in-house kiosk content management suite is available now — try it today." xml:space="preserve">
     <value>Μετατρέψτε οποιοδήποτε PC σε ένα ασφαλές, διαχειριζόμενο kiosk. Η ιδία σουίτα διαχείρισης περιεχομένου kiosk είναι διαθέσιμη τώρα — δοκιμάστε την σήμερα.</value>
@@ -532,10 +532,10 @@
     <value>Οι πολιτικές ενημέρωσης και επανεκκίνησης έχουν ρυθμιστεί για την εγκατάστασή σας. Δοκιμάστε τις εκδόσεις πριν από τη διάθεσή τους και προγραμματίστε συντήρηση για αλλαγές που απαιτούν διακοπή λειτουργίας.</value>
   </data>
   <data name="Update content, push configurations, and monitor device health — all from the cloud. No need for on-site visits." xml:space="preserve">
-    <value>Ενημερώστε περιεχόμενο, αποστείλετε ρυθμίσεις και παρακολουθήστε την κατάσταση της συσκευής — όλα από το cloud. Χωρίς ανάγκη για επίσκεψη στο εξωτερικό χώρο.</value>
+    <value>Ενημερώστε περιεχόμενο, αποστείλετε ρυθμίσεις και παρακολουθήστε την κατάσταση της συσκευής — όλα από το cloud. Χωρίς ανάγκη για επιτόπιες επισκέψεις.</value>
   </data>
   <data name="Version pinning and controlled rollouts" xml:space="preserve">
-    <value>Καθορισμός έκδοσης και ελεγχόμενες αναλήψεις</value>
+    <value>Κλείδωμα έκδοσης και ελεγχόμενες διαθέσεις</value>
   </data>
   <data name="Visit Community Site" xml:space="preserve">
     <value>Επισκεφθείτε την Ιστοσελίδα της Κοινότητας</value>

@@ -22,7 +22,7 @@
     <value>1. Характер наших услуг</value>
   </data>
   <data name="10. Governing Law" xml:space="preserve">
-    <value>10. Подлежащее законодательству</value>
+    <value>10. Применимое право</value>
   </data>
   <data name="11. Contact Us" xml:space="preserve">
     <value>11. Свяжитесь с нами</value>
@@ -73,7 +73,7 @@
     <value>Для изолированного развертывания требуются локальные пакеты, модели, службы идентификации и другие зависимости. Для размещённой электронной почты, облачного управления и внешних API моделей необходимо подключение к сети, поэтому они находятся за пределами изолированной среды. Использование этих служб и потоки передаваемых ими данных необходимо согласовать до активации.</value>
   </data>
   <data name="Any unauthorized access to your on-premise servers (for Startup/Enterprise plans)." xml:space="preserve">
-    <value>Любое несанкционированное доступ к вашим локальным серверам (для планов Startup/Enterprise).</value>
+    <value>Любой несанкционированный доступ к вашим локальным серверам (для планов Startup/Enterprise).</value>
   </data>
   <data name="Attempt to bypass or compromise any security measure implemented by Aiursoft on Cloud-Hosted plans." xml:space="preserve">
     <value>Попытка обойти или нарушить любую меру безопасности, реализованную Aiursoft для планов с облачным хостингом.</value>
@@ -118,7 +118,7 @@
     <value>Если у вас возникнут вопросы по данным Условиям, пожалуйста, свяжитесь с нашей исполнительной командой по адресу:</value>
   </data>
   <data name="In no event shall Aiursoft&apos;s aggregate liability for all claims related to the services exceed the total amount paid by you to Aiursoft for the specific service in the twelve (12) months preceding the claim." xml:space="preserve">
-    <value>В никаком случае общая ответственность Aiursoft по всем претензиям, связанным с услугами, не должна превышать общую сумму, уплаченную вами Aiursoft за конкретную услугу в течение двенадцати (12) месяцев, предшествующих подаче претензии.</value>
+    <value>Ни при каких обстоятельствах общая ответственность Aiursoft по всем претензиям, связанным с услугами, не должна превышать общую сумму, уплаченную вами Aiursoft за конкретную услугу в течение двенадцати (12) месяцев, предшествующих подаче претензии.</value>
   </data>
   <data name="Last Updated: March 2026" xml:space="preserve">
     <value>Последнее обновление: март 2026</value>
@@ -184,13 +184,13 @@
     <value>Для обеспечения бесперебойной работы наши коммерческие планы действуют на основе периодической подписки.</value>
   </data>
   <data name="To the maximum extent permitted by law, Aiursoft Limited shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits or revenues, whether incurred directly or indirectly, or any loss of data, use, goodwill, or other intangible losses, resulting from:" xml:space="preserve">
-    <value>В максимальной степени, разрешенной законом, Aiursoft Limited не несет ответственности за любые косвенные, случайные, специальные, последствия или штрафные убытки, а также за любые убытки в виде прибыли или доходов, независимо от того, возникли ли они непосредственно или косвенно, или за любые потери данных, использования, деловой репутации или других нематериальных потерь, возникшие вследствие:</value>
+    <value>В максимальной степени, разрешенной законом, Aiursoft Limited не несет ответственности за любые косвенные, случайные, специальные, последующие или штрафные убытки, а также за любую упущенную выгоду или потерю доходов, независимо от того, возникли ли они прямо или косвенно, либо за любые потери данных, возможности использования, деловой репутации или иные нематериальные потери, возникшие вследствие:</value>
   </data>
   <data name="Use our Cloud-Hosted email services (Mailcow) to send unsolicited spam or conduct phishing campaigns. Violation of this rule will result in immediate account termination without refund." xml:space="preserve">
-    <value>Используйте наши облачные электронные почтовые сервисы (Mailcow), чтобы отправлять нежелательную рассылку или проводить фишинговые кампании. Нарушение этого правила приведет к немедленному прекращению действия аккаунта без возврата средств.</value>
+    <value>Использовать наши облачные почтовые сервисы (Mailcow) для отправки нежелательной рассылки (спама) или проведения фишинговых кампаний. Нарушение этого правила приведет к немедленному прекращению действия аккаунта без возврата средств.</value>
   </data>
   <data name="Use the Services to conduct any illegal, fraudulent, or malicious activities." xml:space="preserve">
-    <value>Используйте Сервисы для проведения любых незаконных, мошеннических или вредоносных действий.</value>
+    <value>Использовать Сервисы для осуществления любых незаконных, мошеннических или вредоносных действий.</value>
   </data>
   <data name="We do not provide refunds or credits for any partial-month subscription periods, or for user accounts that were provisioned but remained inactive." xml:space="preserve">
     <value>Мы не предоставляем возвраты средств или кредиты за частичные месячные периоды подписки, а также за учетные записи пользователей, которые были созданы, но оставались неактивными.</value>
@@ -217,7 +217,7 @@
     <value>Вы можете отменить свою подписку в любое время через панель управления Aiursoft Billing или связавшись со службой поддержки.</value>
   </data>
   <data name="Your access to or use of or inability to access or use the Services." xml:space="preserve">
-    <value>Ваш доступ к или использование или невозможность доступа к или использования Сервисов.</value>
+    <value>Вашего доступа к Сервисам, их использования или невозможности получить доступ к Сервисам либо использовать их.</value>
   </data>
   <data name="Your subscription will automatically renew at the end of each billing cycle (monthly or annually) unless you cancel it prior to the renewal date. You authorize us (via Stripe) to charge the applicable subscription fees to your payment method on file." xml:space="preserve">
     <value>Ваша подписка будет автоматически продлеваться в конце каждого расчетного периода (ежемесячно или ежегодно), если вы не отмените ее до даты продления. Вы подтверждаете, что мы (через Stripe) можем списывать соответствующие сборы за подписку с вашего платежного метода, указанного в системе.</value>

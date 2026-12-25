@@ -25,7 +25,7 @@
     <value>En dedikeret CorpHome-applikationsnøgle med tilladelse til at oprette hændelser; e-mailopfølgning kræver også tilladelser til at forespørge og afhjælpe.</value>
   </data>
   <data name="A dummy choice for testing." xml:space="preserve">
-    <value>En dummyvalg til test.</value>
+    <value>Et dummyvalg til test.</value>
   </data>
   <data name="A dummy number for testing." xml:space="preserve">
     <value>Et dummytal til test.</value>
@@ -40,10 +40,10 @@
     <value>AlertCenter-slutpunkt</value>
   </data>
   <data name="Allow User Adjust Nickname" xml:space="preserve">
-    <value>Tillad bruger at ændre apelation</value>
+    <value>Tillad bruger at ændre kælenavn</value>
   </data>
   <data name="Allow users to adjust their nickname in the profile management page." xml:space="preserve">
-    <value>Tillad brugere at justere deres nickname på siden til at administrere profil.</value>
+    <value>Tillad brugere at ændre deres kælenavn på profiladministrationssiden.</value>
   </data>
   <data name="Allowed contact follow-up senders" xml:space="preserve">
     <value>Tilladte afsendere til kontaktopfølgning</value>
@@ -55,7 +55,7 @@
     <value>Baidu-verifikationsnøgle</value>
   </data>
   <data name="Brand Home URL" xml:space="preserve">
-    <value>Brand Home URL</value>
+    <value>Brandets hjemmeside-URL</value>
   </data>
   <data name="Brand Name" xml:space="preserve">
     <value>Varenavn</value>
@@ -115,7 +115,7 @@
     <value>Adgangskode til postkassen eller appadgangskode. Der kræves ikke administratoroplysninger til mailserveren.</value>
   </data>
   <data name="Project Logo" xml:space="preserve">
-    <value>Projekttast</value>
+    <value>Projektlogo</value>
   </data>
   <data name="Project Name" xml:space="preserve">
     <value>Projektnavn</value>
@@ -175,13 +175,13 @@
     <value>ICP-licensenr. for brugere i Kina. Lad stå tomt for at skjule.</value>
   </data>
   <data name="The brand name displayed in the footer." xml:space="preserve">
-    <value>Det brands navn, der vises i foden.</value>
+    <value>Brandnavnet, der vises i sidefoden.</value>
   </data>
   <data name="The company name displayed when the page language is Simplified Chinese. Leave empty to use the default brand name." xml:space="preserve">
-    <value>Firmanavnet vist, når side-sproget er forenklet kinesisk. Lad være tom for at bruge standardvaremerkenavnet.</value>
+    <value>Firmanavnet, der vises, når sidens sprog er forenklet kinesisk. Lad feltet stå tomt for at bruge standardvaremærkenavnet.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
-    <value>Det projektlogo, der vises i navigationen og foden. Støtter jpg, png, svg.</value>
+    <value>Projektlogoet, der vises i navigationslinjen og sidefoden. Understøtter jpg, png, svg.</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
     <value>Navnet på projektet, der vises i brugergrænsefladen.</value>

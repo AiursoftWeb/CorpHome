@@ -64,7 +64,7 @@
     <value>تُقدَّم برامج Aiursoft، بما في ذلك نصوص النشر وشيفرة تنسيق Template، بموجب تراخيصها المنشورة مفتوحة المصدر. ولا تقيّد ملكية حقوق الطبع والنشر الحقوق التي تمنحها تلك التراخيص. وتظل برامج الجهات الخارجية خاضعة لتراخيصها الخاصة. وتُعد أسماء Aiursoft وشعاراتها وعلامتها التجارية منفصلة عن تراخيص البرامج؛ ويجب عدم تقديم التوزيعات المعدّلة على أنها منتجات رسمية.</value>
   </data>
   <data name="All fees are exclusive of applicable taxes, levies, or duties imposed by taxing authorities, and you shall be responsible for payment of all such taxes." xml:space="preserve">
-    <value>جميع الرسومات تكون بدون الضرائب أو الرسوم أو الرسوم الجمركية المطبقة من قبل الجهات الضريبية، ويكون عليك تحمل مسؤولية دفع جميع هذه الضرائب.</value>
+    <value>جميع الرسوم لا تشمل الضرائب أو الرسوم أو الرسوم الجمركية المطبقة من قبل الجهات الضريبية، وتتحمل أنت مسؤولية دفع جميع هذه الضرائب.</value>
   </data>
   <data name="All payments are securely processed by our third-party payment gateway, Stripe. Aiursoft does not collect, process, or store your full credit card information on our servers." xml:space="preserve">
     <value>تتم معالجة جميع المدفوعات بشكل آمن من خلال بوابة الدفع الخارجية لدينا، سترايب. لا تقوم شركة أيورسوفت بجمع أو معالجة أو تخزين معلومات بطاقتك الائتمانية الكاملة على خوادمنا.</value>
@@ -88,7 +88,7 @@
     <value>خطط الاستضافة السحابية (مثلاً: الأساسية):</value>
   </data>
   <data name="Company Entity: AIURSOFT LIMITED (Hong Kong)" xml:space="preserve">
-    <value>الكيان الشركة: AIURSOFT LIMITED (هونغ كونغ)</value>
+    <value>الكيان القانوني: AIURSOFT LIMITED (هونغ كونغ)</value>
   </data>
   <data name="Company:" xml:space="preserve">
     <value>الشركة:</value>
@@ -106,7 +106,7 @@
     <value>لا تؤدي خدمات المؤسسات تلقائيًا إلى تمديد دورة تحديثات الأمان المنشورة لإصدار نظام التشغيل. ينتهي الدعم القياسي لنظام AnduinOS 2.0 في أبريل 2031. تحدد اتفاقية الخدمة الأنظمة المشمولة والأجهزة المدعومة وعمليات التكامل مع أنظمة الإدارة ومسؤوليات الصيانة ومدة الخدمة.</value>
   </data>
   <data name="For On-Premise plans requiring a One-Time Setup Fee, this fee covers the manual labor of our architects (e.g., network configuration, Docker deployment, Yubikey integration). Setup fees are strictly non-refundable once the deployment and configuration process has commenced." xml:space="preserve">
-    <value>بالنسبة للخطط المضمنة التي تتطلب رسومًا واحدة للاستعداد، تغطي هذه الرسوم العمل اليدوي لمهندسينا (مثل إعداد الشبكة، نشر دوكسر، وتكامل يوبيكاي). الرسوم الاستعدادية غير قابلة للاسترداد بشكل صارم بمجرد بدء عملية النشر والإعداد.</value>
+    <value>بالنسبة للخطط المحلية التي تتطلب رسوم إعداد لمرة واحدة، تغطي هذه الرسوم العمل اليدوي لمهندسينا (مثل إعداد الشبكة، ونشر Docker، وتكامل Yubikey). ورسوم الإعداد غير قابلة للاسترداد بشكل صارم بمجرد بدء عملية النشر والإعداد.</value>
   </data>
   <data name="How to Cancel:" xml:space="preserve">
     <value>كيفية الإلغاء:</value>
@@ -136,7 +136,7 @@
     <value>خطط المكان المُستقل (مثلاً: البدء، المؤسسة المخصصة):</value>
   </data>
   <data name="One-Time Setup Fees:" xml:space="preserve">
-    <value>رسوم الإعداد一次性:</value>
+    <value>رسوم الإعداد لمرة واحدة:</value>
   </data>
   <data name="Payment Processing:" xml:space="preserve">
     <value>معالجة الدفع:</value>
@@ -169,16 +169,16 @@
     <value>الكود المفتوح الأساسي خاضع لترخيصه الخاص (مثل: MIT، GPL). يحق لك فحص الكود وتعديلها وتوزيعها وفقًا لما يسمح به تلك التراخيص.</value>
   </data>
   <data name="These Terms of Service (&quot;Terms&quot;) govern your access to and use of the Aiursoft website, products, and subscription services, including but not limited to Aiursoft Substrate (Core, Startup, and Enterprise plans) (collectively, the &quot;Services&quot;). By registering for an account or purchasing a subscription, you agree to be bound by these Terms." xml:space="preserve">
-    <value>تُنظّم هذه الشروط والأحكام (&quot;الشروط&quot;) وصولك واستخدامك لموقع Aiursoft الإلكتروني، والمنتجات، وخدمات الاشتراك، بما في ذلك على سبيل المثال لا الحصر Aiursoft Substrate (خطط Core، Startup، وEnterprise) (ج collectively، الخدمة). من خلال التسجيل لحساب أو شراء اشتراك، فإنك توافق على الالتزام بهذه الشروط.</value>
+    <value>تُنظّم شروط الخدمة هذه ("الشروط") وصولك إلى واستخدامك لموقع Aiursoft الإلكتروني، والمنتجات، وخدمات الاشتراك، بما في ذلك على سبيل المثال لا الحصر Aiursoft Substrate (خطط Core وStartup وEnterprise) (ويُشار إليها مجتمعةً بـ "الخدمات"). من خلال التسجيل لحساب أو شراء اشتراك، فإنك توافق على الالتزام بهذه الشروط.</value>
   </data>
   <data name="These Terms of Service (&quot;Terms&quot;) govern your access to and use of the Aiursoft website, products, and subscription services, including but not limited to Aiursoft Substratum (Core, Startup, and Enterprise plans) (collectively, the &quot;Services&quot;). By registering for an account or purchasing a subscription, you agree to be bound by these Terms." xml:space="preserve">
-    <value>تخضع شرطي الخدمة هذه (&quot;الشروط&quot;) وصولك إلى واستخدامك لموقع Aiursoft الإلكتروني، ومنتجاته، وخدمات الاشتراك، بما في ذلك على سبيل المثال لا الحصر Aiursoft Substratum (خطط Core و Startup و Enterprise) (مجموعةً، &quot;الخدمات&quot;). من خلال تسجيل حساب أو شراء اشتراك، فإنك توافق على الالتزام بهذه الشروط.</value>
+    <value>تحكم شروط الخدمة هذه ("الشروط") وصولك إلى واستخدامك لموقع Aiursoft الإلكتروني، ومنتجاته، وخدمات الاشتراك، بما في ذلك على سبيل المثال لا الحصر Aiursoft Substratum (خطط Core وStartup وEnterprise) (ويُشار إليها مجتمعةً بـ "الخدمات"). من خلال تسجيل حساب أو شراء اشتراك، فإنك توافق على الالتزام بهذه الشروط.</value>
   </data>
   <data name="These Terms shall be governed by and construed in accordance with the laws of the Hong Kong Special Administrative Region, without regard to its conflict of law provisions." xml:space="preserve">
     <value>تخضع هذه الشروط ويُفسر وفقًا لقوانين منطقة هونغ كونغ الإدارية الخاصة، دون اعتبار لأحكام تضارب القوانين فيها.</value>
   </data>
   <data name="These cancellation and non-refund rules apply to voluntary cancellation. They do not exclude remedies for our failure to provide the agreed services, override the specific commitments in an applicable service agreement, or limit rights that cannot be excluded under applicable law." xml:space="preserve">
-    <value>تسري قواعد الإلغاء وعدم استرداد الأموال هذه على الإلغاء الطوعي. وهي لا تستبعد سبل الانتصاب عن إخفاقنا في تقديم الخدمات المتفق عليها، ولا تلغي الالتزامات المحددة في اتفاقية الخدمة المعمول بها، ولا تقيد الحقوق التي لا يمكن استبعادها بموجب القانون المعمول به.</value>
+    <value>تسري قواعد الإلغاء وعدم استرداد الأموال هذه على الإلغاء الطوعي. وهي لا تستبعد سبل الانتصاف عن إخفاقنا في تقديم الخدمات المتفق عليها، ولا تلغي الالتزامات المحددة في اتفاقية الخدمة المعمول بها، ولا تقيد الحقوق التي لا يمكن استبعادها بموجب القانون المعمول به.</value>
   </data>
   <data name="To ensure uninterrupted service, our commercial plans operate on a recurring subscription basis." xml:space="preserve">
     <value>لضمان خدمة غير منقطعة، تعمل خططنا التجارية على أساس اشتراك متكرر.</value>
@@ -187,7 +187,7 @@
     <value>إلى أقصى حد يسمح به القانون، لن تكون شركة Aiursoft Limited مسؤولة عن أي أضرار غير مباشرة، أو عرضية، أو خاصة، أو تبعية، أو تأديبية، أو أي خسارة في الأرباح أو الإيرادات، سواء كانت ناتجة مباشرة أو غير مباشرة، أو أي خسارة في البيانات، أو الاستخدام، أو السمعة، أو أي خسائر غير ملموسة أخرى، الناتجة عن:</value>
   </data>
   <data name="Use our Cloud-Hosted email services (Mailcow) to send unsolicited spam or conduct phishing campaigns. Violation of this rule will result in immediate account termination without refund." xml:space="preserve">
-    <value>استخدم خدمات البريد الإلكتروني المُستضافة في السحابة (Mailcow) لإرسال الرسائل العشوائية أو إجراء حملات احتيال. سيؤدي انتهاك هذه القاعدة إلى إنهاء الحساب فورًا دون استرداد مبلغ.</value>
+    <value>استخدام خدمات البريد الإلكتروني المُستضافة في السحابة (Mailcow) لإرسال الرسائل غير المرغوب فيها أو إجراء حملات تصيد احتيالي. سيؤدي انتهاك هذه القاعدة إلى إنهاء الحساب فورًا دون استرداد أي مبلغ.</value>
   </data>
   <data name="Use the Services to conduct any illegal, fraudulent, or malicious activities." xml:space="preserve">
     <value>استخدام الخدمات في إجراء أي أنشطة غير قانونية أو احتيالية أو ضارة.</value>
@@ -220,7 +220,7 @@
     <value>وصولك إلى الخدمة أو استخدامك لها أو عدم قدرتك على الوصول إليها أو استخدامها.</value>
   </data>
   <data name="Your subscription will automatically renew at the end of each billing cycle (monthly or annually) unless you cancel it prior to the renewal date. You authorize us (via Stripe) to charge the applicable subscription fees to your payment method on file." xml:space="preserve">
-    <value>سيتم تجديد اشتراكك تلقائيًا في نهاية كل دورة فوترة (شهريًا أو سنويًا) ما لم تقم بإلغائه قبل تاريخ التجديد. أنت تُوَفِّقُنا (من خلال Stripe) على خصم رسوم الاشتراك المطبقة من طريقة الدفع المسجلة لديك.</value>
+    <value>سيتم تجديد اشتراكك تلقائيًا في نهاية كل دورة فوترة (شهريًا أو سنويًا) ما لم تقم بإلغائه قبل تاريخ التجديد. وأنت تفوّضنا (من خلال Stripe) بخصم رسوم الاشتراك المطبقة من طريقة الدفع المسجلة لديك.</value>
   </data>
 
 </root>

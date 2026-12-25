@@ -55,7 +55,7 @@
     <value>U Aiursoftu, naša temeljna misija je donijeti duh otvorenog koda i slobodnog softvera svakom poduzeću i pojedincu. Ovo posvećenje slobodi nužno se proteže na vašu privatnost i suverenost podataka. Vjerujemo da vaši podaci isključivo pripadaju vama.</value>
   </data>
   <data name="Beyond these essential operational partners, Aiursoft will never disclose your data to any third party, including government entities, unless legally compelled to do so by a valid, binding court order or subpoena originating from a competent jurisdiction." xml:space="preserve">
-    <value>Osim navedenih ključnih operativnih partnera, Aiursoft nikada neće otkriti vaše podatke trećim stranama, uključujući državna tijela, osim ako na to ne bude pravno obvezana važećim i obvezujućim sudskim nalogom ili pozivnicom iz nadležne jurisdikcije.</value>
+    <value>Osim navedenih ključnih operativnih partnera, Aiursoft nikada neće otkriti vaše podatke trećim stranama, uključujući državna tijela, osim ako na to ne bude pravno obvezan važećim i obvezujućim sudskim nalogom ili sudskim pozivom iz nadležne jurisdikcije.</value>
   </data>
   <data name="Billing and Payment Data:" xml:space="preserve">
     <value>Podaci o naplati i plaćanju:</value>
@@ -70,7 +70,7 @@
     <value>Pravna osoba: AIURSOFT LIMITED (Hong Kong)</value>
   </data>
   <data name="Crucially, AIURSOFT LIMITED does not collect, process, or store your full credit card numbers or sensitive financial instruments on our servers. All payment transactions are securely handled by our PCI-DSS compliant third-party payment processor, Stripe, Inc. We only receive and retain non-sensitive billing information from Stripe, such as your billing address, subscription status, and the last four digits of your payment card, strictly for the purposes of issuing invoices, managing your active subscriptions, and complying with financial record-keeping laws." xml:space="preserve">
-    <value>Odlučujuće, AIURSOFT LIMITED ne prikuplja, obrađuje niti pohranjuje vaše pune brojeve kreditnih kartica ili osjetljiva financijska sredstva na našim poslužiteljima. Sve platne transakcije sigurno obrađuje naš treći pružatelj platnih usluga usklađen s PCI-DSS standardom, Stripe, Inc. Od Stripesa primamo i zadržavamo samo neosjetljive podaci za naplatu, poput vaše adrese za naplatu, statusa pretplate i posljednje četiri znamenke vaše platne kartice, isključivo u svrhu izdavanja računa, upravljanja vašim aktivnim pretplatama i usklađenosti s propisima o financijskom vođenju evidencije.</value>
+    <value>Ključno je da AIURSOFT LIMITED ne prikuplja, ne obrađuje niti pohranjuje vaše pune brojeve kreditnih kartica ili osjetljive financijske instrumente na našim poslužiteljima. Sve platne transakcije sigurno obrađuje naš treći pružatelj platnih usluga usklađen s PCI-DSS standardom, Stripe, Inc. Od Stripea primamo i zadržavamo samo neosjetljive podatke za naplatu, poput vaše adrese za naplatu, statusa pretplate i posljednje četiri znamenke vaše platne kartice, isključivo u svrhu izdavanja računa, upravljanja vašim aktivnim pretplatama i usklađenosti s propisima o financijskom vođenju evidencije.</value>
   </data>
   <data name="During Active Subscription:" xml:space="preserve">
     <value>Tijekom aktivne pretplate:</value>
@@ -79,7 +79,7 @@
     <value>E-pošta:</value>
   </data>
   <data name="Exclusively for secure payment processing and subscription management." xml:space="preserve">
-    <value>Izključivo za sigurno obrađivanje plaćanja i upravljanje pretplatama.</value>
+    <value>Isključivo za sigurnu obradu plaćanja i upravljanje pretplatama.</value>
   </data>
   <data name="For Cloud-Hosted Plans (e.g., Aiursoft Substratum Core):" xml:space="preserve">
     <value>Za planove s hostingom u oblaku (npr. Aiursoft Substratum Core):</value>
@@ -88,16 +88,16 @@
     <value>Za On-Premise planove (npr. Aiursoft Substratum Startup &amp; Enterprise):</value>
   </data>
   <data name="For on-premise deployments, cancellation simply terminates our support and update services. Your data remains entirely intact on your own servers, under your complete control." xml:space="preserve">
-    <value>Za on-premise implementacije, otkazivanje jednostavno prekidaju naše usluge podrške i ažuriranja. Vaši podaci ostaju u potpunosti netaknuti na vašim vlastitim poslužiteljima, pod vašom punom kontrolom.</value>
+    <value>Za on-premise implementacije, otkazivanje jednostavno prekida naše usluge podrške i ažuriranja. Vaši podaci ostaju u potpunosti netaknuti na vašim vlastitim poslužiteljima, pod vašom punom kontrolom.</value>
   </data>
   <data name="For provisioning the underlying high-performance cloud infrastructure that powers our official websites and Cloud-Hosted (S1 Core) client instances." xml:space="preserve">
     <value>Za opremanje osnovne visokoučinkovite oblaka infrastrukture koja pokreće naše službene web stranice i oblak-hostirane (S1 Core) klijentske instance.</value>
   </data>
   <data name="For services deployed on your servers or private cloud, you control the infrastructure and access permissions. Aiursoft accesses these systems only within the authorization you grant for deployment, maintenance, or support. You can revoke that access. Separately selected hosted services remain subject to the cloud-hosted terms." xml:space="preserve">
-    <value>Za usluge postavljene na vašim poslužiteljima ili privatnom oblaku, vi kontrolirate infrastrukturu i dozvole za pristup. Aiursoft pristupa tim sustavima isključivo u okviru ovlaštenja koje dodijelite za postavljanje, održavanje ili podršku. Možete opozvati taj pristup. Odvojeno odabrane uslužne usluge ostaju podvrgnute uvjetima za uslužne usluge.</value>
+    <value>Za usluge postavljene na vašim poslužiteljima ili privatnom oblaku, vi kontrolirate infrastrukturu i dozvole za pristup. Aiursoft pristupa tim sustavima isključivo u okviru ovlaštenja koje dodijelite za postavljanje, održavanje ili podršku. Možete opozvati taj pristup. Zasebno odabrane hostane usluge ostaju podložne uvjetima za usluge u oblaku.</value>
   </data>
   <data name="If you choose to cancel a Cloud-Hosted subscription, your account will remain active until the end of the current billing cycle. Following the expiration of your subscription, we observe a strict 30-day grace period. After this 30-day period, all of your associated business data (emails, files, databases) will be permanently, irreversibly, and securely hard-deleted from our hosting infrastructure. We cannot recover data once this deletion process has occurred." xml:space="preserve">
-    <value>Ako odaberete otkazivanje Cloud-Hosted pretplate, vaš će račun ostati aktivan do kraja trenutnog obračunskog razdoblja. Nakon isteka vaše pretplate primjenjujemo strog 30-dnevni roka za otkazivanje. Nakon tog 30-dnevnog razdoblja, svi vaši povezani poslovni podaci (e-pošte, datoteke, baze podataka) trajno, neobrativo i sigurno bit će trajno izbrisani iz naše infrastrukture za hostanje. Podatke ne možemo oporaviti nakon što se taj proces brisanja dogodi.</value>
+    <value>Ako odaberete otkazivanje Cloud-Hosted pretplate, vaš će račun ostati aktivan do kraja trenutnog obračunskog razdoblja. Nakon isteka vaše pretplate primjenjujemo strogo 30-dnevno razdoblje počeka. Nakon tog 30-dnevnog razdoblja, svi vaši povezani poslovni podaci (e-pošta, datoteke, baze podataka) bit će trajno, nepovratno i sigurno izbrisani iz naše infrastrukture za hostanje. Podatke ne možemo oporaviti nakon što se taj proces brisanja dogodi.</value>
   </data>
   <data name="If you have any questions, concerns, or requests regarding this Privacy Policy or our data handling practices, please contact our executive team:" xml:space="preserve">
     <value>Ako imate bilo kakvih pitanja, zabrinutosti ili zahtjeva u vezi s ovom Politikom privatnosti ili našim praksama obrade podataka, slobodno kontaktirajte naše rukovodstvo:</value>
@@ -115,7 +115,7 @@
     <value>Bez prodaje podataka:</value>
   </data>
   <data name="No Hidden Telemetry:" xml:space="preserve">
-    <value>Nedostaje skrivena telemetrija:</value>
+    <value>Bez skrivene telemetrije:</value>
   </data>
   <data name="Our software solutions are designed without concealed telemetry, advertising trackers, or behavioral profiling mechanisms." xml:space="preserve">
     <value>Naša programska rješenja su projektirana bez skrivenog telemetrijskog praćenja, reklamnih pratilaca ili mehanizama ponašanja profila.</value>
@@ -139,7 +139,7 @@
     <value>Stripe, Inc.:</value>
   </data>
   <data name="Technical and Diagnostic Data:" xml:space="preserve">
-    <value>Tehnički i dijagnostki podaci:</value>
+    <value>Tehnički i dijagnostički podaci:</value>
   </data>
   <data name="The limited data we do collect is utilized solely for the following legitimate business purposes:" xml:space="preserve">
     <value>Ograničeni podaci koje prikupljamo koriste se isključivo za sljedeće legitimne poslovne svrhe:</value>
@@ -151,7 +151,7 @@
     <value>Za stvaranje vašeg računa, konfiguraciju odabrane implementacije (bilo da se radi o oblaku ili usklađivanju lokalne postavke) i autentifikaciju vašeg pristupa.</value>
   </data>
   <data name="To exercise any of these rights, please contact us using the information provided below or manage your preferences directly within your Aiursoft account dashboard." xml:space="preserve">
-    <value>Za ostvarivanje bilo koje od ovih prava, slobodno nas kontaktirajte koristeći informacije navedene ispod ili upravljajte svojim postavkama izravno unutar nadzorne ploče svog Aiursoft računa.</value>
+    <value>Za ostvarivanje bilo kojeg od ovih prava, slobodno nas kontaktirajte koristeći informacije navedene ispod ili upravljajte svojim postavkama izravno unutar nadzorne ploče svog Aiursoft računa.</value>
   </data>
   <data name="To facilitate our business relationship and manage your subscriptions, we collect the following limited categories of information:" xml:space="preserve">
     <value>Kako bismo olakšali naš poslovni odnos i upravljali vašim pretplatama, prikupljamo sljedeće ograničene kategorije podataka:</value>
@@ -160,7 +160,7 @@
     <value>Radi olakšavanja naplatne obrade pretplata i sigurnog obrađivanja plaćanja putem Stripea.</value>
   </data>
   <data name="To send you critical system notifications (such as scheduled maintenance alerts or downtime warnings), billing receipts, and responses to your technical support inquiries." xml:space="preserve">
-    <value>Za slanje kritičnih obavijesti sustava (poput upozorenja na planirano održavanje ili prekide rada), računa za naplatu i odgovora na vaša tehnička upita podrške.</value>
+    <value>Za slanje kritičnih obavijesti sustava (poput upozorenja na planirano održavanje ili prekide rada), računa za naplatu i odgovora na vaše tehničke upite podrške.</value>
   </data>
   <data name="Transaction Processing:" xml:space="preserve">
     <value>Obrada transakcija:</value>
@@ -196,7 +196,7 @@
     <value>Kada se registrirate za Aiursoftov komercijalni račun ili stupite u kontakt s našim prodajnim timom, prikupljamo potrebne kontaktne podatke, uključujući vaše ime, poslovnu e-poštu i naziv vaše tvrtke. Ovi podaci koriste se isključivo za upravljanje računom i komunikaciju.</value>
   </data>
   <data name="When you utilize our cloud-hosted infrastructure (such as Mailcow, Nextcloud, or Authentik instances managed on our servers), AIURSOFT LIMITED acts as a Data Processor. You remain the Data Controller. Infrastructure administrators may have technical access to hosted systems, databases, and backups. We restrict access to authorized personnel and service duties. Access to business content for a support request requires your explicit authorization, is limited to that request, and is revoked when the work ends." xml:space="preserve">
-    <value>Kad koristite našu infrastrukturu u oblaku (poput instanci Mailcow, Nextcloud ili Authentik koje upravljamo na našim poslužiteljima), AIURSOFT LIMITED djeluje kao obraditelj podataka. Vi ostajete voditelj podataka. Administratori infrastrukture mogu imati tehnički pristup hostiranim sustavima, bazama podataka i sigurnosnim kopijama. Pristup ograničavamo na ovlašteno osoblje i službene obveze. Pristup poslovnim sadržajima radi zahtjeva za podrhtku zahtijeva vašu eksplicitnu autorizaciju, ograničen je na taj zahtjev i otkazuje se kada posao završi.</value>
+    <value>Kad koristite našu infrastrukturu u oblaku (poput instanci Mailcow, Nextcloud ili Authentik kojima upravljamo na našim poslužiteljima), AIURSOFT LIMITED djeluje kao izvršitelj obrade podataka. Vi ostajete voditelj obrade podataka. Administratori infrastrukture mogu imati tehnički pristup hostiranim sustavima, bazama podataka i sigurnosnim kopijama. Pristup ograničavamo na ovlašteno osoblje i službene obveze. Pristup poslovnim sadržajima radi zahtjeva za podršku zahtijeva vašu eksplicitnu autorizaciju, ograničen je na taj zahtjev i opoziva se kada posao završi.</value>
   </data>
   <data name="When you visit our public-facing websites (e.g., aiursoft.com), our web servers automatically log standard technical information, such as your IP address, browser type, and access times. This data is utilized exclusively for security monitoring (e.g., preventing DDoS attacks), ensuring the stability of our web infrastructure, and basic, anonymized traffic analysis. We do not employ invasive third-party tracking cookies for behavioral advertising." xml:space="preserve">
     <value>Kada posjetite naše javne web stranice (npr. aiursoft.com), naši web poslužitelji automatski bilježe standardne tehničke informacije, poput vaše IP adrese, vrste preglednika i vremena pristupa. Ovi podaci koriste se isključivo za nadzor sigurnosti (npr. sprječavanje DDoS napada), osiguranje stabilnosti naše web infrastrukture i osnovnu, anonimiziranu analizu prometa. Ne koristimo invazivne kolačiće za praćenje trećih strana za ponašanje u svrhu oglašavanja.</value>

@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name="1. The Nature of Our Services" xml:space="preserve">
-    <value>1. Viernas tjänstes natur</value>
+    <value>1. Våra tjänsters karaktär</value>
   </data>
   <data name="10. Governing Law" xml:space="preserve">
     <value>10. Gällande lag</value>
@@ -43,7 +43,7 @@
     <value>6. Godtagbar användning</value>
   </data>
   <data name="7. Intellectual Property" xml:space="preserve">
-    <value>7. Upptäcktsrätt</value>
+    <value>7. Immateriella rättigheter</value>
   </data>
   <data name="8. Limitation of Liability" xml:space="preserve">
     <value>8. Ansvarsbegränsning</value>
@@ -106,7 +106,7 @@
     <value>Företagstjänster förlänger inte automatiskt den publicerade livscykeln för säkerhetsuppdateringar för en operativsystemsversion. Standardsupporten för AnduinOS 2.0 upphör i april 2031. Ditt serviceavtal anger vilka system som ingår, vilka enheter som stöds, vilka hanteringsintegrationer som ingår, underhållsansvar och tjänstens varaktighet.</value>
   </data>
   <data name="For On-Premise plans requiring a One-Time Setup Fee, this fee covers the manual labor of our architects (e.g., network configuration, Docker deployment, Yubikey integration). Setup fees are strictly non-refundable once the deployment and configuration process has commenced." xml:space="preserve">
-    <value>För lokala plan som kräver en engångsinstallation kostnad täcker denna avgift den manuella arbetet från våra arkitekter (t.ex. nätverkskonfiguration, Docker-distribution, Yubikey-integration). Installationavgifter är strikt ej återbetalda en gång installationen och konfigurationen har inletts.</value>
+    <value>För lokala planer som kräver en engångsavgift för installation täcker denna avgift det manuella arbetet från våra arkitekter (t.ex. nätverkskonfiguration, Docker-distribution, Yubikey-integration). Installationsavgifter är strikt ej återbetalningsbara när distributions- och konfigurationsprocessen väl har påbörjats.</value>
   </data>
   <data name="How to Cancel:" xml:space="preserve">
     <value>Så här avbokar du:</value>
@@ -136,7 +136,7 @@
     <value>Lokala plan (t.ex., Startup, Anpassat företag):</value>
   </data>
   <data name="One-Time Setup Fees:" xml:space="preserve">
-    <value>Enkel gångsinställningsavgifter:</value>
+    <value>Engångsavgifter för installation:</value>
   </data>
   <data name="Payment Processing:" xml:space="preserve">
     <value>Betalningsbearbetning:</value>
@@ -163,7 +163,7 @@
     <value>Programvaran är gratis:</value>
   </data>
   <data name="The software is deployed on your local servers or private cloud. You retain absolute physical control and ownership of your data (&quot;Own Your Data&quot;). Consequently, you are solely responsible for your underlying hardware, local network security, physical access control, and disaster recovery backups. Aiursoft&apos;s responsibility is limited to software-level maintenance, container updates, and technical support as defined in your plan." xml:space="preserve">
-    <value>Programvaran distribueras på dina lokala servrar eller privat moln. Du behåller absolut fysisk kontroll och äganderätt till dina data (&quot;Egen dina data&quot;). Därför är du ensam ansvarig för din underliggande hårdvara, lokalt nätverkssäkerhet, fysisk åtkomstkontroll och återställningsbackup vid katastrofer. Aiursofts ansvar är begränsat till underhåll på programvarunivå, containruppdateringar och teknisk support enligt din plan.</value>
+    <value>Programvaran distribueras på dina lokala servrar eller i ditt privata moln. Du behåller absolut fysisk kontroll och äganderätt till dina data ("Äg dina data"). Därför är du ensam ansvarig för din underliggande hårdvara, lokal nätverkssäkerhet, fysisk åtkomstkontroll och säkerhetskopior för katastrofåterställning. Aiursofts ansvar är begränsat till underhåll på programvarunivå, containeruppdateringar och teknisk support enligt din plan.</value>
   </data>
   <data name="The underlying open-source codes are subject to their respective licenses (e.g., MIT, GPL). You are free to inspect, modify, and distribute the code as permitted by those licenses." xml:space="preserve">
     <value>De underliggande källkoderna är föremål för deras respektive licenser (t.ex. MIT, GPL). Du får granska, ändra och distribuera koden enligt vad dessa licenser tillåter.</value>
@@ -181,7 +181,7 @@
     <value>Dessa regler för avbokning och icke-återbetalning gäller vid frivillig avbokning. De utesluter inte rättsmedel vid vår brist på att tillhandahålla de avtalade tjänsterna, åsidosätter inte de specifika åtagandena i ett tillämpligt tjänsteavtal eller begränsar rättigheter som inte kan uteslutas enligt tillämplig lag.</value>
   </data>
   <data name="To ensure uninterrupted service, our commercial plans operate on a recurring subscription basis." xml:space="preserve">
-    <value>För att säkerställa underhållsfri tjänst fungerar våra kommersiella plan på ett återkommande prenumerationsbaserat system.</value>
+    <value>För att säkerställa oavbruten tjänst fungerar våra kommersiella planer på återkommande prenumerationsbasis.</value>
   </data>
   <data name="To the maximum extent permitted by law, Aiursoft Limited shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits or revenues, whether incurred directly or indirectly, or any loss of data, use, goodwill, or other intangible losses, resulting from:" xml:space="preserve">
     <value>Inom den gräns som tillåts av lagen ska Aiursoft Limited inte ansvara för några indirekta, tillfälliga, speciella, följdskadade eller straffrättsliga skador, eller någon förlust av vinster eller intäkter, oavsett om de uppstått direkt eller indirekt, eller någon förlust av data, användning, goda relationer eller andra immateriella förluster, som följer av:</value>
@@ -205,7 +205,7 @@
     <value>Välkommen till Aiursoft. Vi är engagerade i att bära fram andan hos öppen källkod och fri mjukvara till varje företag och privatperson.</value>
   </data>
   <data name="What you are purchasing from Aiursoft is the hosting, automated deployment, maintenance, priority support, and enterprise integration of these tools." xml:space="preserve">
-    <value>Vad du köper från Aiursoft är värdet, automatiserad distribution, underhåll, prioriterad support och företagsintegration av dessa verktyg.</value>
+    <value>Det du köper från Aiursoft är hosting, automatiserad distribution, underhåll, prioriterad support och företagsintegration av dessa verktyg.</value>
   </data>
   <data name="Where a plan includes 7×24 on-call support, this means incident intake and escalation. The service agreement defines incident severity, response targets, support channels, maintenance windows, and exclusions. It does not guarantee immediate resolution or uninterrupted availability." xml:space="preserve">
     <value>Om en plan omfattar beredskap dygnet runt, alla dagar i veckan, innebär det att incidenter tas emot och eskaleras. Tjänsteavtalet definierar incidenternas allvarlighetsgrad, svarstider, supportkanaler, underhållsfönster och undantag. Det garanterar inte omedelbar lösning eller oavbruten tillgänglighet.</value>
@@ -220,7 +220,7 @@
     <value>Din tillgång till eller användning av eller otillräcklig tillgång till eller användning av tjänsterna.</value>
   </data>
   <data name="Your subscription will automatically renew at the end of each billing cycle (monthly or annually) unless you cancel it prior to the renewal date. You authorize us (via Stripe) to charge the applicable subscription fees to your payment method on file." xml:space="preserve">
-    <value>Din prenumeration förlängs automatiskt vid slutet av varje faktureringscykel (månadsvis eller årligen) om du inte avbryter den före återuppladdningsdatumet. Du godkänner att vi (via Stripe) debiterar de tillämpbara prenumerationsavgifterna till ditt sparade betalningsmedel.</value>
+    <value>Din prenumeration förnyas automatiskt vid slutet av varje faktureringscykel (månadsvis eller årsvis) om du inte säger upp den före förnyelsedatumet. Du ger oss (via Stripe) tillstånd att debitera tillämpliga prenumerationsavgifter på din sparade betalningsmetod.</value>
   </data>
 
 </root>

@@ -61,16 +61,16 @@
     <value>Aiursoft pruža rješenja za IT infrastrukturu poduzeća izgrađena na tehnologijama otvorenog koda (npr. Linux, Nextcloud, Mailcow, Authentik, GitLab).</value>
   </data>
   <data name="Aiursoft software, including deployment scripts and Template orchestration code, is provided under its published open-source licenses. Copyright ownership does not restrict the rights granted by those licenses. Third-party software retains its respective licenses. Aiursoft names, logos, and branding are separate from software licensing; modified distributions must not be presented as official products." xml:space="preserve">
-    <value>Aiursoft softver, uključujući skripte za implementaciju i kôd za orkestraciju predloška, dostavlja se pod njegovim objavljenim licencama otvorenog koda. Pravo vlasništva ne ograničava prava dodijeljena tim licencama. Softver trećih strana zadržava svoje respective licence. Imena, logotipi i brendiranje Aiursofta odvojeni su od licenciranja softvera; izmijenjene distribucije ne smiju se predstavljati kao službeni proizvodi.</value>
+    <value>Aiursoft softver, uključujući skripte za implementaciju i kôd za orkestraciju predloška, dostavlja se pod njegovim objavljenim licencama otvorenog koda. Autorsko pravo ne ograničava prava dodijeljena tim licencama. Softver trećih strana zadržava svoje pripadajuće licence. Imena, logotipi i brendiranje Aiursofta odvojeni su od licenciranja softvera; izmijenjene distribucije ne smiju se predstavljati kao službeni proizvodi.</value>
   </data>
   <data name="All fees are exclusive of applicable taxes, levies, or duties imposed by taxing authorities, and you shall be responsible for payment of all such taxes." xml:space="preserve">
     <value>Sve naknade ne uključuju primjenjive poreze, dažbine ili carine koje nameću poreski organi, a vi ste odgovorni za plaćanje svih takvih poreza.</value>
   </data>
   <data name="All payments are securely processed by our third-party payment gateway, Stripe. Aiursoft does not collect, process, or store your full credit card information on our servers." xml:space="preserve">
-    <value>Svi plaćaji se sigurno obrađuju putem našeg platnog pravca treće strane, Stripe. Aiursoft ne prikuplja, ne obrađuje i ne pohranjuje vaše puno podatke o kreditnoj kartici na našim poslužiteljima.</value>
+    <value>Sva plaćanja sigurno se obrađuju putem našeg platnog pristupnika treće strane, Stripe. Aiursoft ne prikuplja, ne obrađuje i ne pohranjuje vaše potpune podatke o kreditnoj kartici na našim poslužiteljima.</value>
   </data>
   <data name="An isolated deployment requires local packages, models, identity services, and other dependencies. Hosted email, cloud management, and external model APIs require connectivity and are outside the isolated environment. These services and their data flows must be agreed before activation." xml:space="preserve">
-    <value>Izolirano razvrstavanje zahtijeva lokalne pakete, modele, usluge identiteta i druge ovisnosti. Hostani e-pošta, upravljanje oblakom i vanjske API-jeve modela zahtijevaju povezanost i nalaze se izvan izoliranog okruženja. Ove usluge i njihovi tokovi podataka moraju se dogovoriti prije aktivacije.</value>
+    <value>Izolirana implementacija zahtijeva lokalne pakete, modele, usluge identiteta i druge ovisnosti. Hostana e-pošta, upravljanje u oblaku i vanjski API-ji modela zahtijevaju povezanost i nalaze se izvan izoliranog okruženja. Ove usluge i njihovi tokovi podataka moraju se dogovoriti prije aktivacije.</value>
   </data>
   <data name="Any unauthorized access to your on-premise servers (for Startup/Enterprise plans)." xml:space="preserve">
     <value>Bilo koji neovlašten pristup vašim poslužiteljima u lokalnom okruženju (za Startup/Enterprise planove).</value>
@@ -82,7 +82,7 @@
     <value>Automatsko obnavljanje:</value>
   </data>
   <data name="Certain features, such as offline AI Knowledge Base construction or hardware-based Zero Trust authentication, may require physical hardware (e.g., NVIDIA GPUs, YubiKeys). Unless explicitly stated in a custom enterprise contract, you are responsible for procuring this hardware directly from the respective manufacturers. Aiursoft acts solely as the software integration provider." xml:space="preserve">
-    <value>Neke značajke, poput izgradnje offline AI baze znanja ili hardverske Zero Trust autentifikacije, mogu zahtijevati fizičku hardversku opremu (npr. NVIDIA GPU-ovi, YubiKeys). Osim ako to nije izričito navedeno u ugovoru o prilagođenim poduzećima, odgovorni ste za nabavu ove opreme izravno od odgovarajućih proizvođača. Aiursoft djeluje isključivo kao pružatelj usluga integracije softvera.</value>
+    <value>Neke značajke, poput izgradnje offline AI baze znanja ili hardverske Zero Trust autentifikacije, mogu zahtijevati fizičku hardversku opremu (npr. NVIDIA GPU-ove, YubiKey ključeve). Osim ako to nije izričito navedeno u prilagođenom ugovoru za poduzeća, odgovorni ste za nabavu ove opreme izravno od odgovarajućih proizvođača. Aiursoft djeluje isključivo kao pružatelj usluga integracije softvera.</value>
   </data>
   <data name="Cloud-Hosted Plans (e.g., Core):" xml:space="preserve">
     <value>Planovi s cloud hostingom (npr. Core):</value>
@@ -139,7 +139,7 @@
     <value>Naplata po korisniku:</value>
   </data>
   <data name="Subscription fees are calculated based on the number of active users/accounts managed within your Aiursoft Identity Gateway per billing cycle." xml:space="preserve">
-    <value>Naknade za pretplatu izračunavaju se na temelju broja aktivnih korisnika/r računa upravljanih unutar vašeg Aiursoft Identity Gatewayja po obračunskom ciklusu.</value>
+    <value>Naknade za pretplatu izračunavaju se na temelju broja aktivnih korisnika/računa kojima se upravlja unutar vašeg Aiursoft Identity Gatewayja po obračunskom ciklusu.</value>
   </data>
   <data name="Taxes:" xml:space="preserve">
     <value>Porezi:</value>
@@ -160,37 +160,37 @@
     <value>Podložni izvorni kodovi podliježu njihovim odredbama licenci (npr. MIT, GPL). Slobodni ste pregledati, izmijeniti i distribuirati kod kako to dopuštaju te licence.</value>
   </data>
   <data name="These Terms of Service (&quot;Terms&quot;) govern your access to and use of the Aiursoft website, products, and subscription services, including but not limited to Aiursoft Substratum (Core, Startup, and Enterprise plans) (collectively, the &quot;Services&quot;). By registering for an account or purchasing a subscription, you agree to be bound by these Terms." xml:space="preserve">
-    <value>Ove Usluge (\&quot;Usluge\&quot;) uređuju vaš pristup i korištenje Aiursoftove web stranice, proizvoda i pretplatničkih usluga, uključujući, ali ne ograničavajući se na Aiursoft Substratum (planovi Core, Startup i Enterprise) (zajedno, \&quot;Usluge\&quot;). Registriranjem računa ili kupnjom pretplate, slažete se da budete vezani ovim Uslugama.</value>
+    <value>Ovi Uvjeti korištenja („Uvjeti“) uređuju vaš pristup i korištenje Aiursoftove web stranice, proizvoda i pretplatničkih usluga, uključujući, ali ne ograničavajući se na Aiursoft Substratum (planovi Core, Startup i Enterprise) (zajedno, „Usluge“). Registriranjem računa ili kupnjom pretplate slažete se da vas ovi Uvjeti obvezuju.</value>
   </data>
   <data name="These Terms shall be governed by and construed in accordance with the laws of the Hong Kong Special Administrative Region, without regard to its conflict of law provisions." xml:space="preserve">
-    <value>Ove se Uvjeti primjenjuju i tumače u skladu s propisima Posebne administrativne regije Hong Kong, uz iznimku odredbi o sukobu zakona.</value>
+    <value>Ovi se Uvjeti primjenjuju i tumače u skladu s propisima Posebne administrativne regije Hong Kong, uz iznimku odredbi o sukobu zakona.</value>
   </data>
   <data name="These cancellation and non-refund rules apply to voluntary cancellation. They do not exclude remedies for our failure to provide the agreed services, override the specific commitments in an applicable service agreement, or limit rights that cannot be excluded under applicable law." xml:space="preserve">
-    <value>Ova pravila o otkazivanju i neoporezivosti primjenjuju se na dobrovoljno otkazivanje. Ona ne isključuju pravne lijekove za naš neuspjeh u pružanju dogovorenih usluga, ne nadjačavaju specifične obveze u primjenjivom ugovoru o usluzi niti ne ograničavaju prava koja se ne mogu isključiti prema primjenjivom zakonu.</value>
+    <value>Ova pravila o otkazivanju i nepovratu sredstava primjenjuju se na dobrovoljno otkazivanje. Ona ne isključuju pravne lijekove za naš neuspjeh u pružanju dogovorenih usluga, ne nadjačavaju specifične obveze u primjenjivom ugovoru o usluzi niti ograničavaju prava koja se ne mogu isključiti prema primjenjivom zakonu.</value>
   </data>
   <data name="To ensure uninterrupted service, our commercial plans operate on a recurring subscription basis." xml:space="preserve">
     <value>Kako bismo osigurali neprekinutu uslugu, naši komercijalni planovi rade na temelju ponovljivog pretplatničkog modela.</value>
   </data>
   <data name="To the maximum extent permitted by law, Aiursoft Limited shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits or revenues, whether incurred directly or indirectly, or any loss of data, use, goodwill, or other intangible losses, resulting from:" xml:space="preserve">
-    <value>U najvećoj mjeri koju dopušta zakon, Aiursoft Limited ne smije biti odgovorna za bilo kakvu neizravnu, slučajnu, posebnu, posljedičnu ili kaznenu štetu, niti za bilo kakvu gubitak profita ili prihoda, bilo da je nastao izravno ili neizravno, niti za bilo kakav gubitak podataka, upotrebe, dobrog imena ili drugih nematerijalnih gubitaka, nastalih iz:</value>
+    <value>U najvećoj mjeri koju dopušta zakon, Aiursoft Limited neće biti odgovoran za bilo kakvu neizravnu, slučajnu, posebnu, posljedičnu ili kaznenu štetu, niti za bilo kakav gubitak profita ili prihoda, bilo da je nastao izravno ili neizravno, niti za bilo kakav gubitak podataka, upotrebe, dobrog imena ili drugih nematerijalnih gubitaka, nastalih iz:</value>
   </data>
   <data name="Use our Cloud-Hosted email services (Mailcow) to send unsolicited spam or conduct phishing campaigns. Violation of this rule will result in immediate account termination without refund." xml:space="preserve">
-    <value>Ne smijete koristiti naše usluge e-pošte na oblaku (Mailcow) za slanje neželjene pošte (spama) ili provođenje kampanja ribolova (phishing). Kršenje ovog pravila rezultirat će trenutnim raskidom računa bez povrata novca.</value>
+    <value>Koristiti naše usluge e-pošte u oblaku (Mailcow) za slanje neželjene pošte (spama) ili provođenje phishing kampanja. Kršenje ovog pravila rezultirat će trenutnim raskidom računa bez povrata novca.</value>
   </data>
   <data name="Use the Services to conduct any illegal, fraudulent, or malicious activities." xml:space="preserve">
-    <value>Koristiti Usluge za obavljanje bilo kakvih nezakonitih, prevarenčkih ili zlonamjernih aktivnosti.</value>
+    <value>Koristiti Usluge za obavljanje bilo kakvih nezakonitih, prijevarnih ili zlonamjernih aktivnosti.</value>
   </data>
   <data name="We do not provide refunds or credits for any partial-month subscription periods, or for user accounts that were provisioned but remained inactive." xml:space="preserve">
-    <value>Ne nudimo povrate novca niti kredite za bilo koje dijelomjesečne pretplatničke razdoblja, niti za korisničke račune koji su aktivirani, ali su ostali neaktivni.</value>
+    <value>Ne nudimo povrate novca niti kredite za bilo koja djelomična mjesečna pretplatnička razdoblja, niti za korisničke račune koji su aktivirani, ali su ostali neaktivni.</value>
   </data>
   <data name="We may revise these Terms from time to time to better reflect changes to the law, new regulatory requirements, or improvements made to our Services. If an update affects your use of the Services or your legal rights as a user of our Services, we’ll notify you prior to the update&apos;s effective date by sending an email to the account owner." xml:space="preserve">
-    <value>Možemo izmijeniti ove Uvjete od vremena do vremena kako bismo bolje odražili promjene u zakonodavstvu, nove regulatorne zahtjeve ili poboljšanja napravljena u našim Uslugama. Ako ažuriranje utječe na vaše korištenje Usluga ili na vaše pravne prava kao korisnika naših Usluga, obavijestit ćemo vas prije datuma stupanja na snagu ažuriranja slanjem e-pošte vlasniku računa.</value>
+    <value>Možemo povremeno izmijeniti ove Uvjete kako bismo bolje odražili promjene u zakonodavstvu, nove regulatorne zahtjeve ili poboljšanja napravljena u našim Uslugama. Ako ažuriranje utječe na vaše korištenje Usluga ili na vaša zakonska prava kao korisnika naših Usluga, obavijestit ćemo vas prije datuma stupanja na snagu ažuriranja slanjem e-pošte vlasniku računa.</value>
   </data>
   <data name="We offer different tiers of deployment to suit your business needs:" xml:space="preserve">
-    <value>Nudrujemo različite razine implementacije kako bismo odgovorili na potrebe vašeg poslovanja:</value>
+    <value>Nudimo različite razine implementacije kako bismo odgovorili na potrebe vašeg poslovanja:</value>
   </data>
   <data name="Welcome to Aiursoft. We are dedicated to bringing the spirit of open-source and free software to every enterprise and individual." xml:space="preserve">
-    <value>Dobrodošli na Aiursoft. Posvećeni smo donesenju duha otvorenog izvora i besplatnog softvera svakom poduzeću i pojedinцу.</value>
+    <value>Dobrodošli u Aiursoft. Posvećeni smo donošenju duha otvorenog koda i slobodnog softvera svakom poduzeću i pojedincu.</value>
   </data>
   <data name="What you are purchasing from Aiursoft is the hosting, automated deployment, maintenance, priority support, and enterprise integration of these tools." xml:space="preserve">
     <value>Ono što kupujete od Aiursofta je hosting, automatsko postavljanje, održavanje, podrška s prioritetom i integracija u poduzeće ovih alata.</value>
@@ -205,10 +205,10 @@
     <value>Možete otkazati svoju pretplatu u bilo kojem trenutku putem svog Aiursoft Billing Dashboarda ili kontaktiranjem našeg tima za podršku.</value>
   </data>
   <data name="Your access to or use of or inability to access or use the Services." xml:space="preserve">
-    <value>Vaš pristup Uslugama ili korištenje Usługa ili nemogućnost pristupa ili korištenja Usługa.</value>
+    <value>Vaš pristup Uslugama ili korištenje Usluga ili nemogućnost pristupa ili korištenja Usluga.</value>
   </data>
   <data name="Your subscription will automatically renew at the end of each billing cycle (monthly or annually) unless you cancel it prior to the renewal date. You authorize us (via Stripe) to charge the applicable subscription fees to your payment method on file." xml:space="preserve">
-    <value>Vaša pretplata će se automatski obnoviti na kraju svakog obračunskog razdoblja (mjesečno ili godišnje) osim ako je ne otkažete prije datuma obnove. Ovlaštavate nas (kroz Stripe) da naplatimo primjenjive pretplatne naknade na vašu način plaćanja na evidenciji.</value>
+    <value>Vaša pretplata će se automatski obnoviti na kraju svakog obračunskog razdoblja (mjesečno ili godišnje) osim ako je ne otkažete prije datuma obnove. Ovlaštavate nas (putem Stripea) da naplatimo primjenjive pretplatne naknade s vašeg pohranjenog načina plaćanja.</value>
   </data>
 
 </root>

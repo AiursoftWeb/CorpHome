@@ -25,7 +25,7 @@
     <value>Posvećeni CorpHome ključ aplikacije s dozvolom za kreiranje incidenta; praćenje e-poštom također zahtijeva dozvole za upit i ublažavanje.</value>
   </data>
   <data name="A staff email mitigates all matching earlier submissions within this window (1–30 days). Later submissions require a new follow-up." xml:space="preserve">
-    <value>E-mail zaposlenika ublažava sva prethodna podudarna prijava unutar ovog prozora (1–30 dana). Kasnija prijava zahtijeva novo praćenje.</value>
+    <value>E-poruka zaposlenika ublažava sve prethodne podudarne prijave unutar ovog razdoblja (1–30 dana). Kasnije prijave zahtijevaju novo praćenje.</value>
   </data>
   <data name="AlertCenter application API key" xml:space="preserve">
     <value>API ključ AlertCenter aplikacije</value>
@@ -40,10 +40,10 @@
     <value>Dozvoli korisnicima da prilagode svoje nadimke na stranici za upravljanje profilom.</value>
   </data>
   <data name="Allowed contact follow-up senders" xml:space="preserve">
-    <value>Dopušteni pošiljatelji za kontaktne praćenja</value>
+    <value>Dopušteni pošiljatelji za praćenje kontakata</value>
   </data>
   <data name="Automatically mitigate contacts after email follow-up" xml:space="preserve">
-    <value>Automatski ublažiti kontakte nakon e-pošte praćenja</value>
+    <value>Automatski ublaži kontakte nakon praćenja e-poštom</value>
   </data>
   <data name="Baidu Verification Key" xml:space="preserve">
     <value>Baidu ključ za provjeru</value>
@@ -112,10 +112,10 @@
     <value>Čita posvećeni IMAPS sandučić koji prima kopije praćenja od osoblja. Poštanski poslužitelj mora ograničiti dostavu na ovjereno interno osoblje. Zahtijeva integraciju s AlertCentrom.</value>
   </data>
   <data name="Send new contact submissions to AlertCenter as sev3 incidents. Disabling pauses delivery; pending submissions are retained." xml:space="preserve">
-    <value>Pošaljite nove prijedloge kontakata u AlertCenter kao sev3 incidente. Onemogućavanjem se isporuka privremeno obustavlja; čeka se na predaju prijedloga.</value>
+    <value>Pošaljite nove prijave kontakata u AlertCenter kao sev3 incidente. Onemogućavanjem se isporuka privremeno obustavlja; prijave na čekanju se zadržavaju.</value>
   </data>
   <data name="Show Aoji Airlines in the trusted partners section." xml:space="preserve">
-    <value>Prikaži Aoji Airlines u odjeljku povjerenih partnera.</value>
+    <value>Prikaži Aoji Airlines u odjeljku pouzdanih partnera.</value>
   </data>
   <data name="Show Chopinsight in the trusted partners section." xml:space="preserve">
     <value>Prikaži Chopinsight u odjeljku pouzdanih partnera.</value>
@@ -166,13 +166,13 @@
     <value>Naziv brenda prikazan u podnožju.</value>
   </data>
   <data name="The company name displayed when the page language is Simplified Chinese. Leave empty to use the default brand name." xml:space="preserve">
-    <value>Naziv tvrtke prikazan kada je jezik stranice pojednostavljeni kineski. Ostavite prazno za korištenje zadane nazive brenda.</value>
+    <value>Naziv tvrtke prikazan kada je jezik stranice pojednostavljeni kineski. Ostavite prazno za korištenje zadanog naziva brenda.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
     <value>Logo projekta prikazan u navigacijskoj traci i podnožju. Podržani formati: jpg, png, svg.</value>
   </data>
   <data name="The name of the project displayed in the frontend." xml:space="preserve">
-    <value>Ime projekta prikazano na prednjoj strani.</value>
+    <value>Naziv projekta prikazan na korisničkom sučelju (frontendu).</value>
   </data>
   <data name="The public HTTP(S) base URL used for contact follow-up links." xml:space="preserve">
     <value>Javna HTTP(S) osnovna URL adresa koja se koristi za veze za praćenje kontakata.</value>

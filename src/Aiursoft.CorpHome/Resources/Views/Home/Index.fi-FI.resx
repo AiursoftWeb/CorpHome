@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name=" tailored to your business needs" xml:space="preserve">
-    <value>sovitettu yrityksen tarpeisiisi</value>
+    <value>sovitettu yrityksesi tarpeisiin</value>
   </data>
   <data name="&quot;Fire-and-forget&quot; support for long-running tasks (like emails or AI), featuring a GUI for queue management, parallel processing, and cancellation." xml:space="preserve">
     <value>Tuki pitkäkestoisille tehtäville (esimerkiksi sähköposteille tai AI:lle), jossa on käyttöliittymä jonon hallintaan, rinnakkaisprosessointiin ja peruutukseen.</value>
@@ -43,7 +43,7 @@
     <value>Valmis ratkaisu käyttäjätunnistukseen ja profiilin hallintaan heti käyttöönoton yhteydessä.</value>
   </data>
   <data name="A complete solution for user authentication and profile management." xml:space="preserve">
-    <value>Täydellinen ratkaisu käyttäjäauthentikaatioon ja profiilin hallintaan.</value>
+    <value>Täydellinen ratkaisu käyttäjätunnistukseen ja profiilin hallintaan.</value>
   </data>
   <data name="A fully responsive layout that looks great on both desktop and mobile devices." xml:space="preserve">
     <value>Täysin responsiivinen ulkoasu, joka näyttää erinomaiselta sekä työpöytä- että mobiililaitteilla.</value>
@@ -58,7 +58,7 @@
     <value>Tekoälyn aika</value>
   </data>
   <data name="AI Knowledge Base construction" xml:space="preserve">
-    <value>Tietämyssuunnitelman rakentaminen tekoälyn avulla</value>
+    <value>Tekoälypohjaisen tietämyskannan rakentaminen</value>
   </data>
   <data name="AI Readable" xml:space="preserve">
     <value>AI-luettava</value>
@@ -97,7 +97,7 @@
     <value>Aiursoft Template on ratkaiseva valintamme yritysprojekteihin! Se on rakennettu kehittäjille ja on kevyt mutta tehokas. Voimme ohittaa kaiken valmiin koodin todennukseen ja käyttäjien hallintaan.</value>
   </data>
   <data name="Aiursoft is dedicated to bringing the spirit of Open-source and free software to every enterprise and individual." xml:space="preserve">
-    <value>Aiursoft on sitoutunut tuomaan avoimen lähdekoodin ja vapaan ohjelmiston henki jokaiseen yritykseen ja yksittäiseen käyttäjään.</value>
+    <value>Aiursoft on sitoutunut tuomaan avoimen lähdekoodin ja vapaan ohjelmiston hengen jokaiseen yritykseen ja yksittäiseen käyttäjään.</value>
   </data>
   <data name="All Aiursoft servers are sourced from Voxihost. We help clients land on Voxihost infrastructure." xml:space="preserve">
     <value>Kaikki Aiursoftin palvelimet hankitaan Voxihostilta. Autamme asiakkaita siirtymään Voxihostin infrastruktuuriin.</value>
@@ -169,7 +169,7 @@
     <value>Automaattisesti synkronoi OpenID-roolit. Yhdenmukainen sääntöhallinta.</value>
   </data>
   <data name="Background Job Processing" xml:space="preserve">
-    <value>Taustakäyttöön prosessointi</value>
+    <value>Taustatehtävien käsittely</value>
   </data>
   <data name="Beginner Friendly" xml:space="preserve">
     <value>Aloittelijalle ystävällinen</value>
@@ -190,7 +190,7 @@
     <value>Rakenna oma paikallinen tietokantasi</value>
   </data>
   <data name="Build once, run anywhere. Fully containerized architecture." xml:space="preserve">
-    <value>Rakenna kerran, suorita missä tahansa. Täysin säiliöön paketoidu arkkitehtuuri.</value>
+    <value>Rakenna kerran, suorita missä tahansa. Täysin kontitettu arkkitehtuuri.</value>
   </data>
   <data name="Build your next big thing," xml:space="preserve">
     <value>Rakenna seuraava suuri juttusi,</value>
@@ -199,7 +199,7 @@
     <value>Rakenna omat intranet-ohjelmistolähteet nopeuttaaksesi noudattamista ja lyhentääksesi päivitysten käsittelyaikaa.</value>
   </data>
   <data name="Building Rock-Solid Enterprise" xml:space="preserve">
-    <value>Rakennetaan kalliista kiinteää yritysrakennetta</value>
+    <value>Rakennetaan vankkaa yritysperustaa</value>
   </data>
   <data name="Built for engineers who care about quality." xml:space="preserve">
     <value>Suunniteltu insinööreille, jotka arvostavat laatua.</value>
@@ -211,7 +211,7 @@
     <value>Luotu Aiursoft Template -työkalulla</value>
   </data>
   <data name="Built with enterprise-grade yet easy-to-learn native C#." xml:space="preserve">
-    <value>Rakennettu yritystason, mutta helppokäyttöisen, luonnollisen C#-kielellä.</value>
+    <value>Rakennettu yritystason, mutta helposti opittavalla natiivilla C#-kielellä.</value>
   </data>
   <data name="Built-in" xml:space="preserve">
     <value>Sisäänrakennettu</value>
@@ -241,7 +241,7 @@
     <value>Sisältää Docker-tukea yksinkertaistettuja ja yhdenmukaisia käyttöönottoja varten.</value>
   </data>
   <data name="Comes with full Docker support for simplified, consistent, and reliable deployments." xml:space="preserve">
-    <value>Tukee täysin Docker-ympäristöä, mikä helpottaa, tehostaa ja luotettavistaa käyttöönottoa.</value>
+    <value>Sisältää täyden Docker-tuen yksinkertaistettuja, johdonmukaisia ja luotettavia käyttöönottoja varten.</value>
   </data>
   <data name="Comes with strict unit tests, making test-driven development easy." xml:space="preserve">
     <value>Sisältää tiukat yksikkötestit, mikä tekee testiin perustuvan kehityksen helpoksi.</value>
@@ -262,7 +262,7 @@
     <value>Kattava dokumentaatio</value>
   </data>
   <data name="Comprehensive usage tutorials in both English and Chinese." xml:space="preserve">
-    <value>Kattavat käyttöopastot sekä englanniksi että kiinaksi.</value>
+    <value>Kattavat käyttöoppaat sekä englanniksi että kiinaksi.</value>
   </data>
   <data name="Concise Docs" xml:space="preserve">
     <value>Tiivistetty dokumentaatio</value>
@@ -337,7 +337,7 @@
     <value>DevOps-ystävällinen</value>
   </data>
   <data name="Develop exclusively in UTC while the system automatically converts and displays dates in the user&apos;s local time zone." xml:space="preserve">
-    <value>Kehitä vain UTC:lla, kunnes järjestelmä muuntaa ja näyttää päivämäärät käyttäjän paikalliseen aikavyöhön automaattisesti.</value>
+    <value>Kehitä yksinomaan UTC-ajassa, samalla kun järjestelmä muuntaa ja näyttää päivämäärät automaattisesti käyttäjän paikallisella aikavyöhykkeellä.</value>
   </data>
   <data name="Developer Experience" xml:space="preserve">
     <value>Kehittäjäkokemus</value>
@@ -355,13 +355,13 @@
     <value>Dockeröity käyttöönottoa varten</value>
   </data>
   <data name="Dockerized for Easy Deployment" xml:space="preserve">
-    <value>Docker-keittävä helppokäyttöinen käyttöönotto</value>
+    <value>Docker-kontitettu helppoa käyttöönottoa varten</value>
   </data>
   <data name="Dynamic Navigation Bar" xml:space="preserve">
     <value>Dynaaminen navigointipalkki</value>
   </data>
   <data name="Easily achieve zero-trust and hardware-level security based on Yubico hardware keys." xml:space="preserve">
-    <value>Saavuta helposti nollaluottamus- ja laitepohjainen turvallisuus Yubico-laitteavaimien avulla.</value>
+    <value>Saavuta helposti nollaluottamus- ja laitetason tietoturva Yubico-laiteavaimien avulla.</value>
   </data>
   <data name="Easily switch between database providers, including SQLite, MySQL, SQL Server, and an in-memory database for testing." xml:space="preserve">
     <value>Vaihda helposti tietokantapalvelimia, mukaan lukien SQLite, MySQL, SQL Server ja muistitietokanta testaamista varten.</value>
@@ -463,7 +463,7 @@
     <value>Täysin avoimen lähdekoodin</value>
   </data>
   <data name="Full stack open source. Completely free software, no paid features. Built entirely on open standards." xml:space="preserve">
-    <value>Koko pinnoite avoimen lähdekoodin. Täysin ilmaista ohjelmistoa, ei maksullisia ominaisuuksia. Rakennettu täysin avoimien standardeiden pohjalta.</value>
+    <value>Koko pino avoimen lähdekoodin. Täysin vapaata ohjelmistoa, ei maksullisia ominaisuuksia. Rakennettu täysin avoimien standardien pohjalta.</value>
   </data>
   <data name="Fully Offline" xml:space="preserve">
     <value>Täysin offline</value>
@@ -472,7 +472,7 @@
     <value>Aloita</value>
   </data>
   <data name="Get a public cloud-like experience while hosting your applications in your own server." xml:space="preserve">
-    <value>Kokoa julkinen pilvipalvelu omalla palvelimellasi juuri nyt.</value>
+    <value>Saat julkisen pilven kaltaisen käyttökokemuksen isännöidessäsi sovelluksiasi omalla palvelimellasi.</value>
   </data>
   <data name="Get unified endpoint management (UEM), identity management (IAM), and collaboration tools (OA) in one package. All on your local servers!" xml:space="preserve">
     <value>Hanki yhdistetty päätelaitteiden hallinta (UEM), identiteettien hallinta (IAM) ja yhteistyötyökalut (OA) yhden paketin muodossa. Kaikki omilla paikallisilla palvelimillasi!</value>
@@ -487,7 +487,7 @@
     <value>Kansainvälinen skaala</value>
   </data>
   <data name="Go global without extra effort." xml:space="preserve">
-    <value>Mene globaaliin ilman lisäpainauteen.</value>
+    <value>Laajene kansainvälisesti ilman ylimääräistä vaivaa.</value>
   </data>
   <data name="Go to Dashboard" xml:space="preserve">
     <value>Siirry kojelautaan</value>
@@ -496,7 +496,7 @@
     <value>Käsittele toistuvia tehtäviä, kuten siivouksen ja synkronoinnin, laajalla käyttöliittymällä suoritushistorian ja lokien seurantaan.</value>
   </data>
   <data name="Hands-on tutorials suitable for computer science interns." xml:space="preserve">
-    <value>Käytännön opetusohjelmat tietotekniikan opiskelijavalmistukselle.</value>
+    <value>Käytännön oppaat, jotka sopivat tietotekniikan harjoittelijoille.</value>
   </data>
   <data name="Hardware-Level Security" xml:space="preserve">
     <value>Laitepohjainen turvallisuus</value>
@@ -523,7 +523,7 @@
     <value>Kuinka otan sovellukseni käyttöön?</value>
   </data>
   <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a template; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
-    <value>Loin Aiursoft Template, koska olin väsynyt asentamaan samoja Auth-, Log- ja CI/CD-pipelineja jokaiseen uuteen yritysprojektiin. Tämä ei ole vain malli; se on tiivistettyä parasta käytäntöä vuosien ajan korkean suorituskyvyn tuotantoympäristöissä. Se mahdollistaa tiimini sivuuttamaan tylsän asennuksen ja siirtyä suoraan liiketoimintalogiikkaan.</value>
+    <value>Loin Aiursoft Templaten, koska olin kyllästynyt määrittämään samat Auth-, Log- ja CI/CD-putket jokaiselle uudelle yritysprojektille. Tämä ei ole vain malli; se on kiteytettyjä parhaita käytäntöjä vuosien korkean samanaikaisuuden tuotantoympäristöistä. Sen ansiosta tiimini voi ohittaa tylsän asennuksen ja siirtyä suoraan liiketoimintalogiikkaan.</value>
   </data>
   <data name="IDE Support" xml:space="preserve">
     <value>IDE-tuki</value>
@@ -535,7 +535,7 @@
     <value>Sisältyy</value>
   </data>
   <data name="Includes Collaboration + Email + Identity Gateway" xml:space="preserve">
-    <value>Sisältää yhteistyön + sähköpostin + identiteettioven</value>
+    <value>Sisältää yhteistyön + sähköpostin + identiteettiyhdyskäytävän</value>
   </data>
   <data name="Includes Tutorials" xml:space="preserve">
     <value>Sisältää opetusmateriaaleja</value>
@@ -577,7 +577,7 @@
     <value>Live Demo</value>
   </data>
   <data name="Local LLM Deployment" xml:space="preserve">
-    <value>Paikallinen LLM-työnnäytös</value>
+    <value>Paikallinen LLM-käyttöönotto</value>
   </data>
   <data name="MDM based device compliance" xml:space="preserve">
     <value>MDM-pohjainen laitevaatimustenmukaisuus</value>
@@ -601,7 +601,7 @@
     <value>Enintään 150 tiliä</value>
   </data>
   <data name="Meet industry compliance requirements with auditable configurations and enterprise-grade controls." xml:space="preserve">
-    <value>Tytä alan vaatimukset tarkastettavilla määrityksillä ja yritystason hallintakeinoilla.</value>
+    <value>Täytä alan vaatimukset tarkastettavilla määrityksillä ja yritystason hallintakeinoilla.</value>
   </data>
   <data name="Models are validated on both client and server sides based on data annotations." xml:space="preserve">
     <value>Mallit tarkistetaan molemmilla puolilla, asiakas- ja palvelinpuolella, tietojen annotaatioiden perusteella.</value>
@@ -610,7 +610,7 @@
     <value>Moni-tietokanta</value>
   </data>
   <data name="Multiple Database Provider Support" xml:space="preserve">
-    <value>Useita tietokantapalvelintukea</value>
+    <value>Useiden tietokantapalveluntarjoajien tuki</value>
   </data>
   <data name="Multiple Database Support" xml:space="preserve">
     <value>Usean tietokannan tuki</value>
@@ -628,7 +628,7 @@
     <value>Nextcloud</value>
   </data>
   <data name="No dependency on any cloud vendor. Run anywhere, any time." xml:space="preserve">
-    <value>Ei riippuvuutta mihinkään pilviliittymään. Suorita missä tahansa, milloin tahansa.</value>
+    <value>Ei riippuvuutta mihinkään pilvipalveluntarjoajaan. Suorita missä tahansa, milloin tahansa.</value>
   </data>
   <data name="Offline Capable" xml:space="preserve">
     <value>Offline-kelpoisuus</value>
@@ -679,7 +679,7 @@
     <value>Hallitse omia tietojasi</value>
   </data>
   <data name="Paving the Way for Your Business." xml:space="preserve">
-    <value>Tienaa liiketoimintasi.</value>
+    <value>Tasoittaa tietä liiketoiminnallesi.</value>
   </data>
   <data name="Polls" xml:space="preserve">
     <value>Kyselyt</value>
@@ -691,7 +691,7 @@
     <value>Hinnat</value>
   </data>
   <data name="Private Package Repository" xml:space="preserve">
-    <value>Yksityinen pakettilohko</value>
+    <value>Yksityinen pakettivarasto</value>
   </data>
   <data name="Purchase Now" xml:space="preserve">
     <value>Osta nyt</value>
@@ -736,7 +736,7 @@
     <value>Saumaton integrointi minkä tahansa OIDC-tarjoajan kanssa.</value>
   </data>
   <data name="Seamlessly integrate with any OpenID Connect provider, with automatic role synchronization." xml:space="preserve">
-    <value>Saatumattomasti integroi minkä tahansa OpenID Connect -palveluntarjoajan kanssa, automaattisen roolisynkronoinnin avulla.</value>
+    <value>Integroi saumattomasti minkä tahansa OpenID Connect -palveluntarjoajan kanssa automaattisella roolisynkronoinnilla.</value>
   </data>
   <data name="Security First" xml:space="preserve">
     <value>Turvallisuus ensisijaisena</value>
@@ -769,7 +769,7 @@
     <value>Standard OpenID</value>
   </data>
   <data name="Standard implementation. Switch providers without compilation." xml:space="preserve">
-    <value>Standardityympäristö. Vaihda tarjoajia ilman käännöstä.</value>
+    <value>Standarditoteutus. Vaihda palveluntarjoajaa ilman uudelleenkääntämistä.</value>
   </data>
   <data name="Start Shipping Value." xml:space="preserve">
     <value>Aloita arvon toimittaminen.</value>
@@ -793,7 +793,7 @@
     <value>Strateginen kumppani</value>
   </data>
   <data name="Strengthen your business with flexible Open Source projects that run by Aiursoft." xml:space="preserve">
-    <value>Vahvista yritystäsi joustavilla Aiursoftin ylläpitämällä avoimen lähdekoodin projekteilla.</value>
+    <value>Vahvista yritystäsi joustavilla Aiursoftin ylläpitämillä avoimen lähdekoodin projekteilla.</value>
   </data>
   <data name="Strict Lint Rules" xml:space="preserve">
     <value>Tiukat lint-säännöt</value>
@@ -802,7 +802,7 @@
     <value>Tiukat yksikkötestit</value>
   </data>
   <data name="Strict linting rules and zero warnings by default." xml:space="preserve">
-    <value>Tiukat linta-ohjeet ja oletusarvoisesti nolla varoituksia.</value>
+    <value>Tiukat lint-säännöt ja oletusarvoisesti nolla varoitusta.</value>
   </data>
   <data name="Strict linting rules with 0 warnings in the default project." xml:space="preserve">
     <value>Tiukat lintausohjeet, 0 varoitusvirhettä oletusprojektissa.</value>
@@ -850,13 +850,13 @@
     <value>Avainvalmis yritysperusta</value>
   </data>
   <data name="The definitive, battle-tested .NET enterprise foundation. From Auth to AI, we&apos;ve solved the hard parts so you don&apos;t have to." xml:space="preserve">
-    <value>Määritelmällinen, kovasti testattu .NET-yritysperusta. Autentikoinnista tekoälyyn, olemme ratkaisseet vaikeat osiot, jotta sinun ei tarvitse.</value>
+    <value>Kattava, tuotannossa koeteltu .NET-yritysperusta. Tunnistautumisesta tekoälyyn – olemme ratkaisseet vaikeat osat puolestasi.</value>
   </data>
   <data name="The navigation bar automatically adjusts based on user roles and permissions." xml:space="preserve">
     <value>Navigointipalkki sopeutuu automaattisesti käyttäjän roolien ja käyttöoikeuksien perusteella.</value>
   </data>
   <data name="The template is built for easy deployment. It includes full Docker support, so you can containerize your app and run it anywhere. You can also deploy it directly to IIS, Azure App Service, or any server that supports ASP.NET Core." xml:space="preserve">
-    <value>Malli on suunniteltu helppokäyttöiseksi käyttöönottoa varten. Se sisältää täyden Docker-tuen, joten voit konttipohjata sovelluksesi ja ajaa sitä missä tahansa. Voit myös ottaa sen käyttöön suoraan IIS:ään, Azure App Serviceen tai mihin tahansa palvelimeen, joka tukee ASP.NET Corea.</value>
+    <value>Malli on suunniteltu helppoa käyttöönottoa varten. Se sisältää täyden Docker-tuen, joten voit kontittaa sovelluksesi ja ajaa sitä missä tahansa. Voit myös ottaa sen käyttöön suoraan IIS:ään, Azure App Serviceen tai mille tahansa palvelimelle, joka tukee ASP.NET Corea.</value>
   </data>
   <data name="This is a template project" xml:space="preserve">
     <value>Tämä on malliprojekti</value>
@@ -865,7 +865,7 @@
     <value>Tämä on malliprojekti, josta aloitamme matkan...</value>
   </data>
   <data name="To build your offline AI knowledge base, you may need to purchase an NVIDIA GPU. This may require additional payment to NVIDIA corporation." xml:space="preserve">
-    <value>Offline-tekopohjaisen tekoälytietokantasi rakentamiseen saatat joutua hankkimaan NVIDIA-kiihdyttimen. Tämä voi vaatia lisämaksun NVIDIA-konsernille.</value>
+    <value>Offline-tekoälytietämyskantasi rakentamiseen saatat joutua hankkimaan NVIDIA-grafiikkasuorittimen. Tämä voi edellyttää lisämaksua NVIDIA Corporationille.</value>
   </data>
   <data name="Transparent &amp; Affordable" xml:space="preserve">
     <value>Läpinäkyvä ja edullinen</value>
@@ -898,7 +898,7 @@
     <value>Voxihost Cloud Infrastructure</value>
   </data>
   <data name="Voxihost offers transparent, cost-effective cloud and generously sponsors Aiursoft&apos;s Open-source work." xml:space="preserve">
-    <value>Voxihost tarjoaa läpinäkyvää ja kustannustehokasta pilvipalvelua sekä tukemassa Aiursoftin avoimen lähdekoodin työtä.</value>
+    <value>Voxihost tarjoaa läpinäkyvää ja kustannustehokasta pilvipalvelua ja sponsoroi avokätisesti Aiursoftin avoimen lähdekoodin työtä.</value>
   </data>
   <data name="We Take the First Hit." xml:space="preserve">
     <value>Otamme ensimmäisen iskun.</value>
@@ -931,7 +931,7 @@
     <value>Win/Lin/Mac</value>
   </data>
   <data name="With Voxihost, Aiursoft helps enterprises host Email, authentication, cloud drives, employee portals, monitoring, and AI." xml:space="preserve">
-    <value>Voxihostin avulla Aiursoft auttaa yrityksiä isännöimään sähköpostia, tunnistautumista, pilvipäiviä, työntekijöiden portaalit, seurantaa ja tekoälyä.</value>
+    <value>Voxihostin avulla Aiursoft auttaa yrityksiä isännöimään sähköpostia, tunnistautumista, pilvilevyjä, työntekijäportaaleja, valvontaa ja tekoälyä.</value>
   </data>
   <data name="With local models and local integrations, inference inputs remain within your deployment. External providers receive the inputs you choose to send." xml:space="preserve">
     <value>Paikallisia malleja ja paikallisia integraatioita käytettäessä päättelyyn syötetyt tiedot pysyvät käyttöönotossasi. Ulkoiset palveluntarjoajat saavat ne syötteet, jotka päätät lähettää.</value>
@@ -964,7 +964,7 @@
     <value>Nollakonfiguraatio</value>
   </data>
   <data name="Zero Trust Architecture" xml:space="preserve">
-    <value>Luottamuspohjainen arkkitehtuuri</value>
+    <value>Nollaluottamusarkkitehtuuri</value>
   </data>
   <data name="Zero Trust Security with Yubikey" xml:space="preserve">
     <value>Nollaluottamusperusteinen turvallisuus Yubikeyllä</value>

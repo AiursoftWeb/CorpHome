@@ -220,7 +220,7 @@
     <value>Auth intégrée</value>
   </data>
   <data name="Built-in RBAC for fine-grained permission management." xml:space="preserve">
-    <value>RBAC intégré pour une gestion des autorisations à très granularité.</value>
+    <value>RBAC intégré pour une gestion des autorisations à granularité fine.</value>
   </data>
   <data name="Built-in User Management" xml:space="preserve">
     <value>Gestion intégrée des utilisateurs</value>
@@ -349,7 +349,7 @@
     <value>Page de discussions</value>
   </data>
   <data name="Docker Native" xml:space="preserve">
-    <value>Native Docker</value>
+    <value>Docker natif</value>
   </data>
   <data name="Dockerized for Deployment" xml:space="preserve">
     <value>Conteneurisé pour le déploiement</value>
@@ -412,10 +412,10 @@
     <value>Découvrez l&apos;IA Aiursoft</value>
   </data>
   <data name="Explore Our Projects" xml:space="preserve">
-    <value>Explore Our Projects</value>
+    <value>Découvrez nos projets</value>
   </data>
   <data name="Explore on GitHub" xml:space="preserve">
-    <value>Explore sur GitHub</value>
+    <value>Explorer sur GitHub</value>
   </data>
   <data name="FAQ" xml:space="preserve">
     <value>FAQ</value>
@@ -427,7 +427,7 @@
     <value>Propose un système de gestion de fichiers intégré avec compression automatique des avatars et protection de la vie privée.</value>
   </data>
   <data name="Features a built-in file management system with automatic avatar compression." xml:space="preserve">
-    <value>Intègre un système de gestion de fichiers intégré avec compression automatique des avatars.</value>
+    <value>Propose un système de gestion de fichiers intégré avec compression automatique des avatars.</value>
   </data>
   <data name="Flexible API" xml:space="preserve">
     <value>API flexible</value>
@@ -454,7 +454,7 @@
     <value>Du concepteur</value>
   </data>
   <data name="Full Infrastructure Suite, on your local server" xml:space="preserve">
-    <value>Pacquet complet d&apos;infrastructure, sur votre serveur local</value>
+    <value>Suite complète d'infrastructure, sur votre serveur local</value>
   </data>
   <data name="Full RBAC" xml:space="preserve">
     <value>RBAC complet</value>
@@ -631,7 +631,7 @@
     <value>Aucune dépendance vis-à-vis de fournisseur de cloud. Exécutez partout, à tout moment.</value>
   </data>
   <data name="Offline Capable" xml:space="preserve">
-    <value>Capable hors ligne</value>
+    <value>Fonctionne hors ligne</value>
   </data>
   <data name="Ollama Gateway" xml:space="preserve">
     <value>Passerelle Ollama</value>
@@ -676,7 +676,7 @@
     <value>Nos partenaires</value>
   </data>
   <data name="Own Your Data" xml:space="preserve">
-    <value>Propriétez vos données</value>
+    <value>Maîtrisez vos données</value>
   </data>
   <data name="Paving the Way for Your Business." xml:space="preserve">
     <value>Ouvrir la voie à votre entreprise.</value>
@@ -685,7 +685,7 @@
     <value>Sondages</value>
   </data>
   <data name="Pre-configured CI/CD pipelines specifically for GitLab." xml:space="preserve">
-    <value>Pipelines CI/CD prédéfinies spécifiquement pour GitLab.</value>
+    <value>Pipelines CI/CD préconfigurés spécifiquement pour GitLab.</value>
   </data>
   <data name="Pricing" xml:space="preserve">
     <value>Tarification</value>
@@ -697,7 +697,7 @@
     <value>Acheter maintenant</value>
   </data>
   <data name="Quality Gate" xml:space="preserve">
-    <value>Porte de qualité</value>
+    <value>Contrôle qualité</value>
   </data>
   <data name="RBAC Authorization" xml:space="preserve">
     <value>Autorisation RBAC</value>
@@ -724,7 +724,7 @@
     <value>Tests d&apos;intégration robustes</value>
   </data>
   <data name="Run powerful language models entirely on-premises — your data never leaves your network." xml:space="preserve">
-    <value>Exécutez des modèles linguistiques puissants entièrement en local — vos données n’ont jamais quitté votre réseau.</value>
+    <value>Exécutez des modèles linguistiques puissants entièrement en local — vos données ne quittent jamais votre réseau.</value>
   </data>
   <data name="Runs without any internet connection required." xml:space="preserve">
     <value>Fonctionne sans connexion Internet requise.</value>
@@ -751,7 +751,7 @@
     <value>Conteneur unique</value>
   </data>
   <data name="Smart Configuration Overrides" xml:space="preserve">
-    <value>Overrides de configuration intelligents</value>
+    <value>Substitutions intelligentes de configuration</value>
   </data>
   <data name="Smart dark mode that adapts to the user&apos;s system settings." xml:space="preserve">
     <value>Mode sombre intelligent qui s&apos;adapte aux paramètres système de l&apos;utilisateur.</value>
@@ -787,7 +787,7 @@
     <value>StatHub</value>
   </data>
   <data name="Stop Coding Boilerplate." xml:space="preserve">
-    <value>Arrêtez de coder du boilerplate.</value>
+    <value>Arrêtez d'écrire du code répétitif.</value>
   </data>
   <data name="Strategic Partner" xml:space="preserve">
     <value>Partenaire stratégique</value>
@@ -805,7 +805,7 @@
     <value>Des règles strictes de linting et zéro avertissement par défaut.</value>
   </data>
   <data name="Strict linting rules with 0 warnings in the default project." xml:space="preserve">
-    <value>Règles strictes de linting avec 0 avertissements dans le projet par défaut.</value>
+    <value>Règles strictes de linting avec 0 avertissement dans le projet par défaut.</value>
   </data>
   <data name="Strongly Consistent Linting" xml:space="preserve">
     <value>Analyse de code rigoureuse et cohérente</value>
@@ -862,7 +862,7 @@
     <value>Il s&apos;agit d&apos;un projet modèle</value>
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
-    <value>Il s&apos;agit d&apos;un projet modèle, d&apos;où nous lançons le voyageur...</value>
+    <value>Il s'agit d'un projet modèle, où nous commençons le voyage...</value>
   </data>
   <data name="To build your offline AI knowledge base, you may need to purchase an NVIDIA GPU. This may require additional payment to NVIDIA corporation." xml:space="preserve">
     <value>Pour créer votre base de connaissances IA hors ligne, vous devrez peut-être acheter une carte graphique NVIDIA. Cela peut nécessiter un paiement supplémentaire à la société NVIDIA.</value>
@@ -874,7 +874,7 @@
     <value>Approuvé par les leaders de l&apos;industrie</value>
   </data>
   <data name="Trusted by production-grade applications including AnduinOS, StatHub, and Warp. We don&apos;t just share this code; we run our entire business on it." xml:space="preserve">
-    <value>Fiable pour des applications de production, notamment AnduinOS, StatHub et Warp. Nous ne partageons pas seulement ce code ; nous faisons fonctionner toute notre entreprise avec.</value>
+    <value>Utilisé en toute confiance par des applications de production, notamment AnduinOS, StatHub et Warp. Nous ne partageons pas seulement ce code ; nous faisons fonctionner toute notre entreprise avec.</value>
   </data>
   <data name="Unified Env" xml:space="preserve">
     <value>Environnement unique</value>
@@ -961,10 +961,10 @@
     <value>Yubikey pour chaque client</value>
   </data>
   <data name="Zero Configuration" xml:space="preserve">
-    <value>Configuration zéro</value>
+    <value>Zéro configuration</value>
   </data>
   <data name="Zero Trust Architecture" xml:space="preserve">
-    <value>Architecture Zéro Fiable</value>
+    <value>Architecture Zero Trust</value>
   </data>
   <data name="Zero Trust Security with Yubikey" xml:space="preserve">
     <value>Sécurité Zero Trust avec Yubikey</value>

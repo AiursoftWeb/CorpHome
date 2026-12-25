@@ -31,7 +31,7 @@
     <value>Annulleret</value>
   </data>
   <data name="Creates test jobs in different queues (15-30s sleep, 10% failure rate). Jobs in different queues run in parallel." xml:space="preserve">
-    <value>Opretter testjob i forskellige køer (15-30 sek. sove, 10 % fejlrate). Job i forskellige køer køres parallelt.</value>
+    <value>Opretter testjob i forskellige køer (15–30 sek. pause, 10 % fejlrate). Job i forskellige køer køres parallelt.</value>
   </data>
   <data name="Failed" xml:space="preserve">
     <value>Mislykket</value>
@@ -79,7 +79,7 @@
     <value>Kø</value>
   </data>
   <data name="Queue Name" xml:space="preserve">
-    <value>Kønsnavn</value>
+    <value>Kønavn</value>
   </data>
   <data name="Queued At" xml:space="preserve">
     <value>Indsat kl.</value>

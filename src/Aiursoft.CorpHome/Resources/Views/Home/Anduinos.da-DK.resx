@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name=".aosproj replaces a dozen arcane Debian files with a single declarative manifest. If you know .csproj, you know packaging." xml:space="preserve">
-    <value>.aosproj erstatter et dusin obskure Debian-filer med en enkelt deklarativ manifest. Hvis du kender .csproj, kender du pakker.</value>
+    <value>.aosproj erstatter et dusin obskure Debian-filer med et enkelt deklarativt manifest. Hvis du kender .csproj, kan du allerede pakke software.</value>
   </data>
   <data name="27 inch" xml:space="preserve">
     <value>27 tommer</value>
@@ -37,7 +37,7 @@
     <value>Aftal antallet af enheder, understøttede platforme, administrationsintegrationer og acceptkriterier inden implementeringen.</value>
   </data>
   <data name="All the power of open-source, backed by enterprise-grade support, management tools, and customisation capabilities." xml:space="preserve">
-    <value>Alles kraft fra open source, understøttet af enterprise-grade support, værktøjer til håndtering og tilpasningsmuligheder.</value>
+    <value>Al kraften i open source, understøttet af enterprise-support, administrationsværktøjer og tilpasningsmuligheder.</value>
   </data>
   <data name="AnduinOS 2.0 standard support ends in April 2031, as for the community edition. Enterprise services do not extend this release&apos;s security-update lifecycle. Service scope and subscription duration are specified in your agreement." xml:space="preserve">
     <value>Standard support af AnduinOS 2.0 ophører i april 2031, ligesom for community-udgaven. Enterprise-tjenester forlænger ikke denne versions livscyklus for sikkerhedsopdateringer. Tjenesternes omfang og abonnementsperioden er angivet i din aftale.</value>
@@ -70,7 +70,7 @@
     <value>AnduinOS er et open-source-projekt under GPL-v3-licensen — du kan frit se, modificere og videreformidle kildekoden. Enterprise Edition opkræver kun for tjenester og licensering og begrænser aldrig din adgang til kilden.</value>
   </data>
   <data name="AnduinOS is an open-source project. Following the GPL-v3 license, you can view the source code, modify it, and redistribute it. It&apos;s free and will always be free." xml:space="preserve">
-    <value>AnduinOS er et open-source-projekt. I henhold til GPL-v3-licensen kan du se kildekoden, ændre den og videreforsbrede den. Den er gratis og vil altid være gratis.</value>
+    <value>AnduinOS er et open-source-projekt. I henhold til GPL-v3-licensen kan du se kildekoden, ændre den og videredistribuere den. Det er gratis og vil altid være gratis.</value>
   </data>
   <data name="AnduinOS is based on Ubuntu&apos;s package base. It&apos;s compatible with most of the apt packages from Ubuntu. It&apos;s a perfect combination of experience and ecology." xml:space="preserve">
     <value>AnduinOS er baseret på Ubuntu&apos;s pakkebase. Det er kompatibel med de fleste af Ubuntus apt-pakker. Det er en perfekt kombination af oplevelse og økosystem.</value>
@@ -88,10 +88,10 @@
     <value>Arkitektur</value>
   </data>
   <data name="At just 2.54 GB, the ISO is lightweight and fast to deploy across your fleet. The live environment lets your IT team quickly boot, repair, and diagnose systems without installing." xml:space="preserve">
-    <value>Med kun 2,4 GB er ISO-filen letvægts og hurtig at udrulle på tværs af din flåde. Den live-miljø gør det muligt for dit IT-team hurtigt at starte, reparerer og diagnosticere systemer uden installation.</value>
+    <value>Med kun 2,54 GB er ISO-filen letvægts og hurtig at udrulle på tværs af din flåde. Live-miljøet gør det muligt for dit IT-team hurtigt at starte, reparere og diagnosticere systemer uden installation.</value>
   </data>
   <data name="Atomic Snapshots" xml:space="preserve">
-    <value>Atomiske snapshotter</value>
+    <value>Atomiske snapshots</value>
   </data>
   <data name="Auto Updates on Reboot" xml:space="preserve">
     <value>Automatiske opdateringer ved genstart</value>
@@ -106,16 +106,16 @@
     <value>Brandtilpasning</value>
   </data>
   <data name="Built for business. Air-gapped by design." xml:space="preserve">
-    <value>Bygget til virksomheder. Luftspaltet ved design.</value>
+    <value>Bygget til virksomheder. Designet til isolerede netværk (air-gap).</value>
   </data>
   <data name="Built on a rock-solid foundation. Designed for the enterprise." xml:space="preserve">
     <value>Bygger på et solidt fundament. Designet til enterprise.</value>
   </data>
   <data name="Built on the same infrastructure that powers AnduinOS package delivery. Push updates to your entire fleet with a single command." xml:space="preserve">
-    <value>Bygger på den samme infrastruktur, der driver AnduinOS-pakkeudlevering. Push opdateringer til hele din flåde med et enkelt kommando.</value>
+    <value>Bygger på den samme infrastruktur, der driver AnduinOS-pakkeudlevering. Udrul opdateringer til hele din flåde med en enkelt kommando.</value>
   </data>
   <data name="Bulk operations across your entire fleet" xml:space="preserve">
-    <value>Bulkoperationer på tværs af din entire flåde</value>
+    <value>Masseoperationer på tværs af hele din flåde</value>
   </data>
   <data name="Bulk operations for supported devices and integrations" xml:space="preserve">
     <value>Massehandlinger for understøttede enheder og integrationer</value>
@@ -151,13 +151,13 @@
     <value>Kontroller, tilpas og sikkerhedsstyr tusindvis af enheder med enterprise-værktøjer designet til skalering.</value>
   </data>
   <data name="Curated internal software catalog" xml:space="preserve">
-    <value>Curateret intern softwarekatalog</value>
+    <value>Kurateret internt softwarekatalog</value>
   </data>
   <data name="Custom default wallpaper and themes" xml:space="preserve">
     <value>Tilpassede standardbaggrunde og temaer</value>
   </data>
   <data name="Data stays on your servers. Authentication and authorization ensure only your team can access your metrics." xml:space="preserve">
-    <value>Data remains on your servers. Authentication and authorization ensure only your team can access your metrics.</value>
+    <value>Data forbliver på dine servere. Godkendelse og autorisation sikrer, at kun dit team har adgang til dine målinger.</value>
   </data>
   <data name="Declarative Built" xml:space="preserve">
     <value>Deklarativt bygget</value>
@@ -190,7 +190,7 @@
     <value>Diskplads</value>
   </data>
   <data name="Display Server" xml:space="preserve">
-    <value>Visserver</value>
+    <value>Displayserver</value>
   </data>
   <data name="Distribute your own software packages internally via standard apt protocol. Take control of your enterprise package ecosystem." xml:space="preserve">
     <value>Fordel dine egne softwarepakker internt via standard apt-protokol. Tag kontrol over din virksomheds pakkeøkosystem.</value>
@@ -205,7 +205,7 @@
     <value>Download AnduinOS</value>
   </data>
   <data name="Ecological perfection" xml:space="preserve">
-    <value>Økologisk perfektion</value>
+    <value>Perfekt økosystem</value>
   </data>
   <data name="Edge AI" xml:space="preserve">
     <value>Kant-KI</value>
@@ -214,7 +214,7 @@
     <value>Slut på standardsupport</value>
   </data>
   <data name="End of Support" xml:space="preserve">
-    <value>Udgang for support</value>
+    <value>Supportens ophør</value>
   </data>
   <data name="Enroll" xml:space="preserve">
     <value>Tilmeld</value>
@@ -283,7 +283,7 @@
     <value>Vær vært for dit eget interne Apkg-arkiv bag din firewall. Distribuer godkendte opdateringer og internt udviklet software på dit lokale netværk. I isolerede installationer skal pakkeopdateringer importeres til det interne arkiv.</value>
   </data>
   <data name="Host your own internal Apkg repository behind your firewall. Selectively push updates, enforce compliance policies, and distribute custom in-house software — all while keeping every device consistently up to date, fully offline." xml:space="preserve">
-    <value>Vært dit eget interne Apkg-arkiv bag din firewall. Skub opdateringer selektivt, håndhæv overholdelsesretningslinjer og distribuer skræddersyet intern software – alt imens alle enheder holdes konsekvent opdaterede, fuldt offline.</value>
+    <value>Host dit eget interne Apkg-arkiv bag din firewall. Udrul opdateringer selektivt, håndhæv compliancepolitikker og distribuer skræddersyet intern software – alt imens alle enheder holdes konsekvent opdaterede, fuldt offline.</value>
   </data>
   <data name="Image Size" xml:space="preserve">
     <value>Billedstørrelse</value>
@@ -295,7 +295,7 @@
     <value>Installér på understøttet hardware, konfigurér sikkerheds- og opdateringspolitikker, og tilmeld enheder til de administrationstjenester, der indgår i din udrulning.</value>
   </data>
   <data name="Internal package distribution via apt" xml:space="preserve">
-    <value>Indern distribueren af pakker via apt</value>
+    <value>Intern distribution af pakker via apt</value>
   </data>
   <data name="Internet" xml:space="preserve">
     <value>Internet</value>
@@ -328,13 +328,13 @@
     <value>Elsker du AnduinOS?</value>
   </data>
   <data name="Low-overhead agents collect metrics without impacting your AnduinOS devices&apos; performance. Deploy in seconds with Docker." xml:space="preserve">
-    <value>Letvægtsgivne agenter indsamler målepunkter uden at påvirke din AnduinOS-enheds ydeevne. Udrul på sekunder med Docker.</value>
+    <value>Letvægtsagenter indsamler målepunkter uden at påvirke ydeevnen på dine AnduinOS-enheder. Udrul på få sekunder med Docker.</value>
   </data>
   <data name="Managed Update Rollouts" xml:space="preserve">
     <value>Styring af udrulning af opdateringer</value>
   </data>
   <data name="Memory Compression" xml:space="preserve">
-    <value>Hukomprimering</value>
+    <value>Hukommelseskomprimering</value>
   </data>
   <data name="Minimal maintenance. Maximum stability." xml:space="preserve">
     <value>Minimal vedligeholdelse. Maksimal stabilitet.</value>
@@ -433,7 +433,7 @@
     <value>Erstat systemlogo og opstartsskærm</value>
   </data>
   <data name="Resource Efficient" xml:space="preserve">
-    <value>Resursegavningsfuld</value>
+    <value>Ressourceeffektiv</value>
   </data>
   <data name="Role-based access control for IT teams" xml:space="preserve">
     <value>Rollebaseret adgangskontrol for IT-hold</value>
@@ -463,7 +463,7 @@
     <value>Distribuer pakker internt ved hjælp af standard-apt. Isolerede netværk kræver, at pakker fra upstream og opdateringer importeres til det lokale arkiv.</value>
   </data>
   <data name="Set up your system in under 5 minutes" xml:space="preserve">
-    <value>Sæt din system op på under 5 minutter</value>
+    <value>Sæt dit system op på under 5 minutter</value>
   </data>
   <data name="Ship software to every" xml:space="preserve">
     <value>Udlever software til enhver</value>
@@ -487,7 +487,7 @@
     <value>StatHub-dashboard-skærmbillede</value>
   </data>
   <data name="StatHub is a simple, real-time server monitoring system designed for local deployment. Keep an eye on your entire AnduinOS infrastructure with intuitive dashboards and detailed metrics — all from a single pane of glass." xml:space="preserve">
-    <value>StatHub er et simpelt, sanntids-baseret system til serverovervågning, designet til lokal implementering. Hold øje med hele din AnduinOS-infrastruktur ved hjælp af intuitive dashboards og detaljerede metrikker — alt fra et samlet overblik.</value>
+    <value>StatHub er et simpelt, realtidsbaseret system til serverovervågning, designet til lokal implementering. Hold øje med hele din AnduinOS-infrastruktur ved hjælp af intuitive dashboards og detaljerede metrikker — alt fra et samlet overblik.</value>
   </data>
   <data name="Sync, sign, and promote atomically via rename(2). APT clients never see half-written metadata — only consistent, signed snapshots." xml:space="preserve">
     <value>Synkroniser, underskriv og distribuer atomisk via rename(2). APT-klienter ser aldrig delvist skrevet metadata — kun konsistente, underskrevne snapshots.</value>
@@ -514,16 +514,16 @@
     <value>Det operativsystem, din virksomhed har brug for — velkendt, smukt, stabilt, modent og let at administrere. AnduinOS Enterprise er bygget på Linux 7.0, GNOME 50 og Ubuntu 26.04 og sikrer dit team et komfortabelt og produktivt arbejdsmiljø.</value>
   </data>
   <data name="Tired of your sluggish OS slowing you down? Switch to AnduinOS for instant speed and seamless performance." xml:space="preserve">
-    <value>Træt af, at dit treg operativsystem bremser dig? Skift til AnduinOS for øjeblikkelig hastighed og fejlfri ydeevne.</value>
+    <value>Træt af, at dit langsomme operativsystem bremser dig? Skift til AnduinOS for øjeblikkelig hastighed og problemfri ydeevne.</value>
   </data>
   <data name="Transform any PC into a secure, managed kiosk. Our in-house kiosk content management suite is available now — try it today." xml:space="preserve">
-    <value>Omdan enhver PC til en sikker, styret kiosk. Vores eget kiosk indholdsstyrsæt er tilgængeligt nu — prøv det i dag.</value>
+    <value>Omdan enhver PC til en sikker, administreret kiosk. Vores egen løsning til styring af kioskindhold er tilgængelig nu — prøv den i dag.</value>
   </data>
   <data name="Turn any screen into a kiosk" xml:space="preserve">
     <value>Omdan enhver skærm til en kiosk</value>
   </data>
   <data name="UI Toolkit" xml:space="preserve">
-    <value>Grænsefladedel</value>
+    <value>UI-værktøjssæt</value>
   </data>
   <data name="Ubuntu Base" xml:space="preserve">
     <value>Ubuntu-baseret</value>
@@ -535,7 +535,7 @@
     <value>Opdater indhold, distribuer konfigurationer og overvåg enhedens sundhed — alt fra skyen. Der er ikke behov for besøg på stedet.</value>
   </data>
   <data name="Version pinning and controlled rollouts" xml:space="preserve">
-    <value>Versionslåsing og kontrollerede udgivelser</value>
+    <value>Versionslåsning og kontrollerede udrulninger</value>
   </data>
   <data name="Visit Community Site" xml:space="preserve">
     <value>Besøg Community Site</value>
@@ -556,7 +556,7 @@
     <value>Uden Snap</value>
   </data>
   <data name="Write the image to a USB drive" xml:space="preserve">
-    <value>Skriv billedet til en USB-drev</value>
+    <value>Skriv billedet til et USB-drev</value>
   </data>
   <data name="digital signage and kiosk terminals" xml:space="preserve">
     <value>digital signage og kioskterminaler</value>

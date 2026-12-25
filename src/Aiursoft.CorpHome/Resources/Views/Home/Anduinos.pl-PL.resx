@@ -79,7 +79,7 @@
     <value>Zrzut ekranu pulpitu Apkg</value>
   </data>
   <data name="Apkg is a declarative APT repository platform that lets you host signed Debian repositories, mirror upstream archives, and publish your own .apkg packages — all fully on-premise. Integrates seamlessly with AnduinOS for painless apt update &amp;&amp; apt install workflows across your entire fleet." xml:space="preserve">
-    <value>Apkg to deklaratywna platforma repozytoriów APT, która umożliwia hostowanie podpisanych repozytoriów Debiana, lustrowanie archiwów upstream oraz publikowanie własnych pakietów .apkg — wszystko w pełni on-premise. Bezproblemowo integruje się z AnduinOS, zapewniając bezbolesne工作流程 apt update &amp;&amp; apt install na całej flocie urządzeń.</value>
+    <value>Apkg to deklaratywna platforma repozytoriów APT, która umożliwia hostowanie podpisanych repozytoriów Debiana, lustrowanie archiwów upstream oraz publikowanie własnych pakietów .apkg — wszystko w pełni on-premise. Bezproblemowo integruje się z AnduinOS, zapewniając bezbolesne przepływy pracy apt update &amp;&amp; apt install na całej flocie urządzeń.</value>
   </data>
   <data name="April" xml:space="preserve">
     <value>kwietnia</value>
@@ -88,7 +88,7 @@
     <value>Architektura</value>
   </data>
   <data name="At just 2.54 GB, the ISO is lightweight and fast to deploy across your fleet. The live environment lets your IT team quickly boot, repair, and diagnose systems without installing." xml:space="preserve">
-    <value>Wyciąg ISO zajmuje tylko 2,4 GB i jest lekki, więc szybkro go zainstalować w całej flucie. Środowisko Live pozwala zespołowi IT szybko uruchomić, naprawić i zdiagnozować systemy bez instalowania.</value>
+    <value>Obraz ISO zajmuje tylko 2,54 GB i jest lekki, więc można go szybko wdrożyć w całej flocie. Środowisko Live pozwala zespołowi IT szybko uruchomić, naprawić i zdiagnozować systemy bez instalowania.</value>
   </data>
   <data name="Atomic Snapshots" xml:space="preserve">
     <value>Atomowe migawki</value>
@@ -151,7 +151,7 @@
     <value>Skutecznie zarządzaj i konfiguruj tysiące urządzeń oraz zasad z jednego pulpitu nawigacyjnego.</value>
   </data>
   <data name="Control, customize, and secure thousands of devices with enterprise tools built for scale." xml:space="preserve">
-    <value>Kontroluj, dostosowywuj i zabezpieczaj tysiące urządzeń dzięki narzędziom enterprise skalowanym do potrzeb Twojej firmy.</value>
+    <value>Kontroluj, dostosowuj i zabezpieczaj tysiące urządzeń dzięki narzędziom enterprise skalowanym do potrzeb Twojej firmy.</value>
   </data>
   <data name="Curated internal software catalog" xml:space="preserve">
     <value>Selekcjonowany wewnętrzny katalog oprogramowania</value>
@@ -166,7 +166,7 @@
     <value>Zbudowane deklaracyjnie</value>
   </data>
   <data name="Declarative Packaging" xml:space="preserve">
-    <value>Deklaracyjne Pakietowanie</value>
+    <value>Deklaratywne pakietowanie</value>
   </data>
   <data name="Default Browser" xml:space="preserve">
     <value>Domyślna przeglądarka</value>
@@ -238,7 +238,7 @@
     <value>Wsparcie dla przedsiębiorstw obejmuje usługi i urządzenia wymienione w umowie. Jeśli wykupiono taką usługę, całodobowe wsparcie dyżurowe (24 godziny na dobę, 7 dni w tygodniu) zapewnia przyjmowanie zgłoszeń i eskalację incydentów; poziomy ważności, docelowe czasy reakcji, okna serwisowe i wyłączenia określa umowa o świadczenie usług.</value>
   </data>
   <data name="Enterprise-grade" xml:space="preserve">
-    <value>Przedsiębiorczego typu</value>
+    <value>Klasy korporacyjnej</value>
   </data>
   <data name="Explore Apkg" xml:space="preserve">
     <value>Poznaj Apkg</value>
@@ -286,13 +286,13 @@
     <value>Utwórz własne wewnętrzne repozytorium Apkg za zaporą sieciową. Udostępniaj zatwierdzone aktualizacje i oprogramowanie tworzone we własnej firmie w sieci lokalnej. W odizolowanych wdrożeniach aktualizacje pakietów trzeba zaimportować do wewnętrznego repozytorium.</value>
   </data>
   <data name="Host your own internal Apkg repository behind your firewall. Selectively push updates, enforce compliance policies, and distribute custom in-house software — all while keeping every device consistently up to date, fully offline." xml:space="preserve">
-    <value>Hostuj własne wewnętrzne repozytorium Apkg za zaporą sieciową. Selektywnie wdrażaj aktualizacje, wymtuj polityki zgodności i rozpowszechniaj niestandardowe oprogramowanie wewnątrz firmy — dbając jednocześnie o to, aby wszystkie urządzenia były stale zaktualizowane, działając całkowicie offline.</value>
+    <value>Hostuj własne wewnętrzne repozytorium Apkg za zaporą sieciową. Selektywnie wdrażaj aktualizacje, egzekwuj polityki zgodności i rozpowszechniaj niestandardowe oprogramowanie wewnątrz firmy — dbając jednocześnie o to, aby wszystkie urządzenia były stale zaktualizowane, działając całkowicie offline.</value>
   </data>
   <data name="Image Size" xml:space="preserve">
     <value>Rozmiar obrazu</value>
   </data>
   <data name="Init System" xml:space="preserve">
-    <value>System initjalizacji</value>
+    <value>System inicjalizacji</value>
   </data>
   <data name="Install on supported hardware, configure security and update policies, and enroll devices in the management services included in your deployment." xml:space="preserve">
     <value>Zainstaluj system na obsługiwanym sprzęcie, skonfiguruj zasady bezpieczeństwa i aktualizacji, a następnie zarejestruj urządzenia w usługach zarządzania uwzględnionych we wdrożeniu.</value>
@@ -310,7 +310,7 @@
     <value>Tryby kiosk i wyświetlacze cyfrowe</value>
   </data>
   <data name="Kiosk mode prevents unauthorized access. Users can only interact with your approved application, keeping your deployment secure." xml:space="preserve">
-    <value>Tryb kiosk zapobiega nieautoryzowanemu dostępowi. Użytkownicy mogą interagować wyłącznie z zatwierdzoną aplikacją, co zapewnia bezpieczeństwo wdrożenia.</value>
+    <value>Tryb kiosk zapobiega nieautoryzowanemu dostępowi. Użytkownicy mogą wchodzić w interakcję wyłącznie z zatwierdzoną aplikacją, co zapewnia bezpieczeństwo wdrożenia.</value>
   </data>
   <data name="LTS Support" xml:space="preserve">
     <value>Wsparcie LTS</value>
@@ -346,7 +346,7 @@
     <value>Minimalne</value>
   </data>
   <data name="Monitor thousands of AnduinOS devices from a single centralized dashboard. Scale as your fleet grows." xml:space="preserve">
-    <value>Monitoruj tysiące urządzeń z systemem AnduinOS z jednego centralnego panelu. Skala się wraz z rozwojem Twojej floty.</value>
+    <value>Monitoruj tysiące urządzeń z systemem AnduinOS z jednego centralnego panelu. Skaluj wraz z rozwojem swojej floty.</value>
   </data>
   <data name="Monitor your entire" xml:space="preserve">
     <value>Monitoruj całą swoją</value>
@@ -451,7 +451,7 @@
     <value>Uruchom własną infrastrukturę APT za zaporą sieciową. Bez zależności zewnętrznych, bez agentów własnościowych — tylko standardowe apt.</value>
   </data>
   <data name="Runs smoothly on older devices. Extends hardware lifespan by being resource-efficient, so you don&apos;t need to buy new machines." xml:space="preserve">
-    <value>Płynnie działa na starszych urządzeniach. wydłuża żywotność sprzętu dzięki niskiemu zapotrzebowaniu na zasoby, dzięki czemu nie musisz kupować nowych komputerów.</value>
+    <value>Płynnie działa na starszych urządzeniach. Wydłuża żywotność sprzętu dzięki niskiemu zapotrzebowaniu na zasoby, dzięki czemu nie musisz kupować nowych komputerów.</value>
   </data>
   <data name="Screen" xml:space="preserve">
     <value>Ekran</value>
@@ -493,7 +493,7 @@
     <value>Zrzut ekranu panelu StatHub</value>
   </data>
   <data name="StatHub is a simple, real-time server monitoring system designed for local deployment. Keep an eye on your entire AnduinOS infrastructure with intuitive dashboards and detailed metrics — all from a single pane of glass." xml:space="preserve">
-    <value>StatHub to prosty system monitoringu serwerów w czasie rzeczywistym, zaprojektowany do wdrożenia lokalnego. Śledź swoją całą infrastrukturę AnduinOS za pomocą intuicyjnych pulpitu nawigacyjnego i szczegółowych metryk — wszystko z jednego miejsca.</value>
+    <value>StatHub to prosty system monitoringu serwerów w czasie rzeczywistym, zaprojektowany do wdrożenia lokalnego. Śledź całą swoją infrastrukturę AnduinOS za pomocą intuicyjnych pulpitów nawigacyjnych i szczegółowych metryk — wszystko z jednego miejsca.</value>
   </data>
   <data name="Sync, sign, and promote atomically via rename(2). APT clients never see half-written metadata — only consistent, signed snapshots." xml:space="preserve">
     <value>Synchronizuj, podpisz i udostępnij w sposób atomowy za pomocą rename(2). Klienty APT nigdy nie widzą metadanych zapisanych tylko częściowo — wyłącznie spójne, podpisane migawki.</value>
@@ -523,7 +523,7 @@
     <value>Przemęczyły Cię wolne systemy operacyjne? Przejdź na AnduinOS, aby cieszyć się natychmiastową prędkością i płynną pracą.</value>
   </data>
   <data name="Transform any PC into a secure, managed kiosk. Our in-house kiosk content management suite is available now — try it today." xml:space="preserve">
-    <value>Przekształć dowolny komputer PC w bezpieczny, zarządzany kiosk. Nasza wewnętrzna suite do zarządzania treściami kiosku jest już dostępna — wypróbuj ją już dziś.</value>
+    <value>Przekształć dowolny komputer PC w bezpieczny, zarządzany kiosk. Nasz wewnętrzny pakiet do zarządzania treściami kiosku jest już dostępny — wypróbuj go już dziś.</value>
   </data>
   <data name="Turn any screen into a kiosk" xml:space="preserve">
     <value>Przemień dowolny ekran w terminal kiosku</value>
@@ -541,7 +541,7 @@
     <value>Aktualizuj zawartość, wdrażaj konfiguracje i monitoruj stan urządzeń – wszystko z chmury. Nie potrzebujesz wizyt na miejscu.</value>
   </data>
   <data name="Version pinning and controlled rollouts" xml:space="preserve">
-    <value>Zapinanie wersji i kontrolowane wdrażanie</value>
+    <value>Przypinanie wersji i kontrolowane wdrażanie</value>
   </data>
   <data name="Visit Community Site" xml:space="preserve">
     <value>Odwiedź stronę społecznościową</value>

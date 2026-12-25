@@ -19,7 +19,7 @@
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
       <data name=".aosproj replaces a dozen arcane Debian files with a single declarative manifest. If you know .csproj, you know packaging." xml:space="preserve">
-    <value>.aosproj заменяет десятку заумных файлов Debian единственным декларативным манифестом. Если вы знаете .csproj, значит, вам понятна сборка пакетов.</value>
+    <value>.aosproj заменяет десяток заумных файлов Debian единственным декларативным манифестом. Если вы знаете .csproj, значит, вам понятна сборка пакетов.</value>
   </data>
   <data name="10-Second Boot" xml:space="preserve">
     <value>Загрузка за 10 секунд</value>
@@ -94,7 +94,7 @@
     <value>Архитектура</value>
   </data>
   <data name="At just 2.54 GB, the ISO is lightweight and fast to deploy across your fleet. The live environment lets your IT team quickly boot, repair, and diagnose systems without installing." xml:space="preserve">
-    <value>ISO-образ объемом всего 2,4 ГБ отличается компактностью и позволяет быстро развертывать систему на всем парке компьютеров. Загрузочная среда позволяет вашей IT-команде быстро загружать, восстанавливать и диагностировать системы без установки.</value>
+    <value>ISO-образ объемом всего 2,54 ГБ отличается компактностью и позволяет быстро развертывать систему на всем парке компьютеров. Загрузочная среда позволяет вашей IT-команде быстро загружать, восстанавливать и диагностировать системы без установки.</value>
   </data>
   <data name="Atomic Snapshots" xml:space="preserve">
     <value>Атомарные снимки</value>
@@ -157,7 +157,7 @@
     <value>Управляйте, настройте и обеспечьте безопасность тысяч устройств с помощью корпоративных инструментов, созданных для масштабирования.</value>
   </data>
   <data name="Curated internal software catalog" xml:space="preserve">
-    <value>Отобраный внутренний каталог программного обеспечения</value>
+    <value>Отобранный внутренний каталог программного обеспечения</value>
   </data>
   <data name="Custom default wallpaper and themes" xml:space="preserve">
     <value>Пользовательские обои и темы по умолчанию</value>
@@ -292,7 +292,7 @@
     <value>Поддержка HDR</value>
   </data>
   <data name="Host your own internal Apkg repository behind your firewall. Distribute approved updates and in-house software across your local network. Isolated deployments require package updates to be imported into the internal repository." xml:space="preserve">
-    <value>Разверните собственый внутренний репозиторий Apkg за межсетевым экраном. Распространяйте одобренные обновления и внутреннее программное обеспечение по локальной сети. В изолированных средах обновления пакетов необходимо импортировать во внутренний репозиторий.</value>
+    <value>Разверните собственный внутренний репозиторий Apkg за межсетевым экраном. Распространяйте одобренные обновления и внутреннее программное обеспечение по локальной сети. В изолированных средах обновления пакетов необходимо импортировать во внутренний репозиторий.</value>
   </data>
   <data name="Host your own internal Apkg repository behind your firewall. Selectively push updates, enforce compliance policies, and distribute custom in-house software — all while keeping every device consistently up to date, fully offline." xml:space="preserve">
     <value>Разместите свой внутренний репозиторий Apkg за межсетевым экраном. Избирательно отправляйте обновления, обеспечьте соблюдение политик безопасности и распространяйте пользовательское внутреннее ПО, сохраняя при этом все устройства актуальными в полностью автономном режиме.</value>
@@ -526,7 +526,7 @@
     <value>Идеальное решение для</value>
   </data>
   <data name="The operating system your enterprise needs — familiar, beautiful, stable, mature, and easy to manage. AnduinOS Enterprise is built on Linux 7.0, GNOME 50, and Ubuntu 26.04, keeping your team in a comfortable, productive environment." xml:space="preserve">
-    <value>Операционная система, необходимая вашему предприятию: привычный, красивый, стабильный, проверенный и простой в управлении. AnduinOS Enterprise построена на базе Linux 7.0, GNOME 50 и Ubuntu 26.04, обеспечивая вашей команде комфортную и продуктивную среду.</value>
+    <value>Операционная система, необходимая вашему предприятию: привычная, красивая, стабильная, проверенная и простая в управлении. AnduinOS Enterprise построена на базе Linux 7.0, GNOME 50 и Ubuntu 26.04, обеспечивая вашей команде комфортную и продуктивную среду.</value>
   </data>
   <data name="Tired of your sluggish OS slowing you down? Switch to AnduinOS for instant speed and seamless performance." xml:space="preserve">
     <value>Устали от того, что ваша система работает медленно и тормозит? Переходите на AnduinOS для мгновенной скорости и безупречной производительности.</value>
@@ -550,7 +550,7 @@
     <value>Обновляйте контент, отправляйте конфигурации и контролируйте состояние устройств — всё из облака. Отпадает необходимость в выездных проверках.</value>
   </data>
   <data name="Version pinning and controlled rollouts" xml:space="preserve">
-    <value>Фиксация версий и контролируемый развертывание</value>
+    <value>Фиксация версий и контролируемое развертывание</value>
   </data>
   <data name="Visit Community Site" xml:space="preserve">
     <value>Посетить сайт сообщества</value>
@@ -580,7 +580,7 @@
     <value>ext4 (опционально)</value>
   </data>
   <data name="management for your fleet" xml:space="preserve">
-    <value>управление вашим автопарком</value>
+    <value>управление вашим парком устройств</value>
   </data>
   <data name="or" xml:space="preserve">
     <value>или</value>

@@ -22,7 +22,7 @@
     <value>1. Aiursoftin tietosuojafilosofia</value>
   </data>
   <data name="2. Core Distinction: Data Controller vs. Data Processor" xml:space="preserve">
-    <value>2. Keskeinen ero: tietojen käsittelijä vs. tietojen käsittelijä</value>
+    <value>2. Keskeinen ero: rekisterinpitäjä vs. tietojen käsittelijä</value>
   </data>
   <data name="3. What Data We Actually Collect" xml:space="preserve">
     <value>3. Mitä tietoja keräämme todellisuudessa</value>
@@ -46,7 +46,7 @@
     <value>AIURSOFT LIMITED</value>
   </data>
   <data name="Account Information:" xml:space="preserve">
-    <value>Tietotili:</value>
+    <value>Tilitiedot:</value>
   </data>
   <data name="Aiursoft Privacy Policy" xml:space="preserve">
     <value>Aiursoftin tietosuojakäytäntö</value>
@@ -82,13 +82,13 @@
     <value>Ainoastaan turvalliselle maksujen käsittelylle ja tilaushallinnalle.</value>
   </data>
   <data name="For Cloud-Hosted Plans (e.g., Aiursoft Substrate S1 Core):" xml:space="preserve">
-    <value>Pilvipohjaisille suunnitelmissa (esim. Aiursoft Substrate S1 Core):</value>
+    <value>Pilvipohjaisille paketeille (esim. Aiursoft Substrate S1 Core):</value>
   </data>
   <data name="For Cloud-Hosted Plans (e.g., Aiursoft Substratum Core):" xml:space="preserve">
     <value>Pilvipohjaisille paketeille (esim. Aiursoft Substratum Core):</value>
   </data>
   <data name="For On-Premise Plans (e.g., Aiursoft Substrate S3 Startup &amp; S5 Enterprise):" xml:space="preserve">
-    <value>Paikan päällä oleville suunnitelmiin (esim. Aiursoft Substrate S3 Startup &amp; S5 Enterprise):</value>
+    <value>Paikallisille paketeille (esim. Aiursoft Substrate S3 Startup &amp; S5 Enterprise):</value>
   </data>
   <data name="For On-Premise Plans (e.g., Aiursoft Substratum Startup &amp; Enterprise):" xml:space="preserve">
     <value>Paikallisen asennuksen suunnitelmille (esim. Aiursoft Substratum Startup &amp; Enterprise):</value>
@@ -103,7 +103,7 @@
     <value>Omilla palvelimillasi tai yksityisessä pilvessä käyttöön otettavien palveluiden infrastruktuuria ja käyttöoikeuksia hallitset sinä. Aiursoft käyttää näitä järjestelmiä vain niiden valtuuksien puitteissa, jotka myönnät käyttöönottoa, ylläpitoa tai tukipalveluja varten. Voit peruuttaa nämä käyttöoikeudet. Erikseen valittuihin isännöityihin palveluihin sovelletaan edelleen pilvipalveluiden ehtoja.</value>
   </data>
   <data name="If you choose to cancel a Cloud-Hosted subscription, your account will remain active until the end of the current billing cycle. Following the expiration of your subscription, we observe a strict 30-day grace period. After this 30-day period, all of your associated business data (emails, files, databases) will be permanently, irreversibly, and securely hard-deleted from our hosting infrastructure. We cannot recover data once this deletion process has occurred." xml:space="preserve">
-    <value>Jos peruutat Cloud-Hosted -tilauksen, tilisi pysyy aktiivisena nykyisen laskutusjakson loppuun saakka. Tilauksen vanhetessa noudatamme tiukkaa 30 päivän armokaikaa. Tämän 30 päivän jakson jälkeen kaikki liittyvät yritystietosi (sähköpostit, tiedostot, tietokannat) poistetaan pysyvästi, peruuttamattomasti ja turvallisesti loppupääteltyä (hard-deleted) isännöintirakenteestamme. Emme voi palauttaa tietoja, kun poistoprosessi on suoritettu.</value>
+    <value>Jos peruutat pilvipohjaisen tilauksen, tilisi pysyy aktiivisena nykyisen laskutusjakson loppuun saakka. Tilauksen päättymisen jälkeen noudatamme tiukkaa 30 päivän siirtymäaikaa. Tämän 30 päivän jakson jälkeen kaikki siihen liittyvät yritystietosi (sähköpostit, tiedostot, tietokannat) poistetaan pysyvästi, peruuttamattomasti ja turvallisesti isännöinti-infrastruktuuristamme. Emme voi palauttaa tietoja poistoprosessin jälkeen.</value>
   </data>
   <data name="If you have any questions, concerns, or requests regarding this Privacy Policy or our data handling practices, please contact our executive team:" xml:space="preserve">
     <value>Jos sinulla on kysymyksiä, huolia tai pyyntöjä tämän tietosuojaselosteen tai tietojenkäsittelykäytäntöjemme osalta, ota yhteyttä johtoryhmäämme:</value>
@@ -127,7 +127,7 @@
     <value>Ei piilotettua telemetriaa:</value>
   </data>
   <data name="Our software solutions are designed without concealed telemetry, advertising trackers, or behavioral profiling mechanisms." xml:space="preserve">
-    <value>Ohjelmistourratuksemme on suunniteltu ilman piilotettua telemetriaa, mainoseurintajärjestelmiä tai käyttäytymisen profilointimekanismeja.</value>
+    <value>Ohjelmistoratkaisumme on suunniteltu ilman piilotettua telemetriaa, mainosseurantajärjestelmiä tai käyttäytymisen profilointimekanismeja.</value>
   </data>
   <data name="Right to Access:" xml:space="preserve">
     <value>Oikeus tietoon:</value>
@@ -157,7 +157,7 @@
     <value>Ymmärtääksesi selvästi, miten tietojasi käsitellään, on erittäin tärkeää erottaa toisistaan tarjoamamme eri toteutussuunnitelmat, sillä oikeudellinen ja tekninen suhteesi tietoihin muuttuu merkittävästi valitsemasi arkkitehtuurin perusteella:</value>
   </data>
   <data name="To create your account, configure your chosen deployment (whether cloud-hosted or coordinating on-premise setup), and authenticate your access." xml:space="preserve">
-    <value>Tililläsi luomiseksi, valitsemasi laityksen (olipa kyseessä pilvipohjainen tai paikallinen asennus) konfiguroimiseksi ja pääsyn todentamiseksi.</value>
+    <value>Tilisi luomiseksi, valitsemasi käyttöönoton (olipa kyseessä pilvipohjainen tai paikallinen asennus) konfiguroimiseksi ja pääsyn todentamiseksi.</value>
   </data>
   <data name="To exercise any of these rights, please contact us using the information provided below or manage your preferences directly within your Aiursoft account dashboard." xml:space="preserve">
     <value>Näiden oikeuksien käyttämiseksi ota yhteyttä meihin alla olevien tietojen avulla tai hallinnoi asetuksiasi suoraan Aiursoft-tilisi ohjaustaulussa.</value>
@@ -169,7 +169,7 @@
     <value>Tilauksien laskutuksen helpottamiseksi ja maksujen turvallisesta käsittelystä Stripe-palvelun kautta.</value>
   </data>
   <data name="To send you critical system notifications (such as scheduled maintenance alerts or downtime warnings), billing receipts, and responses to your technical support inquiries." xml:space="preserve">
-    <value>Lähetelläksemme sinulle kriittisiä järjestelmäilmoituksia (kuten suunnitellut ylläpitohälytykset tai käyttökatkosvaroitukset), laskutustodisteet ja vastaukset tekniseen tukipyyntöisiisi.</value>
+    <value>Lähettääksemme sinulle kriittisiä järjestelmäilmoituksia (kuten suunnitellut huoltoilmoitukset tai käyttökatkosvaroitukset), laskutuskuitteja ja vastauksia teknisiin tukipyyntöihisi.</value>
   </data>
   <data name="Transaction Processing:" xml:space="preserve">
     <value>Transaktioiden käsittely:</value>
@@ -199,13 +199,13 @@
     <value>Emme käytä yksityisiä asiakirjojasi tai viestintääsi omien tai kolmansien osapuolten mallien kouluttamiseen. Asiakkaan pyytämä paikallinen koulutus edellyttää nimenomaista lupaa, ja siinä käytetään vain valitsemiasi tietoja. Paikallisessa päättelyssä mallin syötteet pysyvät käyttöympäristössäsi. Jos valitset ulkoisen mallintarjoajan, kehotteet ja valittu sisältö lähetetään kyseiselle tarjoajalle sen ehtojen mukaisesti; tarjoajasta ja tietojen siirrosta on sovittava ennen käyttöönottoa.</value>
   </data>
   <data name="We do not, and will never, sell, rent, or lease your personal or business data to third parties." xml:space="preserve">
-    <value>Emme myy, vuokraa tai anna käyttöösi henkilökohtaisia tai yritystietoja kolmansille osapuolille, eikä meillä ole koskaan aikomustakaan tehdä niin.</value>
+    <value>Emme myy, vuokraa tai luovuta henkilökohtaisia tai yritystietojasi kolmansille osapuolille, emmekä koskaan tule tekemään niin.</value>
   </data>
   <data name="We securely retain your account and hosted data for the duration of your active subscription to ensure continuous service delivery." xml:space="preserve">
     <value>Talletamme tilisi ja isännöidyt tietosi turvallisesti aktiivisen tilauksesi ajaksi varmistaaksemme jatkuvan palvelun toimittamisen.</value>
   </data>
   <data name="When you elect to deploy our solutions on your own local servers or private cloud environments, You are in absolute control. In these deployments, Aiursoft has Zero Access to your physical servers, networks, files, emails, or locally constructed AI knowledge bases. Because the data physically resides within your perimeter, we cannot collect, view, or process it. Your privacy is guaranteed by physical and network isolation." xml:space="preserve">
-    <value>Kun valitset asettaa ratkaisumme omille paikallisille palvelimillesi tai yksityisiin pilviympäristöihisi, olet täysin hallinnassa. Näissä käyttöönotoissa Aiursoftilla ei ole lainkaan pääsyä fyysisiin palvelimiisi, verkkoihisi, tiedostoihisi, sähköposteihisi tai paikallisesti rakennettuihin tekoälyn tietokantoihisi. Koska data sijaitsee fyysisesti sisällä perimääsi, emme voi kerätä, tarkastella tai käsitellä sitä. Yksityisyytesi taataan fyysisellä ja verkon eristyksellä.</value>
+    <value>Kun päätät ottaa ratkaisumme käyttöön omilla paikallisilla palvelimillasi tai yksityisissä pilviympäristöissäsi, hallinta on täysin sinulla. Näissä käyttöönotoissa Aiursoftilla ei ole lainkaan pääsyä fyysisiin palvelimiisi, verkkoihisi, tiedostoihisi, sähköposteihisi tai paikallisesti rakennettuihin tekoälytietämyskantoihisi. Koska data sijaitsee fyysisesti oman verkkosi sisällä, emme voi kerätä, tarkastella tai käsitellä sitä. Yksityisyytesi taataan fyysisellä ja verkon eristyksellä.</value>
   </data>
   <data name="When you register for an Aiursoft commercial account or engage with our sales team, we collect necessary contact details, including your name, your work email address, and your company name. This information is used strictly for account administration and communication." xml:space="preserve">
     <value>Kun rekisteröidyt Aiursoftin kaupalliseen tiliin tai otat yhteyttä myyntitiimiimme, keräämme välttämättömät yhteystietosi, mukaan lukien nimesi, työ sähköpostiosoitteesi ja yrityksesi nimi. Näitä tietoja käytetään ainoastaan tilin hallinnointiin ja viestintään.</value>

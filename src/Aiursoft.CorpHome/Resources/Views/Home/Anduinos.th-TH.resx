@@ -52,7 +52,7 @@
     <value>AnduinOS Enterprise พร้อมสนับสนุนโดยทีมช่วยเหลือเฉพาะหน้า 24 ชั่วโมงตลอดทั้งสัปดาห์ ตั้งแต่การติดตั้งครั้งแรกไปจนถึงการดำเนินงานอย่างต่อเนื่อง เราช่วยให้ระบบของคุณยังคงปลอดภัย อัพเดท และทำงานได้อย่างราบรื่น</value>
   </data>
   <data name="AnduinOS Enterprise provides brand customisation, enabling you to replace the system logo with your own." xml:space="preserve">
-    <value>AnduinOS Enterprise ให้บริการการปรับแต่งแบรนด์ ช่วยให้您可以เปลี่ยนโลโก้ระบบเป็นของคุณเอง</value>
+    <value>AnduinOS Enterprise ให้บริการการปรับแต่งแบรนด์ ช่วยให้คุณสามารถเปลี่ยนโลโก้ระบบเป็นของคุณเองได้</value>
   </data>
   <data name="AnduinOS Kiosk" xml:space="preserve">
     <value>AnduinOS Kiosk</value>
@@ -64,22 +64,22 @@
     <value>อุปกรณ์ AnduinOS</value>
   </data>
   <data name="AnduinOS fleet" xml:space="preserve">
-    <value>เรือขบวน AnduinOS</value>
+    <value>ชุดอุปกรณ์ AnduinOS</value>
   </data>
   <data name="AnduinOS is a custom Ubuntu-based Linux distribution that offers a familiar and easy-to-use experience for anyone moving to Linux." xml:space="preserve">
     <value>AnduinOS เป็นดิสทริบิวชันลินุกซ์ที่ปรับแต่งจาก Ubuntu โดยมอบประสบการณ์ที่คุ้นเคยและใช้งานง่ายสำหรับทุกคนที่ต้องการเปลี่ยนมาใช้ลินุกซ์</value>
   </data>
   <data name="AnduinOS is an open-source project under the GPL-v3 license — you can view, modify, and redistribute the source code freely. The Enterprise Edition charges only for services and licensing, never restricting your access to the source." xml:space="preserve">
-    <value>AnduinOS เป็นโปรเจกต์โอเพนซอร์สภายใต้ใบอนุญาต GPL-v3 — คุณสามารถ ดู แก้ไข และ 재배포รหัสต้นฉบับได้อย่างอิสระ ฉบับ Enterprise Edition เก็บเงินเฉพาะสำหรับบริการและใบอนุญาต โดยไม่จำกัดการเข้าถึงรหัสต้นฉบับของคุณในกรณีใดๆ</value>
+    <value>AnduinOS เป็นโปรเจกต์โอเพนซอร์สภายใต้ใบอนุญาต GPL-v3 — คุณสามารถดู แก้ไข และแจกจ่ายซอร์สโค้ดต่อได้อย่างอิสระ รุ่น Enterprise Edition คิดค่าบริการเฉพาะบริการและใบอนุญาต โดยไม่จำกัดการเข้าถึงซอร์สโค้ดของคุณแต่อย่างใด</value>
   </data>
   <data name="AnduinOS is an open-source project. Following the GPL-v3 license, you can view the source code, modify it, and redistribute it. It&apos;s free and will always be free." xml:space="preserve">
-    <value>AnduinOS เป็นโครงการโอเพนซอร์ส ภายใต้ใบอนุญาต GPL-v3 คุณสามารถดู源代码 แก้ไข และแจกจ่ายใหม่ได้ โดยไม่มีค่าใช้จ่ายและจะเป็นเช่นนั้นเสมอไป</value>
+    <value>AnduinOS เป็นโครงการโอเพนซอร์ส ภายใต้ใบอนุญาต GPL-v3 คุณสามารถดูซอร์สโค้ด แก้ไข และแจกจ่ายต่อได้ ฟรีและจะฟรีตลอดไป</value>
   </data>
   <data name="AnduinOS is based on Ubuntu&apos;s package base. It&apos;s compatible with most of the apt packages from Ubuntu. It&apos;s a perfect combination of experience and ecology." xml:space="preserve">
     <value>AnduinOS มีพื้นฐานจากฐานแพ็กเกจของ Ubuntu และใช้งานร่วมกับแพ็กเกจ apt ส่วนใหญ่จาก Ubuntu ได้ ถือเป็นการผสมผสานระหว่างประสบการณ์การใช้งานและระบบนิเวศที่สมบูรณ์แบบ</value>
   </data>
   <data name="AnduinOS wakes up almost as fast as you can blink. Wait time? What&apos;s that? Lightning-fast start-up on any hardware." xml:space="preserve">
-    <value>AnduinOS พร้อมใช้งานได้รวดเร็วเพียงกระพริบตา ต้องรึเปล่า? เป็นอะไร? เปิดเครื่องเร็วทันใจ บนฮาร์ดแวร์ทุกชนิด</value>
+    <value>AnduinOS พร้อมใช้งานได้รวดเร็วเพียงพริบตา เวลารอโหลดคืออะไร? ไม่รู้จัก! เปิดเครื่องเร็วทันใจบนฮาร์ดแวร์ทุกชนิด</value>
   </data>
   <data name="Apkg Dashboard Screenshot" xml:space="preserve">
     <value>ภาพหน้าจอแดชบอร์ด Apkg</value>
@@ -118,7 +118,7 @@
     <value>สร้างบนรากฐานที่มั่นคง ออกแบบมาเพื่อองค์กรโดยเฉพาะ</value>
   </data>
   <data name="Built on the same infrastructure that powers AnduinOS package delivery. Push updates to your entire fleet with a single command." xml:space="preserve">
-    <value>สร้างบนพื้นฐานโครงสร้างพื้นฐานเดียวกันที่ขับเคลื่อนการส่งมอบแพ็กเกจของ AnduinOS ส่งอัปเดตไปยัง armada ทั้งหมดของคุณด้วยคำสั่งเดียว</value>
+    <value>สร้างบนโครงสร้างพื้นฐานเดียวกันที่ขับเคลื่อนการส่งมอบแพ็กเกจของ AnduinOS ส่งอัปเดตไปยังชุดอุปกรณ์ทั้งหมดของคุณด้วยคำสั่งเดียว</value>
   </data>
   <data name="Bulk operations across your entire fleet" xml:space="preserve">
     <value>ดำเนินการกับอุปกรณ์จำนวนมากทั่วทั้งเครือข่ายของคุณในคราวเดียว</value>
@@ -181,7 +181,7 @@
     <value>ติดตั้ง AnduinOS สำหรับองค์กรของคุณ!</value>
   </data>
   <data name="Deploy at scale, manage centrally, enjoy the enterprise edition!" xml:space="preserve">
-    <value>ปรับใช้แบบ масштабจัดการแบบรวมศูนย์และสนุกกับรุ่นองค์กร!</value>
+    <value>ติดตั้งใช้งานในวงกว้าง จัดการจากส่วนกลาง และเพลิดเพลินกับรุ่นองค์กร!</value>
   </data>
   <data name="Deploy interactive kiosks, information displays, and self-service terminals on standard PC hardware." xml:space="preserve">
     <value>ติดตั้งจอเคาน์เตอร์ให้บริการแบบโต้ตอบ จอแสดงข้อมูล และจุดบริการตนเองบนฮาร์ดแวร์พีซีมาตรฐาน</value>
@@ -328,7 +328,7 @@
     <value>เอเจนต์น้ำหนักเบา</value>
   </data>
   <data name="Linux Kernel" xml:space="preserve">
-    <value>ไลนุกซ์ เคอร์เนล</value>
+    <value>ลินุกซ์เคอร์เนล</value>
   </data>
   <data name="Live Boot" xml:space="preserve">
     <value>บูตแบบใช้งานทันที</value>
@@ -406,10 +406,10 @@
     <value>ราคา</value>
   </data>
   <data name="Privacy is no longer optional. It&apos;s essential. AnduinOS is designed to gather nothing from you. We don&apos;t track you. We don&apos;t profile you. We don&apos;t target you. You remain anonymous to the system." xml:space="preserve">
-    <value>ความเป็นส่วนตัวไม่ใช่ทางเลือกอีกต่อไป แต่เป็นเรื่องจำเป็น AnduinOS ถูกออกแบบมาเพื่อไม่เก็บข้อมูลใดๆ จากคุณ เราไม่ติดตามคุณ เราไม่สร้างโปรไฟล์คุณ เราไม่กำหนดกลุ่มเป้าหมายคุณ คุณยังคงเป็นบุคคล 익명 ต่อระบบ</value>
+    <value>ความเป็นส่วนตัวไม่ใช่ทางเลือกอีกต่อไป แต่เป็นสิ่งจำเป็น AnduinOS ถูกออกแบบมาเพื่อไม่เก็บข้อมูลใดๆ จากคุณ เราไม่ติดตามคุณ เราไม่สร้างโปรไฟล์คุณ เราไม่กำหนดกลุ่มเป้าหมายคุณ คุณยังคงไม่ระบุตัวตนต่อระบบ</value>
   </data>
   <data name="Private Apkg" xml:space="preserve">
-    <value>Apkg ส่วนส่วนตัว</value>
+    <value>Apkg ส่วนตัว</value>
   </data>
   <data name="Processor" xml:space="preserve">
     <value>หน่วยประมวลผล</value>
@@ -484,7 +484,7 @@
     <value>ส่งซอฟต์แวร์ไปยังทุก</value>
   </data>
   <data name="Simple, user-friendly. Broad compatibility with virtually all PC hardware." xml:space="preserve">
-    <value>เรียบง่าย ใช้งานง่าย รองรับฮาร์ดแวร์คอมพิวเตอร์ได้อย่างกว้างขวาง практическиทุกชนิด</value>
+    <value>เรียบง่าย ใช้งานง่าย รองรับฮาร์ดแวร์พีซีแทบทุกชนิดอย่างกว้างขวาง</value>
   </data>
   <data name="Smaller image, friendly interface, unbeatable performance, safe and secure." xml:space="preserve">
     <value>ไฟล์ขนาดกะทัดรัด อินเทอร์เฟซใช้งานง่าย ประสิทธิภาพยอดเยี่ยม ปลอดภัยและมั่นคง</value>
@@ -535,7 +535,7 @@
     <value>เปลี่ยนพีซีเครื่องใดก็ได้เป็นคิออสก์ที่ปลอดภัยและสามารถบริหารจัดการได้ ชุดเครื่องมือจัดการเนื้อหาแบบคิออสก์ของเราพร้อมใช้งานแล้ว — ลองใช้เลยวันนี้</value>
   </data>
   <data name="Turn any screen into a kiosk" xml:space="preserve">
-    <value>เปลี่ยนหน้าจอให้เป็นioskได้ทันที</value>
+    <value>เปลี่ยนหน้าจอใดก็ได้ให้เป็นคีออสก์</value>
   </data>
   <data name="UI Toolkit" xml:space="preserve">
     <value>ชุดเครื่องมือ UI</value>
@@ -580,13 +580,13 @@
     <value>ext4 เป็นตัวเลือกเสริม</value>
   </data>
   <data name="management for your fleet" xml:space="preserve">
-    <value>การจัดการสำหรับยานพาหนะของคุณ</value>
+    <value>การจัดการสำหรับชุดอุปกรณ์ของคุณ</value>
   </data>
   <data name="or" xml:space="preserve">
     <value>หรือ</value>
   </data>
   <data name="quad-core" xml:space="preserve">
-    <value>quad-core</value>
+    <value>ควอดคอร์</value>
   </data>
   <data name="with Apkg" xml:space="preserve">
     <value>พร้อมใช้งานกับ Apkg</value>

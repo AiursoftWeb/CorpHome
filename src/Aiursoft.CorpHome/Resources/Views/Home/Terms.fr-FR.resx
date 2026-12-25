@@ -67,7 +67,7 @@
     <value>Tous les frais sont hors taxes, redevances ou droits applicables imposés par les autorités fiscales, et vous êtes responsable du paiement de toutes ces taxes.</value>
   </data>
   <data name="All payments are securely processed by our third-party payment gateway, Stripe. Aiursoft does not collect, process, or store your full credit card information on our servers." xml:space="preserve">
-    <value>Toutes les paiements sont traités en toute sécurité par notre passerelle de paiement tierce, Stripe. Aiursoft ne collecte, ne traite ni ne stocke vos informations complètes de carte de crédit sur nos serveurs.</value>
+    <value>Tous les paiements sont traités en toute sécurité par notre passerelle de paiement tierce, Stripe. Aiursoft ne collecte, ne traite ni ne stocke vos informations complètes de carte de crédit sur nos serveurs.</value>
   </data>
   <data name="An isolated deployment requires local packages, models, identity services, and other dependencies. Hosted email, cloud management, and external model APIs require connectivity and are outside the isolated environment. These services and their data flows must be agreed before activation." xml:space="preserve">
     <value>Un déploiement isolé nécessite des paquets, des modèles, des services d’identité et d’autres dépendances installés localement. La messagerie hébergée, la gestion dans le cloud et les API de modèles externes nécessitent une connexion et ne font pas partie de l’environnement isolé. Ces services et leurs flux de données doivent faire l’objet d’un accord avant leur activation.</value>
@@ -82,7 +82,7 @@
     <value>Renouvellement automatique :</value>
   </data>
   <data name="Certain features, such as offline AI Knowledge Base construction or hardware-based Zero Trust authentication, may require physical hardware (e.g., NVIDIA GPUs, YubiKeys). Unless explicitly stated in a custom enterprise contract, you are responsible for procuring this hardware directly from the respective manufacturers. Aiursoft acts solely as the software integration provider." xml:space="preserve">
-    <value>Certains fonctionnalités, telles que la construction d&apos;une base de connaissances IA hors ligne ou l&apos;authentification Zero Trust basée sur le matériel, peuvent nécessiter des composants matériels physiques (par exemple, des GPU NVIDIA, des YubiKeys). Sauf indication explicite dans un contrat d&apos;entreprise personnalisé, vous êtes responsable de l&apos;acquisition de ce matériel directement auprès des fabricants respectifs. Aiursoft agit uniquement en tant que fournisseur d&apos;intégration logicielle.</value>
+    <value>Certaines fonctionnalités, telles que la construction d'une base de connaissances IA hors ligne ou l'authentification Zero Trust basée sur le matériel, peuvent nécessiter des composants matériels physiques (par exemple, des GPU NVIDIA, des YubiKeys). Sauf indication explicite dans un contrat d'entreprise personnalisé, vous êtes responsable de l'acquisition de ce matériel directement auprès des fabricants respectifs. Aiursoft agit uniquement en tant que fournisseur d'intégration logicielle.</value>
   </data>
   <data name="Cloud-Hosted Plans (e.g., Core):" xml:space="preserve">
     <value>Plans hébergés dans le cloud (par exemple, Core) :</value>
@@ -106,7 +106,7 @@
     <value>Les services aux entreprises ne prolongent pas automatiquement la période de mises à jour de sécurité publiée pour une version d’un système d’exploitation. Le support standard d’AnduinOS 2.0 prend fin en avril 2031. Votre contrat de service précise les systèmes inclus, les appareils pris en charge, les intégrations de gestion, les responsabilités en matière de maintenance et la durée du service.</value>
   </data>
   <data name="For On-Premise plans requiring a One-Time Setup Fee, this fee covers the manual labor of our architects (e.g., network configuration, Docker deployment, Yubikey integration). Setup fees are strictly non-refundable once the deployment and configuration process has commenced." xml:space="preserve">
-    <value>Pour les plans locaux nécessitant un frais unique de mise en place, ce frais couvre le travail manuel de nos architectes (par exemple, configuration du réseau, déploiement Docker, intégration Yubikey). Les frais de mise en place sont strictement non remboursables une fois que le processus de déploiement et de configuration a commencé.</value>
+    <value>Pour les plans locaux nécessitant des frais uniques de mise en place, ces frais couvrent le travail manuel de nos architectes (par exemple, configuration du réseau, déploiement Docker, intégration Yubikey). Les frais de mise en place sont strictement non remboursables une fois que le processus de déploiement et de configuration a commencé.</value>
   </data>
   <data name="How to Cancel:" xml:space="preserve">
     <value>Comment annuler :</value>
@@ -187,10 +187,10 @@
     <value>Dans la mesure maximale autorisée par la loi, Aiursoft Limited ne pourra en aucun cas être tenue responsable des dommages indirects, accessoires, spéciaux, consécutifs ou punitifs, ou de toute perte de bénéfices ou de revenus, qu’ils soient subis directement ou indirectement, ou de toute perte de données, d’utilisation, de bonne volonté ou d’autres pertes intangibles, résultant de :</value>
   </data>
   <data name="Use our Cloud-Hosted email services (Mailcow) to send unsolicited spam or conduct phishing campaigns. Violation of this rule will result in immediate account termination without refund." xml:space="preserve">
-    <value>Utilisez nos services de messagerie hébergés dans le cloud (Mailcow) pour envoyer des courriels indésirables ou mener des campagnes de phishing. La violation de cette règle entraînera une suspension immédiate de votre compte sans remboursement.</value>
+    <value>Utiliser nos services de messagerie hébergés dans le cloud (Mailcow) pour envoyer des courriels indésirables ou mener des campagnes de phishing. La violation de cette règle entraînera une résiliation immédiate de votre compte sans remboursement.</value>
   </data>
   <data name="Use the Services to conduct any illegal, fraudulent, or malicious activities." xml:space="preserve">
-    <value>Utilisez les Services pour mener des activités illégales, frauduleuses ou malveillantes.</value>
+    <value>Utiliser les Services pour mener des activités illégales, frauduleuses ou malveillantes.</value>
   </data>
   <data name="We do not provide refunds or credits for any partial-month subscription periods, or for user accounts that were provisioned but remained inactive." xml:space="preserve">
     <value>Nous ne proposons pas de remboursements ni de crédits pour les périodes d&apos;abonnement partielles d&apos;un mois, ni pour les comptes utilisateurs qui ont été provisionnés mais sont restés inactifs.</value>
