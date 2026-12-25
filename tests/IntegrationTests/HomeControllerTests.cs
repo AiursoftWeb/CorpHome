@@ -71,4 +71,16 @@ public class HomeControllerTests : TestBase
         Assert.Contains("The solution", html);
         Assert.Contains("The results", html);
     }
+
+    [TestMethod]
+    public async Task GetPrivacyIncludesPublicWebsiteAiAndCloudflareDisclosures()
+    {
+        var response = await Http.GetAsync("/privacy");
+        response.EnsureSuccessStatusCode();
+
+        var html = WebUtility.HtmlDecode(await response.Content.ReadAsStringAsync());
+        Assert.Contains("Public Websites & Optional AI Assistants:", html);
+        Assert.Contains("Cloudflare, Inc.:", html);
+        Assert.Contains("https://www.anduinos.com/privacy.html", html);
+    }
 }
