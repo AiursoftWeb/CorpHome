@@ -40,7 +40,7 @@
     <value>Convenez du nombre d’appareils, des plateformes prises en charge, des intégrations de gestion et des critères d’acceptation avant le déploiement.</value>
   </data>
   <data name="All the power of open-source, backed by enterprise-grade support, management tools, and customisation capabilities." xml:space="preserve">
-    <value>Toute la puissance de l'open source, renforcée par un support, des outils de gestion et des capacités de personnalisation de niveau entreprise.</value>
+    <value>Toute la puissance de l&apos;open source, renforcée par un support, des outils de gestion et des capacités de personnalisation de niveau entreprise.</value>
   </data>
   <data name="AnduinOS 2.0 standard support ends in April 2031, as for the community edition. Enterprise services do not extend this release&apos;s security-update lifecycle. Service scope and subscription duration are specified in your agreement." xml:space="preserve">
     <value>La prise en charge standard d’AnduinOS 2.0 prend fin en avril 2031, comme pour l’édition communautaire. Les services Enterprise ne prolongent pas la durée de vie des mises à jour de sécurité de cette version. Le périmètre des services et la durée de l’abonnement sont précisés dans votre contrat.</value>
@@ -85,7 +85,7 @@
     <value>Capture d&apos;écran du tableau de bord Apkg</value>
   </data>
   <data name="Apkg is a declarative APT repository platform that lets you host signed Debian repositories, mirror upstream archives, and publish your own .apkg packages — all fully on-premise. Integrates seamlessly with AnduinOS for painless apt update &amp;&amp; apt install workflows across your entire fleet." xml:space="preserve">
-    <value>Apkg est une plateforme de référentiel APT déclarative qui vous permet d'héberger des référentiels Debian signés, de mettre en miroir les archives en amont et de publier vos propres packages .apkg — le tout entièrement en interne. Elle s'intègre parfaitement avec AnduinOS pour des workflows apt update &amp;&amp; apt install sans effort sur l'ensemble de votre flotte.</value>
+    <value>Apkg est une plateforme de référentiel APT déclarative qui vous permet d&apos;héberger des référentiels Debian signés, de mettre en miroir les archives en amont et de publier vos propres packages .apkg — le tout entièrement en interne. Elle s&apos;intègre parfaitement avec AnduinOS pour des workflows apt update &amp;&amp; apt install sans effort sur l&apos;ensemble de votre flotte.</value>
   </data>
   <data name="April" xml:space="preserve">
     <value>avril</value>
@@ -94,7 +94,7 @@
     <value>Architecture</value>
   </data>
   <data name="At just 2.54 GB, the ISO is lightweight and fast to deploy across your fleet. The live environment lets your IT team quickly boot, repair, and diagnose systems without installing." xml:space="preserve">
-    <value>Ne faisant que 2,54 Go, l'image ISO est légère et se déploie rapidement sur l'ensemble de votre parc informatique. L'environnement live permet à votre équipe informatique de démarrer, réparer et diagnostiquer les systèmes rapidement, sans installation.</value>
+    <value>Ne faisant que 2,54 Go, l&apos;image ISO est légère et se déploie rapidement sur l&apos;ensemble de votre parc informatique. L&apos;environnement live permet à votre équipe informatique de démarrer, réparer et diagnostiquer les systèmes rapidement, sans installation.</value>
   </data>
   <data name="Atomic Snapshots" xml:space="preserve">
     <value>Instantanés atomiques</value>
@@ -163,7 +163,7 @@
     <value>Fond d’écran et thèmes par défaut personnalisés</value>
   </data>
   <data name="Data stays on your servers. Authentication and authorization ensure only your team can access your metrics." xml:space="preserve">
-    <value>Les données restent sur vos serveurs. L'authentification et l'autorisation garantissent que seule votre équipe peut accéder à vos métriques.</value>
+    <value>Les données restent sur vos serveurs. L&apos;authentification et l&apos;autorisation garantissent que seule votre équipe peut accéder à vos métriques.</value>
   </data>
   <data name="Declarative Built" xml:space="preserve">
     <value>Conception déclarative</value>
@@ -355,10 +355,13 @@
     <value>Minimum</value>
   </data>
   <data name="Monitor thousands of AnduinOS devices from a single centralized dashboard. Scale as your fleet grows." xml:space="preserve">
-    <value>Surveillez des milliers d'appareils AnduinOS à partir d'un tableau de bord centralisé unique. Évoluez à mesure que votre flotte s'agrandit.</value>
+    <value>Surveillez des milliers d&apos;appareils AnduinOS à partir d&apos;un tableau de bord centralisé unique. Évoluez à mesure que votre flotte s&apos;agrandit.</value>
   </data>
   <data name="Monitor your entire" xml:space="preserve">
     <value>Surveillez votre</value>
+  </data>
+  <data name="Monitor your entire AnduinOS fleet with StatHub" xml:space="preserve">
+    <value>Surveillez l&apos;ensemble de votre flotte AnduinOS avec StatHub</value>
   </data>
   <data name="Monitoring" xml:space="preserve">
     <value>Surveillance</value>
@@ -483,6 +486,9 @@
   <data name="Ship software to every" xml:space="preserve">
     <value>Déployez des logiciels sur chaque</value>
   </data>
+  <data name="Ship software to every AnduinOS device with Apkg" xml:space="preserve">
+    <value>Déployez des logiciels sur chaque appareil AnduinOS avec Apkg</value>
+  </data>
   <data name="Simple, user-friendly. Broad compatibility with virtually all PC hardware." xml:space="preserve">
     <value>Simple et intuitif. Compatibilité étendue avec pratiquement tout le matériel PC.</value>
   </data>
@@ -524,6 +530,9 @@
   </data>
   <data name="The ideal solution for" xml:space="preserve">
     <value>La solution idéale pour</value>
+  </data>
+  <data name="The ideal solution for digital signage and kiosk terminals" xml:space="preserve">
+    <value>La solution idéale pour l&apos;affichage dynamique et les bornes interactives</value>
   </data>
   <data name="The operating system your enterprise needs — familiar, beautiful, stable, mature, and easy to manage. AnduinOS Enterprise is built on Linux 7.0, GNOME 50, and Ubuntu 26.04, keeping your team in a comfortable, productive environment." xml:space="preserve">
     <value>Le système d’exploitation dont votre entreprise a besoin : familier, beau, stable, mature et facile à gérer. AnduinOS Enterprise est construit sur Linux 7.0, GNOME 50 et Ubuntu 26.04, offrant à votre équipe un environnement confortable et productif.</value>
@@ -598,13 +607,4 @@
     <value>avec StatHub</value>
   </data>
 
-  <data name="The ideal solution for digital signage and kiosk terminals" xml:space="preserve">
-    <value>La solution idéale pour l'affichage dynamique et les bornes interactives</value>
-  </data>
-  <data name="Ship software to every AnduinOS device with Apkg" xml:space="preserve">
-    <value>Déployez des logiciels sur chaque appareil AnduinOS avec Apkg</value>
-  </data>
-  <data name="Monitor your entire AnduinOS fleet with StatHub" xml:space="preserve">
-    <value>Surveillez l'ensemble de votre flotte AnduinOS avec StatHub</value>
-  </data>
 </root>

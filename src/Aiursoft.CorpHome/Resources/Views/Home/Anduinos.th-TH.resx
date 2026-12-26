@@ -360,6 +360,9 @@
   <data name="Monitor your entire" xml:space="preserve">
     <value>ตรวจสอบทั้งหมดของคุณ</value>
   </data>
+  <data name="Monitor your entire AnduinOS fleet with StatHub" xml:space="preserve">
+    <value>ตรวจสอบอุปกรณ์ AnduinOS ทั้งหมดของคุณด้วย StatHub</value>
+  </data>
   <data name="Monitoring" xml:space="preserve">
     <value>การติดตามตรวจสอบ</value>
   </data>
@@ -483,6 +486,9 @@
   <data name="Ship software to every" xml:space="preserve">
     <value>ส่งซอฟต์แวร์ไปยังทุก</value>
   </data>
+  <data name="Ship software to every AnduinOS device with Apkg" xml:space="preserve">
+    <value>แจกจ่ายซอฟต์แวร์ไปยังอุปกรณ์ AnduinOS ทุกเครื่องด้วย Apkg</value>
+  </data>
   <data name="Simple, user-friendly. Broad compatibility with virtually all PC hardware." xml:space="preserve">
     <value>เรียบง่าย ใช้งานง่าย รองรับฮาร์ดแวร์พีซีแทบทุกชนิดอย่างกว้างขวาง</value>
   </data>
@@ -524,6 +530,9 @@
   </data>
   <data name="The ideal solution for" xml:space="preserve">
     <value>โซลูชันในอุดมคติสำหรับ</value>
+  </data>
+  <data name="The ideal solution for digital signage and kiosk terminals" xml:space="preserve">
+    <value>โซลูชันที่ลงตัวสำหรับป้ายดิจิทัลและเครื่องคีออสก์</value>
   </data>
   <data name="The operating system your enterprise needs — familiar, beautiful, stable, mature, and easy to manage. AnduinOS Enterprise is built on Linux 7.0, GNOME 50, and Ubuntu 26.04, keeping your team in a comfortable, productive environment." xml:space="preserve">
     <value>ระบบปฏิบัติการที่องค์กรของคุณต้องการ — ใช้งานง่ายสวยงาม มั่นคง และจัดการได้สะดวก AnduinOS Enterprise พัฒนาขึ้นบน Linux 7.0, GNOME 50 และ Ubuntu 26.04 เพื่อให้ทีมงานของคุณทำงานในสภาพแวดล้อมที่สะดวกสบายและเกิดประสิทธิภาพสูงสุด</value>
@@ -598,13 +607,4 @@
     <value>ด้วย StatHub</value>
   </data>
 
-  <data name="The ideal solution for digital signage and kiosk terminals" xml:space="preserve">
-    <value>โซลูชันที่ลงตัวสำหรับป้ายดิจิทัลและเครื่องคีออสก์</value>
-  </data>
-  <data name="Ship software to every AnduinOS device with Apkg" xml:space="preserve">
-    <value>แจกจ่ายซอฟต์แวร์ไปยังอุปกรณ์ AnduinOS ทุกเครื่องด้วย Apkg</value>
-  </data>
-  <data name="Monitor your entire AnduinOS fleet with StatHub" xml:space="preserve">
-    <value>ตรวจสอบอุปกรณ์ AnduinOS ทั้งหมดของคุณด้วย StatHub</value>
-  </data>
 </root>

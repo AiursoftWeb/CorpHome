@@ -60,6 +60,12 @@
   <data name="Billing and Payment Data:" xml:space="preserve">
     <value>账单和支付数据：</value>
   </data>
+  <data name="Certain standalone products and services operated by AIURSOFT LIMITED (such as AnduinOS and its licensing portal) publish their own dedicated privacy policies, which govern those products to the extent of any difference." xml:space="preserve">
+    <value>AIURSOFT LIMITED 运营的某些独立产品和服务（例如 AnduinOS 及其授权门户）会发布其专属的隐私政策，在存在差异的情况下，这些政策将适用于相应产品。</value>
+  </data>
+  <data name="Cloudflare, Inc.:" xml:space="preserve">
+    <value>Cloudflare, Inc.：</value>
+  </data>
   <data name="Communication:" xml:space="preserve">
     <value>通信：</value>
   </data>
@@ -93,6 +99,9 @@
   <data name="For On-Premise Plans (e.g., Aiursoft Substratum Startup &amp; Enterprise):" xml:space="preserve">
     <value>对于本地部署方案（例如：Aiursoft Substratum Startup &amp; Enterprise）：</value>
   </data>
+  <data name="For edge DNS, content delivery (CDN), DDoS mitigation, and web application security across our public websites." xml:space="preserve">
+    <value>用于我们公共网站的边缘 DNS、内容分发（CDN）、DDoS 缓解以及 Web 应用安全。</value>
+  </data>
   <data name="For on-premise deployments, cancellation simply terminates our support and update services. Your data remains entirely intact on your own servers, under your complete control." xml:space="preserve">
     <value>对于本地部署，取消服务仅会终止我们的支持和更新服务。您的数据将完全保留在您自己的服务器上，由您完全控制。</value>
   </data>
@@ -111,6 +120,9 @@
   <data name="In accordance with global privacy standards, including the principles outlined in regulations such as the GDPR and the Hong Kong Personal Data (Privacy) Ordinance (PDPO), you possess the following rights regarding your personal data held by Aiursoft:" xml:space="preserve">
     <value>根据全球隐私标准，包括《通用数据保护条例》（GDPR）和《香港个人资料（隐私）条例》（PDPO）等法规所规定的准则，您对Aiursoft所持有的您的个人数据拥有以下权利：</value>
   </data>
+  <data name="Last Updated: December 2026" xml:space="preserve">
+    <value>最后更新：2026 年 12 月</value>
+  </data>
   <data name="Last Updated: March 2026" xml:space="preserve">
     <value>最后更新时间：2026年3月</value>
   </data>
@@ -128,6 +140,12 @@
   </data>
   <data name="Our software solutions are designed without concealed telemetry, advertising trackers, or behavioral profiling mechanisms." xml:space="preserve">
     <value>我们的软件解决方案在设计时未包含隐蔽的遥测、广告追踪器或行为分析机制。</value>
+  </data>
+  <data name="Product-Specific Policies:" xml:space="preserve">
+    <value>产品特定政策：</value>
+  </data>
+  <data name="Public Websites &amp; Optional AI Assistants:" xml:space="preserve">
+    <value>公共网站与可选 AI 助手：</value>
   </data>
   <data name="Right to Access:" xml:space="preserve">
     <value>访问权：</value>
@@ -209,6 +227,9 @@
   </data>
   <data name="When you register for an Aiursoft commercial account or engage with our sales team, we collect necessary contact details, including your name, your work email address, and your company name. This information is used strictly for account administration and communication." xml:space="preserve">
     <value>当您注册 Aiursoft 商业账户或与我们的销售团队联系时，我们会收集必要的联系信息，包括您的姓名、工作电子邮件地址以及公司名称。这些信息仅用于账户管理和沟通。</value>
+  </data>
+  <data name="When you use optional AI assistants on our public websites (such as recipe or documentation assistants), the questions you voluntarily submit—together with relevant page context—are processed via our AI gateway (primarily on self-hosted models operated by AIURSOFT LIMITED, with vetted cloud-model fallback where needed for availability or context limits) solely to generate your real-time response. We do not use these conversations to train AI models. Please avoid entering sensitive personal, financial, or confidential data into public website assistants." xml:space="preserve">
+    <value>当您使用我们公共网站上的可选 AI 助手（例如食谱助手或文档助手）时，您自愿提交的问题——连同相关的页面上下文——将通过我们的 AI 网关进行处理（主要使用由 AIURSOFT LIMITED 运营的自托管模型，在需要时为保障可用性或应对上下文长度限制，会使用经过审核的云模型作为后备方案），且仅用于生成您的实时回复。我们不会使用这些对话来训练 AI 模型。请避免在公共网站助手中输入敏感的个人、财务或机密数据。</value>
   </data>
   <data name="When you utilize our cloud-hosted infrastructure (such as Mailcow, Nextcloud, or Authentik instances managed on our servers), AIURSOFT LIMITED acts as a Data Processor. You remain the Data Controller. Infrastructure administrators may have technical access to hosted systems, databases, and backups. We restrict access to authorized personnel and service duties. Access to business content for a support request requires your explicit authorization, is limited to that request, and is revoked when the work ends." xml:space="preserve">
     <value>当您使用我们托管于云端的基础设施（例如由我们服务器管理的 Mailcow、Nextcloud 或 Authentik 实例）时，AIURSOFT LIMITED 作为数据处理者。您仍是数据控制者。基础设施管理员可能在技术层面访问托管系统、数据库和备份。我们仅允许经授权的人员出于履行服务职责的需要访问相关内容。对于支持请求，访问业务内容须经您明确授权，且仅限于处理该请求；工作结束后，我们将撤销该访问权限。</value>

@@ -60,6 +60,12 @@
   <data name="Billing and Payment Data:" xml:space="preserve">
     <value>Fakturering och betalningsdata:</value>
   </data>
+  <data name="Certain standalone products and services operated by AIURSOFT LIMITED (such as AnduinOS and its licensing portal) publish their own dedicated privacy policies, which govern those products to the extent of any difference." xml:space="preserve">
+    <value>Vissa fristående produkter och tjänster som drivs av AIURSOFT LIMITED (såsom AnduinOS och dess licensportal) publicerar egna, dedikerade integritetspolicyer, som styr dessa produkter i den mån det finns avvikelser.</value>
+  </data>
+  <data name="Cloudflare, Inc.:" xml:space="preserve">
+    <value>Cloudflare, Inc.:</value>
+  </data>
   <data name="Communication:" xml:space="preserve">
     <value>Kommunikation:</value>
   </data>
@@ -93,6 +99,9 @@
   <data name="For On-Premise Plans (e.g., Aiursoft Substratum Startup &amp; Enterprise):" xml:space="preserve">
     <value>För lokala installationsplaner (t.ex. Aiursoft Substratum Startup &amp; Enterprise):</value>
   </data>
+  <data name="For edge DNS, content delivery (CDN), DDoS mitigation, and web application security across our public websites." xml:space="preserve">
+    <value>För edge-DNS, innehållslämningsnätverk (CDN), DDoS-mitigering och webbanvändarsäkerhet över våra publika webbplatser.</value>
+  </data>
   <data name="For on-premise deployments, cancellation simply terminates our support and update services. Your data remains entirely intact on your own servers, under your complete control." xml:space="preserve">
     <value>För lokala distributioner avslutas stöd- och uppdateringstjänsterna enkelt vid avbokning. Dina data förblir helt intakta på dina egna servrar, under din fullständiga kontroll.</value>
   </data>
@@ -111,6 +120,9 @@
   <data name="In accordance with global privacy standards, including the principles outlined in regulations such as the GDPR and the Hong Kong Personal Data (Privacy) Ordinance (PDPO), you possess the following rights regarding your personal data held by Aiursoft:" xml:space="preserve">
     <value>Enligt globala integritetsstandarder, inklusive de principer som beskrivs i förordningar som GDPR och Hongkong Personal Data (Privacy) Ordinance (PDPO), har du följande rättigheter gällande dina personuppgifter som hålls av Aiursoft:</value>
   </data>
+  <data name="Last Updated: December 2026" xml:space="preserve">
+    <value>Senast uppdaterad: december 2026</value>
+  </data>
   <data name="Last Updated: March 2026" xml:space="preserve">
     <value>Senast uppdaterad: Mars 2026</value>
   </data>
@@ -128,6 +140,12 @@
   </data>
   <data name="Our software solutions are designed without concealed telemetry, advertising trackers, or behavioral profiling mechanisms." xml:space="preserve">
     <value>Våra mjukvarulösningar är utformade utan dold telemetri, annonstrackare eller beteendeprofileringstekniker.</value>
+  </data>
+  <data name="Product-Specific Policies:" xml:space="preserve">
+    <value>Produktspecifika policyer:</value>
+  </data>
+  <data name="Public Websites &amp; Optional AI Assistants:" xml:space="preserve">
+    <value>Offentliga webbplatser &amp; valfria AI-assistenter:</value>
   </data>
   <data name="Right to Access:" xml:space="preserve">
     <value>Rätt att få tillgång:</value>
@@ -209,6 +227,9 @@
   </data>
   <data name="When you register for an Aiursoft commercial account or engage with our sales team, we collect necessary contact details, including your name, your work email address, and your company name. This information is used strictly for account administration and communication." xml:space="preserve">
     <value>När du registrerar dig för ett kommersiellt Aiursoft-konto eller tar kontakt med vårt försäljningsteam samlar vi in nödvändiga kontaktuppgifter, inklusive ditt namn, din e-postadress i arbetet och ditt företagsnamn. Denna information används uteslutande för kontoadministration och kommunikation.</value>
+  </data>
+  <data name="When you use optional AI assistants on our public websites (such as recipe or documentation assistants), the questions you voluntarily submit—together with relevant page context—are processed via our AI gateway (primarily on self-hosted models operated by AIURSOFT LIMITED, with vetted cloud-model fallback where needed for availability or context limits) solely to generate your real-time response. We do not use these conversations to train AI models. Please avoid entering sensitive personal, financial, or confidential data into public website assistants." xml:space="preserve">
+    <value>När du använder de valfria AI-assistenterna på våra publika webbplatser (såsom recept- eller dokumentationsassistenter) bearbetas de frågor du frivilligt skickar in – tillsammans med relevant sidkontext – via vår AI-gateway (främst på självhostade modeller som drivs av AIURSOFT LIMITED, med granskade molnbaserade modeller som reserv vid behov för tillgänglighet eller kontextgränser) enbart för att generera ditt realtidsrespons. Vi använder inte dessa konversationer för att träna AI-modeller. Undvik att ange känsliga personuppgifter, finansiella uppgifter eller konfidentiella uppgifter i assistenter på publika webbplatser.</value>
   </data>
   <data name="When you utilize our cloud-hosted infrastructure (such as Mailcow, Nextcloud, or Authentik instances managed on our servers), AIURSOFT LIMITED acts as a Data Processor. You remain the Data Controller. Infrastructure administrators may have technical access to hosted systems, databases, and backups. We restrict access to authorized personnel and service duties. Access to business content for a support request requires your explicit authorization, is limited to that request, and is revoked when the work ends." xml:space="preserve">
     <value>När du använder vår molnbaserade infrastruktur (till exempel instanser av Mailcow, Nextcloud eller Authentik som hanteras på våra servrar) agerar AIURSOFT LIMITED som personuppgiftsbiträde. Du förblir personuppgiftsansvarig. Infrastrukturadministratörer kan ha teknisk åtkomst till driftade system, databaser och säkerhetskopior. Vi begränsar åtkomsten till behörig personal och uppgifter som krävs för att tillhandahålla tjänsten. Åtkomst till verksamhetsinnehåll i samband med en supportbegäran kräver ditt uttryckliga godkännande, begränsas till den aktuella begäran och återkallas när arbetet är slutfört.</value>

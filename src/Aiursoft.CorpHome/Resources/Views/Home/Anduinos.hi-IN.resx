@@ -237,6 +237,9 @@
   <data name="Enterprise-grade" xml:space="preserve">
     <value>एंटरप्राइज़-ग्रेड</value>
   </data>
+  <data name="Enterprise-grade management for your fleet" xml:space="preserve">
+    <value>आपकी फ्लीट के लिए उद्यम-स्तर का प्रबंधन</value>
+  </data>
   <data name="Explore Apkg" xml:space="preserve">
     <value>Apkg का अन्वेषण करें</value>
   </data>
@@ -347,6 +350,9 @@
   </data>
   <data name="Monitor your entire" xml:space="preserve">
     <value>अपने पूरे की निगरानी करें</value>
+  </data>
+  <data name="Monitor your entire AnduinOS fleet with StatHub" xml:space="preserve">
+    <value>StatHub के साथ अपने पूरे AnduinOS डिवाइस समूह की निगरानी करें</value>
   </data>
   <data name="Monitoring" xml:space="preserve">
     <value>मॉनिटरिंग</value>
@@ -468,6 +474,9 @@
   <data name="Ship software to every" xml:space="preserve">
     <value>हर एक पर सॉफ्टवेयर भेजें</value>
   </data>
+  <data name="Ship software to every AnduinOS device with Apkg" xml:space="preserve">
+    <value>Apkg के साथ प्रत्येक AnduinOS डिवाइस पर सॉफ़्टवेयर वितरित करें</value>
+  </data>
   <data name="Simple, user-friendly. Broad compatibility with virtually all PC hardware." xml:space="preserve">
     <value>सरल, उपयोगकर्ता-अनुकूल। लगभग सभी पीसी हार्डवेयर के साथ व्यापक संगतता।</value>
   </data>
@@ -509,6 +518,9 @@
   </data>
   <data name="The ideal solution for" xml:space="preserve">
     <value>के लिए आदर्श समाधान</value>
+  </data>
+  <data name="The ideal solution for digital signage and kiosk terminals" xml:space="preserve">
+    <value>डिजिटल साइनेज और कियोस्क टर्मिनलों के लिए आदर्श समाधान</value>
   </data>
   <data name="The operating system your enterprise needs — familiar, beautiful, stable, mature, and easy to manage. AnduinOS Enterprise is built on Linux 7.0, GNOME 50, and Ubuntu 26.04, keeping your team in a comfortable, productive environment." xml:space="preserve">
     <value>आपकी एंटरप्राइज़ को जो ऑपरेटिंग सिस्टम चाहिए — परिचित, सुंदर, स्थिर, परिपक्व और प्रबंधित करने में आसान। AnduinOS Enterprise, Linux 7.0, GNOME 50 और Ubuntu 26.04 पर बनाया गया है, जिससे आपकी टीम एक आरामदायक और उत्पादक वातावरण में रहती है।</value>
@@ -583,13 +595,4 @@
     <value>StatHub के साथ</value>
   </data>
 
-  <data name="The ideal solution for digital signage and kiosk terminals" xml:space="preserve">
-    <value>डिजिटल साइनेज और कियोस्क टर्मिनलों के लिए आदर्श समाधान</value>
-  </data>
-  <data name="Ship software to every AnduinOS device with Apkg" xml:space="preserve">
-    <value>Apkg के साथ प्रत्येक AnduinOS डिवाइस पर सॉफ़्टवेयर वितरित करें</value>
-  </data>
-  <data name="Monitor your entire AnduinOS fleet with StatHub" xml:space="preserve">
-    <value>StatHub के साथ अपने पूरे AnduinOS डिवाइस समूह की निगरानी करें</value>
-  </data>
 </root>

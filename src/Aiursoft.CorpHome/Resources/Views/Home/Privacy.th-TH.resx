@@ -60,6 +60,12 @@
   <data name="Billing and Payment Data:" xml:space="preserve">
     <value>ข้อมูลการเรียกเก็บเงินและการชำระเงิน:</value>
   </data>
+  <data name="Certain standalone products and services operated by AIURSOFT LIMITED (such as AnduinOS and its licensing portal) publish their own dedicated privacy policies, which govern those products to the extent of any difference." xml:space="preserve">
+    <value>ผลิตภัณฑ์และบริการแบบ standalone บางรายการที่ดำเนินการโดย AIURSOFT LIMITED (เช่น AnduinOS และพอร์ทัลการออกใบอนุญาต) จะเผยแพร่ความเป็นส่วนตัวเฉพาะของตนเอง ซึ่งจะใช้บังคับกับผลิตภัณฑ์เหล่านั้นในกรณีที่แตกต่างออกไป</value>
+  </data>
+  <data name="Cloudflare, Inc.:" xml:space="preserve">
+    <value>Cloudflare, Inc.:</value>
+  </data>
   <data name="Communication:" xml:space="preserve">
     <value>การสื่อสาร:</value>
   </data>
@@ -93,6 +99,9 @@
   <data name="For On-Premise Plans (e.g., Aiursoft Substratum Startup &amp; Enterprise):" xml:space="preserve">
     <value>สำหรับแผน On-Premise (เช่น Aiursoft Substratum Startup &amp; Enterprise):</value>
   </data>
+  <data name="For edge DNS, content delivery (CDN), DDoS mitigation, and web application security across our public websites." xml:space="preserve">
+    <value>สำหรับการให้บริการ DNS แบบ Edge การส่งมอบเนื้อหา (CDN) การลดผลกระทบจาก DDoS และการรักษาความปลอดภัยของแอปพลิเคชันเว็บทั่วทั้งเว็บไซต์สาธารณะของเรา</value>
+  </data>
   <data name="For on-premise deployments, cancellation simply terminates our support and update services. Your data remains entirely intact on your own servers, under your complete control." xml:space="preserve">
     <value>สำหรับการติดตั้งในสถานที่ของคุณเอง การยกเลิกจะเพียงแค่ระงับบริการสนับสนุนและการอัปเดตของเรา ข้อมูลของคุณยังคงสมบูรณ์เต็มที่บนเซิร์ฟเวอร์ของคุณเอง อยู่ภายใต้การควบคุมของคุณอย่างสมบูรณ์</value>
   </data>
@@ -111,6 +120,9 @@
   <data name="In accordance with global privacy standards, including the principles outlined in regulations such as the GDPR and the Hong Kong Personal Data (Privacy) Ordinance (PDPO), you possess the following rights regarding your personal data held by Aiursoft:" xml:space="preserve">
     <value>ตามมาตรฐานความเป็นส่วนตัวระดับโลก รวมถึงหลักการที่ระบุไว้ในข้อบังคับต่างๆ เช่น GDPR และ พระราชบัญญัติข้อมูลส่วนบุคคล (ความเป็นส่วนตัว) ของฮ่องกง (PDPO) คุณมีสิทธิ์ต่อข้อมูลส่วนบุคคลที่ Aiursoft เก็บรักษาไว้ ดังต่อไปนี้</value>
   </data>
+  <data name="Last Updated: December 2026" xml:space="preserve">
+    <value>อัปเดตล่าสุด: ธันวาคม 2026</value>
+  </data>
   <data name="Last Updated: March 2026" xml:space="preserve">
     <value>อัปเดตครั้งล่าสุด: มีนาคม 2026</value>
   </data>
@@ -128,6 +140,12 @@
   </data>
   <data name="Our software solutions are designed without concealed telemetry, advertising trackers, or behavioral profiling mechanisms." xml:space="preserve">
     <value>โซลูชันซอฟต์แวร์ของเราถูกออกแบบมาโดยไม่มีการติดตามข้อมูลแบบซ่อนเร้น ตัวติดตามโฆษณา หรือกลไกการวิเคราะห์พฤติกรรม</value>
+  </data>
+  <data name="Product-Specific Policies:" xml:space="preserve">
+    <value>นโยบายเฉพาะผลิตภัณฑ์:</value>
+  </data>
+  <data name="Public Websites &amp; Optional AI Assistants:" xml:space="preserve">
+    <value>เว็บไซต์สาธารณะ &amp; ผู้ช่วย AI แบบเลือกได้:</value>
   </data>
   <data name="Right to Access:" xml:space="preserve">
     <value>สิทธิ์ในการเข้าถึง:</value>
@@ -209,6 +227,9 @@
   </data>
   <data name="When you register for an Aiursoft commercial account or engage with our sales team, we collect necessary contact details, including your name, your work email address, and your company name. This information is used strictly for account administration and communication." xml:space="preserve">
     <value>เมื่อคุณสมัครใช้งานบัญชีเชิงพาณิชย์ของ Aiursoft หรือติดต่อกับทีมขายของเรา เราจะเก็บข้อมูลติดต่อที่จำเป็น ได้แก่ ชื่อของคุณ ที่อยู่อีเมลทำงาน และชื่อบริษัทของคุณ ข้อมูลนี้จะถูกใช้เพียงเพื่อการจัดการบัญชีและการสื่อสารเท่านั้น</value>
+  </data>
+  <data name="When you use optional AI assistants on our public websites (such as recipe or documentation assistants), the questions you voluntarily submit—together with relevant page context—are processed via our AI gateway (primarily on self-hosted models operated by AIURSOFT LIMITED, with vetted cloud-model fallback where needed for availability or context limits) solely to generate your real-time response. We do not use these conversations to train AI models. Please avoid entering sensitive personal, financial, or confidential data into public website assistants." xml:space="preserve">
+    <value>เมื่อคุณใช้งานผู้ช่วย AI แบบไม่บังคับบนเว็บไซต์ของเราสาธารณะ (เช่น ผู้ช่วยสูตรอาหารหรือผู้ช่วยเอกสาร) คำถามที่คุณส่งโดยสมัครใจ—พร้อมกับบริบทของหน้าที่เกี่ยวข้อง—จะถูกประมวลผลผ่านเกตเวย์ AI ของเรา (โดยส่วนใหญ่บนโมเดลที่โฮสต์เองซึ่งดำเนินการโดย AIURSOFT LIMITED พร้อมการสำรองด้วยโมเดลคลาวด์ที่ได้รับการตรวจสอบเมื่อจำเป็นเพื่อรองรับข้อจำกัดด้านความพร้อมใช้งานหรือบริบท) เพื่อสร้างคำตอบแบบเรียลไทม์ของคุณเท่านั้น เราไม่ได้ใช้บทสนทนาเหล่านี้เพื่อฝึกโมเดล AI กรุณาหลีกเลี่ยงการป้อนข้อมูลส่วนบุคคล ข้อมูลทางการเงิน หรือข้อมูลที่เป็นความลับลงในผู้ช่วยบนเว็บไซต์สาธารณะ</value>
   </data>
   <data name="When you utilize our cloud-hosted infrastructure (such as Mailcow, Nextcloud, or Authentik instances managed on our servers), AIURSOFT LIMITED acts as a Data Processor. You remain the Data Controller. Infrastructure administrators may have technical access to hosted systems, databases, and backups. We restrict access to authorized personnel and service duties. Access to business content for a support request requires your explicit authorization, is limited to that request, and is revoked when the work ends." xml:space="preserve">
     <value>เมื่อคุณใช้โครงสร้างพื้นฐานที่โฮสต์บนคลาวด์ของเรา (เช่น อินสแตนซ์ Mailcow, Nextcloud หรือ Authentik ที่ดูแลบนเซิร์ฟเวอร์ของเรา) AIURSOFT LIMITED จะทำหน้าที่เป็นผู้ประมวลผลข้อมูล ส่วนคุณยังคงเป็นผู้ควบคุมข้อมูล ผู้ดูแลระบบโครงสร้างพื้นฐานอาจเข้าถึงระบบ ฐานข้อมูล และข้อมูลสำรองที่โฮสต์ไว้ได้ในทางเทคนิค เราจำกัดการเข้าถึงไว้เฉพาะบุคลากรที่ได้รับอนุญาตและเท่าที่จำเป็นต่อการให้บริการ การเข้าถึงเนื้อหาทางธุรกิจเพื่อดำเนินการตามคำขอรับการสนับสนุนต้องได้รับอนุญาตอย่างชัดแจ้งจากคุณ จำกัดเฉพาะคำขอนั้น และจะถูกเพิกถอนเมื่อดำเนินงานเสร็จสิ้น</value>

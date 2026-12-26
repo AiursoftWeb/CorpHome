@@ -240,6 +240,9 @@
   <data name="Enterprise-grade" xml:space="preserve">
     <value>Kurumsal düzeyde</value>
   </data>
+  <data name="Enterprise-grade management for your fleet" xml:space="preserve">
+    <value>Filo için kurumsal düzeyde yönetim</value>
+  </data>
   <data name="Explore Apkg" xml:space="preserve">
     <value>Apkg&apos;yi Keşfet</value>
   </data>
@@ -328,7 +331,7 @@
     <value>Kilitli ve bozulmaz</value>
   </data>
   <data name="Love AnduinOS?" xml:space="preserve">
-    <value>AnduinOS'u beğendiniz mi?</value>
+    <value>AnduinOS&apos;u beğendiniz mi?</value>
   </data>
   <data name="Low-overhead agents collect metrics without impacting your AnduinOS devices&apos; performance. Deploy in seconds with Docker." xml:space="preserve">
     <value>Düşük kaynak tüketimli ajanlar, AnduinOS cihazlarınızın performansını etkilemeden metrikleri toplar. Docker ile saniyeler içinde dağıtın.</value>
@@ -350,6 +353,9 @@
   </data>
   <data name="Monitor your entire" xml:space="preserve">
     <value>Tümünü izleyin</value>
+  </data>
+  <data name="Monitor your entire AnduinOS fleet with StatHub" xml:space="preserve">
+    <value>Tüm AnduinOS cihaz filonuzu StatHub ile izleyin</value>
   </data>
   <data name="Monitoring" xml:space="preserve">
     <value>İzleme</value>
@@ -474,6 +480,9 @@
   <data name="Ship software to every" xml:space="preserve">
     <value>Yazılımı her</value>
   </data>
+  <data name="Ship software to every AnduinOS device with Apkg" xml:space="preserve">
+    <value>Apkg ile her AnduinOS cihazına yazılım dağıtın</value>
+  </data>
   <data name="Simple, user-friendly. Broad compatibility with virtually all PC hardware." xml:space="preserve">
     <value>Basit, kullanıcı dostu. Neredeyse tüm PC donanımlarıyla geniş uyumluluk.</value>
   </data>
@@ -515,6 +524,9 @@
   </data>
   <data name="The ideal solution for" xml:space="preserve">
     <value>için ideal çözüm</value>
+  </data>
+  <data name="The ideal solution for digital signage and kiosk terminals" xml:space="preserve">
+    <value>Dijital tabela ve kiosk terminalleri için ideal çözüm</value>
   </data>
   <data name="The operating system your enterprise needs — familiar, beautiful, stable, mature, and easy to manage. AnduinOS Enterprise is built on Linux 7.0, GNOME 50, and Ubuntu 26.04, keeping your team in a comfortable, productive environment." xml:space="preserve">
     <value>İşletmenizin ihtiyacı olan işletim sistemi — tanıdık, güzel, kararlı, olgun ve yönetimi kolay. AnduinOS Enterprise, Linux 7.0, GNOME 50 ve Ubuntu 26.04 üzerine inşa edilmiştir; ekibinizi rahat ve verimli bir ortamda tutar.</value>
@@ -589,13 +601,4 @@
     <value>StatHub ile</value>
   </data>
 
-  <data name="The ideal solution for digital signage and kiosk terminals" xml:space="preserve">
-    <value>Dijital tabela ve kiosk terminalleri için ideal çözüm</value>
-  </data>
-  <data name="Ship software to every AnduinOS device with Apkg" xml:space="preserve">
-    <value>Apkg ile her AnduinOS cihazına yazılım dağıtın</value>
-  </data>
-  <data name="Monitor your entire AnduinOS fleet with StatHub" xml:space="preserve">
-    <value>Tüm AnduinOS cihaz filonuzu StatHub ile izleyin</value>
-  </data>
 </root>

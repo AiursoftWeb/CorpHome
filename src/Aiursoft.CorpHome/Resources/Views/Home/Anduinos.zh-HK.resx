@@ -363,6 +363,9 @@
   <data name="Monitor your entire" xml:space="preserve">
     <value>監控您整個</value>
   </data>
+  <data name="Monitor your entire AnduinOS fleet with StatHub" xml:space="preserve">
+    <value>使用 StatHub 監控您的整個 AnduinOS 裝置群</value>
+  </data>
   <data name="Monitoring" xml:space="preserve">
     <value>監控</value>
   </data>
@@ -489,6 +492,9 @@
   <data name="Ship software to every" xml:space="preserve">
     <value>將軟體部署至每一部</value>
   </data>
+  <data name="Ship software to every AnduinOS device with Apkg" xml:space="preserve">
+    <value>透過 Apkg 將軟件部署至每一部 AnduinOS 裝置</value>
+  </data>
   <data name="Simple, user-friendly. Broad compatibility with virtually all PC hardware." xml:space="preserve">
     <value>簡單易用，廣泛兼容幾乎所有 PC 硬件。</value>
   </data>
@@ -530,6 +536,9 @@
   </data>
   <data name="The ideal solution for" xml:space="preserve">
     <value>理想之選，專為</value>
+  </data>
+  <data name="The ideal solution for digital signage and kiosk terminals" xml:space="preserve">
+    <value>數碼電子看板與自助資訊亭終端的理想解決方案</value>
   </data>
   <data name="The operating system your enterprise needs — familiar, beautiful, stable, mature, and easy to manage. AnduinOS Enterprise is built on Linux 7.0, GNOME 50, and Ubuntu 26.04, keeping your team in a comfortable, productive environment." xml:space="preserve">
     <value>您企業所需之作業系統——熟悉、美觀、穩定、成熟且易於管理。AnduinOS Enterprise 基於 Linux 7.0、GNOME 50 及 Ubuntu 26.04 建構，讓您的團隊處於舒適、高效的工作環境。</value>
@@ -604,13 +613,4 @@
     <value>配合 StatHub</value>
   </data>
 
-  <data name="The ideal solution for digital signage and kiosk terminals" xml:space="preserve">
-    <value>數碼電子看板與自助資訊亭終端的理想解決方案</value>
-  </data>
-  <data name="Ship software to every AnduinOS device with Apkg" xml:space="preserve">
-    <value>透過 Apkg 將軟件部署至每一部 AnduinOS 裝置</value>
-  </data>
-  <data name="Monitor your entire AnduinOS fleet with StatHub" xml:space="preserve">
-    <value>使用 StatHub 監控您的整個 AnduinOS 裝置群</value>
-  </data>
 </root>
