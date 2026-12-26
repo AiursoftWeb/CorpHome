@@ -60,6 +60,12 @@
   <data name="Billing and Payment Data:" xml:space="preserve">
     <value>Στοιχεία Χρέωσης και Πληρωμής:</value>
   </data>
+  <data name="Certain standalone products and services operated by AIURSOFT LIMITED (such as AnduinOS and its licensing portal) publish their own dedicated privacy policies, which govern those products to the extent of any difference." xml:space="preserve">
+    <value>Ορισμένα αυτόνομα προϊόντα και υπηρεσίες που λειτουργούν από την AIURSOFT LIMITED (όπως το AnduinOS και το portal αδειοδότησής του) δημοσιεύουν τις δικές τους ειδικές πολιτικές απορρήτου, οι οποίες διέπουν τα εν λόγω προϊόντα στο μέτρο οποιασδήποτε απόκλισης.</value>
+  </data>
+  <data name="Cloudflare, Inc.:" xml:space="preserve">
+    <value>Cloudflare, Inc.:</value>
+  </data>
   <data name="Communication:" xml:space="preserve">
     <value>Επικοινωνία:</value>
   </data>
@@ -93,6 +99,9 @@
   <data name="For On-Premise Plans (e.g., Aiursoft Substratum Startup &amp; Enterprise):" xml:space="preserve">
     <value>Για Σχέδια Τοπικής Εγκατάστασης (π.χ., Aiursoft Substratum Startup &amp; Enterprise):</value>
   </data>
+  <data name="For edge DNS, content delivery (CDN), DDoS mitigation, and web application security across our public websites." xml:space="preserve">
+    <value>Για DNS άκρου, παράδοση περιεχομένου (CDN), μετριασμό επιθέσεων DDoS και ασφάλεια εφαρμογών ιστού σε όλες τις δημόσιες ιστοσελίδες μας.</value>
+  </data>
   <data name="For on-premise deployments, cancellation simply terminates our support and update services. Your data remains entirely intact on your own servers, under your complete control." xml:space="preserve">
     <value>Για τις τοπικές εγκαταστάσεις (on-premise), η ακύρωση απλώς τερματίζει τις υπηρεσίες υποστήριξης και ενημέρωσής μας. Τα δεδομένα σας παραμένουν πλήρως άθικτα στους δικούς σας διακομιστές, υπό την πλήρη έλεγχό σας.</value>
   </data>
@@ -111,6 +120,9 @@
   <data name="In accordance with global privacy standards, including the principles outlined in regulations such as the GDPR and the Hong Kong Personal Data (Privacy) Ordinance (PDPO), you possess the following rights regarding your personal data held by Aiursoft:" xml:space="preserve">
     <value>Συμμόρφως με τα παγκόσμια πρότυπα προστασίας των προσωπικών δεδομένων, συμπεριλαμβανομένων των αρχών που καθορίζονται σε κανονισμούς όπως ο Γενικός Κανονισμός Προστασίας Δεδομένων (GDPR) και ο Νόμος περί Προστασίας Προσωπικών Δεδομένων (Προστασία) της Χονγκ Κονγκ (PDPO), έχετε τα εξής δικαιώματα σχετικά με τα προσωπικά σας δεδομένα που κατέχει η Aiursoft:</value>
   </data>
+  <data name="Last Updated: December 2026" xml:space="preserve">
+    <value>Τελευταία ενημέρωση: Δεκέμβριος 2026</value>
+  </data>
   <data name="Last Updated: March 2026" xml:space="preserve">
     <value>Τελευταία Ενημέρωση: Μάρτιος 2026</value>
   </data>
@@ -128,6 +140,12 @@
   </data>
   <data name="Our software solutions are designed without concealed telemetry, advertising trackers, or behavioral profiling mechanisms." xml:space="preserve">
     <value>Οι λύσεις λογισμικού μας σχεδιάστηκαν χωρίς κρυφές τηλεμετρίες, παρακολουθητές διαφημίσεων ή μηχανισμούς προφίλ συμπεριφοράς.</value>
+  </data>
+  <data name="Product-Specific Policies:" xml:space="preserve">
+    <value>Πολιτικές ανά προϊόν:</value>
+  </data>
+  <data name="Public Websites &amp; Optional AI Assistants:" xml:space="preserve">
+    <value>Δημόσια Ιστοσελίδες &amp; Προαιρετικοί Βοηθοί Τεχνητής Νοημοσύνης:</value>
   </data>
   <data name="Right to Access:" xml:space="preserve">
     <value>Δικαίωμα Πρόσβασης:</value>
@@ -209,6 +227,9 @@
   </data>
   <data name="When you register for an Aiursoft commercial account or engage with our sales team, we collect necessary contact details, including your name, your work email address, and your company name. This information is used strictly for account administration and communication." xml:space="preserve">
     <value>Όταν εγγραφείτε σε ένα εμπορικό λογαριασμό της Aiursoft ή επικοινωνήσετε με την ομάδα πωλήσεων μας, συλλέγουμε τα απαραίτητα στοιχεία επικοινωνίας, συμπεριλαμβανομένου του ονόματός σας, της επαγγελματικής σας διεύθυνσης email και της ονομασίας της εταιρείας σας. Αυτές οι πληροφορίες χρησιμοποιούνται αποκλειστικά για τη διαχείριση του λογαριασμού και την επικοινωνία.</value>
+  </data>
+  <data name="When you use optional AI assistants on our public websites (such as recipe or documentation assistants), the questions you voluntarily submit—together with relevant page context—are processed via our AI gateway (primarily on self-hosted models operated by AIURSOFT LIMITED, with vetted cloud-model fallback where needed for availability or context limits) solely to generate your real-time response. We do not use these conversations to train AI models. Please avoid entering sensitive personal, financial, or confidential data into public website assistants." xml:space="preserve">
+    <value>Όταν χρησιμοποιείτε προαιρετικούς βοηθούς Τεχνητής Νοημοσύνης στους δημόσιους ιστότοπους μας (όπως βοηθοί συνταγών ή τεκμηρίωσης), οι ερωτήσεις που υποβάλλετε εθελοντικά —μαζί με το σχετικό περιεχόμενο της σελίδας— επεξεργάζονται μέσω της πύλης ΤΝ μας (κυρίως σε αυτόχθονα μοντέλα που διαχειρίζεται η AIURSOFT LIMITED, με επιλεγμένη εναλλακτική λύση μοντέλων στο cloud όταν απαιτείται για λόγους διαθεσιμότητας ή ορίων περιεχομένου) αποκλειστικά για την παραγωγή της απάντησής σας σε πραγματικό χρόνο. Δεν χρησιμοποιούμε αυτές τις συνομιλίες για την εκπαίδευση μοντέλων ΤΝ. Παρακαλούμε αποφύγετε την εισαγωγή ευαίσθητων προσωπικών, οικονομικών ή εμπιστευτικών δεδομένων στους βοηθούς των δημόσιων ιστότοπων.</value>
   </data>
   <data name="When you utilize our cloud-hosted infrastructure (such as Mailcow, Nextcloud, or Authentik instances managed on our servers), AIURSOFT LIMITED acts as a Data Processor. You remain the Data Controller. Infrastructure administrators may have technical access to hosted systems, databases, and backups. We restrict access to authorized personnel and service duties. Access to business content for a support request requires your explicit authorization, is limited to that request, and is revoked when the work ends." xml:space="preserve">
     <value>Όταν χρησιμοποιείτε την υποδομή μας που φιλοξενείται στο cloud (όπως περιπτώσεις Mailcow, Nextcloud ή Authentik που διαχειρίζονται στους διακομιστές μας), η AIURSOFT LIMITED ενεργεί ως Εκτελών την Επεξεργασία Δεδομένων. Εσείς παραμένετε ο Υπεύθυνος Επεξεργασίας Δεδομένων. Οι διαχειριστές της υποδομής ενδέχεται να έχουν τεχνική πρόσβαση στα φιλοξενούμενα συστήματα, στις βάσεις δεδομένων και στα αντίγραφα ασφαλείας. Περιορίζουμε την πρόσβαση σε εξουσιοδοτημένο προσωπικό και μόνο για την εκτέλεση των υπηρεσιακών του καθηκόντων. Η πρόσβαση σε επιχειρηματικό περιεχόμενο για την αντιμετώπιση αιτήματος υποστήριξης απαιτεί τη ρητή εξουσιοδότησή σας, περιορίζεται στο συγκεκριμένο αίτημα και ανακαλείται όταν ολοκληρωθούν οι εργασίες.</value>

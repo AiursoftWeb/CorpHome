@@ -60,6 +60,12 @@
   <data name="Billing and Payment Data:" xml:space="preserve">
     <value>Podaci o naplati i plaćanju:</value>
   </data>
+  <data name="Certain standalone products and services operated by AIURSOFT LIMITED (such as AnduinOS and its licensing portal) publish their own dedicated privacy policies, which govern those products to the extent of any difference." xml:space="preserve">
+    <value>Određeni samostalni proizvodi i usluge koje vodi AIURSOFT LIMITED (poput AnduinOS-a i njegovog portala za licenciranje) objavljuju vlastite posvećene politike privatnosti, koje upravljaju tim proizvodima u mjeri bilo kakve razlike.</value>
+  </data>
+  <data name="Cloudflare, Inc.:" xml:space="preserve">
+    <value>Cloudflare, Inc.:</value>
+  </data>
   <data name="Communication:" xml:space="preserve">
     <value>Komunikacija:</value>
   </data>
@@ -87,6 +93,9 @@
   <data name="For On-Premise Plans (e.g., Aiursoft Substratum Startup &amp; Enterprise):" xml:space="preserve">
     <value>Za On-Premise planove (npr. Aiursoft Substratum Startup &amp; Enterprise):</value>
   </data>
+  <data name="For edge DNS, content delivery (CDN), DDoS mitigation, and web application security across our public websites." xml:space="preserve">
+    <value>Za rubni DNS, isporuku sadržaja (CDN), ublažavanje DDoS napada i sigurnost web aplikacija na našim javnim web mjestima.</value>
+  </data>
   <data name="For on-premise deployments, cancellation simply terminates our support and update services. Your data remains entirely intact on your own servers, under your complete control." xml:space="preserve">
     <value>Za on-premise implementacije, otkazivanje jednostavno prekida naše usluge podrške i ažuriranja. Vaši podaci ostaju u potpunosti netaknuti na vašim vlastitim poslužiteljima, pod vašom punom kontrolom.</value>
   </data>
@@ -105,6 +114,9 @@
   <data name="In accordance with global privacy standards, including the principles outlined in regulations such as the GDPR and the Hong Kong Personal Data (Privacy) Ordinance (PDPO), you possess the following rights regarding your personal data held by Aiursoft:" xml:space="preserve">
     <value>U skladu s globalnim standardima privatnosti, uključujući principe utvrđene u propisima poput OZP-a (GDPR) i Zakona o zaštiti osobnih podataka (PDPO) Hong Konga, imate sljedeća prava u vezi s vašim osobnim podacima koje Aiursoft posjeduje:</value>
   </data>
+  <data name="Last Updated: December 2026" xml:space="preserve">
+    <value>Posljednje ažurirano: prosinac 2026.</value>
+  </data>
   <data name="Last Updated: September 2026" xml:space="preserve">
     <value>Posljednje ažuriranje: rujan 2026.</value>
   </data>
@@ -119,6 +131,12 @@
   </data>
   <data name="Our software solutions are designed without concealed telemetry, advertising trackers, or behavioral profiling mechanisms." xml:space="preserve">
     <value>Naša programska rješenja su projektirana bez skrivenog telemetrijskog praćenja, reklamnih pratilaca ili mehanizama ponašanja profila.</value>
+  </data>
+  <data name="Product-Specific Policies:" xml:space="preserve">
+    <value>Politike specifične za proizvod:</value>
+  </data>
+  <data name="Public Websites &amp; Optional AI Assistants:" xml:space="preserve">
+    <value>Javne web stranice i opcionalni AI pomoćnici:</value>
   </data>
   <data name="Right to Access:" xml:space="preserve">
     <value>Pravo na pristup:</value>
@@ -194,6 +212,9 @@
   </data>
   <data name="When you register for an Aiursoft commercial account or engage with our sales team, we collect necessary contact details, including your name, your work email address, and your company name. This information is used strictly for account administration and communication." xml:space="preserve">
     <value>Kada se registrirate za Aiursoftov komercijalni račun ili stupite u kontakt s našim prodajnim timom, prikupljamo potrebne kontaktne podatke, uključujući vaše ime, poslovnu e-poštu i naziv vaše tvrtke. Ovi podaci koriste se isključivo za upravljanje računom i komunikaciju.</value>
+  </data>
+  <data name="When you use optional AI assistants on our public websites (such as recipe or documentation assistants), the questions you voluntarily submit—together with relevant page context—are processed via our AI gateway (primarily on self-hosted models operated by AIURSOFT LIMITED, with vetted cloud-model fallback where needed for availability or context limits) solely to generate your real-time response. We do not use these conversations to train AI models. Please avoid entering sensitive personal, financial, or confidential data into public website assistants." xml:space="preserve">
+    <value>Kada koristite opcionalne AI asistente na našim javnim web stranicama (poput asistenta za recepte ili dokumentaciju), pitanja koja dobrovoljno pošaljete — zajedno s relevantnim kontekstom stranice — obrađuju se putem našeg AI pristupnog točka (prvenstveno na samostalno hostiranim modelima koje upravlja AIURSOFT LIMITED, s provjerenim oblak-modelima kao rezervom kada je to potrebno zbog dostupnosti ili ograničenja konteksta) isključivo kako bi se generirao vaš odgovor u stvarnom vremenu. Ne koristimo ove razgovore za obuku AI modela. Izbjegavajte unositi osjetljive osobne, financijske ili povjerljive podatke u asistente na javnim web stranicama.</value>
   </data>
   <data name="When you utilize our cloud-hosted infrastructure (such as Mailcow, Nextcloud, or Authentik instances managed on our servers), AIURSOFT LIMITED acts as a Data Processor. You remain the Data Controller. Infrastructure administrators may have technical access to hosted systems, databases, and backups. We restrict access to authorized personnel and service duties. Access to business content for a support request requires your explicit authorization, is limited to that request, and is revoked when the work ends." xml:space="preserve">
     <value>Kad koristite našu infrastrukturu u oblaku (poput instanci Mailcow, Nextcloud ili Authentik kojima upravljamo na našim poslužiteljima), AIURSOFT LIMITED djeluje kao izvršitelj obrade podataka. Vi ostajete voditelj obrade podataka. Administratori infrastrukture mogu imati tehnički pristup hostiranim sustavima, bazama podataka i sigurnosnim kopijama. Pristup ograničavamo na ovlašteno osoblje i službene obveze. Pristup poslovnim sadržajima radi zahtjeva za podršku zahtijeva vašu eksplicitnu autorizaciju, ograničen je na taj zahtjev i opoziva se kada posao završi.</value>

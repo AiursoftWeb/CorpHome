@@ -189,6 +189,9 @@
   <data name="Build Your Local Knowledge Base" xml:space="preserve">
     <value>Yerel Bilgi Tabanınızı Kurun</value>
   </data>
+  <data name="Build Your Local Knowledge Base in the AI Era." xml:space="preserve">
+    <value>Yapay Zeka Çağında Yerel Bilgi Bankanızı Oluşturun.</value>
+  </data>
   <data name="Build once, run anywhere. Fully containerized architecture." xml:space="preserve">
     <value>Bir kez derle, her yerde çalıştır. Tamamen konteynerli mimari.</value>
   </data>
@@ -200,6 +203,9 @@
   </data>
   <data name="Building Rock-Solid Enterprise" xml:space="preserve">
     <value>Kaya Gibi Sağlam Kurumsal Altyapı İnşa Etme</value>
+  </data>
+  <data name="Building Rock-Solid Enterprise {0} with Open-Source Infrastructure." xml:space="preserve">
+    <value>Açık Kaynaklı Altyapı ile Kaya Gibi Sağlam Kurumsal {0} İnşa Ediyoruz.</value>
   </data>
   <data name="Built for engineers who care about quality." xml:space="preserve">
     <value>Kaliteye önem veren mühendisler için yapılmıştır.</value>
@@ -399,6 +405,9 @@
   <data name="Enterprise business framework for the" xml:space="preserve">
     <value>Kurumsal iş çerçevesi:</value>
   </data>
+  <data name="Enterprise business framework for the Open-source &amp; AI era." xml:space="preserve">
+    <value>Açık kaynak ve yapay zeka çağı için kurumsal iş çerçevesi.</value>
+  </data>
   <data name="Enterprise customers get round-the-clock telephone support, ensuring critical issues are addressed immediately." xml:space="preserve">
     <value>Kurumsal müşteriler, kritik sorunların hemen çözüldüğünden emin olmak için 7/24 telefon destek hizmeti alır.</value>
   </data>
@@ -523,7 +532,7 @@
     <value>Uygulamamı nasıl dağıtırım?</value>
   </data>
   <data name="I built Aiursoft Template because I was tired of setting up the same Auth, Log, and CI/CD pipelines for every new enterprise project. This isn&apos;t just a template; it&apos;s the crystallized best practices from years of high-concurrency production environments. It allows my team to skip the boring setup and jump straight to business logic." xml:space="preserve">
-    <value>Aiursoft Template'ı her yeni kurumsal proje için aynı Auth, Log ve CI/CD işlem hatlarını kurmaktan bıktığım için oluşturdum. Bu sadece bir şablon değil; yüksek eşzamanlılıklı üretim ortamlarında yıllar boyu birikmiş en iyi uygulamaların kristalleşmiş hâli. Ekibimin sıkıcı kurulum aşamasını atlayıp doğrudan iş mantığına geçmesini sağlıyor.</value>
+    <value>Aiursoft Template&apos;ı her yeni kurumsal proje için aynı Auth, Log ve CI/CD işlem hatlarını kurmaktan bıktığım için oluşturdum. Bu sadece bir şablon değil; yüksek eşzamanlılıklı üretim ortamlarında yıllar boyu birikmiş en iyi uygulamaların kristalleşmiş hâli. Ekibimin sıkıcı kurulum aşamasını atlayıp doğrudan iş mantığına geçmesini sağlıyor.</value>
   </data>
   <data name="IDE Support" xml:space="preserve">
     <value>IDE Desteği</value>
@@ -991,13 +1000,4 @@
     <value>Açık Kaynak Altyapı ile</value>
   </data>
 
-  <data name="Building Rock-Solid Enterprise {0} with Open-Source Infrastructure." xml:space="preserve">
-    <value>Açık Kaynaklı Altyapı ile Kaya Gibi Sağlam Kurumsal {0} İnşa Ediyoruz.</value>
-  </data>
-  <data name="Enterprise business framework for the Open-source &amp; AI era." xml:space="preserve">
-    <value>Açık kaynak ve yapay zeka çağı için kurumsal iş çerçevesi.</value>
-  </data>
-  <data name="Build Your Local Knowledge Base in the AI Era." xml:space="preserve">
-    <value>Yapay Zeka Çağında Yerel Bilgi Bankanızı Oluşturun.</value>
-  </data>
 </root>

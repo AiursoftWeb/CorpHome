@@ -60,6 +60,12 @@
   <data name="Billing and Payment Data:" xml:space="preserve">
     <value>청구 및 결제 데이터:</value>
   </data>
+  <data name="Certain standalone products and services operated by AIURSOFT LIMITED (such as AnduinOS and its licensing portal) publish their own dedicated privacy policies, which govern those products to the extent of any difference." xml:space="preserve">
+    <value>AIURSOFT LIMITED가 운영하는 일부 독립 제품 및 서비스(AnduinOS 및 해당 라이선싱 포털 등)는 자체 전용 개인정보 처리방침을 게시하며, 이는 차이점이 있는 범위 내에서 해당 제품을 규율합니다.</value>
+  </data>
+  <data name="Cloudflare, Inc.:" xml:space="preserve">
+    <value>Cloudflare, Inc.:</value>
+  </data>
   <data name="Communication:" xml:space="preserve">
     <value>통신:</value>
   </data>
@@ -93,6 +99,9 @@
   <data name="For On-Premise Plans (e.g., Aiursoft Substratum Startup &amp; Enterprise):" xml:space="preserve">
     <value>온프레미스 플랜(예: Aiursoft Substratum Startup &amp; Enterprise)의 경우:</value>
   </data>
+  <data name="For edge DNS, content delivery (CDN), DDoS mitigation, and web application security across our public websites." xml:space="preserve">
+    <value>공개 웹사이트 전반에 걸쳐 엣지 DNS, 콘텐츠 전송(CDN), DDoS 완화 및 웹 애플리케이션 보안을 위해.</value>
+  </data>
   <data name="For on-premise deployments, cancellation simply terminates our support and update services. Your data remains entirely intact on your own servers, under your complete control." xml:space="preserve">
     <value>온프레미스 배포의 경우, 해지 시 단순히 지원 및 업데이트 서비스가 종료됩니다. 귀하의 데이터는 귀하의 서버에 완전히 그대로 보존되며, 귀하의 완전한 통제 하에 있습니다.</value>
   </data>
@@ -111,6 +120,9 @@
   <data name="In accordance with global privacy standards, including the principles outlined in regulations such as the GDPR and the Hong Kong Personal Data (Privacy) Ordinance (PDPO), you possess the following rights regarding your personal data held by Aiursoft:" xml:space="preserve">
     <value>글로벌 개인정보 보호 기준에 따라, GDPR 및 홍콩 개인정보(보안) 조례(PDPO)와 같은 규정에 명시된 원칙을 포함하여, Aiursoft가 보유한 귀하의 개인 데이터에 대해 다음의 권리가 있습니다:</value>
   </data>
+  <data name="Last Updated: December 2026" xml:space="preserve">
+    <value>마지막 업데이트: 2026년 12월</value>
+  </data>
   <data name="Last Updated: March 2026" xml:space="preserve">
     <value>최종 업데이트: 2026년 3월</value>
   </data>
@@ -128,6 +140,12 @@
   </data>
   <data name="Our software solutions are designed without concealed telemetry, advertising trackers, or behavioral profiling mechanisms." xml:space="preserve">
     <value>우리 소프트웨어 솔루션은 숨겨진 원격 진단 데이터, 광고 추적기, 또는 사용자 행동 프로파일링 기법 없이 설계되었습니다.</value>
+  </data>
+  <data name="Product-Specific Policies:" xml:space="preserve">
+    <value>제품별 정책:</value>
+  </data>
+  <data name="Public Websites &amp; Optional AI Assistants:" xml:space="preserve">
+    <value>공개 웹사이트 및 선택적 AI 어시스턴트:</value>
   </data>
   <data name="Right to Access:" xml:space="preserve">
     <value>접근 권리:</value>
@@ -209,6 +227,9 @@
   </data>
   <data name="When you register for an Aiursoft commercial account or engage with our sales team, we collect necessary contact details, including your name, your work email address, and your company name. This information is used strictly for account administration and communication." xml:space="preserve">
     <value>Aiursoft 상업용 계정을 등록할 때 또는 영업팀과 소통할 때, 계정 관리 및 연락을 위해 필요한 연락처 정보를 수집합니다. 이 정보에는 귀하의 이름, 근무용 이메일 주소, 회사명이 포함됩니다.</value>
+  </data>
+  <data name="When you use optional AI assistants on our public websites (such as recipe or documentation assistants), the questions you voluntarily submit—together with relevant page context—are processed via our AI gateway (primarily on self-hosted models operated by AIURSOFT LIMITED, with vetted cloud-model fallback where needed for availability or context limits) solely to generate your real-time response. We do not use these conversations to train AI models. Please avoid entering sensitive personal, financial, or confidential data into public website assistants." xml:space="preserve">
+    <value>공개 웹사이트에서 선택적인 AI 어시스턴트(레시피 또는 문서 어시스턴트 등)를 사용할 때, 자발적으로 제출하신 질문과 관련 페이지 컨텍스트는 AI 게이트웨이를 통해 처리됩니다. 이 처리는 주로 AIURSOFT LIMITED가 운영하는 자체 호스팅 모델에서 수행되며, 가용성 또는 컨텍스트 제한이 필요한 경우 검증된 클라우드 모델로 폴백됩니다. 이러한 처리는 실시간 응답 생성만을 목적으로 합니다. 당사는 이러한 대화를 AI 모델 학습에 사용하지 않습니다. 공개 웹사이트 어시스턴트에 민감한 개인, 금융 또는 기밀 데이터를 입력하지 않도록 주의해 주세요.</value>
   </data>
   <data name="When you utilize our cloud-hosted infrastructure (such as Mailcow, Nextcloud, or Authentik instances managed on our servers), AIURSOFT LIMITED acts as a Data Processor. You remain the Data Controller. Infrastructure administrators may have technical access to hosted systems, databases, and backups. We restrict access to authorized personnel and service duties. Access to business content for a support request requires your explicit authorization, is limited to that request, and is revoked when the work ends." xml:space="preserve">
     <value>당사의 클라우드 호스팅 인프라(예: 당사 서버에서 관리하는 Mailcow, Nextcloud 또는 Authentik 인스턴스)를 이용하는 경우, AIURSOFT LIMITED는 데이터 처리자의 역할을 합니다. 귀하는 데이터 관리자로 남습니다. 인프라 관리자는 호스팅된 시스템, 데이터베이스 및 백업에 기술적으로 접근할 수 있습니다. 당사는 승인된 담당자만 서비스 업무 수행에 필요한 범위에서 접근하도록 제한합니다. 지원 요청을 위해 업무 콘텐츠에 접근하려면 귀하의 명시적인 승인이 필요하며, 해당 접근은 요청된 업무에만 한정되고 업무가 종료되면 철회됩니다.</value>

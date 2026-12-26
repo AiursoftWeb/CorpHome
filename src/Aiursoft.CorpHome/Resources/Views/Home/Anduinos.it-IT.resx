@@ -70,7 +70,7 @@
     <value>AnduinOS è una distribuzione Linux personalizzata basata su Ubuntu che offre un&apos;esperienza familiare e facile da usare per chiunque passi a Linux.</value>
   </data>
   <data name="AnduinOS is an open-source project under the GPL-v3 license — you can view, modify, and redistribute the source code freely. The Enterprise Edition charges only for services and licensing, never restricting your access to the source." xml:space="preserve">
-    <value>AnduinOS è un progetto open-source con licenza GPL-v3: puoi visualizzare, modificare e redistribuire il codice sorgente liberamente. L'Enterprise Edition applica costi solo per i servizi e le licenze, senza mai limitare il tuo accesso al codice sorgente.</value>
+    <value>AnduinOS è un progetto open-source con licenza GPL-v3: puoi visualizzare, modificare e redistribuire il codice sorgente liberamente. L&apos;Enterprise Edition applica costi solo per i servizi e le licenze, senza mai limitare il tuo accesso al codice sorgente.</value>
   </data>
   <data name="AnduinOS is an open-source project. Following the GPL-v3 license, you can view the source code, modify it, and redistribute it. It&apos;s free and will always be free." xml:space="preserve">
     <value>AnduinOS è un progetto open source. In conformità con la licenza GPL-v3, puoi consultare il codice sorgente, modificarlo e ridistribuirlo. È gratuito e lo sarà sempre.</value>
@@ -94,7 +94,7 @@
     <value>Architettura</value>
   </data>
   <data name="At just 2.54 GB, the ISO is lightweight and fast to deploy across your fleet. The live environment lets your IT team quickly boot, repair, and diagnose systems without installing." xml:space="preserve">
-    <value>Con soli 2,54 GB, l'ISO è leggera e veloce da distribuire in tutta la flotta di dispositivi. L'ambiente live consente al team IT di avviare, riparare e diagnosticare i sistemi rapidamente senza eseguire l'installazione.</value>
+    <value>Con soli 2,54 GB, l&apos;ISO è leggera e veloce da distribuire in tutta la flotta di dispositivi. L&apos;ambiente live consente al team IT di avviare, riparare e diagnosticare i sistemi rapidamente senza eseguire l&apos;installazione.</value>
   </data>
   <data name="Atomic Snapshots" xml:space="preserve">
     <value>Istantanee Atomiche</value>
@@ -181,7 +181,7 @@
     <value>Installa AnduinOS nella tua Azienda!</value>
   </data>
   <data name="Deploy at scale, manage centrally, enjoy the enterprise edition!" xml:space="preserve">
-    <value>Distribuiscilo su larga scala, gestiscilo centralmente, goditi l'edizione Enterprise!</value>
+    <value>Distribuiscilo su larga scala, gestiscilo centralmente, goditi l&apos;edizione Enterprise!</value>
   </data>
   <data name="Deploy interactive kiosks, information displays, and self-service terminals on standard PC hardware." xml:space="preserve">
     <value>Distribuisci chioschi interattivi, schermi informativi e terminali self-service su hardware PC standard.</value>
@@ -360,6 +360,9 @@
   <data name="Monitor your entire" xml:space="preserve">
     <value>Monitora l&apos;intero</value>
   </data>
+  <data name="Monitor your entire AnduinOS fleet with StatHub" xml:space="preserve">
+    <value>Monitora l&apos;intera flotta AnduinOS con StatHub</value>
+  </data>
   <data name="Monitoring" xml:space="preserve">
     <value>Monitoraggio</value>
   </data>
@@ -483,8 +486,11 @@
   <data name="Ship software to every" xml:space="preserve">
     <value>Distribuisci il software a ogni</value>
   </data>
+  <data name="Ship software to every AnduinOS device with Apkg" xml:space="preserve">
+    <value>Distribuisci software su ogni dispositivo AnduinOS con Apkg</value>
+  </data>
   <data name="Simple, user-friendly. Broad compatibility with virtually all PC hardware." xml:space="preserve">
-    <value>Semplice e intuitivo. Ampia compatibilità con praticamente tutto l'hardware PC.</value>
+    <value>Semplice e intuitivo. Ampia compatibilità con praticamente tutto l&apos;hardware PC.</value>
   </data>
   <data name="Smaller image, friendly interface, unbeatable performance, safe and secure." xml:space="preserve">
     <value>Immagine più piccola, interfaccia user-friendly, prestazioni imbattibili, sicura e affidabile.</value>
@@ -524,6 +530,9 @@
   </data>
   <data name="The ideal solution for" xml:space="preserve">
     <value>La soluzione ideale per</value>
+  </data>
+  <data name="The ideal solution for digital signage and kiosk terminals" xml:space="preserve">
+    <value>La soluzione ideale per digital signage e terminali kiosk</value>
   </data>
   <data name="The operating system your enterprise needs — familiar, beautiful, stable, mature, and easy to manage. AnduinOS Enterprise is built on Linux 7.0, GNOME 50, and Ubuntu 26.04, keeping your team in a comfortable, productive environment." xml:space="preserve">
     <value>Il sistema operativo di cui la tua azienda ha bisogno: familiare, elegante, stabile, maturo e facile da gestire. AnduinOS Enterprise si basa su Linux 7.0, GNOME 50 e Ubuntu 26.04, offrendo al tuo team un ambiente confortevole e produttivo.</value>
@@ -598,13 +607,4 @@
     <value>con StatHub</value>
   </data>
 
-  <data name="The ideal solution for digital signage and kiosk terminals" xml:space="preserve">
-    <value>La soluzione ideale per digital signage e terminali kiosk</value>
-  </data>
-  <data name="Ship software to every AnduinOS device with Apkg" xml:space="preserve">
-    <value>Distribuisci software su ogni dispositivo AnduinOS con Apkg</value>
-  </data>
-  <data name="Monitor your entire AnduinOS fleet with StatHub" xml:space="preserve">
-    <value>Monitora l'intera flotta AnduinOS con StatHub</value>
-  </data>
 </root>

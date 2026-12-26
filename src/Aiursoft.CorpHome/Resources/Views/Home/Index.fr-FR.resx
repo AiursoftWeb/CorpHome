@@ -189,6 +189,9 @@
   <data name="Build Your Local Knowledge Base" xml:space="preserve">
     <value>Construisez votre base de connaissances locale</value>
   </data>
+  <data name="Build Your Local Knowledge Base in the AI Era." xml:space="preserve">
+    <value>Construisez votre base de connaissances locale à l&apos;ère de l&apos;IA.</value>
+  </data>
   <data name="Build once, run anywhere. Fully containerized architecture." xml:space="preserve">
     <value>Construisez une fois, exécutez partout. Architecture entièrement conteneurisée.</value>
   </data>
@@ -200,6 +203,9 @@
   </data>
   <data name="Building Rock-Solid Enterprise" xml:space="preserve">
     <value>Construction d&apos;une entreprise solide</value>
+  </data>
+  <data name="Building Rock-Solid Enterprise {0} with Open-Source Infrastructure." xml:space="preserve">
+    <value>Bâtir une {0} d&apos;entreprise à toute épreuve grâce aux technologies open source.</value>
   </data>
   <data name="Built for engineers who care about quality." xml:space="preserve">
     <value>Conçu pour les ingénieurs qui s&apos;intéressent à la qualité.</value>
@@ -325,7 +331,7 @@
     <value>Conçu pour tout le monde, des débutants aux experts.</value>
   </data>
   <data name="Designed for the container era. Includes pre-configured CI/CD pipelines for GitLab. Push code, pass strictly linting, auto-test, and deploy to Docker Swarm or Kubernetes automatically." xml:space="preserve">
-    <value>Conçu pour l'ère des conteneurs. Inclut des pipelines CI/CD préconfigurés pour GitLab. Poussez votre code, validez le linting strict, lancez les tests et déployez automatiquement sur Docker Swarm ou Kubernetes.</value>
+    <value>Conçu pour l&apos;ère des conteneurs. Inclut des pipelines CI/CD préconfigurés pour GitLab. Poussez votre code, validez le linting strict, lancez les tests et déployez automatiquement sur Docker Swarm ou Kubernetes.</value>
   </data>
   <data name="Designed to run offline. Perfect for high-security environments with no internet dependency." xml:space="preserve">
     <value>Conçu pour fonctionner hors ligne. Idéal pour les environnements à haute sécurité sans dépendance à Internet.</value>
@@ -397,7 +403,10 @@
     <value>Sécurité entreprise</value>
   </data>
   <data name="Enterprise business framework for the" xml:space="preserve">
-    <value>Framework d'entreprise pour l'</value>
+    <value>Framework d&apos;entreprise pour l&apos;</value>
+  </data>
+  <data name="Enterprise business framework for the Open-source &amp; AI era." xml:space="preserve">
+    <value>Framework d&apos;entreprise pour l&apos;ère de l&apos;open source et de l&apos;IA.</value>
   </data>
   <data name="Enterprise customers get round-the-clock telephone support, ensuring critical issues are addressed immediately." xml:space="preserve">
     <value>Les clients entreprise bénéficient d’un support téléphonique 24 heures sur 24, garantissant que les problèmes critiques soient traités immédiatement.</value>
@@ -454,7 +463,7 @@
     <value>Du concepteur</value>
   </data>
   <data name="Full Infrastructure Suite, on your local server" xml:space="preserve">
-    <value>Suite complète d'infrastructure, sur votre serveur local</value>
+    <value>Suite complète d&apos;infrastructure, sur votre serveur local</value>
   </data>
   <data name="Full RBAC" xml:space="preserve">
     <value>RBAC complet</value>
@@ -787,7 +796,7 @@
     <value>StatHub</value>
   </data>
   <data name="Stop Coding Boilerplate." xml:space="preserve">
-    <value>Arrêtez d'écrire du code répétitif.</value>
+    <value>Arrêtez d&apos;écrire du code répétitif.</value>
   </data>
   <data name="Strategic Partner" xml:space="preserve">
     <value>Partenaire stratégique</value>
@@ -862,7 +871,7 @@
     <value>Il s&apos;agit d&apos;un projet modèle</value>
   </data>
   <data name="This is a template project, where we start the voyager..." xml:space="preserve">
-    <value>Il s'agit d'un projet modèle, où nous commençons le voyage...</value>
+    <value>Il s&apos;agit d&apos;un projet modèle, où nous commençons le voyage...</value>
   </data>
   <data name="To build your offline AI knowledge base, you may need to purchase an NVIDIA GPU. This may require additional payment to NVIDIA corporation." xml:space="preserve">
     <value>Pour créer votre base de connaissances IA hors ligne, vous devrez peut-être acheter une carte graphique NVIDIA. Cela peut nécessiter un paiement supplémentaire à la société NVIDIA.</value>
@@ -991,13 +1000,4 @@
     <value>avec une infrastructure open source.</value>
   </data>
 
-  <data name="Building Rock-Solid Enterprise {0} with Open-Source Infrastructure." xml:space="preserve">
-    <value>Bâtir une {0} d'entreprise à toute épreuve grâce aux technologies open source.</value>
-  </data>
-  <data name="Enterprise business framework for the Open-source &amp; AI era." xml:space="preserve">
-    <value>Framework d'entreprise pour l'ère de l'open source et de l'IA.</value>
-  </data>
-  <data name="Build Your Local Knowledge Base in the AI Era." xml:space="preserve">
-    <value>Construisez votre base de connaissances locale à l'ère de l'IA.</value>
-  </data>
 </root>

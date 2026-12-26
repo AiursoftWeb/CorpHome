@@ -60,6 +60,12 @@
   <data name="Billing and Payment Data:" xml:space="preserve">
     <value>Dane rozliczeniowe i płatności:</value>
   </data>
+  <data name="Certain standalone products and services operated by AIURSOFT LIMITED (such as AnduinOS and its licensing portal) publish their own dedicated privacy policies, which govern those products to the extent of any difference." xml:space="preserve">
+    <value>Niektóre samodzielne produkty i usługi prowadzone przez AIURSOFT LIMITED (takie jak AnduinOS i jego portal licencyjny) publikują własne, dedykowane polityki prywatności, które obowiązują dla tych produktów w zakresie wszelkich różnic.</value>
+  </data>
+  <data name="Cloudflare, Inc.:" xml:space="preserve">
+    <value>Cloudflare, Inc.:</value>
+  </data>
   <data name="Communication:" xml:space="preserve">
     <value>Komunikacja:</value>
   </data>
@@ -93,6 +99,9 @@
   <data name="For On-Premise Plans (e.g., Aiursoft Substratum Startup &amp; Enterprise):" xml:space="preserve">
     <value>W przypadku planów instalacji lokalnej (np. Aiursoft Substratum Startup &amp; Enterprise):</value>
   </data>
+  <data name="For edge DNS, content delivery (CDN), DDoS mitigation, and web application security across our public websites." xml:space="preserve">
+    <value>W celu zapewnienia DNS na krawędzi sieci, dostarczania treści (CDN), łagodzenia ataków DDoS oraz bezpieczeństwa aplikacji webowych na naszych publicznych stronach internetowych.</value>
+  </data>
   <data name="For on-premise deployments, cancellation simply terminates our support and update services. Your data remains entirely intact on your own servers, under your complete control." xml:space="preserve">
     <value>W przypadku wdrożeń on-premise anulowanie kończy jedynie naszą obsługę i usługi aktualizacji. Twoje dane pozostają w pełni nienaruszone na Twoich własnych serwerach, pod Twoją pełną kontrolą.</value>
   </data>
@@ -111,6 +120,9 @@
   <data name="In accordance with global privacy standards, including the principles outlined in regulations such as the GDPR and the Hong Kong Personal Data (Privacy) Ordinance (PDPO), you possess the following rights regarding your personal data held by Aiursoft:" xml:space="preserve">
     <value>Zgodnie z globalnymi standardami ochrony prywatności, w tym zasadami określonymi w przepisach, takich jak RODO oraz Hongkońskie Rozporządzenie o Ochronie Danych Osobowych (PDPO), przysługują Ci następujące prawa dotyczące danych osobowych przechowywanych przez Aiursoft:</value>
   </data>
+  <data name="Last Updated: December 2026" xml:space="preserve">
+    <value>Ostatnia aktualizacja: grudzień 2026</value>
+  </data>
   <data name="Last Updated: March 2026" xml:space="preserve">
     <value>Ostatnia aktualizacja: marzec 2026</value>
   </data>
@@ -128,6 +140,12 @@
   </data>
   <data name="Our software solutions are designed without concealed telemetry, advertising trackers, or behavioral profiling mechanisms." xml:space="preserve">
     <value>Nasze rozwiązania programowe są projektowane bez ukrytej telemetrii, narzędzi śledzących do celów reklamowych ani mechanizmów profilowania zachowań.</value>
+  </data>
+  <data name="Product-Specific Policies:" xml:space="preserve">
+    <value>Polityki dotyczące konkretnych produktów:</value>
+  </data>
+  <data name="Public Websites &amp; Optional AI Assistants:" xml:space="preserve">
+    <value>Strony publiczne i opcjonalni asystenci AI:</value>
   </data>
   <data name="Right to Access:" xml:space="preserve">
     <value>Prawo dostępu:</value>
@@ -209,6 +227,9 @@
   </data>
   <data name="When you register for an Aiursoft commercial account or engage with our sales team, we collect necessary contact details, including your name, your work email address, and your company name. This information is used strictly for account administration and communication." xml:space="preserve">
     <value>Rejestrując się w komercyjnym koncie Aiursoft lub kontaktując się z naszym zespołem sprzedaży, zbieramy niezbędne dane kontaktowe, w tym Twoje imię i nazwisko, adres e-mail służbowy oraz nazwę Twojej firmy. Te informacje są wykorzystywane wyłącznie do administracji kontem i komunikacji.</value>
+  </data>
+  <data name="When you use optional AI assistants on our public websites (such as recipe or documentation assistants), the questions you voluntarily submit—together with relevant page context—are processed via our AI gateway (primarily on self-hosted models operated by AIURSOFT LIMITED, with vetted cloud-model fallback where needed for availability or context limits) solely to generate your real-time response. We do not use these conversations to train AI models. Please avoid entering sensitive personal, financial, or confidential data into public website assistants." xml:space="preserve">
+    <value>Kiedy korzystasz z opcjonalnych asystentów AI na naszych publicznych stronach internetowych (takich jak asystenci przepisów kulinarnych lub dokumentacji), pytania, które dobrowolnie przesyłasz – wraz z odpowiednim kontekstem strony – są przetwarzane za pośrednictwem naszej bramki AI (głównie na modelach hostowanych samodzielnie przez AIURSOFT LIMITED, z weryfikowanym zapasowym modelem chmurowym w razie potrzeby, np. ze względu na dostępność lub ograniczenia kontekstu) wyłącznie w celu wygenerowania odpowiedzi w czasie rzeczywistym. Nie wykorzystujemy tych rozmów do trenowania modeli AI. Prosimy, abyś unikał wpisywania wrażliwych danych osobowych, finansowych lub poufnych w asystentach na publicznych stronach internetowych.</value>
   </data>
   <data name="When you utilize our cloud-hosted infrastructure (such as Mailcow, Nextcloud, or Authentik instances managed on our servers), AIURSOFT LIMITED acts as a Data Processor. You remain the Data Controller. Infrastructure administrators may have technical access to hosted systems, databases, and backups. We restrict access to authorized personnel and service duties. Access to business content for a support request requires your explicit authorization, is limited to that request, and is revoked when the work ends." xml:space="preserve">
     <value>Korzystając z naszej infrastruktury hostowanej w chmurze (takiej jak instancje Mailcow, Nextcloud lub Authentik zarządzane na naszych serwerach), AIURSOFT LIMITED działa jako podmiot przetwarzający dane. Pozostajesz administratorem danych. Administratorzy infrastruktury mogą mieć techniczny dostęp do hostowanych systemów, baz danych i kopii zapasowych. Ograniczamy dostęp do upoważnionego personelu i zakresu obowiązków służbowych. Dostęp do treści biznesowych w związku ze zgłoszeniem do pomocy technicznej wymaga Twojej wyraźnej zgody, jest ograniczony do tego zgłoszenia i zostaje cofnięty po zakończeniu prac.</value>

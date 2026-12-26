@@ -363,6 +363,9 @@
   <data name="Monitor your entire" xml:space="preserve">
     <value>전체를 모니터링하세요</value>
   </data>
+  <data name="Monitor your entire AnduinOS fleet with StatHub" xml:space="preserve">
+    <value>StatHub로 전체 AnduinOS 기기군 모니터링</value>
+  </data>
   <data name="Monitoring" xml:space="preserve">
     <value>모니터링</value>
   </data>
@@ -489,6 +492,9 @@
   <data name="Ship software to every" xml:space="preserve">
     <value>모든 기기에 소프트웨어 배포</value>
   </data>
+  <data name="Ship software to every AnduinOS device with Apkg" xml:space="preserve">
+    <value>Apkg로 모든 AnduinOS 기기에 소프트웨어 배포</value>
+  </data>
   <data name="Simple, user-friendly. Broad compatibility with virtually all PC hardware." xml:space="preserve">
     <value>간단하고 사용하기 편리합니다. 거의 모든 PC 하드웨어와 광범위하게 호환됩니다.</value>
   </data>
@@ -530,6 +536,9 @@
   </data>
   <data name="The ideal solution for" xml:space="preserve">
     <value>다음 용도에 이상적인 솔루션:</value>
+  </data>
+  <data name="The ideal solution for digital signage and kiosk terminals" xml:space="preserve">
+    <value>디지털 사이니지 및 키오스크 단말기를 위한 이상적인 솔루션</value>
   </data>
   <data name="The operating system your enterprise needs — familiar, beautiful, stable, mature, and easy to manage. AnduinOS Enterprise is built on Linux 7.0, GNOME 50, and Ubuntu 26.04, keeping your team in a comfortable, productive environment." xml:space="preserve">
     <value>기업이 필요로 하는 운영 체제 — 친숙하고, 아름다우며, 안정적이고, 성숙하며, 관리가 쉽습니다. AnduinOS Enterprise는 Linux 7.0, GNOME 50, Ubuntu 26.04를 기반으로 하여 팀이 편안하고 생산적인 환경에서 작업할 수 있도록 지원합니다.</value>
@@ -604,13 +613,4 @@
     <value>StatHub와 함께</value>
   </data>
 
-  <data name="The ideal solution for digital signage and kiosk terminals" xml:space="preserve">
-    <value>디지털 사이니지 및 키오스크 단말기를 위한 이상적인 솔루션</value>
-  </data>
-  <data name="Ship software to every AnduinOS device with Apkg" xml:space="preserve">
-    <value>Apkg로 모든 AnduinOS 기기에 소프트웨어 배포</value>
-  </data>
-  <data name="Monitor your entire AnduinOS fleet with StatHub" xml:space="preserve">
-    <value>StatHub로 전체 AnduinOS 기기군 모니터링</value>
-  </data>
 </root>

@@ -360,6 +360,9 @@
   <data name="Monitor your entire" xml:space="preserve">
     <value>Отслеживайте все</value>
   </data>
+  <data name="Monitor your entire AnduinOS fleet with StatHub" xml:space="preserve">
+    <value>Отслеживайте весь парк устройств AnduinOS с помощью StatHub</value>
+  </data>
   <data name="Monitoring" xml:space="preserve">
     <value>Мониторинг</value>
   </data>
@@ -483,6 +486,9 @@
   <data name="Ship software to every" xml:space="preserve">
     <value>Разворачивайте ПО на каждом</value>
   </data>
+  <data name="Ship software to every AnduinOS device with Apkg" xml:space="preserve">
+    <value>Доставляйте ПО на каждое устройство AnduinOS с помощью Apkg</value>
+  </data>
   <data name="Simple, user-friendly. Broad compatibility with virtually all PC hardware." xml:space="preserve">
     <value>Простой и интуитивно понятный. Широкая совместимость практически со всем аппаратным обеспечением ПК.</value>
   </data>
@@ -524,6 +530,9 @@
   </data>
   <data name="The ideal solution for" xml:space="preserve">
     <value>Идеальное решение для</value>
+  </data>
+  <data name="The ideal solution for digital signage and kiosk terminals" xml:space="preserve">
+    <value>Идеальное решение для цифровых вывесок и терминалов киосков</value>
   </data>
   <data name="The operating system your enterprise needs — familiar, beautiful, stable, mature, and easy to manage. AnduinOS Enterprise is built on Linux 7.0, GNOME 50, and Ubuntu 26.04, keeping your team in a comfortable, productive environment." xml:space="preserve">
     <value>Операционная система, необходимая вашему предприятию: привычная, красивая, стабильная, проверенная и простая в управлении. AnduinOS Enterprise построена на базе Linux 7.0, GNOME 50 и Ubuntu 26.04, обеспечивая вашей команде комфортную и продуктивную среду.</value>
@@ -598,13 +607,4 @@
     <value>с StatHub</value>
   </data>
 
-  <data name="The ideal solution for digital signage and kiosk terminals" xml:space="preserve">
-    <value>Идеальное решение для цифровых вывесок и терминалов киосков</value>
-  </data>
-  <data name="Ship software to every AnduinOS device with Apkg" xml:space="preserve">
-    <value>Доставляйте ПО на каждое устройство AnduinOS с помощью Apkg</value>
-  </data>
-  <data name="Monitor your entire AnduinOS fleet with StatHub" xml:space="preserve">
-    <value>Отслеживайте весь парк устройств AnduinOS с помощью StatHub</value>
-  </data>
 </root>

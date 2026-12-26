@@ -99,6 +99,9 @@
   <data name="For On-Premise Plans (e.g., Aiursoft Substratum Startup &amp; Enterprise):" xml:space="preserve">
     <value>針對本機部署方案（例如：Aiursoft Substratum Startup &amp; Enterprise）：</value>
   </data>
+  <data name="For edge DNS, content delivery (CDN), DDoS mitigation, and web application security across our public websites." xml:space="preserve">
+    <value>用於我們各公開網站的邊緣 DNS、內容傳遞（CDN）、DDoS 防護及網頁應用程式安全。</value>
+  </data>
   <data name="For on-premise deployments, cancellation simply terminates our support and update services. Your data remains entirely intact on your own servers, under your complete control." xml:space="preserve">
     <value>對於在本機部署的情況，取消服務僅會終止我們的支援與更新服務。您的資料將完全完好地保留在您自己的伺服器上，由您完全掌控。</value>
   </data>
@@ -107,9 +110,6 @@
   </data>
   <data name="For services deployed on your servers or private cloud, you control the infrastructure and access permissions. Aiursoft accesses these systems only within the authorization you grant for deployment, maintenance, or support. You can revoke that access. Separately selected hosted services remain subject to the cloud-hosted terms." xml:space="preserve">
     <value>對於部署在您的伺服器或私有雲上的服務，您可以控管基礎架構和存取權限。Aiursoft 僅會在您授予的部署、維護或支援授權範圍內存取這些系統。您可以撤銷該存取權限。另行選擇的託管服務仍適用雲端託管服務條款。</value>
-  </data>
-  <data name="For edge DNS, content delivery (CDN), DDoS mitigation, and web application security across our public websites." xml:space="preserve">
-    <value>用於我們各公開網站的邊緣 DNS、內容傳遞（CDN）、DDoS 防護及網頁應用程式安全。</value>
   </data>
   <data name="If you choose to cancel a Cloud-Hosted subscription, your account will remain active until the end of the current billing cycle. Following the expiration of your subscription, we observe a strict 30-day grace period. After this 30-day period, all of your associated business data (emails, files, databases) will be permanently, irreversibly, and securely hard-deleted from our hosting infrastructure. We cannot recover data once this deletion process has occurred." xml:space="preserve">
     <value>如果您選擇取消雲端主機方案，您的帳戶將持續保持活躍狀態，直至當前計費週期結束為止。在您的訂閱到期後，我們將執行嚴格的30天寬限期。超過此30天期限後，您所有相關的業務資料（電子郵件、檔案、資料庫）將會從我們的主機基礎設施中永久、不可逆且安全地徹底刪除。一旦完成刪除程序，我們將無法恢復任何資料。</value>
@@ -120,11 +120,11 @@
   <data name="In accordance with global privacy standards, including the principles outlined in regulations such as the GDPR and the Hong Kong Personal Data (Privacy) Ordinance (PDPO), you possess the following rights regarding your personal data held by Aiursoft:" xml:space="preserve">
     <value>依據全球隱私權標準，包括如GDPR及香港個人資料（私隱）條例（PDPO）等法規所列之原則，您對Aiursoft所持有的個人資料，享有以下權利：</value>
   </data>
-  <data name="Last Updated: March 2026" xml:space="preserve">
-    <value>最後更新：2026年3月</value>
-  </data>
   <data name="Last Updated: December 2026" xml:space="preserve">
     <value>最後更新：2026 年 12 月</value>
+  </data>
+  <data name="Last Updated: March 2026" xml:space="preserve">
+    <value>最後更新：2026年3月</value>
   </data>
   <data name="Last Updated: September 2026" xml:space="preserve">
     <value>最後更新：2026 年 9 月</value>

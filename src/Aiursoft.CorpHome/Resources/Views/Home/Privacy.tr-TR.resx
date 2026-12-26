@@ -60,6 +60,12 @@
   <data name="Billing and Payment Data:" xml:space="preserve">
     <value>Faturalandırma ve Ödeme Verileri:</value>
   </data>
+  <data name="Certain standalone products and services operated by AIURSOFT LIMITED (such as AnduinOS and its licensing portal) publish their own dedicated privacy policies, which govern those products to the extent of any difference." xml:space="preserve">
+    <value>AIURSOFT LIMITED tarafından işletilen bazı bağımsız ürün ve hizmetler (AnduinOS ve lisanslama portalı gibi) kendi özel gizlilik politikalarını yayımlar; bu politikalar, herhangi bir farklılık olması halinde söz konusu ürünleri yönetir.</value>
+  </data>
+  <data name="Cloudflare, Inc.:" xml:space="preserve">
+    <value>Cloudflare, Inc.:</value>
+  </data>
   <data name="Communication:" xml:space="preserve">
     <value>İletişim:</value>
   </data>
@@ -70,7 +76,7 @@
     <value>Şirket Birimi: AIURSOFT LIMITED (Hong Kong)</value>
   </data>
   <data name="Crucially, AIURSOFT LIMITED does not collect, process, or store your full credit card numbers or sensitive financial instruments on our servers. All payment transactions are securely handled by our PCI-DSS compliant third-party payment processor, Stripe, Inc. We only receive and retain non-sensitive billing information from Stripe, such as your billing address, subscription status, and the last four digits of your payment card, strictly for the purposes of issuing invoices, managing your active subscriptions, and complying with financial record-keeping laws." xml:space="preserve">
-    <value>Önemli olan, AIURSOFT LIMITED'in sunucularımızda tam kredi kartı numaralarınızı veya hassas finansal araçlarınızı toplamaması, işlememesi veya saklamamasıdır. Tüm ödeme işlemleri, PCI-DSS uyumlu üçüncü taraf ödeme işlemcimiz Stripe, Inc. tarafından güvenli bir şekilde yürütülür. Stripe'tan yalnızca fatura adresiniz, abonelik durumunuz ve ödeme kartınızın son dört hanesi gibi hassas olmayan faturalandırma bilgilerini alır ve saklarız; bu da yalnızca fatura düzenleme, aktif aboneliklerinizi yönetme ve finansal kayıt tutma yasalarına uyum sağlama amaçları için geçerlidir.</value>
+    <value>Önemli olan, AIURSOFT LIMITED&apos;in sunucularımızda tam kredi kartı numaralarınızı veya hassas finansal araçlarınızı toplamaması, işlememesi veya saklamamasıdır. Tüm ödeme işlemleri, PCI-DSS uyumlu üçüncü taraf ödeme işlemcimiz Stripe, Inc. tarafından güvenli bir şekilde yürütülür. Stripe&apos;tan yalnızca fatura adresiniz, abonelik durumunuz ve ödeme kartınızın son dört hanesi gibi hassas olmayan faturalandırma bilgilerini alır ve saklarız; bu da yalnızca fatura düzenleme, aktif aboneliklerinizi yönetme ve finansal kayıt tutma yasalarına uyum sağlama amaçları için geçerlidir.</value>
   </data>
   <data name="During Active Subscription:" xml:space="preserve">
     <value>Aktif Abonelik Süresince:</value>
@@ -93,6 +99,9 @@
   <data name="For On-Premise Plans (e.g., Aiursoft Substratum Startup &amp; Enterprise):" xml:space="preserve">
     <value>Yerel Kurulum Planları (örneğin, Aiursoft Substratum Startup &amp; Enterprise) İçin:</value>
   </data>
+  <data name="For edge DNS, content delivery (CDN), DDoS mitigation, and web application security across our public websites." xml:space="preserve">
+    <value>Herkese açık web sitelerimizde uç DNS, içerik dağıtımı (CDN), DDoS azaltma ve web uygulama güvenliği için.</value>
+  </data>
   <data name="For on-premise deployments, cancellation simply terminates our support and update services. Your data remains entirely intact on your own servers, under your complete control." xml:space="preserve">
     <value>Kurumsal sunuculara kurulumlar için, iptal işlemi yalnızca destek ve güncelleme hizmetlerimizi sonlandırır. Verileriniz, tamamen kontrolünüz altında, kendi sunucularınızda tamamen korumalı kalır.</value>
   </data>
@@ -111,6 +120,9 @@
   <data name="In accordance with global privacy standards, including the principles outlined in regulations such as the GDPR and the Hong Kong Personal Data (Privacy) Ordinance (PDPO), you possess the following rights regarding your personal data held by Aiursoft:" xml:space="preserve">
     <value>GDPR ve Hong Kong Kişisel Veri (Gizlilik) Kanunu (PDPO) gibi düzenlemelerde belirtilen ilkeler dahil olmak üzere küresel gizlilik standartlarına uygun olarak, Aiursoft tarafından tutulan kişisel verilerinizle ilgili aşağıdaki haklara sahipsiniz:</value>
   </data>
+  <data name="Last Updated: December 2026" xml:space="preserve">
+    <value>Son Güncelleme: Aralık 2026</value>
+  </data>
   <data name="Last Updated: March 2026" xml:space="preserve">
     <value>Son Güncelleme: Mart 2026</value>
   </data>
@@ -128,6 +140,12 @@
   </data>
   <data name="Our software solutions are designed without concealed telemetry, advertising trackers, or behavioral profiling mechanisms." xml:space="preserve">
     <value>Yazılım çözümlerimiz, gizli telemetri, reklam izleyicileri veya davranışsal profil oluşturma mekanizmaları olmadan tasarlanmıştır.</value>
+  </data>
+  <data name="Product-Specific Policies:" xml:space="preserve">
+    <value>Ürüne Özel Politikalar:</value>
+  </data>
+  <data name="Public Websites &amp; Optional AI Assistants:" xml:space="preserve">
+    <value>Herkese Açık Web Siteleri ve İsteğe Bağlı YZ Asistanları:</value>
   </data>
   <data name="Right to Access:" xml:space="preserve">
     <value>Erişim Hakkı:</value>
@@ -209,6 +227,9 @@
   </data>
   <data name="When you register for an Aiursoft commercial account or engage with our sales team, we collect necessary contact details, including your name, your work email address, and your company name. This information is used strictly for account administration and communication." xml:space="preserve">
     <value>Bir Aiursoft ticari hesap için kayıt olduğunuzda veya satış ekibimizle iletişime geçtiğinizde, adınız, iş e-posta adresiniz ve şirket adınız dahil olmak üzere gerekli iletişim bilgilerini toplarız. Bu bilgiler yalnızca hesap yönetimi ve iletişim amaçları için kullanılır.</value>
+  </data>
+  <data name="When you use optional AI assistants on our public websites (such as recipe or documentation assistants), the questions you voluntarily submit—together with relevant page context—are processed via our AI gateway (primarily on self-hosted models operated by AIURSOFT LIMITED, with vetted cloud-model fallback where needed for availability or context limits) solely to generate your real-time response. We do not use these conversations to train AI models. Please avoid entering sensitive personal, financial, or confidential data into public website assistants." xml:space="preserve">
+    <value>Kamu web sitelerimizdeki isteğe bağlı yapay zeka asistanlarını (örneğin tarif veya dokümantasyon asistanları gibi) kullandığınızda, gönüllü olarak gönderdiğiniz sorular—ilgili sayfa bağlamıyla birlikte—yalnızca gerçek zamanlı yanıtınızı oluşturmak için yapay zeka geçitlerimiz aracılığıyla (temel olarak AIURSOFT LIMITED tarafından işletilen öz-barındırmalı modeller üzerinde, kullanılabilirlik veya bağlam sınırları için gerekli durumlarda denetlenmiş bulut modeli yedeğiyle) işlenir. Bu konuşmaları yapay zeka modellerini eğitmek için kullanmayız. Lütfen kamu web sitesi asistanlarına hassas kişisel, finansal veya gizli veriler girmemeye özen gösterin.</value>
   </data>
   <data name="When you utilize our cloud-hosted infrastructure (such as Mailcow, Nextcloud, or Authentik instances managed on our servers), AIURSOFT LIMITED acts as a Data Processor. You remain the Data Controller. Infrastructure administrators may have technical access to hosted systems, databases, and backups. We restrict access to authorized personnel and service duties. Access to business content for a support request requires your explicit authorization, is limited to that request, and is revoked when the work ends." xml:space="preserve">
     <value>Bulut ortamında barındırılan altyapımızı (sunucularımızda yönetilen Mailcow, Nextcloud veya Authentik örnekleri gibi) kullandığınızda, AIURSOFT LIMITED Veri İşleyen sıfatıyla hareket eder. Veri Sorumlusu olmaya devam edersiniz. Altyapı yöneticileri, barındırılan sistemlere, veritabanlarına ve yedeklere teknik erişime sahip olabilir. Erişimi, yetkili personel ve hizmet görevleriyle sınırlandırırız. Bir destek talebi kapsamında iş içeriğine erişim, açık izninizi gerektirir; yalnızca söz konusu taleple sınırlıdır ve çalışma sona erdiğinde iptal edilir.</value>

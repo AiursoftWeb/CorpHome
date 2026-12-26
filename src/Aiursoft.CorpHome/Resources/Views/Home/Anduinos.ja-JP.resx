@@ -363,6 +363,9 @@
   <data name="Monitor your entire" xml:space="preserve">
     <value>全体を監視</value>
   </data>
+  <data name="Monitor your entire AnduinOS fleet with StatHub" xml:space="preserve">
+    <value>StatHub で AnduinOS デバイス群全体を監視</value>
+  </data>
   <data name="Monitoring" xml:space="preserve">
     <value>モニタリング</value>
   </data>
@@ -489,6 +492,9 @@
   <data name="Ship software to every" xml:space="preserve">
     <value>あらゆるデバイスにソフトウェアを配布</value>
   </data>
+  <data name="Ship software to every AnduinOS device with Apkg" xml:space="preserve">
+    <value>Apkg であらゆる AnduinOS デバイスにソフトウェアを配布</value>
+  </data>
   <data name="Simple, user-friendly. Broad compatibility with virtually all PC hardware." xml:space="preserve">
     <value>シンプルでユーザーフレンドリー。ほぼすべてのPCハードウェアと広範な互換性を備えています。</value>
   </data>
@@ -530,6 +536,9 @@
   </data>
   <data name="The ideal solution for" xml:space="preserve">
     <value>理想的なソリューション：</value>
+  </data>
+  <data name="The ideal solution for digital signage and kiosk terminals" xml:space="preserve">
+    <value>デジタルサイネージやキオスク端末に最適なソリューション</value>
   </data>
   <data name="The operating system your enterprise needs — familiar, beautiful, stable, mature, and easy to manage. AnduinOS Enterprise is built on Linux 7.0, GNOME 50, and Ubuntu 26.04, keeping your team in a comfortable, productive environment." xml:space="preserve">
     <value>企業が求めるオペレーティングシステム—慣れ親しみ、美しく、安定し、成熟しており、管理が容易。AnduinOS EnterpriseはLinux 7.0、GNOME 50、Ubuntu 26.04の上に構築されており、チームが快適で生産性の高い環境で作業できるようにします。</value>
@@ -604,13 +613,4 @@
     <value>StatHubで</value>
   </data>
 
-  <data name="The ideal solution for digital signage and kiosk terminals" xml:space="preserve">
-    <value>デジタルサイネージやキオスク端末に最適なソリューション</value>
-  </data>
-  <data name="Ship software to every AnduinOS device with Apkg" xml:space="preserve">
-    <value>Apkg であらゆる AnduinOS デバイスにソフトウェアを配布</value>
-  </data>
-  <data name="Monitor your entire AnduinOS fleet with StatHub" xml:space="preserve">
-    <value>StatHub で AnduinOS デバイス群全体を監視</value>
-  </data>
 </root>

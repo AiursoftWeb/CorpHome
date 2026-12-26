@@ -189,6 +189,9 @@
   <data name="Build Your Local Knowledge Base" xml:space="preserve">
     <value>Створіть власну локальну базу знань</value>
   </data>
+  <data name="Build Your Local Knowledge Base in the AI Era." xml:space="preserve">
+    <value>Створіть власну локальну базу знань в епоху ШІ.</value>
+  </data>
   <data name="Build once, run anywhere. Fully containerized architecture." xml:space="preserve">
     <value>Зібрати один раз, запустити де завгодно. Повністю контейнеризована архітектура.</value>
   </data>
@@ -200,6 +203,9 @@
   </data>
   <data name="Building Rock-Solid Enterprise" xml:space="preserve">
     <value>Створення надійної корпоративної основи</value>
+  </data>
+  <data name="Building Rock-Solid Enterprise {0} with Open-Source Infrastructure." xml:space="preserve">
+    <value>Надійна корпоративна {0} на базі інфраструктури з відкритим кодом.</value>
   </data>
   <data name="Built for engineers who care about quality." xml:space="preserve">
     <value>Розроблено для інженерів, які дбають про якість.</value>
@@ -367,7 +373,7 @@
     <value>Легко переключатися між постачальниками баз даних, включаючи SQLite, MySQL, SQL Server та ін-меморі базу даних для тестування.</value>
   </data>
   <data name="Easily switch between providers like SQLite, MySQL, SQL Server, and an in-memory database for testing." xml:space="preserve">
-    <value>Легко перемикайтеся між провайдерами, такими як SQLite, MySQL, SQL Server, та базою даних у пам'яті для тестування.</value>
+    <value>Легко перемикайтеся між провайдерами, такими як SQLite, MySQL, SQL Server, та базою даних у пам&apos;яті для тестування.</value>
   </data>
   <data name="Effortlessly write integration tests using in-memory databases, temporary file systems, built-in mocking, and real-world HTTP request simulation." xml:space="preserve">
     <value>Легко створюйте інтеграційні тести, використовуючи бази даних у пам&apos;яті, тимчасові файлові системи, вбудоване мокування та симуляцію реальних HTTP-запитів.</value>
@@ -382,7 +388,7 @@
     <value>Моніторинг кінцевих точок</value>
   </data>
   <data name="Enforced" xml:space="preserve">
-    <value>Обов'язково</value>
+    <value>Обов&apos;язково</value>
   </data>
   <data name="Enterprise" xml:space="preserve">
     <value>Enterprise</value>
@@ -398,6 +404,9 @@
   </data>
   <data name="Enterprise business framework for the" xml:space="preserve">
     <value>Фреймворк для підприємництва для</value>
+  </data>
+  <data name="Enterprise business framework for the Open-source &amp; AI era." xml:space="preserve">
+    <value>Корпоративний бізнес-фреймворк для епохи відкритого коду та ШІ.</value>
   </data>
   <data name="Enterprise customers get round-the-clock telephone support, ensuring critical issues are addressed immediately." xml:space="preserve">
     <value>Клієнти з рівнем Enterprise отримують цілодобову телефонну підтримку, забезпечуючи миттєве вирішення критичних проблем.</value>
@@ -991,13 +1000,4 @@
     <value>із відкритою інфраструктурою</value>
   </data>
 
-  <data name="Building Rock-Solid Enterprise {0} with Open-Source Infrastructure." xml:space="preserve">
-    <value>Надійна корпоративна {0} на базі інфраструктури з відкритим кодом.</value>
-  </data>
-  <data name="Enterprise business framework for the Open-source &amp; AI era." xml:space="preserve">
-    <value>Корпоративний бізнес-фреймворк для епохи відкритого коду та ШІ.</value>
-  </data>
-  <data name="Build Your Local Knowledge Base in the AI Era." xml:space="preserve">
-    <value>Створіть власну локальну базу знань в епоху ШІ.</value>
-  </data>
 </root>
