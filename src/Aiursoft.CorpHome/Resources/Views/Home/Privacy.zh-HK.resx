@@ -18,7 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="1. The Aiursoft Privacy Philosophy" xml:space="preserve">
+  <data name="1. The Aiursoft Privacy Philosophy" xml:space="preserve">
     <value>1. AIURSOFT 隱私哲學</value>
   </data>
   <data name="2. Core Distinction: Data Controller vs. Data Processor" xml:space="preserve">
@@ -60,6 +60,12 @@
   <data name="Billing and Payment Data:" xml:space="preserve">
     <value>帳單及付款資料：</value>
   </data>
+  <data name="Certain standalone products and services operated by AIURSOFT LIMITED (such as AnduinOS and its licensing portal) publish their own dedicated privacy policies, which govern those products to the extent of any difference." xml:space="preserve">
+    <value>AIURSOFT LIMITED 營運的部分獨立產品及服務（例如 AnduinOS 及其授權入口網站）設有專屬的私隱政策；如有任何差異，相關產品以該等專屬政策為準。</value>
+  </data>
+  <data name="Cloudflare, Inc.:" xml:space="preserve">
+    <value>Cloudflare, Inc.：</value>
+  </data>
   <data name="Communication:" xml:space="preserve">
     <value>通訊：</value>
   </data>
@@ -93,6 +99,9 @@
   <data name="For On-Premise Plans (e.g., Aiursoft Substratum Startup &amp; Enterprise):" xml:space="preserve">
     <value>對於本地部署方案（例如：Aiursoft Substratum Startup 及 Enterprise）：</value>
   </data>
+  <data name="For edge DNS, content delivery (CDN), DDoS mitigation, and web application security across our public websites." xml:space="preserve">
+    <value>用於我們各公開網站的邊緣 DNS、內容分發（CDN）、DDoS 防護及網頁應用程式安全。</value>
+  </data>
   <data name="For on-premise deployments, cancellation simply terminates our support and update services. Your data remains entirely intact on your own servers, under your complete control." xml:space="preserve">
     <value>如選擇本地部署方案，取消訂閱僅會終止我們的支援及更新服務。您的數據會完全保存於您自己的伺服器上，完全由您控制。</value>
   </data>
@@ -111,6 +120,9 @@
   <data name="In accordance with global privacy standards, including the principles outlined in regulations such as the GDPR and the Hong Kong Personal Data (Privacy) Ordinance (PDPO), you possess the following rights regarding your personal data held by Aiursoft:" xml:space="preserve">
     <value>根據全球私隱標準，包括《通用資料保障規例》（GDPR）及《香港個人資料（私隱）條例》（PDPO）所載原則，您對 Aiursoft 所持有的個人資料擁有以下權利：</value>
   </data>
+  <data name="Last Updated: December 2026" xml:space="preserve">
+    <value>最後更新：2026 年 12 月</value>
+  </data>
   <data name="Last Updated: March 2026" xml:space="preserve">
     <value>最後更新：2026年3月</value>
   </data>
@@ -128,6 +140,12 @@
   </data>
   <data name="Our software solutions are designed without concealed telemetry, advertising trackers, or behavioral profiling mechanisms." xml:space="preserve">
     <value>我們的軟件解決方案設計時不會包含隱藏式遙測、廣告追蹤器或行為分析機制。</value>
+  </data>
+  <data name="Product-Specific Policies:" xml:space="preserve">
+    <value>產品專屬政策：</value>
+  </data>
+  <data name="Public Websites &amp; Optional AI Assistants:" xml:space="preserve">
+    <value>公開網站及可選 AI 助理：</value>
   </data>
   <data name="Right to Access:" xml:space="preserve">
     <value>存取權：</value>
@@ -209,6 +227,9 @@
   </data>
   <data name="When you register for an Aiursoft commercial account or engage with our sales team, we collect necessary contact details, including your name, your work email address, and your company name. This information is used strictly for account administration and communication." xml:space="preserve">
     <value>當您註冊 Aiursoft 商業帳戶或與我們的銷售團隊聯絡時，我們會收集必要的聯絡資料，包括您的姓名、工作電郵地址及公司名稱。此等資料僅用於帳戶管理及溝通。</value>
+  </data>
+  <data name="When you use optional AI assistants on our public websites (such as recipe or documentation assistants), the questions you voluntarily submit—together with relevant page context—are processed via our AI gateway (primarily on self-hosted models operated by AIURSOFT LIMITED, with vetted cloud-model fallback where needed for availability or context limits) solely to generate your real-time response. We do not use these conversations to train AI models. Please avoid entering sensitive personal, financial, or confidential data into public website assistants." xml:space="preserve">
+    <value>當您使用我們公開網站上的可選 AI 助理（例如食譜或文件助理）時，您自願提交的問題及相關頁面上下文，只會經由我們的 AI 閘道處理（主要使用由 AIURSOFT LIMITED 營運的本地自託管模型，並在需要確保可用性或處理較長上下文時，才改用經審核的雲端模型作為備援），僅用於即時生成回覆。我們不會使用這些對話來訓練 AI 模型。請避免在公開網站助理中輸入敏感的個人、財務或機密資料。</value>
   </data>
   <data name="When you utilize our cloud-hosted infrastructure (such as Mailcow, Nextcloud, or Authentik instances managed on our servers), AIURSOFT LIMITED acts as a Data Processor. You remain the Data Controller. Infrastructure administrators may have technical access to hosted systems, databases, and backups. We restrict access to authorized personnel and service duties. Access to business content for a support request requires your explicit authorization, is limited to that request, and is revoked when the work ends." xml:space="preserve">
     <value>當您使用我們託管於雲端的基礎架構（例如在我們伺服器上管理的 Mailcow、Nextcloud 或 Authentik 執行個體）時，AIURSOFT LIMITED 會擔任資料處理者。您仍然是資料控制者。基礎架構管理員在技術上可能可以存取託管系統、資料庫及備份。我們只會向獲授權的人員提供執行服務職務所需的存取權限。如需支援而存取業務內容，必須先取得您的明確授權，且存取範圍僅限於該支援要求，工作完成後便會撤銷。</value>
