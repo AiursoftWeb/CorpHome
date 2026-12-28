@@ -125,6 +125,17 @@ public class SmokeTests : BrowserTestBase
                 return hit !== null && (hit === el || el.contains(hit));
             }");
             Assert.IsTrue(buyHit, $"Buy Pro CTA was occluded at {width}x{height}.");
+
+            var recTab = Page.Locator("#rec-reqs-tab");
+            await recTab.ScrollIntoViewIfNeededAsync();
+            await recTab.ClickAsync();
+            await recTab.ClickAsync();
+            await Expect(Page.Locator("#recReqs")).ToBeVisibleAsync();
+
+            var minTab = Page.Locator("#min-reqs-tab");
+            await minTab.ClickAsync();
+            await minTab.ClickAsync();
+            await Expect(Page.Locator("#minReqs")).ToBeVisibleAsync();
         }
     }
 

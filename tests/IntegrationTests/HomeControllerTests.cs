@@ -91,10 +91,11 @@ public class HomeControllerTests : TestBase
         response.EnsureSuccessStatusCode();
 
         var html = WebUtility.HtmlDecode(await response.Content.ReadAsStringAsync());
-        Assert.Contains("2.0.7 LTS", html);
-        Assert.Contains("2.1.1", html);
+        Assert.Contains("AnduinOS 2.0 LTS", html);
+        Assert.Contains("2.1", html);
         Assert.DoesNotContain("v2.0.2", html);
         Assert.DoesNotContain("2.54 GB", html);
+        Assert.DoesNotContain("float-in", html);
         Assert.Contains("https://www.anduinos.com/pro", html);
         Assert.Contains("https://licenses.anduinos.com/Buy", html);
         Assert.Contains("LUKS2", html);

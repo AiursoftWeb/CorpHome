@@ -8,13 +8,13 @@
 <vc:marketing-navbar></vc:marketing-navbar>
 
 @* ═══════════════════════════════════════════════════════════════════════════════
-   SECTION 1: Community Hero
+   SECTION 1: Hero
    ═══════════════════════════════════════════════════════════════════════════════ *@
 <section class="landing-intro text-bg-dark pt-5 pt-lg-6 pb-5 pb-lg-7">
     <div class="landing-intro-content container h-100">
         <div class="row align-items-center h-100">
             <div class="col-lg-5 mx-auto">
-                <span class="badge badge-subtle-primary px-3 py-2 rounded-pill">AnduinOS 2.0.7 LTS · 2.1.1</span>
+                <span class="badge badge-subtle-primary px-3 py-2 rounded-pill">AnduinOS 2.0 LTS · 2.1</span>
                 <h1 id="main-slogan" class="my-4 text-white" style="font-size: 2.85rem;">
                     @Localizer["Love AnduinOS?"] <span class="text-primary">@Localizer["Ready for work, Pro, and enterprise."]</span>
                 </h1>
@@ -37,7 +37,7 @@
             </div>
             <div class="col-lg-7 d-none d-lg-flex mx-auto text-center">
                 <div class="landing-intro-screenshot">
-                    <img src="~/images/anduinos-sc.webp" alt="AnduinOS Screenshot" class="img-fluid rounded-3 shadow-lg" />
+                    <img src="~/images/anduinos-sc.webp" alt="@Localizer["AnduinOS Desktop Screenshot"]" class="img-fluid rounded-3 shadow-lg" />
                 </div>
             </div>
         </div>
@@ -45,7 +45,7 @@
 </section>
 
 @* ═══════════════════════════════════════════════════════════════════════════════
-   SECTION 1.5: Choose Your Edition (Community -> Pro -> Enterprise)
+   SECTION 2: Editions & Pricing (Community -> Pro -> Enterprise)
    ═══════════════════════════════════════════════════════════════════════════════ *@
 <section class="py-6 bg-light" id="editions">
     <div class="container">
@@ -137,17 +137,17 @@
 </section>
 
 @* ═══════════════════════════════════════════════════════════════════════════════
-   SECTION 2: Why choose AnduinOS?
+   SECTION 3: Core Capabilities
    ═══════════════════════════════════════════════════════════════════════════════ *@
-<section class="py-6">
+<section class="py-6 bg-white">
     <div class="container">
         <div class="mb-5 text-center">
             <span class="text-uppercase text-primary text-sm fw-medium mb-1 d-block">@Localizer["Capabilities"]</span>
             <h2 class="h1">@Localizer["Built for security, recovery, and scale"]</h2>
         </div>
-        <div class="row text-start">
+        <div class="row g-4 text-start">
             <div class="col-12 col-md-4">
-                <div class="d-flex align-items-start py-3">
+                <div class="d-flex align-items-start">
                     <div class="landing-feature">
                         <i data-lucide="sliders"></i>
                     </div>
@@ -158,7 +158,7 @@
                 </div>
             </div>
             <div class="col-12 col-md-4">
-                <div class="d-flex align-items-start py-3">
+                <div class="d-flex align-items-start">
                     <div class="landing-feature">
                         <i data-lucide="lock-keyhole"></i>
                     </div>
@@ -169,7 +169,7 @@
                 </div>
             </div>
             <div class="col-12 col-md-4">
-                <div class="d-flex align-items-start py-3">
+                <div class="d-flex align-items-start">
                     <div class="landing-feature">
                         <i data-lucide="rotate-ccw"></i>
                     </div>
@@ -180,7 +180,7 @@
                 </div>
             </div>
             <div class="col-12 col-md-4">
-                <div class="d-flex align-items-start py-3">
+                <div class="d-flex align-items-start">
                     <div class="landing-feature">
                         <i data-lucide="package-check"></i>
                     </div>
@@ -191,7 +191,7 @@
                 </div>
             </div>
             <div class="col-12 col-md-4">
-                <div class="d-flex align-items-start py-3">
+                <div class="d-flex align-items-start">
                     <div class="landing-feature">
                         <i data-lucide="smartphone"></i>
                     </div>
@@ -202,7 +202,7 @@
                 </div>
             </div>
             <div class="col-12 col-md-4">
-                <div class="d-flex align-items-start py-3">
+                <div class="d-flex align-items-start">
                     <div class="landing-feature">
                         <i data-lucide="code-2"></i>
                     </div>
@@ -213,286 +213,224 @@
                 </div>
             </div>
         </div>
-        <div class="card border-primary bg-primary-subtle mt-4">
-            <div class="card-body d-flex flex-column flex-md-row align-items-md-center gap-3 p-4">
-                <div class="landing-feature flex-shrink-0 mb-0">
-                    <i data-lucide="cpu"></i>
-                </div>
-                <div>
-                    <h4 class="mt-0 mb-1">@Localizer["ARM64 Support"]</h4>
-                    <p class="fs-lg mb-0">@Localizer["Compatible with most x86 PCs and ARM64 UEFI devices."]</p>
-                </div>
-            </div>
-        </div>
     </div>
 </section>
 
 @* ═══════════════════════════════════════════════════════════════════════════════
-   SECTION 3: Enterprise Divider
+   SECTION 4: Enterprise Fleet Stack (OEM · Kiosk · Apkg · StatHub)
    ═══════════════════════════════════════════════════════════════════════════════ *@
-<section class="py-5" style="background: linear-gradient(135deg, #0a2a66 0%, #161a27 100%);">
-    <div class="container text-center">
-        <div class="d-inline-flex align-items-center px-3 py-1 mb-3 rounded-pill border border-white-10 bg-dark-glass-sm backdrop-blur">
-            <span class="text-primary me-2"><i data-lucide="building-2"></i></span>
-            <span class="text-gray-300 small fw-medium text-uppercase tracking-wider">@Localizer["AnduinOS Enterprise"]</span>
-        </div>
-        <h2 class="display-4 fw-bold text-white mb-3">@Localizer["Built for business. Air-gapped by design."]</h2>
-        <p class="lead text-gray-400 mb-0">@Localizer["From signed offline update packages (.atgz) and independent recovery partitions in Pro, to internal Apkg repositories, fleet monitoring, and custom OEM images in Enterprise."]</p>
-    </div>
-</section>
-
-@* ═══════════════════════════════════════════════════════════════════════════════
-   SECTION 5: Kiosk & Digital Signage
-   ═══════════════════════════════════════════════════════════════════════════════ *@
-<section class="immersive-section position-relative w-100 overflow-hidden d-flex align-items-center border-top border-white-10" style="min-height: 800px;">
-    <div class="immersive-bg-right">
-        <div class="bg-image-wrapper clean-wrapper">
-            <img src="~/images/anduinos-sc.webp" alt="@Localizer["AnduinOS Kiosk"]" class="img-fluid object-fit-cover w-100 h-100">
-        </div>
-        <div class="bg-overlay"></div>
-    </div>
-    <div class="container position-relative z-2 py-5">
-        <div class="row">
-            <div class="col-lg-6 col-md-12">
-                <div class="mb-5 text-start pe-lg-4">
-                    <div class="d-inline-flex align-items-center px-3 py-1 mb-3 rounded-pill border border-white-10 bg-dark-glass-sm backdrop-blur">
-                        <span class="text-info me-2"><i data-lucide="monitor"></i></span>
-                        <span class="text-gray-300 small fw-medium text-uppercase tracking-wider">@Localizer["Kiosk & Digital Signage"]</span>
-                    </div>
-                    <h2 class="display-4 fw-bold text-white mb-3">
-                        @Localizer["The ideal solution for digital signage and kiosk terminals"]
-                    </h2>
-                    <p class="lead text-gray-400 fs-5">
-                        @Localizer["Transform any PC into a secure, managed kiosk. Our in-house kiosk content management suite is available now — try it today."]
-                    </p>
-                </div>
-                <div class="row g-3 pe-lg-4">
-                    <div class="col-md-6">
-                        <div class="card bg-dark-glass border-white-10 h-100 hover-lift">
-                            <div class="card-body p-4">
-                                <div class="icon-box-sm bg-info-subtle text-info rounded-3 mb-3">
-                                    <i data-lucide="monitor-up"></i>
-                                </div>
-                                <h5 class="fw-bold text-white fs-6">@Localizer["Turn any screen into a kiosk"]</h5>
-                                <p class="text-gray-400 mb-0 lh-sm">@Localizer["Deploy interactive kiosks, information displays, and self-service terminals on standard PC hardware."]</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6">
-                        <div class="card bg-dark-glass border-white-10 h-100 hover-lift">
-                            <div class="card-body p-4">
-                                <div class="icon-box-sm bg-warning-subtle text-warning rounded-3 mb-3">
-                                    <i data-lucide="lock"></i>
-                                </div>
-                                <h5 class="fw-bold text-white fs-6">@Localizer["Locked-down & tamper-proof"]</h5>
-                                <p class="text-gray-400 mb-0 lh-sm">@Localizer["Kiosk mode prevents unauthorized access. Users can only interact with your approved application, keeping your deployment secure."]</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-12">
-                        <div class="card bg-dark-glass border-white-10 h-100 hover-lift">
-                            <div class="card-body p-4 d-flex align-items-center">
-                                <div class="icon-box-sm bg-white-10 text-white rounded-3 me-3">
-                                    <i data-lucide="wifi"></i>
-                                </div>
-                                <div>
-                                    <h5 class="fw-bold text-white mb-1 fs-6">@Localizer["Remote content management"]</h5>
-                                    <p class="text-gray-400 mb-0">@Localizer["Content updates and device monitoring use the management service selected for your deployment. Cloud management requires connectivity; some maintenance may require on-site access."]</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-@* ═══════════════════════════════════════════════════════════════════════════════
-   SECTION 6: Speedy Makeover
-   ═══════════════════════════════════════════════════════════════════════════════ *@
-<section class="py-6">
+<section class="py-6 bg-light" id="enterprise">
     <div class="container">
-        <div class="mb-5 text-center">
-            <div class="d-inline-flex align-items-center px-3 py-1 mb-3 rounded-pill border bg-dark-glass-sm">
-                <span class="text-warning me-2"><i data-lucide="zap"></i></span>
-                <span class="small fw-medium text-uppercase tracking-wider">@Localizer["Performance"]</span>
-            </div>
-            <h2 class="display-4 fw-bold mb-3">@Localizer["Speedy Makeover"]</h2>
-            <p class="lead text-muted">@Localizer["Tired of your sluggish OS slowing you down? Switch to AnduinOS for instant speed and seamless performance."]</p>
-        </div>
-        <div class="row text-center g-4">
-            <div class="col-md-4">
-                <div class="card border-0 shadow-sm h-100 transition-hover">
-                    <div class="card-body p-5">
-                        <div class="icon-box-lg bg-primary-subtle text-primary rounded-circle mx-auto mb-4">
-                            <i data-lucide="timer" style="width: 2rem; height: 2rem;"></i>
+        <div class="row">
+            <div class="col-md-12 col-xl-10 mx-auto">
+                <div class="mb-5 text-center">
+                    <span class="text-uppercase text-primary text-sm fw-medium mb-1 d-block">@Localizer["Enterprise Stack"]</span>
+                    <h2 class="h1 mb-2">@Localizer["Customise, distribute, and monitor at scale"]</h2>
+                    <p class="text-muted fs-lg mb-0">@Localizer["Built for air-gapped and managed deployments — agree device scope, integrations, and SLA before rollout."]</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="card-body p-4 d-flex flex-column">
+                                <div class="icon-box-sm align-self-start bg-primary-subtle text-primary rounded-3 mb-3">
+                                    <i data-lucide="palette"></i>
+                                </div>
+                                <h4 class="fw-bold mb-2">@Localizer["OEM Brand Customisation"]</h4>
+                                <p class="text-muted mb-3">@Localizer["Ship AnduinOS under your own brand with pre-installed software and compliance-ready defaults."]</p>
+                                <ul class="list-unstyled text-muted small mb-0 mt-auto">
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>@Localizer["Custom logo, boot splash, and default themes"]</li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>@Localizer["Pre-bundled internal apps and certificates"]</li>
+                                    <li class="mb-0"><i class="fas fa-check text-success me-2"></i>@Localizer["Declarative, reproducible image builds"]</li>
+                                </ul>
+                            </div>
                         </div>
-                        <h3 class="fw-bold mb-2">@Localizer["Stable & Modern"]</h3>
-                        <p class="text-muted mb-0">@Localizer["The operating system your enterprise needs — familiar, beautiful, stable, mature, and easy to manage. Choose AnduinOS 2.0 LTS (Linux 7.0, GNOME 50, Ubuntu 26.04) for long-term stability or 2.1 (Linux 7.3, GNOME 51, Ubuntu 26.10) for the latest stack."]</p>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="card-body p-4 d-flex flex-column">
+                                <div class="icon-box-sm align-self-start bg-info-subtle text-info rounded-3 mb-3">
+                                    <i data-lucide="monitor"></i>
+                                </div>
+                                <h4 class="fw-bold mb-2">@Localizer["Kiosk & Digital Signage"]</h4>
+                                <p class="text-muted mb-3">@Localizer["Turn standard PCs into tamper-proof kiosks, information displays, and self-service terminals."]</p>
+                                <ul class="list-unstyled text-muted small mb-0 mt-auto">
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>@Localizer["Single-app locked-down kiosk mode"]</li>
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>@Localizer["Remote content updates where connected"]</li>
+                                    <li class="mb-0"><i class="fas fa-check text-success me-2"></i>@Localizer["Standard x86_64 and ARM64 hardware"]</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="card-body p-4 d-flex flex-column">
+                                <div class="icon-box-sm align-self-start bg-warning-subtle text-warning rounded-3 mb-3">
+                                    <i data-lucide="package"></i>
+                                </div>
+                                <h4 class="fw-bold mb-2">@Localizer["On-Premises Apkg"]</h4>
+                                <p class="text-muted mb-3">@Localizer["Host signed internal APT repositories behind your firewall with declarative .aosproj packaging and atomic snapshots."]</p>
+                                <ul class="list-unstyled text-muted small mb-3">
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>@Localizer["Standard apt update & install across air-gapped LANs"]</li>
+                                    <li class="mb-0"><i class="fas fa-check text-success me-2"></i>@Localizer["Version pinning and staged fleet rollouts"]</li>
+                                </ul>
+                                <div class="mt-auto d-flex flex-wrap gap-3 small">
+                                    <a href="https://apkg.aiursoft.com" target="_blank" rel="noopener noreferrer" class="text-primary text-decoration-none fw-medium">@Localizer["Explore Apkg"] →</a>
+                                    <a href="https://github.com/aiursoftweb/Apkg" target="_blank" rel="noopener noreferrer" class="text-muted text-decoration-none">@Localizer["Source Code"]</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="card-body p-4 d-flex flex-column">
+                                <div class="icon-box-sm align-self-start bg-success-subtle text-success rounded-3 mb-3">
+                                    <i data-lucide="activity"></i>
+                                </div>
+                                <h4 class="fw-bold mb-2">@Localizer["StatHub Fleet Monitoring"]</h4>
+                                <p class="text-muted mb-3">@Localizer["Self-hosted, real-time monitoring for thousands of AnduinOS endpoints from a single dashboard."]</p>
+                                <ul class="list-unstyled text-muted small mb-3">
+                                    <li class="mb-2"><i class="fas fa-check text-success me-2"></i>@Localizer["Live CPU, memory, disk, and network telemetry"]</li>
+                                    <li class="mb-0"><i class="fas fa-check text-success me-2"></i>@Localizer["Lightweight agents with full on-prem data ownership"]</li>
+                                </ul>
+                                <div class="mt-auto d-flex flex-wrap gap-3 small">
+                                    <a href="https://stathub.aiursoft.com" target="_blank" rel="noopener noreferrer" class="text-primary text-decoration-none fw-medium">@Localizer["Explore StatHub"] →</a>
+                                    <a href="https://github.com/aiursoftweb/StatHub" target="_blank" rel="noopener noreferrer" class="text-muted text-decoration-none">@Localizer["Source Code"]</a>
+                                </div>
+                            </div>
+                        </div>
                     </div>
                 </div>
             </div>
-            <div class="col-md-4">
-                <div class="card border-0 shadow-sm h-100 transition-hover">
-                    <div class="card-body p-5">
-                        <div class="icon-box-lg bg-success-subtle text-success rounded-circle mx-auto mb-4">
-                            <i data-lucide="leaf" style="width: 2rem; height: 2rem;"></i>
-                        </div>
-                        <h3 class="fw-bold mb-2">@Localizer["Resource Efficient"]</h3>
-                        <p class="text-muted mb-0">@Localizer["Runs smoothly on older devices. Extends hardware lifespan by being resource-efficient, so you don't need to buy new machines."]</p>
-                    </div>
-                </div>
-            </div>
-            <div class="col-md-4">
-                <div class="card border-0 shadow-sm h-100 transition-hover">
-                    <div class="card-body p-5">
-                        <div class="icon-box-lg bg-info-subtle text-info rounded-circle mx-auto mb-4">
-                            <i data-lucide="refresh-cw" style="width: 2rem; height: 2rem;"></i>
-                        </div>
-                        <h3 class="fw-bold mb-2">@Localizer["Managed Update Rollouts"]</h3>
-                        <p class="text-muted mb-0">@Localizer["Update and restart policies are configured for your deployment. Test releases before rollout and schedule maintenance for changes that require downtime."]</p>
-                    </div>
-                </div>
-            </div>
-        </div>
-        <div class="text-center mt-5">
-            <p class="text-muted">@Localizer["Simple, user-friendly. Broad compatibility with virtually all PC hardware."]</p>
         </div>
     </div>
 </section>
 
 @* ═══════════════════════════════════════════════════════════════════════════════
-   SECTION 7: AnduinOS Enterprise — Specifications
+   SECTION 5: Technical Specifications & System Requirements
    ═══════════════════════════════════════════════════════════════════════════════ *@
-<section class="position-relative py-6 overflow-hidden" style="background-color: #0b0d14;">
-    @* Cyber Grid Background *@
-    <svg class="position-absolute top-0 start-0 w-100 h-100 opacity-10" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" style="pointer-events: none; z-index: 0;">
-        <g stroke="#0ea5e9" stroke-width="0.5" opacity="0.3">
-            <path d="M 0 100 L 800 100 M 0 200 L 800 200 M 0 300 L 800 300 M 0 400 L 800 400 M 0 500 L 800 500" />
-            <path d="M 100 0 L 100 600 M 200 0 L 200 600 M 300 0 L 300 600 M 400 0 L 400 600 M 500 0 L 500 600 M 600 0 L 600 600 M 700 0 L 700 600" />
-        </g>
-    </svg>
-
-    <div class="container position-relative z-2">
-        <div class="text-center mb-5">
-            <h2 class="display-4 fw-bold text-white"><span class="text-primary">AnduinOS</span> @Localizer["Enterprise"]</h2>
-            <p class="lead text-gray-400">@Localizer["Built on a rock-solid foundation. Designed for the enterprise."]</p>
-        </div>
-
-        @* Feature Badges *@
-        <div class="d-flex flex-wrap justify-content-center gap-2 mb-5">
-            <span class="badge bg-dark-glass border-white-10 text-gray-300 px-3 py-2 rounded-pill">~2.4 GB</span>
-            <span class="badge bg-dark-glass border-white-10 text-gray-300 px-3 py-2 rounded-pill">x86_64 + ARM64</span>
-            <span class="badge bg-dark-glass border-white-10 text-gray-300 px-3 py-2 rounded-pill">@Localizer["LUKS2 FDE (Pro)"]</span>
-            <span class="badge bg-dark-glass border-white-10 text-gray-300 px-3 py-2 rounded-pill">@Localizer["LVGL Recovery (Pro)"]</span>
-            <a href="https://www.anduinos.com/offline-updates" target="_blank" rel="noopener noreferrer" class="badge bg-dark-glass border-white-10 text-gray-300 px-3 py-2 rounded-pill text-decoration-none">@Localizer["Offline Updates (.atgz)"]</a>
-            <span class="badge bg-dark-glass border-white-10 text-gray-300 px-3 py-2 rounded-pill">@Localizer["Without Snap"]</span>
-        </div>
-
-        <div class="row g-4">
-            @* Left: Tech Specs *@
-            <div class="col-lg-6">
-                <div class="card bg-dark-glass border-white-10 h-100">
-                    <div class="card-header bg-transparent border-white-10 pt-4">
-                        <h4 class="mb-0 text-white">@Localizer["Technical Specifications"]</h4>
-                    </div>
-                    <div class="card-body pt-0">
-                        <table class="table table-borderless mb-0">
-                            <tbody>
-                                <tr><td class="text-gray-500 ps-0" style="width: 40%;">@Localizer["Current Releases"]</td><td class="text-white fw-semibold pe-0">2.0.7 LTS / 2.1.1</td></tr>
-                                <tr><td class="text-gray-500 ps-0">@Localizer["2.0 LTS Support Until"]</td><td class="text-white fw-semibold pe-0">@Localizer["April"] 2031</td></tr>
-                                <tr>
-                                    <td class="text-gray-500 ps-0">@Localizer["Pricing"]</td>
-                                    <td class="fw-semibold pe-0">
-                                        <span class="text-white">@Localizer["Free"]</span>
-                                        <span class="text-gray-500 mx-1">/</span>
-                                        <a href="https://www.anduinos.com/pro" target="_blank" rel="noopener noreferrer" class="text-primary">@Localizer["Pro $29"]</a>
-                                        <span class="text-gray-500 mx-1">/</span>
-                                        <a asp-controller="Home" asp-action="Contact" class="text-primary">@Localizer["Enterprise"]</a>
-                                    </td>
-                                </tr>
-                                <tr><td class="text-gray-500 ps-0">@Localizer["Image Size"]</td><td class="text-white fw-semibold pe-0">~2.4 GB</td></tr>
-                                <tr><td class="text-gray-500 ps-0">@Localizer["Linux Kernel"]</td><td class="text-white fw-semibold pe-0">7.0 (2.0 LTS) / 7.3 (2.1)</td></tr>
-                                <tr><td class="text-gray-500 ps-0">@Localizer["Desktop Environment"]</td><td class="text-white fw-semibold pe-0">GNOME 50 / GNOME 51</td></tr>
-                                <tr><td class="text-gray-500 ps-0">@Localizer["Display Server"]</td><td class="text-white fw-semibold pe-0">Wayland</td></tr>
-                            </tbody>
-                        </table>
-                        @* Collapsible Advanced Specs *@
-                        <div class="collapse" id="advancedSpecs">
-                            <table class="table table-borderless mb-0">
-                                <tbody>
-                                    <tr><td class="text-gray-500 ps-0" style="width: 40%;">@Localizer["Installer & UI Toolkit"]</td><td class="text-white fw-semibold pe-0">GTK 4</td></tr>
-                                    <tr><td class="text-gray-500 ps-0">@Localizer["Disk Encryption"]</td><td class="text-white fw-semibold pe-0">@Localizer["LUKS2 Full-Disk Encryption (Pro)"]</td></tr>
-                                    <tr><td class="text-gray-500 ps-0">@Localizer["Recovery Environment"]</td><td class="text-white fw-semibold pe-0">@Localizer["Independent LVGL Partition (Pro)"]</td></tr>
-                                    <tr><td class="text-gray-500 ps-0">@Localizer["Offline Updates"]</td><td class="text-white fw-semibold pe-0">@Localizer["Signed .atgz Bundles (Pro) / Apkg"]</td></tr>
-                                    <tr><td class="text-gray-500 ps-0">@Localizer["Package Manager"]</td><td class="text-white fw-semibold pe-0">apt</td></tr>
-                                    <tr><td class="text-gray-500 ps-0">@Localizer["Package Format"]</td><td class="text-white fw-semibold pe-0">deb + Flatpak</td></tr>
-                                    <tr><td class="text-gray-500 ps-0">@Localizer["Architecture"]</td><td class="text-white fw-semibold pe-0">x86_64 / ARM64</td></tr>
-                                    <tr><td class="text-gray-500 ps-0">@Localizer["Init System"]</td><td class="text-white fw-semibold pe-0">systemd</td></tr>
-                                    <tr><td class="text-gray-500 ps-0">@Localizer["Default Filesystem"]</td><td class="text-white fw-semibold pe-0">Btrfs (@Localizer["ext4 optional"])</td></tr>
-                                    <tr><td class="text-gray-500 ps-0">@Localizer["Memory Compression"]</td><td class="text-white fw-semibold pe-0">ZRAM</td></tr>
-                                    <tr><td class="text-gray-500 ps-0">@Localizer["Default Browser"]</td><td class="text-white fw-semibold pe-0">Firefox</td></tr>
-                                </tbody>
-                            </table>
-                        </div>
-                        <p class="text-gray-400 small mt-3">@Localizer["AnduinOS 2.0 standard support ends in April 2031, as for the community edition. Enterprise services do not extend this release's security-update lifecycle. Service scope and subscription duration are specified in your agreement."]</p>
-                        <button class="btn btn-sm btn-outline-light rounded-pill mt-2" type="button" data-bs-toggle="collapse" data-bs-target="#advancedSpecs" aria-expanded="false">
-                            <i data-lucide="chevron-down" class="me-1" style="width: 14px; height: 14px;"></i>@Localizer["Advanced"]
-                        </button>
+<section class="py-6 bg-white" id="specifications">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-12 col-xl-10 mx-auto">
+                <div class="mb-4 text-center">
+                    <span class="text-uppercase text-primary text-sm fw-medium mb-1 d-block">@Localizer["Specifications"]</span>
+                    <h2 class="h1 mb-3">@Localizer["Technical overview"]</h2>
+                    <div class="d-flex flex-wrap justify-content-center gap-2">
+                        <span class="badge badge-subtle-secondary px-3 py-2 rounded-pill">~2.4 GB</span>
+                        <span class="badge badge-subtle-secondary px-3 py-2 rounded-pill">x86_64 + ARM64</span>
+                        <span class="badge badge-subtle-secondary px-3 py-2 rounded-pill">@Localizer["LUKS2 FDE (Pro)"]</span>
+                        <span class="badge badge-subtle-secondary px-3 py-2 rounded-pill">@Localizer["LVGL Recovery (Pro)"]</span>
+                        <a href="https://www.anduinos.com/offline-updates" target="_blank" rel="noopener noreferrer" class="badge badge-subtle-primary px-3 py-2 rounded-pill text-decoration-none">@Localizer["Offline Updates (.atgz)"]</a>
+                        <span class="badge badge-subtle-secondary px-3 py-2 rounded-pill">@Localizer["Without Snap"]</span>
                     </div>
                 </div>
-            </div>
-            @* Right: System Requirements *@
-            <div class="col-lg-6">
-                <div class="card bg-dark-glass border-white-10 h-100">
-                    <div class="card-header bg-transparent border-white-10 pt-4">
-                        <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
-                            <h4 class="mb-0 text-white">@Localizer["System Requirements"]</h4>
-                            <div class="btn-group btn-group-sm" role="group">
-                                <button class="btn btn-outline-light rounded-pill active" type="button"
-                                        data-bs-toggle="collapse" data-bs-target="#minReqs, #recReqs"
-                                        onclick="document.getElementById('recReqs').classList.remove('show'); document.getElementById('minReqs').classList.add('show'); this.classList.add('active'); this.nextElementSibling.classList.remove('active');">
-                                    @Localizer["Minimum"]
-                                </button>
-                                <button class="btn btn-outline-light rounded-pill" type="button"
-                                        data-bs-toggle="collapse" data-bs-target="#minReqs, #recReqs"
-                                        onclick="document.getElementById('minReqs').classList.remove('show'); document.getElementById('recReqs').classList.add('show'); this.classList.add('active'); this.previousElementSibling.classList.remove('active');">
-                                    @Localizer["Recommended"]
+
+                <div class="row g-4 mt-2">
+                    @* Left: Tech Specs *@
+                    <div class="col-lg-6">
+                        <div class="card border shadow-sm h-100">
+                            <div class="card-header bg-transparent pt-4 pb-2 border-bottom-0">
+                                <h4 class="mb-0 fw-bold">@Localizer["Technical Specifications"]</h4>
+                            </div>
+                            <div class="card-body pt-0">
+                                <table class="table table-borderless mb-0">
+                                    <tbody>
+                                        <tr>
+                                            <td class="text-muted ps-0" style="width: 44%;">@Localizer["Active Series"]</td>
+                                            <td class="fw-semibold pe-0">
+                                                AnduinOS 2.0 LTS / 2.1
+                                                <a href="https://www.anduinos.com/#download-links" target="_blank" rel="noopener noreferrer" class="small text-primary text-decoration-none ms-1">@Localizer["Latest builds"] →</a>
+                                            </td>
+                                        </tr>
+                                        <tr><td class="text-muted ps-0">@Localizer["2.0 LTS Support Until"]</td><td class="fw-semibold pe-0">@Localizer["April"] 2031</td></tr>
+                                        <tr>
+                                            <td class="text-muted ps-0">@Localizer["Pricing"]</td>
+                                            <td class="fw-semibold pe-0">
+                                                @Localizer["Free"]
+                                                <span class="text-muted mx-1">/</span>
+                                                <a href="https://www.anduinos.com/pro" target="_blank" rel="noopener noreferrer" class="text-primary text-decoration-none">@Localizer["Pro $29"]</a>
+                                                <span class="text-muted mx-1">/</span>
+                                                <a asp-controller="Home" asp-action="Contact" class="text-primary text-decoration-none">@Localizer["Enterprise"]</a>
+                                            </td>
+                                        </tr>
+                                        <tr><td class="text-muted ps-0">@Localizer["Image Size"]</td><td class="fw-semibold pe-0">~2.4 GB</td></tr>
+                                        <tr><td class="text-muted ps-0">@Localizer["Linux Kernel"]</td><td class="fw-semibold pe-0">7.0 (2.0 LTS) / 7.3 (2.1)</td></tr>
+                                        <tr><td class="text-muted ps-0">@Localizer["Desktop Environment"]</td><td class="fw-semibold pe-0">GNOME 50 / GNOME 51</td></tr>
+                                        <tr><td class="text-muted ps-0">@Localizer["Display Server"]</td><td class="fw-semibold pe-0">Wayland</td></tr>
+                                    </tbody>
+                                </table>
+                                <div class="collapse" id="advancedSpecs">
+                                    <table class="table table-borderless mb-0">
+                                        <tbody>
+                                            <tr><td class="text-muted ps-0" style="width: 44%;">@Localizer["Installer & UI Toolkit"]</td><td class="fw-semibold pe-0">GTK 4</td></tr>
+                                            <tr><td class="text-muted ps-0">@Localizer["Disk Encryption"]</td><td class="fw-semibold pe-0">@Localizer["LUKS2 Full-Disk Encryption (Pro)"]</td></tr>
+                                            <tr><td class="text-muted ps-0">@Localizer["Recovery Environment"]</td><td class="fw-semibold pe-0">@Localizer["Independent LVGL Partition (Pro)"]</td></tr>
+                                            <tr><td class="text-muted ps-0">@Localizer["Offline Updates"]</td><td class="fw-semibold pe-0">@Localizer["Signed .atgz Bundles (Pro) / Apkg"]</td></tr>
+                                            <tr><td class="text-muted ps-0">@Localizer["Package Format"]</td><td class="fw-semibold pe-0">deb (apt) + Flatpak</td></tr>
+                                            <tr><td class="text-muted ps-0">@Localizer["Architecture"]</td><td class="fw-semibold pe-0">x86_64 / ARM64</td></tr>
+                                            <tr><td class="text-muted ps-0">@Localizer["Default Filesystem"]</td><td class="fw-semibold pe-0">Btrfs (@Localizer["ext4 optional"])</td></tr>
+                                            <tr><td class="text-muted ps-0">@Localizer["Memory & Browser"]</td><td class="fw-semibold pe-0">ZRAM · Firefox</td></tr>
+                                        </tbody>
+                                    </table>
+                                </div>
+                                <p class="text-muted small mt-3 mb-2">@Localizer["AnduinOS 2.0 LTS standard support ends in April 2031. Enterprise agreements define service scope and duration without extending the release's base security lifecycle."]</p>
+                                <button class="btn btn-sm btn-outline-secondary rounded-pill" type="button" data-bs-toggle="collapse" data-bs-target="#advancedSpecs" aria-expanded="false">
+                                    <i data-lucide="chevron-down" class="me-1" style="width: 14px; height: 14px;"></i>@Localizer["Advanced"]
                                 </button>
                             </div>
                         </div>
                     </div>
-                    <div class="card-body pt-0">
-                        <div class="collapse show" id="minReqs">
-                            <table class="table table-borderless mb-0">
-                                <tbody>
-                                    <tr><td class="text-gray-500 ps-0" style="width: 40%;">@Localizer["Architecture"]</td><td class="text-white fw-semibold pe-0">x86_64 / ARM64</td></tr>
-                                    <tr><td class="text-gray-500 ps-0">@Localizer["Firmware"]</td><td class="text-white fw-semibold pe-0">UEFI @Localizer["or"] BIOS</td></tr>
-                                    <tr><td class="text-gray-500 ps-0">@Localizer["Processor"]</td><td class="text-white fw-semibold pe-0">2 GHz</td></tr>
-                                    <tr><td class="text-gray-500 ps-0">@Localizer["RAM"]</td><td class="text-white fw-semibold pe-0">4 GB</td></tr>
-                                    <tr><td class="text-gray-500 ps-0">@Localizer["Disk Space"]</td><td class="text-white fw-semibold pe-0">25 GiB</td></tr>
-                                    <tr><td class="text-gray-500 ps-0">@Localizer["Screen"]</td><td class="text-white fw-semibold pe-0">1024 × 768</td></tr>
-                                    <tr><td class="text-gray-500 ps-0">@Localizer["Ports"]</td><td class="text-white fw-semibold pe-0">USB @Localizer["or"] DVD</td></tr>
-                                </tbody>
-                            </table>
-                        </div>
-                        <div class="collapse" id="recReqs">
-                            <table class="table table-borderless mb-0">
-                                <tbody>
-                                    <tr><td class="text-gray-500 ps-0" style="width: 40%;">@Localizer["Architecture"]</td><td class="text-white fw-semibold pe-0">x86_64 / ARM64</td></tr>
-                                    <tr><td class="text-gray-500 ps-0">@Localizer["Firmware"]</td><td class="text-white fw-semibold pe-0">UEFI @Localizer["with Secure Boot"]</td></tr>
-                                    <tr><td class="text-gray-500 ps-0">@Localizer["Processor"]</td><td class="text-white fw-semibold pe-0">2.5 GHz @Localizer["quad-core"]</td></tr>
-                                    <tr><td class="text-gray-500 ps-0">@Localizer["RAM"]</td><td class="text-white fw-semibold pe-0">8 GB</td></tr>
-                                    <tr><td class="text-gray-500 ps-0">@Localizer["Disk Space"]</td><td class="text-white fw-semibold pe-0">50 GiB</td></tr>
-                                    <tr><td class="text-gray-500 ps-0">@Localizer["Screen"]</td><td class="text-white fw-semibold pe-0">2560 × 1440 @Localizer["27 inch"]</td></tr>
-                                    <tr><td class="text-gray-500 ps-0">@Localizer["Internet"]</td><td class="text-white fw-semibold pe-0">@Localizer["Internet access"]</td></tr>
-                                </tbody>
-                            </table>
-                        </div>
-                        <div class="mt-3 p-3 bg-dark-glass rounded-3 text-center text-gray-400 small border-white-10 border">
-                            <i data-lucide="info" class="me-1" style="width: 14px; height: 14px;"></i>
-                            @Localizer["Compatible with most x86 PCs and ARM64 UEFI devices."]
+
+                    @* Right: System Requirements *@
+                    <div class="col-lg-6">
+                        <div class="card border shadow-sm h-100">
+                            <div class="card-header bg-transparent pt-4 pb-2 border-bottom-0">
+                                <div class="d-flex justify-content-between align-items-center flex-wrap gap-2">
+                                    <h4 class="mb-0 fw-bold">@Localizer["System Requirements"]</h4>
+                                    <ul class="nav nav-pills nav-pills-sm" id="reqTabs" role="tablist">
+                                        <li class="nav-item" role="presentation">
+                                            <button class="nav-link active rounded-pill py-1 px-3" id="min-reqs-tab" data-bs-toggle="pill" data-bs-target="#minReqs" type="button" role="tab" aria-controls="minReqs" aria-selected="true">
+                                                @Localizer["Minimum"]
+                                            </button>
+                                        </li>
+                                        <li class="nav-item" role="presentation">
+                                            <button class="nav-link rounded-pill py-1 px-3" id="rec-reqs-tab" data-bs-toggle="pill" data-bs-target="#recReqs" type="button" role="tab" aria-controls="recReqs" aria-selected="false">
+                                                @Localizer["Recommended"]
+                                            </button>
+                                        </li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="card-body pt-0">
+                                <div class="tab-content" id="reqTabsContent">
+                                    <div class="tab-pane fade show active" id="minReqs" role="tabpanel" aria-labelledby="min-reqs-tab" tabindex="0">
+                                        <table class="table table-borderless mb-0">
+                                            <tbody>
+                                                <tr><td class="text-muted ps-0" style="width: 44%;">@Localizer["Architecture"]</td><td class="fw-semibold pe-0">x86_64 / ARM64</td></tr>
+                                                <tr><td class="text-muted ps-0">@Localizer["Firmware"]</td><td class="fw-semibold pe-0">UEFI @Localizer["or"] BIOS</td></tr>
+                                                <tr><td class="text-muted ps-0">@Localizer["Processor"]</td><td class="fw-semibold pe-0">2 GHz</td></tr>
+                                                <tr><td class="text-muted ps-0">@Localizer["RAM"]</td><td class="fw-semibold pe-0">4 GB</td></tr>
+                                                <tr><td class="text-muted ps-0">@Localizer["Disk Space"]</td><td class="fw-semibold pe-0">25 GiB</td></tr>
+                                                <tr><td class="text-muted ps-0">@Localizer["Display"]</td><td class="fw-semibold pe-0">1024 × 768</td></tr>
+                                                <tr><td class="text-muted ps-0">@Localizer["Install Media"]</td><td class="fw-semibold pe-0">USB</td></tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                    <div class="tab-pane fade" id="recReqs" role="tabpanel" aria-labelledby="rec-reqs-tab" tabindex="0">
+                                        <table class="table table-borderless mb-0">
+                                            <tbody>
+                                                <tr><td class="text-muted ps-0" style="width: 44%;">@Localizer["Architecture"]</td><td class="fw-semibold pe-0">x86_64 / ARM64</td></tr>
+                                                <tr><td class="text-muted ps-0">@Localizer["Firmware"]</td><td class="fw-semibold pe-0">UEFI @Localizer["with Secure Boot"]</td></tr>
+                                                <tr><td class="text-muted ps-0">@Localizer["Processor"]</td><td class="fw-semibold pe-0">2.5 GHz @Localizer["quad-core"]</td></tr>
+                                                <tr><td class="text-muted ps-0">@Localizer["RAM"]</td><td class="fw-semibold pe-0">8 GB+</td></tr>
+                                                <tr><td class="text-muted ps-0">@Localizer["Disk Space"]</td><td class="fw-semibold pe-0">50 GiB+ SSD</td></tr>
+                                                <tr><td class="text-muted ps-0">@Localizer["Display"]</td><td class="fw-semibold pe-0">1920 × 1080+</td></tr>
+                                                <tr><td class="text-muted ps-0">@Localizer["Network"]</td><td class="fw-semibold pe-0">@Localizer["Internet or offline .atgz / Apkg"]</td></tr>
+                                            </tbody>
+                                        </table>
+                                    </div>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -502,324 +440,12 @@
 </section>
 
 @* ═══════════════════════════════════════════════════════════════════════════════
-   SECTION 8: Enterprise Services
-   ═══════════════════════════════════════════════════════════════════════════════ *@
-<section class="position-relative py-6 overflow-hidden" style="background-color: #0b0d14;">
-    @* Cyberpunk Grid Background *@
-    <svg class="position-absolute top-0 start-0 w-100 h-100 opacity-20" viewBox="0 0 800 600" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" style="pointer-events: none; z-index: 0;">
-        <defs>
-            <filter id="neon-glow" x="-50%" y="-50%" width="200%" height="200%">
-                <feGaussianBlur stdDeviation="3" result="blur"/>
-                <feMerge>
-                    <feMergeNode in="blur"/>
-                    <feMergeNode in="SourceGraphic"/>
-                </feMerge>
-            </filter>
-        </defs>
-        <g stroke="#0ea5e9" stroke-width="0.5" opacity="0.15">
-            <path d="M 0 100 L 800 100 M 0 200 L 800 200 M 0 300 L 800 300 M 0 400 L 800 400 M 0 500 L 800 500" />
-            <path d="M 100 0 L 100 600 M 200 0 L 200 600 M 300 0 L 300 600 M 400 0 L 400 600 M 500 0 L 500 600 M 600 0 L 600 600 M 700 0 L 700 600" />
-        </g>
-        <circle cx="400" cy="300" r="200" fill="none" stroke="#0ea5e9" stroke-width="0.5" opacity="0.08" filter="url(#neon-glow)" />
-        <circle cx="400" cy="300" r="350" fill="none" stroke="#0ea5e9" stroke-width="0.3" opacity="0.05" filter="url(#neon-glow)" />
-    </svg>
-
-    <div class="container position-relative z-2">
-        <div class="mb-5 text-center">
-            <div class="d-inline-flex align-items-center px-3 py-1 mb-3 rounded-pill border border-white-10 bg-dark-glass-sm backdrop-blur">
-                <span class="text-primary me-2"><i data-lucide="cog"></i></span>
-                <span class="text-gray-300 small fw-medium text-uppercase tracking-wider">@Localizer["Enterprise Services"]</span>
-            </div>
-            <h2 class="display-4 fw-bold text-white mb-3">@Localizer["Enterprise-grade management for your fleet"]</h2>
-            <p class="lead text-gray-400">@Localizer["Agree the device count, supported platforms, management integrations, and acceptance criteria before deployment."]</p>
-        </div>
-        <div class="row g-4">
-            <div class="col-lg-4">
-                <div class="card bg-dark-glass border-white-10 h-100 hover-lift">
-                    <div class="card-body p-4">
-                        <div class="icon-box-sm bg-primary-subtle text-primary rounded-3 mb-4">
-                            <i data-lucide="palette"></i>
-                        </div>
-                        <h4 class="fw-bold text-white mb-3">@Localizer["Brand Customisation"]</h4>
-                        <p class="text-gray-400 mb-3">@Localizer["AnduinOS Enterprise provides brand customisation, enabling you to replace the system logo with your own."]</p>
-                        <ul class="list-unstyled text-gray-400 small mb-0">
-                            <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>@Localizer["Replace system logo and boot screen"]</li>
-                            <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>@Localizer["Pre-install company software packages"]</li>
-                            <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>@Localizer["Custom default wallpaper and themes"]</li>
-                            <li><i class="fas fa-check-circle text-success me-2"></i>@Localizer["Compliance-ready default configurations"]</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-            <div class="col-lg-4">
-                <div class="card bg-dark-glass border-white-10 h-100 hover-lift">
-                    <div class="card-body p-4">
-                        <div class="icon-box-sm bg-success-subtle text-success rounded-3 mb-4">
-                            <i data-lucide="cloud"></i>
-                        </div>
-                        <h4 class="fw-bold text-white mb-3">@Localizer["Device Management Integrations"]</h4>
-                        <p class="text-gray-400 mb-3">@Localizer["Monitoring, remote configuration, and policy enforcement are separate integrations. Your deployment proposal specifies the supported devices and included capabilities."]</p>
-                        <ul class="list-unstyled text-gray-400 small mb-0">
-                            <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>@Localizer["Remote configuration and policy integration where agreed"]</li>
-                            <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>@Localizer["Real-time device health monitoring"]</li>
-                            <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>@Localizer["Role-based access control for IT teams"]</li>
-                            <li><i class="fas fa-check-circle text-success me-2"></i>@Localizer["Bulk operations for supported devices and integrations"]</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-            <div class="col-lg-4">
-                <div class="card bg-dark-glass border-white-10 h-100 hover-lift">
-                    <div class="card-body p-4">
-                        <div class="icon-box-sm bg-warning-subtle text-warning rounded-3 mb-4">
-                            <i data-lucide="package"></i>
-                        </div>
-                        <h4 class="fw-bold text-white mb-3">@Localizer["On-premises Apkg"]</h4>
-                        <p class="text-gray-400 mb-3">@Localizer["Distribute your own software packages internally via standard apt protocol. Take control of your enterprise package ecosystem."]</p>
-                        <ul class="list-unstyled text-gray-400 small mb-0">
-                            <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>@Localizer["Internal package distribution via apt"]</li>
-                            <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>@Localizer["Version pinning and controlled rollouts"]</li>
-                            <li class="mb-2"><i class="fas fa-check-circle text-success me-2"></i>@Localizer["Offline repository mirrors for air-gapped networks"]</li>
-                            <li><i class="fas fa-check-circle text-success me-2"></i>@Localizer["Curated internal software catalog"]</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-@* ═══════════════════════════════════════════════════════════════════════════════
-   SECTION 9: Apkg — Declarative Enterprise Package Distribution
-   ═══════════════════════════════════════════════════════════════════════════════ *@
-<section class="immersive-section position-relative w-100 overflow-hidden d-flex align-items-center border-top border-white-10">
-    <div class="immersive-bg">
-        <div class="bg-image-wrapper clean-wrapper">
-            <img src="~/images/apkg-screenshot.webp" alt="@Localizer["Apkg Dashboard Screenshot"]" class="img-fluid object-fit-cover w-100 h-100">
-        </div>
-        <div class="bg-overlay"></div>
-    </div>
-    <div class="container position-relative z-2 py-5">
-        <div class="row">
-            <div class="col-lg-6 offset-lg-6 col-md-12">
-                <div class="mb-5 text-start ps-lg-4">
-                    <div class="d-inline-flex align-items-center px-3 py-1 mb-3 rounded-pill border border-white-10 bg-dark-glass-sm backdrop-blur">
-                        <img src="~/images/app_icons/apkg.svg" alt="Apkg" style="width: 1.2em; height: 1.2em;" class="me-2" />
-                        <span class="text-gray-300 small fw-medium text-uppercase tracking-wider">@Localizer["Package Distribution"]</span>
-                    </div>
-                    <h2 class="display-4 fw-bold text-white mb-3">
-                        @Localizer["Ship software to every AnduinOS device with Apkg"]
-                    </h2>
-                    <p class="lead text-gray-400 fs-5">
-                        @Localizer["Apkg is a declarative APT repository platform that lets you host signed Debian repositories, mirror upstream archives, and publish your own .apkg packages — all fully on-premise. Integrates seamlessly with AnduinOS for painless apt update && apt install workflows across your entire fleet."]
-                    </p>
-                </div>
-                <div class="row g-3 ps-lg-4">
-                    <div class="col-md-6">
-                        <div class="card bg-dark-glass border-white-10 h-100 hover-lift">
-                            <div class="card-body p-4">
-                                <div class="icon-box-sm bg-primary-subtle text-primary rounded-3 mb-3">
-                                    <i data-lucide="git-merge"></i>
-                                </div>
-                                <h5 class="fw-bold text-white fs-6">@Localizer["Declarative Packaging"]</h5>
-                                <p class="text-gray-400 mb-0 lh-sm">@Localizer[".aosproj replaces a dozen arcane Debian files with a single declarative manifest. If you know .csproj, you know packaging."]</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6">
-                        <div class="card bg-dark-glass border-white-10 h-100 hover-lift">
-                            <div class="card-body p-4">
-                                <div class="icon-box-sm bg-success-subtle text-success rounded-3 mb-3">
-                                    <i data-lucide="hard-drive"></i>
-                                </div>
-                                <h5 class="fw-bold text-white fs-6">@Localizer["Fully On-Premise"]</h5>
-                                <p class="text-gray-400 mb-0 lh-sm">@Localizer["Serve packages internally using standard apt. Isolated networks require upstream packages and updates to be imported into the local repository."]</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6">
-                        <div class="card bg-dark-glass border-white-10 h-100 hover-lift">
-                            <div class="card-body p-4">
-                                <div class="icon-box-sm bg-warning-subtle text-warning rounded-3 mb-3">
-                                    <i data-lucide="package-check"></i>
-                                </div>
-                                <h5 class="fw-bold text-white fs-6">@Localizer["Atomic Snapshots"]</h5>
-                                <p class="text-gray-400 mb-0 lh-sm">@Localizer["Sync, sign, and promote atomically via rename(2). APT clients never see half-written metadata — only consistent, signed snapshots."]</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6">
-                        <div class="card bg-dark-glass border-white-10 h-100 hover-lift">
-                            <div class="card-body p-4">
-                                <div class="icon-box-sm bg-info-subtle text-info rounded-3 mb-3">
-                                    <i data-lucide="refresh-cw"></i>
-                                </div>
-                                <h5 class="fw-bold text-white fs-6">@Localizer["Seamless AnduinOS Integration"]</h5>
-                                <p class="text-gray-400 mb-0 lh-sm">@Localizer["Built on the same infrastructure that powers AnduinOS package delivery. Push updates to your entire fleet with a single command."]</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="mt-4 ps-lg-4">
-                    <a href="https://apkg.aiursoft.com" target="_blank" class="btn btn-primary btn-pill">
-                        <i class="align-middle me-2" data-lucide="external-link"></i>@Localizer["Explore Apkg"]
-                    </a>
-                    <a href="https://github.com/aiursoftweb/Apkg" target="_blank" class="btn btn-outline-light btn-pill ms-2">
-                        <i class="fab fa-github me-2"></i>@Localizer["Source Code"]
-                    </a>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-@* ═══════════════════════════════════════════════════════════════════════════════
-   SECTION 10: StatHub — Batch Monitor Your AnduinOS Fleet
-   ═══════════════════════════════════════════════════════════════════════════════ *@
-<section class="immersive-section position-relative w-100 overflow-hidden d-flex align-items-center border-top border-white-10">
-    <div class="immersive-bg-right">
-        <div class="bg-image-wrapper clean-wrapper">
-            <img src="~/images/stathub-screenshot.png" alt="@Localizer["StatHub Dashboard Screenshot"]" class="img-fluid object-fit-cover w-100 h-100">
-        </div>
-        <div class="bg-overlay"></div>
-    </div>
-    <div class="container position-relative z-2 py-5">
-        <div class="row">
-            <div class="col-lg-6 col-md-12">
-                <div class="mb-5 text-start pe-lg-4">
-                    <div class="d-inline-flex align-items-center px-3 py-1 mb-3 rounded-pill border border-white-10 bg-dark-glass-sm backdrop-blur">
-                        <span class="text-success me-2"><i data-lucide="activity"></i></span>
-                        <span class="text-gray-300 small fw-medium text-uppercase tracking-wider">@Localizer["Monitoring"]</span>
-                    </div>
-                    <h2 class="display-4 fw-bold text-white mb-3">
-                        @Localizer["Monitor your entire AnduinOS fleet with StatHub"]
-                    </h2>
-                    <p class="lead text-gray-400 fs-5">
-                        @Localizer["StatHub is a simple, real-time server monitoring system designed for local deployment. Keep an eye on your entire AnduinOS infrastructure with intuitive dashboards and detailed metrics — all from a single pane of glass."]
-                    </p>
-                </div>
-                <div class="row g-3 pe-lg-4">
-                    <div class="col-md-6">
-                        <div class="card bg-dark-glass border-white-10 h-100 hover-lift">
-                            <div class="card-body p-4">
-                                <div class="icon-box-sm bg-success-subtle text-success rounded-3 mb-3">
-                                    <i data-lucide="gauge"></i>
-                                </div>
-                                <h5 class="fw-bold text-white fs-6">@Localizer["Real-time"]</h5>
-                                <p class="text-gray-400 mb-0 lh-sm">@Localizer["Get up-to-the-second updates on every AnduinOS device's CPU, memory, disk, and network usage."]</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6">
-                        <div class="card bg-dark-glass border-white-10 h-100 hover-lift">
-                            <div class="card-body p-4">
-                                <div class="icon-box-sm bg-info-subtle text-info rounded-3 mb-3">
-                                    <i data-lucide="grid-3x3"></i>
-                                </div>
-                                <h5 class="fw-bold text-white fs-6">@Localizer["Multi-Node"]</h5>
-                                <p class="text-gray-400 mb-0 lh-sm">@Localizer["Monitor thousands of AnduinOS devices from a single centralized dashboard. Scale as your fleet grows."]</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6">
-                        <div class="card bg-dark-glass border-white-10 h-100 hover-lift">
-                            <div class="card-body p-4">
-                                <div class="icon-box-sm bg-warning-subtle text-warning rounded-3 mb-3">
-                                    <i data-lucide="shield"></i>
-                                </div>
-                                <h5 class="fw-bold text-white fs-6">@Localizer["Secure"]</h5>
-                                <p class="text-gray-400 mb-0 lh-sm">@Localizer["Data stays on your servers. Authentication and authorization ensure only your team can access your metrics."]</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="col-md-6">
-                        <div class="card bg-dark-glass border-white-10 h-100 hover-lift">
-                            <div class="card-body p-4">
-                                <div class="icon-box-sm bg-primary-subtle text-primary rounded-3 mb-3">
-                                    <i data-lucide="cpu"></i>
-                                </div>
-                                <h5 class="fw-bold text-white fs-6">@Localizer["Lightweight Agents"]</h5>
-                                <p class="text-gray-400 mb-0 lh-sm">@Localizer["Low-overhead agents collect metrics without impacting your AnduinOS devices' performance. Deploy in seconds with Docker."]</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="mt-4">
-                    <a href="https://stathub.aiursoft.com" target="_blank" class="btn btn-outline-light btn-pill">
-                        <i class="align-middle me-2" data-lucide="external-link"></i>@Localizer["Explore StatHub"]
-                    </a>
-                    <a href="https://github.com/aiursoftweb/StatHub" target="_blank" class="btn btn-outline-primary btn-pill ms-2">
-                        <i class="fab fa-github me-2"></i>@Localizer["Source Code"]
-                    </a>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-@* ═══════════════════════════════════════════════════════════════════════════════
-   SECTION 11: 5-Minute Setup
-   ═══════════════════════════════════════════════════════════════════════════════ *@
-<section class="py-6 bg-white">
-    <div class="container">
-        <div class="mb-5 text-center">
-            <div class="d-inline-flex align-items-center px-3 py-1 mb-3 rounded-pill border bg-dark-glass-sm">
-                <span class="text-success me-2"><i data-lucide="rocket"></i></span>
-                <span class="small fw-medium text-uppercase tracking-wider">@Localizer["Deployment"]</span>
-            </div>
-            <h2 class="display-4 fw-bold mb-3">@Localizer["Plan and Deploy Your Fleet"]</h2>
-            <p class="lead text-muted">@Localizer["Install on supported hardware, configure security and update policies, and enroll devices in the management services included in your deployment."]</p>
-        </div>
-        <div class="row text-center g-4 mb-5">
-            <div class="col-md-3">
-                <div class="p-4">
-                    <div class="icon-box-lg bg-primary text-white rounded-circle mx-auto mb-3" style="width: 64px; height: 64px;">
-                        <span class="fw-bold fs-4">1</span>
-                    </div>
-                    <h5 class="fw-bold">@Localizer["Download"]</h5>
-                    <p class="text-muted small">@Localizer["Get the AnduinOS image from our site"]</p>
-                </div>
-            </div>
-            <div class="col-md-3">
-                <div class="p-4">
-                    <div class="icon-box-lg bg-primary text-white rounded-circle mx-auto mb-3" style="width: 64px; height: 64px;">
-                        <span class="fw-bold fs-4">2</span>
-                    </div>
-                    <h5 class="fw-bold">@Localizer["Flash"]</h5>
-                    <p class="text-muted small">@Localizer["Write the image to a USB drive"]</p>
-                </div>
-            </div>
-            <div class="col-md-3">
-                <div class="p-4">
-                    <div class="icon-box-lg bg-primary text-white rounded-circle mx-auto mb-3" style="width: 64px; height: 64px;">
-                        <span class="fw-bold fs-4">3</span>
-                    </div>
-                    <h5 class="fw-bold">@Localizer["Boot & Configure"]</h5>
-                    <p class="text-muted small">@Localizer["Boot from USB and auto-configure"]</p>
-                </div>
-            </div>
-            <div class="col-md-3">
-                <div class="p-4">
-                    <div class="icon-box-lg bg-primary text-white rounded-circle mx-auto mb-3" style="width: 64px; height: 64px;">
-                        <span class="fw-bold fs-4">4</span>
-                    </div>
-                    <h5 class="fw-bold">@Localizer["Enroll"]</h5>
-                    <p class="text-muted small">@Localizer["Enroll in your agreed management service"]</p>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-@* ═══════════════════════════════════════════════════════════════════════════════
-   SECTION 12: Stability Guarantee
+   SECTION 6: Bottom CTA & Corporate Billing
    ═══════════════════════════════════════════════════════════════════════════════ *@
 <section class="py-6" style="background: linear-gradient(135deg, #161a27 0%, #0b0d14 100%);">
     <div class="container text-center">
-        <div class="mb-4">
-            <div class="icon-box-lg bg-success-subtle text-success rounded-circle mx-auto mb-4" style="width: 80px; height: 80px;">
-                <i data-lucide="shield-check" style="width: 2.5rem; height: 2.5rem;"></i>
-            </div>
+        <div class="icon-box-lg bg-success-subtle text-success rounded-circle mx-auto mb-4" style="width: 72px; height: 72px;">
+            <i data-lucide="shield-check" style="width: 2.25rem; height: 2.25rem;"></i>
         </div>
         <h2 class="display-4 fw-bold text-white mb-3">@Localizer["Minimal maintenance. Maximum stability."]</h2>
         <p class="lead text-gray-400 mb-4">@Localizer["Enterprise support covers the services and devices defined in your agreement, with optional 7×24 on-call incident escalation."]</p>
@@ -838,23 +464,3 @@
 </section>
 
 <vc:marketing-footer></vc:marketing-footer>
-
-@* ReSharper disable once Razor.SectionNotResolved *@
-@section scripts {
-    <script>
-        document.addEventListener("DOMContentLoaded", function () {
-            const observer = new IntersectionObserver((entries) => {
-                let delay = 0;
-                entries.forEach(entry => {
-                    if (entry.isIntersecting && !entry.target.classList.contains('float-in-visible')) {
-                        setTimeout(() => {
-                            entry.target.classList.add('float-in-visible');
-                        }, delay);
-                        delay += 50;
-                    }
-                });
-            }, { threshold: 0.1 });
-            document.querySelectorAll('.float-in').forEach(el => observer.observe(el));
-        });
-    </script>
-}
