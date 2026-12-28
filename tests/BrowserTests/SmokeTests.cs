@@ -96,6 +96,38 @@ public class SmokeTests : BrowserTestBase
             $"The saved avatar {name} did not load as an image.");
     }
 
+    [TestMethod]
+    public async Task AnduinosPageRendersEditionsAndFitsDesktopAndMobile()
+    {
+        foreach (var (width, height) in new[] { (1440, 900), (390, 844) })
+        {
+            await Page.SetViewportSizeAsync(width, height);
+            await NavigateAsync("/anduinos");
+
+            var overflow = await Page.EvaluateAsync<int>(
+                "() => document.documentElement.scrollWidth - document.documentElement.clientWidth");
+            Assert.IsLessThanOrEqualTo(1, overflow, $"Horizontal overflow of {overflow}px at {width}x{height}.");
+
+            var editionsSection = Page.Locator("#editions");
+            await Expect(editionsSection).ToBeVisibleAsync();
+
+            var proCta = editionsSection.Locator("a[href='https://www.anduinos.com/pro']");
+            await Expect(proCta).ToBeVisibleAsync();
+            await proCta.ScrollIntoViewIfNeededAsync();
+
+            var buyCta = editionsSection.Locator("a[href='https://licenses.anduinos.com/Buy']");
+            await Expect(buyCta).ToBeVisibleAsync();
+            await buyCta.ScrollIntoViewIfNeededAsync();
+
+            var buyHit = await buyCta.EvaluateAsync<bool>(@"el => {
+                const r = el.getBoundingClientRect();
+                const hit = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);
+                return hit !== null && (hit === el || el.contains(hit));
+            }");
+            Assert.IsTrue(buyHit, $"Buy Pro CTA was occluded at {width}x{height}.");
+        }
+    }
+
     private async Task NavigateAsync(string path)
     {
         var response = await Page.GotoAsync(path);

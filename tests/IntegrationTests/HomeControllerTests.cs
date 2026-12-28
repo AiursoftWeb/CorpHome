@@ -83,4 +83,23 @@ public class HomeControllerTests : TestBase
         Assert.Contains("Cloudflare, Inc.:", html);
         Assert.Contains("https://www.anduinos.com/privacy.html", html);
     }
+
+    [TestMethod]
+    public async Task GetAnduinosIncludesCurrentReleasesProTierAndCorporateBilling()
+    {
+        var response = await Http.GetAsync("/anduinos");
+        response.EnsureSuccessStatusCode();
+
+        var html = WebUtility.HtmlDecode(await response.Content.ReadAsStringAsync());
+        Assert.Contains("2.0.7 LTS", html);
+        Assert.Contains("2.1.1", html);
+        Assert.DoesNotContain("v2.0.2", html);
+        Assert.DoesNotContain("2.54 GB", html);
+        Assert.Contains("https://www.anduinos.com/pro", html);
+        Assert.Contains("https://licenses.anduinos.com/Buy", html);
+        Assert.Contains("LUKS2", html);
+        Assert.Contains("AOS_RECOVERY", html);
+        Assert.Contains(".atgz", html);
+        Assert.Contains("AIURSOFT LIMITED", html);
+    }
 }
