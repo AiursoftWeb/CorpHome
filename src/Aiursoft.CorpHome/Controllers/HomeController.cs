@@ -3,13 +3,12 @@ using Aiursoft.CorpHome.Entities;
 using Aiursoft.CorpHome.Models.HomeViewModels;
 using Aiursoft.CorpHome.Services;
 using Aiursoft.WebTools.Attributes;
-using Edi.Captcha;
 using Microsoft.AspNetCore.Mvc;
 
 namespace Aiursoft.CorpHome.Controllers;
 
 [LimitPerMin]
-public class HomeController(TemplateDbContext dbContext, IStatelessCaptcha captcha, GlobalSettingsService globalSettings) : Controller
+public class HomeController(TemplateDbContext dbContext, IContactChallengeService challengeService, GlobalSettingsService globalSettings) : Controller
 {
     public async Task<IActionResult> Index()
     {
@@ -73,18 +72,9 @@ public class HomeController(TemplateDbContext dbContext, IStatelessCaptcha captc
     [HttpGet("/Home/Contact")]
     public IActionResult Contact()
     {
-        return this.SimpleView(new ContactViewModel());
-    }
-
-    [Route("get-captcha-image")]
-    public IActionResult GetCaptchaImage()
-    {
-        var result = captcha.GenerateCaptcha();
-        return Json(new
-        {
-            token = result.Token,
-            imageBase64 = Convert.ToBase64String(result.ImageBytes)
-        });
+        var model = new ContactViewModel();
+        PopulateChallenge(model);
+        return this.SimpleView(model);
     }
 
     [HttpPost("/contact")]
@@ -93,9 +83,9 @@ public class HomeController(TemplateDbContext dbContext, IStatelessCaptcha captc
     [ValidateAntiForgeryToken]
     public async Task<IActionResult> Contact(ContactViewModel model)
     {
-        if (!captcha.Validate(model.CaptchaCode, model.CaptchaToken))
+        if (!challengeService.Validate(model.ChallengeToken, model.ChallengeSolution, model.Website))
         {
-            ModelState.AddModelError(nameof(model.CaptchaCode), "The verification code is incorrect. Please try again.");
+            ModelState.AddModelError(string.Empty, "Spam verification could not be completed. Please try submitting again.");
         }
 
         if (!model.AgreeToPrivacy)
@@ -105,19 +95,20 @@ public class HomeController(TemplateDbContext dbContext, IStatelessCaptcha captc
 
         if (!ModelState.IsValid)
         {
+            PopulateChallenge(model);
             return this.SimpleView(model);
         }
 
         var contact = new Contact
         {
-            OrganizationSize = model.OrganizationSize,
-            ConsumeOpenSource = model.ConsumeOpenSource,
-            ServicesProvided = model.ServicesProvided,
-            FirstName = model.FirstName,
-            LastName = model.LastName,
-            Company = model.Company,
-            JobTitle = model.JobTitle,
-            Email = model.Email,
+            OrganizationSize = model.OrganizationSize?.Trim() ?? string.Empty,
+            ConsumeOpenSource = model.ConsumeOpenSource.Trim(),
+            ServicesProvided = model.ServicesProvided.Trim(),
+            FirstName = model.FirstName.Trim(),
+            LastName = model.LastName.Trim(),
+            Company = model.Company?.Trim() ?? string.Empty,
+            JobTitle = model.JobTitle?.Trim() ?? string.Empty,
+            Email = model.Email.Trim(),
             AgreeToInformation = model.AgreeToInformation,
             AgreeToPrivacy = model.AgreeToPrivacy,
             AlertCenterReportId = Guid.NewGuid()
@@ -127,6 +118,15 @@ public class HomeController(TemplateDbContext dbContext, IStatelessCaptcha captc
         await dbContext.SaveChangesAsync();
 
         return RedirectToAction(nameof(ContactSuccess));
+    }
+
+    private void PopulateChallenge(ContactViewModel model)
+    {
+        var challenge = challengeService.CreateChallenge();
+        model.ChallengeSalt = challenge.Salt;
+        model.ChallengeDifficulty = challenge.Difficulty;
+        model.ChallengeToken = challenge.Token;
+        model.ChallengeSolution = string.Empty;
     }
 
     public IActionResult ContactSuccess()

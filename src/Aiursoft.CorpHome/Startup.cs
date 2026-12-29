@@ -17,8 +17,8 @@ using System.Diagnostics.CodeAnalysis;
 using Aiursoft.Canon.TaskQueue;
 using Aiursoft.Canon.BackgroundJobs;
 using Aiursoft.Canon.ScheduledTasks;
-using Edi.Captcha;
 using Aiursoft.AiurProtocol;
+using Aiursoft.CorpHome.Services;
 using Aiursoft.CorpHome.Services.ContactAlerts;
 
 namespace Aiursoft.CorpHome;
@@ -62,8 +62,8 @@ public class Startup : IWebStartup
         services.AddAssemblyDependencies(typeof(Startup).Assembly);
         services.AddSingleton<NavigationState<Startup>>();
 
-        // Captcha
-        services.AddStatelessCaptcha();
+        // Contact anti-spam challenge
+        services.AddSingleton<IContactChallengeService, ContactChallengeService>();
 
         // Background job queue
         services.AddTaskQueueEngine();

@@ -31,8 +31,8 @@ public static class ContactIncidentReport
         AddField(content, "Job title", contact.JobTitle, 120);
         AddField(content, "Email", contact.Email, 320);
         AddField(content, "Organization size", contact.OrganizationSize, 80);
-        AddField(content, "Open-source usage", contact.ConsumeOpenSource, 300);
-        var prefix = string.Join('\n', content) + "\n\nServices / inquiry\n";
+        AddField(content, "Inquiry topic", contact.ConsumeOpenSource, 300);
+        var prefix = string.Join('\n', content) + "\n\nMessage / inquiry\n";
         var footer = $"\n\nHow to reply\n{instructions}\n\nView full inquiry: {url}";
         var inquiry = Shorten(contact.ServicesProvided, Math.Min(1500, 4000 - prefix.Length - footer.Length));
 

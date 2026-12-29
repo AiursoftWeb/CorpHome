@@ -1,26 +1,24 @@
 using System.ComponentModel.DataAnnotations;
 using Aiursoft.UiStack.Layout;
-using Edi.Captcha;
 
 namespace Aiursoft.CorpHome.Models.HomeViewModels;
 
-public class ContactViewModel : UiStackLayoutViewModel, ICaptchableWithToken
+public class ContactViewModel : UiStackLayoutViewModel
 {
     public ContactViewModel()
     {
         PageTitle = "Contact Us";
     }
 
-    [Required(ErrorMessage = "The {0} is required.")]
     [Display(Name = "Organization Size")]
-    public string OrganizationSize { get; set; } = string.Empty;
+    public string? OrganizationSize { get; set; }
 
     [Required(ErrorMessage = "The {0} is required.")]
-    [Display(Name = "How do you consume open source?")]
+    [Display(Name = "Inquiry Topic")]
     public string ConsumeOpenSource { get; set; } = string.Empty;
 
     [Required(ErrorMessage = "The {0} is required.")]
-    [Display(Name = "What services do you provide?")]
+    [Display(Name = "How can we help?")]
     public string ServicesProvided { get; set; } = string.Empty;
 
     [Required(ErrorMessage = "The {0} is required.")]
@@ -31,28 +29,29 @@ public class ContactViewModel : UiStackLayoutViewModel, ICaptchableWithToken
     [Display(Name = "Last Name")]
     public string LastName { get; set; } = string.Empty;
 
-    [Required(ErrorMessage = "The {0} is required.")]
     [Display(Name = "Company")]
-    public string Company { get; set; } = string.Empty;
+    public string? Company { get; set; }
 
-    [Required(ErrorMessage = "The {0} is required.")]
     [Display(Name = "Job Title")]
-    public string JobTitle { get; set; } = string.Empty;
+    public string? JobTitle { get; set; }
 
     [Required(ErrorMessage = "The {0} is required.")]
     [EmailAddress(ErrorMessage = "The {0} is not a valid email address.")]
-    [Display(Name = "Email")]
+    [Display(Name = "Work Email")]
     public string Email { get; set; } = string.Empty;
 
-    [Required(ErrorMessage = "The verification code is required.")]
-    [StringLength(4, MinimumLength = 4, ErrorMessage = "The verification code must be 4 characters.")]
-    [Display(Name = "Verification Code")]
-    public string CaptchaCode { get; set; } = string.Empty;
+    public string ChallengeToken { get; set; } = string.Empty;
 
-    public string CaptchaToken { get; set; } = string.Empty;
+    public string ChallengeSalt { get; set; } = string.Empty;
 
-    [Required(ErrorMessage = "The {0} is required.")]
-    [Display(Name = "I agree to receive information about Aiursoft's products and services.")]
+    public int ChallengeDifficulty { get; set; }
+
+    public string ChallengeSolution { get; set; } = string.Empty;
+
+    // Honeypot field — left blank by humans, filled by naive bots
+    public string? Website { get; set; }
+
+    [Display(Name = "I agree to receive product updates and news from Aiursoft (optional).")]
     public bool AgreeToInformation { get; set; }
 
     [Required(ErrorMessage = "The {0} is required.")]
