@@ -48,6 +48,9 @@
   <data name="Account Information:" xml:space="preserve">
     <value>Podaci o računu:</value>
   </data>
+  <data name="Acts as our Merchant of Record for online retail purchases (such as AnduinOS 2 Pro), handling checkout, tax calculation, fraud prevention, and payment processing under Paddle&apos;s Privacy Policy." xml:space="preserve">
+    <value>Djeluje kao naš Merchant of Record za maloprodajne internetske kupnje (kao što je AnduinOS 2 Pro) te obrađuje naplatu, izračun poreza, sprječavanje prijevara i plaćanja prema Paddleovoj Politici privatnosti.</value>
+  </data>
   <data name="Aiursoft Privacy Policy" xml:space="preserve">
     <value>Aiursoft Politika privatnosti</value>
   </data>
@@ -63,6 +66,9 @@
   <data name="Certain standalone products and services operated by AIURSOFT LIMITED (such as AnduinOS and its licensing portal) publish their own dedicated privacy policies, which govern those products to the extent of any difference." xml:space="preserve">
     <value>Određeni samostalni proizvodi i usluge koje vodi AIURSOFT LIMITED (poput AnduinOS-a i njegovog portala za licenciranje) objavljuju vlastite posvećene politike privatnosti, koje upravljaju tim proizvodima u mjeri bilo kakve razlike.</value>
   </data>
+  <data name="Cloud infrastructure providers used to host our official websites, core online services, and cloud-hosted (Aiursoft Substratum Core) client environments." xml:space="preserve">
+    <value>Pružatelji cloud infrastrukture koji se koriste za hosting naših službenih web stranica, temeljnih internetskih usluga i cloud-hosted korisničkih okruženja (Aiursoft Substratum Core).</value>
+  </data>
   <data name="Cloudflare, Inc.:" xml:space="preserve">
     <value>Cloudflare, Inc.:</value>
   </data>
@@ -75,17 +81,14 @@
   <data name="Company Entity: AIURSOFT LIMITED (Hong Kong)" xml:space="preserve">
     <value>Pravna osoba: AIURSOFT LIMITED (Hong Kong)</value>
   </data>
-  <data name="Crucially, AIURSOFT LIMITED does not collect, process, or store your full credit card numbers or sensitive financial instruments on our servers. All payment transactions are securely handled by our PCI-DSS compliant third-party payment processor, Stripe, Inc. We only receive and retain non-sensitive billing information from Stripe, such as your billing address, subscription status, and the last four digits of your payment card, strictly for the purposes of issuing invoices, managing your active subscriptions, and complying with financial record-keeping laws." xml:space="preserve">
-    <value>Ključno je da AIURSOFT LIMITED ne prikuplja, ne obrađuje niti pohranjuje vaše pune brojeve kreditnih kartica ili osjetljive financijske instrumente na našim poslužiteljima. Sve platne transakcije sigurno obrađuje naš treći pružatelj platnih usluga usklađen s PCI-DSS standardom, Stripe, Inc. Od Stripea primamo i zadržavamo samo neosjetljive podatke za naplatu, poput vaše adrese za naplatu, statusa pretplate i posljednje četiri znamenke vaše platne kartice, isključivo u svrhu izdavanja računa, upravljanja vašim aktivnim pretplatama i usklađenosti s propisima o financijskom vođenju evidencije.</value>
+  <data name="Crucially, AIURSOFT LIMITED does not collect, process, or store your full payment card numbers or sensitive financial credentials on our servers. For online retail purchases (such as AnduinOS 2 Pro), checkout and payment processing are handled by Paddle (Paddle.com Market Limited or the applicable Paddle entity shown at checkout) as our Merchant of Record; Paddle shares only non-sensitive order and fulfillment metadata with us—such as your order reference, buyer name and email address, billing country, transaction status, amounts, and refund or dispute events. For enterprise and B2B contracts billed via invoice or bank transfer, we retain standard corporate billing and accounting records strictly for invoicing, service delivery, and complying with financial record-keeping laws." xml:space="preserve">
+    <value>Ključno je da AIURSOFT LIMITED na svojim poslužiteljima ne prikuplja, ne obrađuje niti pohranjuje potpune brojeve platnih kartica ili osjetljive financijske vjerodajnice. Za maloprodajne internetske kupnje (kao što je AnduinOS 2 Pro) naplatu i obradu plaćanja provodi Paddle (Paddle.com Market Limited ili odgovarajući Paddle subjekt prikazan pri naplati) kao naš Merchant of Record; Paddle s nama dijeli isključivo neosjetljive metapodatke o narudžbi i ispunjenju, kao što su referenca narudžbe, ime i adresa e-pošte kupca, država naplate, status transakcije, iznosi te događaji povrata ili sporova. Za poslovne i B2B ugovore koji se naplaćuju računom ili bankovnom doznakom čuvamo standardne poslovne podatke o naplati i računovodstvu isključivo radi izdavanja računa, pružanja usluga i poštivanja propisa o čuvanju financijske dokumentacije.</value>
   </data>
   <data name="During Active Subscription:" xml:space="preserve">
     <value>Tijekom aktivne pretplate:</value>
   </data>
   <data name="Email:" xml:space="preserve">
     <value>E-pošta:</value>
-  </data>
-  <data name="Exclusively for secure payment processing and subscription management." xml:space="preserve">
-    <value>Isključivo za sigurnu obradu plaćanja i upravljanje pretplatama.</value>
   </data>
   <data name="For Cloud-Hosted Plans (e.g., Aiursoft Substratum Core):" xml:space="preserve">
     <value>Za planove s hostingom u oblaku (npr. Aiursoft Substratum Core):</value>
@@ -99,9 +102,6 @@
   <data name="For on-premise deployments, cancellation simply terminates our support and update services. Your data remains entirely intact on your own servers, under your complete control." xml:space="preserve">
     <value>Za on-premise implementacije, otkazivanje jednostavno prekida naše usluge podrške i ažuriranja. Vaši podaci ostaju u potpunosti netaknuti na vašim vlastitim poslužiteljima, pod vašom punom kontrolom.</value>
   </data>
-  <data name="For provisioning the underlying high-performance cloud infrastructure that powers our official websites and Cloud-Hosted (S1 Core) client instances." xml:space="preserve">
-    <value>Za opremanje osnovne visokoučinkovite oblaka infrastrukture koja pokreće naše službene web stranice i oblak-hostirane (S1 Core) klijentske instance.</value>
-  </data>
   <data name="For services deployed on your servers or private cloud, you control the infrastructure and access permissions. Aiursoft accesses these systems only within the authorization you grant for deployment, maintenance, or support. You can revoke that access. Separately selected hosted services remain subject to the cloud-hosted terms." xml:space="preserve">
     <value>Za usluge postavljene na vašim poslužiteljima ili privatnom oblaku, vi kontrolirate infrastrukturu i dozvole za pristup. Aiursoft pristupa tim sustavima isključivo u okviru ovlaštenja koje dodijelite za postavljanje, održavanje ili podršku. Možete opozvati taj pristup. Zasebno odabrane hostane usluge ostaju podložne uvjetima za usluge u oblaku.</value>
   </data>
@@ -114,8 +114,8 @@
   <data name="In accordance with global privacy standards, including the principles outlined in regulations such as the GDPR and the Hong Kong Personal Data (Privacy) Ordinance (PDPO), you possess the following rights regarding your personal data held by Aiursoft:" xml:space="preserve">
     <value>U skladu s globalnim standardima privatnosti, uključujući principe utvrđene u propisima poput OZP-a (GDPR) i Zakona o zaštiti osobnih podataka (PDPO) Hong Konga, imate sljedeća prava u vezi s vašim osobnim podacima koje Aiursoft posjeduje:</value>
   </data>
-  <data name="Last Updated: December 2026" xml:space="preserve">
-    <value>Posljednje ažurirano: prosinac 2026.</value>
+  <data name="Last Updated: December 29, 2026" xml:space="preserve">
+    <value>Posljednje ažuriranje: 29. prosinca 2026.</value>
   </data>
   <data name="Last Updated: September 2026" xml:space="preserve">
     <value>Posljednje ažuriranje: rujan 2026.</value>
@@ -132,6 +132,9 @@
   <data name="Our software solutions are designed without concealed telemetry, advertising trackers, or behavioral profiling mechanisms." xml:space="preserve">
     <value>Naša programska rješenja su projektirana bez skrivenog telemetrijskog praćenja, reklamnih pratilaca ili mehanizama ponašanja profila.</value>
   </data>
+  <data name="Paddle (Paddle.com Market Limited and affiliated entities):" xml:space="preserve">
+    <value>Paddle (Paddle.com Market Limited i povezani subjekti):</value>
+  </data>
   <data name="Product-Specific Policies:" xml:space="preserve">
     <value>Politike specifične za proizvod:</value>
   </data>
@@ -142,7 +145,7 @@
     <value>Pravo na pristup:</value>
   </data>
   <data name="Right to Erasure (The &quot;Right to be Forgotten&quot;):" xml:space="preserve">
-    <value>Pravo na brisanje (&quot;pravo na zaborav&quot;):</value>
+    <value>Pravo na brisanje ("pravo na zaborav"):</value>
   </data>
   <data name="Right to Rectification:" xml:space="preserve">
     <value>Pravo na ispravak:</value>
@@ -152,9 +155,6 @@
   </data>
   <data name="Strict Prohibition on AI Training:" xml:space="preserve">
     <value>Stroga zabrana treniranja AI-a:</value>
-  </data>
-  <data name="Stripe, Inc.:" xml:space="preserve">
-    <value>Stripe, Inc.:</value>
   </data>
   <data name="Technical and Diagnostic Data:" xml:space="preserve">
     <value>Tehnički i dijagnostički podaci:</value>
@@ -174,8 +174,8 @@
   <data name="To facilitate our business relationship and manage your subscriptions, we collect the following limited categories of information:" xml:space="preserve">
     <value>Kako bismo olakšali naš poslovni odnos i upravljali vašim pretplatama, prikupljamo sljedeće ograničene kategorije podataka:</value>
   </data>
-  <data name="To facilitate subscription billing and process payments securely via Stripe." xml:space="preserve">
-    <value>Radi olakšavanja naplatne obrade pretplata i sigurnog obrađivanja plaćanja putem Stripea.</value>
+  <data name="To issue enterprise invoices, fulfill online orders processed through our Merchant of Record (Paddle), manage active service agreements, and comply with financial and tax record-keeping obligations." xml:space="preserve">
+    <value>Za izdavanje poslovnih računa, izvršavanje internetskih narudžbi obrađenih putem našeg Merchant of Recorda (Paddle), upravljanje aktivnim ugovorima o uslugama te ispunjavanje financijskih i poreznih obveza čuvanja evidencije.</value>
   </data>
   <data name="To send you critical system notifications (such as scheduled maintenance alerts or downtime warnings), billing receipts, and responses to your technical support inquiries." xml:space="preserve">
     <value>Za slanje kritičnih obavijesti sustava (poput upozorenja na planirano održavanje ili prekide rada), računa za naplatu i odgovora na vaše tehničke upite podrške.</value>
@@ -189,8 +189,8 @@
   <data name="Upon Cancellation (On-Premise Plans):" xml:space="preserve">
     <value>Pri otkazivanju (On-Premise planovi):</value>
   </data>
-  <data name="Voxihost:" xml:space="preserve">
-    <value>Voxihost:</value>
+  <data name="Vultr &amp; VoxiHost:" xml:space="preserve">
+    <value>Vultr i VoxiHost:</value>
   </data>
   <data name="We are unequivocally committed to the following principles:" xml:space="preserve">
     <value>Neodvojivo smo predani sljedećim načelima:</value>

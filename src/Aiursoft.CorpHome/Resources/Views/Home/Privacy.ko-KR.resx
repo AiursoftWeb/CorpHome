@@ -48,6 +48,9 @@
   <data name="Account Information:" xml:space="preserve">
     <value>계정 정보:</value>
   </data>
+  <data name="Acts as our Merchant of Record for online retail purchases (such as AnduinOS 2 Pro), handling checkout, tax calculation, fraud prevention, and payment processing under Paddle&apos;s Privacy Policy." xml:space="preserve">
+    <value>온라인 리테일 구매(예: AnduinOS 2 Pro)에 대한 당사의 Merchant of Record로서 Paddle 개인정보 처리방침에 따라 결제, 세금 계산, 부정거래 방지 및 결제 처리를 수행합니다.</value>
+  </data>
   <data name="Aiursoft Privacy Policy" xml:space="preserve">
     <value>Aiursoft 개인정보 보호 정책</value>
   </data>
@@ -63,6 +66,9 @@
   <data name="Certain standalone products and services operated by AIURSOFT LIMITED (such as AnduinOS and its licensing portal) publish their own dedicated privacy policies, which govern those products to the extent of any difference." xml:space="preserve">
     <value>AIURSOFT LIMITED가 운영하는 일부 독립 제품 및 서비스(AnduinOS 및 해당 라이선싱 포털 등)는 자체 전용 개인정보 처리방침을 게시하며, 이는 차이점이 있는 범위 내에서 해당 제품을 규율합니다.</value>
   </data>
+  <data name="Cloud infrastructure providers used to host our official websites, core online services, and cloud-hosted (Aiursoft Substratum Core) client environments." xml:space="preserve">
+    <value>당사의 공식 웹사이트, 핵심 온라인 서비스 및 클라우드 호스팅(Aiursoft Substratum Core) 고객 환경을 호스팅하는 데 사용되는 클라우드 인프라 제공업체입니다.</value>
+  </data>
   <data name="Cloudflare, Inc.:" xml:space="preserve">
     <value>Cloudflare, Inc.:</value>
   </data>
@@ -75,17 +81,14 @@
   <data name="Company Entity: AIURSOFT LIMITED (Hong Kong)" xml:space="preserve">
     <value>회사 엔티티: AIURSOFT LIMITED (홍콩)</value>
   </data>
-  <data name="Crucially, AIURSOFT LIMITED does not collect, process, or store your full credit card numbers or sensitive financial instruments on our servers. All payment transactions are securely handled by our PCI-DSS compliant third-party payment processor, Stripe, Inc. We only receive and retain non-sensitive billing information from Stripe, such as your billing address, subscription status, and the last four digits of your payment card, strictly for the purposes of issuing invoices, managing your active subscriptions, and complying with financial record-keeping laws." xml:space="preserve">
-    <value>중요하게도, AIURSOFT LIMITED은 귀하의 전체 신용카드 번호 또는 민감한 금융 수단을 서버에 수집, 처리하거나 저장하지 않습니다. 모든 결제 거래는 PCI-DSS 준수 제3자 결제 처리업체인 Stripe, Inc.에 의해 안전하게 처리됩니다. 우리는 귀하의 청구 주소, 구독 상태 및 결제 카드의 뒷자리 네 자리와 같은 비민감한 청구 정보만 Stripe로부터 수신하고 보관하며, 청구서 발행, 활성 구독 관리 및 재무 기록 보관 법률 준수를 위한 목적 외에는 어떠한 경우에도 사용하지 않습니다.</value>
+  <data name="Crucially, AIURSOFT LIMITED does not collect, process, or store your full payment card numbers or sensitive financial credentials on our servers. For online retail purchases (such as AnduinOS 2 Pro), checkout and payment processing are handled by Paddle (Paddle.com Market Limited or the applicable Paddle entity shown at checkout) as our Merchant of Record; Paddle shares only non-sensitive order and fulfillment metadata with us—such as your order reference, buyer name and email address, billing country, transaction status, amounts, and refund or dispute events. For enterprise and B2B contracts billed via invoice or bank transfer, we retain standard corporate billing and accounting records strictly for invoicing, service delivery, and complying with financial record-keeping laws." xml:space="preserve">
+    <value>무엇보다 AIURSOFT LIMITED는 당사 서버에 귀하의 전체 결제 카드 번호나 민감한 금융 인증 정보를 수집, 처리 또는 저장하지 않습니다. 온라인 리테일 구매(예: AnduinOS 2 Pro)의 경우 당사의 Merchant of Record인 Paddle(Paddle.com Market Limited 또는 결제 화면에 표시된 해당 Paddle 법인)이 결제 처리를 담당하며, Paddle은 주문 참조 번호, 구매자 이름 및 이메일 주소, 청구 국가, 거래 상태, 금액, 환불 또는 분쟁 이벤트 등 민감하지 않은 주문 및 이행 메타데이터만 당사와 공유합니다. 인보이스 또는 은행 송금으로 결제되는 기업 및 B2B 계약의 경우 청구서 발행, 서비스 제공 및 재무 기록 보관 법령 준수를 위해서만 표준 기업 청구 및 회계 기록을 보관합니다.</value>
   </data>
   <data name="During Active Subscription:" xml:space="preserve">
     <value>구독 중 동안:</value>
   </data>
   <data name="Email:" xml:space="preserve">
     <value>이메일:</value>
-  </data>
-  <data name="Exclusively for secure payment processing and subscription management." xml:space="preserve">
-    <value>결제 처리 및 구독 관리에만 사용됩니다.</value>
   </data>
   <data name="For Cloud-Hosted Plans (e.g., Aiursoft Substrate S1 Core):" xml:space="preserve">
     <value>클라우드 호스팅 계획용 (예: Aiursoft Substrate S1 Core):</value>
@@ -105,9 +108,6 @@
   <data name="For on-premise deployments, cancellation simply terminates our support and update services. Your data remains entirely intact on your own servers, under your complete control." xml:space="preserve">
     <value>온프레미스 배포의 경우, 해지 시 단순히 지원 및 업데이트 서비스가 종료됩니다. 귀하의 데이터는 귀하의 서버에 완전히 그대로 보존되며, 귀하의 완전한 통제 하에 있습니다.</value>
   </data>
-  <data name="For provisioning the underlying high-performance cloud infrastructure that powers our official websites and Cloud-Hosted (S1 Core) client instances." xml:space="preserve">
-    <value>클라우드 호스팅(S1 코어) 클라이언트 인스턴스 및 공식 웹사이트를 구동하는 기반 고성능 클라우드 인프라를 제공하기 위해</value>
-  </data>
   <data name="For services deployed on your servers or private cloud, you control the infrastructure and access permissions. Aiursoft accesses these systems only within the authorization you grant for deployment, maintenance, or support. You can revoke that access. Separately selected hosted services remain subject to the cloud-hosted terms." xml:space="preserve">
     <value>귀사의 서버 또는 프라이빗 클라우드에 배포된 서비스의 인프라와 액세스 권한은 귀사가 관리합니다. Aiursoft는 배포, 유지 관리 또는 지원을 위해 귀사가 부여한 권한 범위 내에서만 이러한 시스템에 액세스합니다. 귀사는 해당 액세스 권한을 철회할 수 있습니다. 별도로 선택한 호스팅 서비스에는 클라우드 호스팅 약관이 계속 적용됩니다.</value>
   </data>
@@ -120,8 +120,8 @@
   <data name="In accordance with global privacy standards, including the principles outlined in regulations such as the GDPR and the Hong Kong Personal Data (Privacy) Ordinance (PDPO), you possess the following rights regarding your personal data held by Aiursoft:" xml:space="preserve">
     <value>글로벌 개인정보 보호 기준에 따라, GDPR 및 홍콩 개인정보(보안) 조례(PDPO)와 같은 규정에 명시된 원칙을 포함하여, Aiursoft가 보유한 귀하의 개인 데이터에 대해 다음의 권리가 있습니다:</value>
   </data>
-  <data name="Last Updated: December 2026" xml:space="preserve">
-    <value>마지막 업데이트: 2026년 12월</value>
+  <data name="Last Updated: December 29, 2026" xml:space="preserve">
+    <value>최종 업데이트: 2026년 12월 29일</value>
   </data>
   <data name="Last Updated: March 2026" xml:space="preserve">
     <value>최종 업데이트: 2026년 3월</value>
@@ -140,6 +140,9 @@
   </data>
   <data name="Our software solutions are designed without concealed telemetry, advertising trackers, or behavioral profiling mechanisms." xml:space="preserve">
     <value>우리 소프트웨어 솔루션은 숨겨진 원격 진단 데이터, 광고 추적기, 또는 사용자 행동 프로파일링 기법 없이 설계되었습니다.</value>
+  </data>
+  <data name="Paddle (Paddle.com Market Limited and affiliated entities):" xml:space="preserve">
+    <value>Paddle(Paddle.com Market Limited 및 계열 법인):</value>
   </data>
   <data name="Product-Specific Policies:" xml:space="preserve">
     <value>제품별 정책:</value>
@@ -162,9 +165,6 @@
   <data name="Strict Prohibition on AI Training:" xml:space="preserve">
     <value>AI 훈련에 대한 엄격한 금지:</value>
   </data>
-  <data name="Stripe, Inc.:" xml:space="preserve">
-    <value>Stripe, Inc.:</value>
-  </data>
   <data name="Technical and Diagnostic Data:" xml:space="preserve">
     <value>기술 및 진단 데이터:</value>
   </data>
@@ -183,8 +183,8 @@
   <data name="To facilitate our business relationship and manage your subscriptions, we collect the following limited categories of information:" xml:space="preserve">
     <value>비즈니스 관계를 원활히 하고 구독을 관리하기 위해, 다음의 제한된 범주에 속하는 정보를 수집합니다:</value>
   </data>
-  <data name="To facilitate subscription billing and process payments securely via Stripe." xml:space="preserve">
-    <value>구독 요금 청구를 용이하게 하고 Stripe를 통해 안전하게 결제를 처리합니다.</value>
+  <data name="To issue enterprise invoices, fulfill online orders processed through our Merchant of Record (Paddle), manage active service agreements, and comply with financial and tax record-keeping obligations." xml:space="preserve">
+    <value>기업용 인보이스 발행, Merchant of Record(Paddle)를 통해 처리된 온라인 주문 이행, 활성 서비스 계약 관리 및 재무·세무 기록 보관 의무 준수를 위해 사용합니다.</value>
   </data>
   <data name="To send you critical system notifications (such as scheduled maintenance alerts or downtime warnings), billing receipts, and responses to your technical support inquiries." xml:space="preserve">
     <value>핵심 시스템 알림(예: 예정된 유지보수 알림 또는 다운타임 경고 등), 청구 영수증, 그리고 기술 지원 문의에 대한 응답을 보내 드리기 위해</value>
@@ -198,8 +198,8 @@
   <data name="Upon Cancellation (On-Premise Plans):" xml:space="preserve">
     <value>해지 시 (온프레미스 계획):</value>
   </data>
-  <data name="Voxihost:" xml:space="preserve">
-    <value>Voxihost:</value>
+  <data name="Vultr &amp; VoxiHost:" xml:space="preserve">
+    <value>Vultr 및 VoxiHost:</value>
   </data>
   <data name="We are unequivocally committed to the following principles:" xml:space="preserve">
     <value>우리는 다음 원칙들에 명백하게 헌신하고 있습니다:</value>

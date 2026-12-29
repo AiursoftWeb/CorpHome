@@ -55,22 +55,16 @@
     <value>AIURSOFT LIMITED</value>
   </data>
   <data name="Aiursoft hosts the infrastructure on our secured servers. We are responsible for server uptime, standard backups, and basic network security." xml:space="preserve">
-    <value>Aiursoft ospita l&apos;infrastruttura sui nostri server protetti. Siamo responsabili dell&apos;uptime del server, dei backup standard e della sicurezza di rete di base.</value>
+    <value>Aiursoft ospita l'infrastruttura sui nostri server protetti. Siamo responsabili dell'uptime del server, dei backup standard e della sicurezza di rete di base.</value>
   </data>
   <data name="Aiursoft provides enterprise IT infrastructure solutions built upon open-source technologies (e.g., Linux, Nextcloud, Mailcow, Authentik, GitLab)." xml:space="preserve">
-    <value>Aiursoft fornisce soluzioni per l&apos;infrastruttura IT aziendale basate su tecnologie open source (ad esempio, Linux, Nextcloud, Mailcow, Authentik, GitLab).</value>
+    <value>Aiursoft fornisce soluzioni per l'infrastruttura IT aziendale basate su tecnologie open source (ad esempio, Linux, Nextcloud, Mailcow, Authentik, GitLab).</value>
   </data>
   <data name="Aiursoft software, including deployment scripts and Template orchestration code, is provided under its published open-source licenses. Copyright ownership does not restrict the rights granted by those licenses. Third-party software retains its respective licenses. Aiursoft names, logos, and branding are separate from software licensing; modified distributions must not be presented as official products." xml:space="preserve">
     <value>Il software Aiursoft, inclusi gli script di distribuzione e il codice di orchestrazione dei Template, è fornito secondo le licenze open source pubblicate. La titolarità del copyright non limita i diritti concessi da tali licenze. Il software di terze parti resta soggetto alle rispettive licenze. I nomi, i loghi e il marchio Aiursoft sono separati dalle licenze del software; le distribuzioni modificate non devono essere presentate come prodotti ufficiali.</value>
   </data>
-  <data name="All fees are exclusive of applicable taxes, levies, or duties imposed by taxing authorities, and you shall be responsible for payment of all such taxes." xml:space="preserve">
-    <value>Tutte le tariffe si intendono al netto di tasse, imposte o dazi applicabili stabiliti dalle autorità fiscali, e l&apos;utente è responsabile del pagamento di tali imposte.</value>
-  </data>
-  <data name="All payments are securely processed by our third-party payment gateway, Stripe. Aiursoft does not collect, process, or store your full credit card information on our servers." xml:space="preserve">
-    <value>Tutti i pagamenti vengono elaborati in modo sicuro tramite il nostro gateway di pagamento di terze parti, Stripe. Aiursoft non raccoglie, elabora né memorizza le informazioni complete della tua carta di credito sui nostri server.</value>
-  </data>
   <data name="An isolated deployment requires local packages, models, identity services, and other dependencies. Hosted email, cloud management, and external model APIs require connectivity and are outside the isolated environment. These services and their data flows must be agreed before activation." xml:space="preserve">
-    <value>Un&apos;installazione isolata richiede pacchetti locali, modelli, servizi di identità e altre dipendenze. La posta elettronica ospitata, la gestione cloud e le API esterne dei modelli richiedono una connessione e non rientrano nell&apos;ambiente isolato. Questi servizi e i relativi flussi di dati devono essere concordati prima dell&apos;attivazione.</value>
+    <value>Un'installazione isolata richiede pacchetti locali, modelli, servizi di identità e altre dipendenze. La posta elettronica ospitata, la gestione cloud e le API esterne dei modelli richiedono una connessione e non rientrano nell'ambiente isolato. Questi servizi e i relativi flussi di dati devono essere concordati prima dell'attivazione.</value>
   </data>
   <data name="Any unauthorized access to your on-premise servers (for Startup/Enterprise plans)." xml:space="preserve">
     <value>Qualsiasi accesso non autorizzato ai tuoi server locali (per i piani Startup/Enterprise).</value>
@@ -78,11 +72,14 @@
   <data name="Attempt to bypass or compromise any security measure implemented by Aiursoft on Cloud-Hosted plans." xml:space="preserve">
     <value>Provare a eludere o compromettere qualsiasi misura di sicurezza implementata da Aiursoft sui piani Cloud-Hosted.</value>
   </data>
-  <data name="Automatic Renewal:" xml:space="preserve">
-    <value>Rinnovo automatico:</value>
+  <data name="Billing and payment terms depend on the product or service you purchase:" xml:space="preserve">
+    <value>Le condizioni di fatturazione e pagamento dipendono dal prodotto o servizio acquistato:</value>
   </data>
   <data name="Certain features, such as offline AI Knowledge Base construction or hardware-based Zero Trust authentication, may require physical hardware (e.g., NVIDIA GPUs, YubiKeys). Unless explicitly stated in a custom enterprise contract, you are responsible for procuring this hardware directly from the respective manufacturers. Aiursoft acts solely as the software integration provider." xml:space="preserve">
-    <value>Alcune funzionalità, come la creazione di una Knowledge Base AI offline o l&apos;autenticazione Zero Trust basata su hardware, potrebbero richiedere hardware fisico (ad esempio, GPU NVIDIA, YubiKeys). A meno che non sia esplicitamente indicato in un contratto aziendale personalizzato, è tua responsabilità procurare questo hardware direttamente dai rispettivi produttori. Aiursoft agisce esclusivamente come fornitore di integrazione software.</value>
+    <value>Alcune funzionalità, come la creazione di una Knowledge Base AI offline o l'autenticazione Zero Trust basata su hardware, potrebbero richiedere hardware fisico (ad esempio, GPU NVIDIA, YubiKeys). A meno che non sia esplicitamente indicato in un contratto aziendale personalizzato, è tua responsabilità procurare questo hardware direttamente dai rispettivi produttori. Aiursoft agisce esclusivamente come fornitore di integrazione software.</value>
+  </data>
+  <data name="Certain standalone products and services operated by AIURSOFT LIMITED—such as AnduinOS and AnduinOS 2 Pro—are governed by their own dedicated Terms of Service and Refund Policy, which prevail for those products to the extent of any difference." xml:space="preserve">
+    <value>Alcuni prodotti e servizi autonomi gestiti da AIURSOFT LIMITED — come AnduinOS e AnduinOS 2 Pro — sono regolati dai rispettivi Termini di servizio e dalla Politica di rimborso dedicati, che prevalgono per tali prodotti in caso di divergenza.</value>
   </data>
   <data name="Cloud-Hosted Plans (e.g., Core):" xml:space="preserve">
     <value>Piani ospitati in cloud (ad esempio, Core):</value>
@@ -97,10 +94,13 @@
     <value>Perdita di dati dovuta a un guasto hardware sulla tua infrastruttura self-hosted.</value>
   </data>
   <data name="Effect of Cancellation:" xml:space="preserve">
-    <value>Effetto dell&apos;annullamento:</value>
+    <value>Effetto dell'annullamento:</value>
   </data>
   <data name="Email:" xml:space="preserve">
     <value>Email:</value>
+  </data>
+  <data name="Enterprise Subscription Billing:" xml:space="preserve">
+    <value>Fatturazione abbonamenti aziendali:</value>
   </data>
   <data name="Enterprise services do not automatically extend an operating-system release&apos;s published security-update lifecycle. AnduinOS 2.0 standard support ends in April 2031. Your service agreement specifies included systems, supported devices, management integrations, maintenance responsibilities, and service duration." xml:space="preserve">
     <value>I servizi Enterprise non estendono automaticamente il ciclo di vita degli aggiornamenti di sicurezza pubblicato per una versione del sistema operativo. Il supporto standard di AnduinOS 2.0 termina ad aprile 2031. Il contratto di servizio specifica i sistemi inclusi, i dispositivi supportati, le integrazioni di gestione, le responsabilità di manutenzione e la durata del servizio.</value>
@@ -108,26 +108,41 @@
   <data name="For On-Premise plans requiring a One-Time Setup Fee, this fee covers the manual labor of our architects (e.g., network configuration, Docker deployment, Yubikey integration). Setup fees are strictly non-refundable once the deployment and configuration process has commenced." xml:space="preserve">
     <value>Per i piani On-Premise che richiedono un canone una tantum di configurazione, tale canone copre il lavoro manuale dei nostri architetti (ad esempio, configurazione della rete, distribuzione Docker, integrazione Yubikey). I canoni di configurazione sono strettamente non rimborsabili una volta avviato il processo di distribuzione e configurazione.</value>
   </data>
-  <data name="How to Cancel:" xml:space="preserve">
-    <value>Come annullare:</value>
+  <data name="For enterprise subscription plans, we do not provide pro-rated refunds or credits for partial billing periods, or for user accounts that were provisioned but remained inactive, except as required by applicable law or stated in your service agreement." xml:space="preserve">
+    <value>Per i piani di abbonamento aziendali non forniamo rimborsi proporzionali o crediti per periodi parziali di fatturazione o per account utente creati ma rimasti inattivi, salvo quanto richiesto dalla legge applicabile o previsto dal contratto di servizio.</value>
   </data>
-  <data name="If you cancel your subscription, the cancellation will take effect at the end of your current paid billing cycle. You will retain full access to the Services until that cycle concludes." xml:space="preserve">
-    <value>Se annulli la tua sottoscrizione, l&apos;annullamento avrà effetto alla fine del tuo corrente ciclo di fatturazione pagato. Potrai continuare a disporre di accesso completo ai Servizi fino al termine di tale ciclo.</value>
+  <data name="For enterprise subscriptions, you may cancel by notifying our team in writing in accordance with your service agreement. For online purchases processed through Paddle (such as AnduinOS 2 Pro), cancellations, statutory withdrawals, and refund requests are handled under Paddle&apos;s Refund Policy and Buyer Terms via the &quot;Manage transaction&quot; link in your Paddle receipt email or through the Paddle buyer portal." xml:space="preserve">
+    <value>Per gli abbonamenti aziendali è possibile recedere avvisando il nostro team per iscritto in conformità al contratto di servizio. Per gli acquisti online elaborati tramite Paddle (come AnduinOS 2 Pro), cancellazioni, recessi di legge e richieste di rimborso sono gestiti secondo la Politica di rimborso e i Termini per l'acquirente di Paddle tramite il link "Manage transaction" nell'e-mail di ricevuta Paddle o tramite il portale acquirenti Paddle.</value>
+  </data>
+  <data name="For hosted or managed enterprise subscription plans (such as Aiursoft Substratum), fees are calculated based on the scope and active user count specified in your service agreement or order form." xml:space="preserve">
+    <value>Per i piani di abbonamento aziendali ospitati o gestiti (come Aiursoft Substratum), i corrispettivi sono calcolati in base all'ambito e al numero di utenti attivi indicati nel contratto di servizio o modulo d'ordine.</value>
+  </data>
+  <data name="For online retail purchases (such as AnduinOS 2 Pro), checkout, tax calculation, and payment processing are handled by Paddle (Paddle.com Market Limited or the applicable Paddle entity shown at checkout) acting as our Merchant of Record. For enterprise subscriptions, custom deployments, and B2B contracts, payments are settled by invoice, bank transfer, or another payment method specified in your commercial agreement. AIURSOFT LIMITED does not collect, process, or store your full payment card information on our servers." xml:space="preserve">
+    <value>Per gli acquisti online al dettaglio (come AnduinOS 2 Pro), checkout, calcolo fiscale ed elaborazione dei pagamenti sono gestiti da Paddle (Paddle.com Market Limited o l'entità Paddle indicata al checkout) in qualità di nostro Merchant of Record. Per abbonamenti aziendali, distribuzioni personalizzate e contratti B2B, i pagamenti sono regolati tramite fattura, bonifico bancario o altro metodo indicato nel contratto commerciale. AIURSOFT LIMITED non raccoglie, tratta né memorizza i dati completi delle carte di pagamento sui propri server.</value>
+  </data>
+  <data name="How to Cancel or Request a Refund:" xml:space="preserve">
+    <value>Come disdire o richiedere un rimborso:</value>
+  </data>
+  <data name="If you cancel an enterprise subscription, the cancellation takes effect at the end of your current paid billing cycle unless otherwise agreed in writing. You will retain full access to the Services until that cycle concludes." xml:space="preserve">
+    <value>In caso di disdetta di un abbonamento aziendale, la cessazione ha effetto al termine del ciclo di fatturazione già pagato, salvo diverso accordo scritto. Manterrai pieno accesso ai Servizi fino alla conclusione di tale ciclo.</value>
   </data>
   <data name="If you have any questions about these Terms, please contact our executive team at:" xml:space="preserve">
-    <value>Se hai domande riguardo a questi Termini, contatta il nostro team esecutivo all&apos;indirizzo:</value>
+    <value>Se hai domande riguardo a questi Termini, contatta il nostro team esecutivo all'indirizzo:</value>
   </data>
   <data name="In no event shall Aiursoft&apos;s aggregate liability for all claims related to the services exceed the total amount paid by you to Aiursoft for the specific service in the twelve (12) months preceding the claim." xml:space="preserve">
-    <value>In nessun caso la responsabilità complessiva di Aiursoft per tutte le richieste relative ai servizi potrà superare l&apos;importo totale pagato da voi ad Aiursoft per il servizio specifico nei dodici (12) mesi precedenti la richiesta.</value>
+    <value>In nessun caso la responsabilità complessiva di Aiursoft per tutte le richieste relative ai servizi potrà superare l'importo totale pagato da voi ad Aiursoft per il servizio specifico nei dodici (12) mesi precedenti la richiesta.</value>
+  </data>
+  <data name="Last Updated: December 29, 2026" xml:space="preserve">
+    <value>Ultimo aggiornamento: 29 dicembre 2026</value>
   </data>
   <data name="Last Updated: March 2026" xml:space="preserve">
     <value>Ultimo aggiornamento: marzo 2026</value>
   </data>
-  <data name="Last Updated: November 13, 2026" xml:space="preserve">
-    <value>Ultimo aggiornamento: 13 novembre 2026</value>
-  </data>
   <data name="Last Updated: September 2026" xml:space="preserve">
     <value>Ultimo aggiornamento: settembre 2026</value>
+  </data>
+  <data name="Listed fees are exclusive of applicable taxes, levies, or duties unless otherwise stated. For purchases processed through Paddle as Merchant of Record, applicable VAT, GST, or sales taxes are calculated and collected at checkout based on your billing location." xml:space="preserve">
+    <value>Le tariffe indicate si intendono al netto di imposte, tasse o dazi applicabili, salvo diversa indicazione. Per gli acquisti elaborati tramite Paddle come Merchant of Record, IVA, GST o imposte sulle vendite applicabili sono calcolate e riscosse al checkout in base al luogo di fatturazione.</value>
   </data>
   <data name="No Pro-Rated Refunds:" xml:space="preserve">
     <value>Nessun rimborso proporzionato:</value>
@@ -138,14 +153,17 @@
   <data name="One-Time Setup Fees:" xml:space="preserve">
     <value>Tariffe di configurazione una tantum:</value>
   </data>
+  <data name="One-time purchases (such as AnduinOS 2 Pro) do not automatically renew. Recurring enterprise subscriptions renew only according to the billing cycle and renewal terms specified in your service agreement or applicable checkout terms, unless cancelled prior to the renewal date." xml:space="preserve">
+    <value>Gli acquisti una tantum (come AnduinOS 2 Pro) non si rinnovano automaticamente. Gli abbonamenti aziendali ricorrenti si rinnovano solo secondo il ciclo di fatturazione e le condizioni di rinnovo stabiliti nel contratto di servizio o nelle condizioni di checkout applicabili, salvo disdetta prima della data di rinnovo.</value>
+  </data>
   <data name="Payment Processing:" xml:space="preserve">
     <value>Elaborazione Pagamenti:</value>
   </data>
-  <data name="Per-User Billing:" xml:space="preserve">
-    <value>Fatturazione per Utente:</value>
+  <data name="Product-Specific Terms:" xml:space="preserve">
+    <value>Termini specifici per prodotto:</value>
   </data>
-  <data name="Subscription fees are calculated based on the number of active users/accounts managed within your Aiursoft Identity Gateway per billing cycle." xml:space="preserve">
-    <value>I costi di sottoscrizione sono calcolati in base al numero di utenti/account attivi gestiti nel tuo Aiursoft Identity Gateway per ogni ciclo di fatturazione.</value>
+  <data name="Renewals &amp; Invoicing:" xml:space="preserve">
+    <value>Rinnovi e fatturazione:</value>
   </data>
   <data name="Taxes:" xml:space="preserve">
     <value>Tasse:</value>
@@ -163,40 +181,34 @@
     <value>Il software è gratuito:</value>
   </data>
   <data name="The software is deployed on your local servers or private cloud. You retain absolute physical control and ownership of your data (&quot;Own Your Data&quot;). Consequently, you are solely responsible for your underlying hardware, local network security, physical access control, and disaster recovery backups. Aiursoft&apos;s responsibility is limited to software-level maintenance, container updates, and technical support as defined in your plan." xml:space="preserve">
-    <value>Il software viene distribuito sui tuoi server locali o su un cloud privato. Conservi il controllo fisico assoluto e la proprietà dei tuoi dati (&quot;Possiedi i tuoi dati&quot;). Di conseguenza, sei esclusivamente responsabile per l&apos;hardware sottostante, la sicurezza della rete locale, il controllo di accesso fisico e i backup di ripristino in caso di disastro. La responsabilità di Aiursoft è limitata alla manutenzione a livello software, agli aggiornamenti dei container e al supporto tecnico come definito nel tuo piano.</value>
+    <value>Il software viene distribuito sui tuoi server locali o su un cloud privato. Conservi il controllo fisico assoluto e la proprietà dei tuoi dati ("Possiedi i tuoi dati"). Di conseguenza, sei esclusivamente responsabile per l'hardware sottostante, la sicurezza della rete locale, il controllo di accesso fisico e i backup di ripristino in caso di disastro. La responsabilità di Aiursoft è limitata alla manutenzione a livello software, agli aggiornamenti dei container e al supporto tecnico come definito nel tuo piano.</value>
   </data>
   <data name="The underlying open-source codes are subject to their respective licenses (e.g., MIT, GPL). You are free to inspect, modify, and distribute the code as permitted by those licenses." xml:space="preserve">
     <value>Il codice open-source sottostante è soggetto alle rispettive licenze (ad esempio, MIT, GPL). Hai libertà di ispezionare, modificare e distribuire il codice come consentito da tali licenze.</value>
   </data>
   <data name="These Terms of Service (&quot;Terms&quot;) govern your access to and use of the Aiursoft website, products, and subscription services, including but not limited to Aiursoft Substrate (Core, Startup, and Enterprise plans) (collectively, the &quot;Services&quot;). By registering for an account or purchasing a subscription, you agree to be bound by these Terms." xml:space="preserve">
-    <value>Questi Termini di Servizio (&quot;Termini&quot;) regolano l&apos;accesso e l&apos;utilizzo del sito web, dei prodotti e dei servizi di sottoscrizione di Aiursoft, inclusi ma non limitati a Aiursoft Substrate (piani Core, Startup ed Enterprise) (collettivamente, i &quot;Servizi&quot;). Registrandoti a un account o acquistando una sottoscrizione, accetti di essere vincolato da questi Termini.</value>
+    <value>Questi Termini di Servizio ("Termini") regolano l'accesso e l'utilizzo del sito web, dei prodotti e dei servizi di sottoscrizione di Aiursoft, inclusi ma non limitati a Aiursoft Substrate (piani Core, Startup ed Enterprise) (collettivamente, i "Servizi"). Registrandoti a un account o acquistando una sottoscrizione, accetti di essere vincolato da questi Termini.</value>
   </data>
   <data name="These Terms of Service (&quot;Terms&quot;) govern your access to and use of the Aiursoft website, products, and subscription services, including but not limited to Aiursoft Substratum (Core, Startup, and Enterprise plans) (collectively, the &quot;Services&quot;). By registering for an account or purchasing a subscription, you agree to be bound by these Terms." xml:space="preserve">
-    <value>I presenti Termini di Servizio (&quot;Termini&quot;) regolano il tuo accesso e l&apos;utilizzo del sito web, dei prodotti e dei servizi in abbonamento di Aiursoft, inclusi ma non limitati a Aiursoft Substratum (piani Core, Startup ed Enterprise) (collettivamente, i &quot;Servizi&quot;). Registrandoti per un account o acquistando un abbonamento, acconsenti a essere vincolato da questi Termini.</value>
+    <value>I presenti Termini di Servizio ("Termini") regolano il tuo accesso e l'utilizzo del sito web, dei prodotti e dei servizi in abbonamento di Aiursoft, inclusi ma non limitati a Aiursoft Substratum (piani Core, Startup ed Enterprise) (collettivamente, i "Servizi"). Registrandoti per un account o acquistando un abbonamento, acconsenti a essere vincolato da questi Termini.</value>
   </data>
   <data name="These Terms shall be governed by and construed in accordance with the laws of the Hong Kong Special Administrative Region, without regard to its conflict of law provisions." xml:space="preserve">
     <value>Questi Termini sono soggetti alle leggi della Regione Amministrativa Speciale di Hong Kong, senza considerare le relative disposizioni sul conflitto di leggi.</value>
   </data>
   <data name="These cancellation and non-refund rules apply to voluntary cancellation. They do not exclude remedies for our failure to provide the agreed services, override the specific commitments in an applicable service agreement, or limit rights that cannot be excluded under applicable law." xml:space="preserve">
-    <value>Queste regole di cancellazione e non rimborsabilità si applicano alla cancellazione volontaria. Esse non escludono i rimedi per il nostro mancato rispetto nell&apos;erogazione dei servizi concordati, non annullano gli impegni specifici contenuti in un contratto di servizio applicabile, né limitano i diritti che non possono essere esclusi ai sensi della legge vigente.</value>
-  </data>
-  <data name="To ensure uninterrupted service, our commercial plans operate on a recurring subscription basis." xml:space="preserve">
-    <value>Per garantire un servizio ininterrotto, i nostri piani commerciali operano su base di abbonamento ricorrente.</value>
+    <value>Queste regole di cancellazione e non rimborsabilità si applicano alla cancellazione volontaria. Esse non escludono i rimedi per il nostro mancato rispetto nell'erogazione dei servizi concordati, non annullano gli impegni specifici contenuti in un contratto di servizio applicabile, né limitano i diritti che non possono essere esclusi ai sensi della legge vigente.</value>
   </data>
   <data name="To the maximum extent permitted by law, Aiursoft Limited shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits or revenues, whether incurred directly or indirectly, or any loss of data, use, goodwill, or other intangible losses, resulting from:" xml:space="preserve">
     <value>In misura massima consentita dalla legge, Aiursoft Limited non potrà essere ritenuta responsabile per danni indiretti, incidentali, speciali, conseguenti o punitivi, né per qualsiasi perdita di profitti o ricavi, sia direttamente che indirettamente, né per qualsiasi perdita di dati, uso, buona reputazione o altri danni intangibili, derivanti da:</value>
   </data>
   <data name="Use our Cloud-Hosted email services (Mailcow) to send unsolicited spam or conduct phishing campaigns. Violation of this rule will result in immediate account termination without refund." xml:space="preserve">
-    <value>Utilizzare i nostri servizi di posta elettronica ospitati in cloud (Mailcow) per inviare spam non sollecitato o condurre campagne di phishing. La violazione di questa regola comporterà la chiusura immediata dell&apos;account senza rimborso.</value>
+    <value>Utilizzare i nostri servizi di posta elettronica ospitati in cloud (Mailcow) per inviare spam non sollecitato o condurre campagne di phishing. La violazione di questa regola comporterà la chiusura immediata dell'account senza rimborso.</value>
   </data>
   <data name="Use the Services to conduct any illegal, fraudulent, or malicious activities." xml:space="preserve">
     <value>Utilizzare i Servizi per condurre attività illegali, fraudolente o malevole.</value>
   </data>
-  <data name="We do not provide refunds or credits for any partial-month subscription periods, or for user accounts that were provisioned but remained inactive." xml:space="preserve">
-    <value>Non forniamo rimborsi o crediti per periodi di sottoscrizione parziali, né per account utente che sono stati attivati ma sono rimasti inattivi.</value>
-  </data>
   <data name="We may revise these Terms from time to time to better reflect changes to the law, new regulatory requirements, or improvements made to our Services. If an update affects your use of the Services or your legal rights as a user of our Services, we’ll notify you prior to the update&apos;s effective date by sending an email to the account owner." xml:space="preserve">
-    <value>Possiamo aggiornare questi Termini di volta in volta per riflettere meglio i cambiamenti nella legge, nuove richieste regolatorie o miglioramenti apportati ai nostri Servizi. Se un aggiornamento influisce sul tuo utilizzo dei Servizi o sui tuoi diritti legali come utente dei Servizi, ti avviseremo prima della data di efficacia dell&apos;aggiornamento inviandoti un&apos;email all&apos;indirizzo del proprietario dell&apos;account.</value>
+    <value>Possiamo aggiornare questi Termini di volta in volta per riflettere meglio i cambiamenti nella legge, nuove richieste regolatorie o miglioramenti apportati ai nostri Servizi. Se un aggiornamento influisce sul tuo utilizzo dei Servizi o sui tuoi diritti legali come utente dei Servizi, ti avviseremo prima della data di efficacia dell'aggiornamento inviandoti un'email all'indirizzo del proprietario dell'account.</value>
   </data>
   <data name="We offer different tiers of deployment to suit your business needs:" xml:space="preserve">
     <value>Offriamo diverse tipologie di implementazione per soddisfare le esigenze del tuo business:</value>
@@ -205,22 +217,16 @@
     <value>Benvenuti su Aiursoft. Ci impegniamo a portare lo spirito del software open-source e gratuito a ogni azienda e individuo.</value>
   </data>
   <data name="What you are purchasing from Aiursoft is the hosting, automated deployment, maintenance, priority support, and enterprise integration of these tools." xml:space="preserve">
-    <value>Ciò che stai acquistando da Aiursoft è l&apos;hosting, il deployment automatizzato, la manutenzione, il supporto prioritario e l&apos;integrazione aziendale di questi strumenti.</value>
+    <value>Ciò che stai acquistando da Aiursoft è l'hosting, il deployment automatizzato, la manutenzione, il supporto prioritario e l'integrazione aziendale di questi strumenti.</value>
   </data>
   <data name="Where a plan includes 7×24 on-call support, this means incident intake and escalation. The service agreement defines incident severity, response targets, support channels, maintenance windows, and exclusions. It does not guarantee immediate resolution or uninterrupted availability." xml:space="preserve">
-    <value>Se un piano include un servizio di reperibilità 24 ore su 24, 7 giorni su 7, ciò significa che è possibile segnalare gli incidenti e richiederne l&apos;escalation. L&apos;accordo di servizio definisce i livelli di gravità degli incidenti, gli obiettivi di risposta, i canali di assistenza, le finestre di manutenzione e le esclusioni. Non garantisce una risoluzione immediata né la disponibilità ininterrotta.</value>
+    <value>Se un piano include un servizio di reperibilità 24 ore su 24, 7 giorni su 7, ciò significa che è possibile segnalare gli incidenti e richiederne l'escalation. L'accordo di servizio definisce i livelli di gravità degli incidenti, gli obiettivi di risposta, i canali di assistenza, le finestre di manutenzione e le esclusioni. Non garantisce una risoluzione immediata né la disponibilità ininterrotta.</value>
   </data>
   <data name="You agree not to misuse the Services or help anyone else to do so. You must not:" xml:space="preserve">
     <value>Accetti di non utilizzare in modo improprio i Servizi o di aiutare chiunque altro a farlo. Non devi:</value>
   </data>
-  <data name="You may cancel your subscription at any time through your Aiursoft Billing Dashboard or by contacting our support team." xml:space="preserve">
-    <value>È possibile annullare in qualsiasi momento la propria sottoscrizione tramite il pannello di gestione fatturazione Aiursoft o contattando il nostro team di supporto.</value>
-  </data>
   <data name="Your access to or use of or inability to access or use the Services." xml:space="preserve">
-    <value>Il tuo accesso o utilizzo o l&apos;impossibilità di accedere o utilizzare i Servizi.</value>
-  </data>
-  <data name="Your subscription will automatically renew at the end of each billing cycle (monthly or annually) unless you cancel it prior to the renewal date. You authorize us (via Stripe) to charge the applicable subscription fees to your payment method on file." xml:space="preserve">
-    <value>La tua sottoscrizione si rinnoverà automaticamente alla fine di ogni ciclo di fatturazione (mensile o annuale), a meno che tu non la annulli prima della data di rinnovo. Autorizzi noi (tramite Stripe) a addebitare le relative spese di sottoscrizione al tuo metodo di pagamento registrato.</value>
+    <value>Il tuo accesso o utilizzo o l'impossibilità di accedere o utilizzare i Servizi.</value>
   </data>
 
 </root>

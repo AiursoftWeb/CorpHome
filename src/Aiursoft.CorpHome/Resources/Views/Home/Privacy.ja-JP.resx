@@ -48,6 +48,9 @@
   <data name="Account Information:" xml:space="preserve">
     <value>アカウント情報：</value>
   </data>
+  <data name="Acts as our Merchant of Record for online retail purchases (such as AnduinOS 2 Pro), handling checkout, tax calculation, fraud prevention, and payment processing under Paddle&apos;s Privacy Policy." xml:space="preserve">
+    <value>オンラインでの個人向け購入（AnduinOS 2 Pro など）における当社の Merchant of Record として、Paddle のプライバシーポリシーに基づき決済、税金計算、不正防止および支払処理を行います。</value>
+  </data>
   <data name="Aiursoft Privacy Policy" xml:space="preserve">
     <value>Aiursoft プライバシーポリシー</value>
   </data>
@@ -63,6 +66,9 @@
   <data name="Certain standalone products and services operated by AIURSOFT LIMITED (such as AnduinOS and its licensing portal) publish their own dedicated privacy policies, which govern those products to the extent of any difference." xml:space="preserve">
     <value>AIURSOFT LIMITEDが運営する一部の独立した製品およびサービス（AnduinOSやそのライセンスポータルなど）には個別のプライバシーポリシーが公開されており、内容に差異がある場合は当該製品についてはその専用ポリシーが優先して適用されます。</value>
   </data>
+  <data name="Cloud infrastructure providers used to host our official websites, core online services, and cloud-hosted (Aiursoft Substratum Core) client environments." xml:space="preserve">
+    <value>当社の公式ウェブサイト、主要なオンラインサービス、およびクラウドホスト型（Aiursoft Substratum Core）顧客環境をホストするためのクラウドインフラストラクチャ提供事業者。</value>
+  </data>
   <data name="Cloudflare, Inc.:" xml:space="preserve">
     <value>Cloudflare, Inc.：</value>
   </data>
@@ -75,17 +81,14 @@
   <data name="Company Entity: AIURSOFT LIMITED (Hong Kong)" xml:space="preserve">
     <value>会社エンティティ: AIURSOFT LIMITED (香港)</value>
   </data>
-  <data name="Crucially, AIURSOFT LIMITED does not collect, process, or store your full credit card numbers or sensitive financial instruments on our servers. All payment transactions are securely handled by our PCI-DSS compliant third-party payment processor, Stripe, Inc. We only receive and retain non-sensitive billing information from Stripe, such as your billing address, subscription status, and the last four digits of your payment card, strictly for the purposes of issuing invoices, managing your active subscriptions, and complying with financial record-keeping laws." xml:space="preserve">
-    <value>重要なのは、AIURSOFT LIMITEDは、お客様の完全なクレジットカード番号や機密性の高い金融機関の情報をサーバー上に収集、処理、または保存しないということです。すべての決済取引は、PCI-DSS準拠の第三者決済プロセッサであるStripe, Inc.によって安全に処理されます。当社は、お客様の請求先住所、購読状況、および決済カードの下4桁など、非機密性の高い請求情報のみをStripeから受け取り、保持します。これは請求書の発行、有効な購読の管理、および財務記録保存法の遵守という目的にのみ使用されます。</value>
+  <data name="Crucially, AIURSOFT LIMITED does not collect, process, or store your full payment card numbers or sensitive financial credentials on our servers. For online retail purchases (such as AnduinOS 2 Pro), checkout and payment processing are handled by Paddle (Paddle.com Market Limited or the applicable Paddle entity shown at checkout) as our Merchant of Record; Paddle shares only non-sensitive order and fulfillment metadata with us—such as your order reference, buyer name and email address, billing country, transaction status, amounts, and refund or dispute events. For enterprise and B2B contracts billed via invoice or bank transfer, we retain standard corporate billing and accounting records strictly for invoicing, service delivery, and complying with financial record-keeping laws." xml:space="preserve">
+    <value>重要な点として、AIURSOFT LIMITED はお客様の完全なクレジットカード番号や機密性の高い金融認証情報を自社サーバー上で収集、処理または保存しません。オンラインでの個人向け購入（AnduinOS 2 Pro など）では、Merchant of Record である Paddle（Paddle.com Market Limited または決済画面に表示される該当の Paddle 法人）が決済処理を行い、Paddle からは注文番号、購入者の氏名・メールアドレス、請求先国、取引ステータス、金額、返金・異議申立てイベントなどの非機密な注文・履行メタデータのみが共有されます。請求書払いまたは銀行振込による法人・B2B 契約については、請求書発行、サービス提供および会計帳簿保存法令の遵守のみを目的として標準的な法人請求・会計記録を保持します。</value>
   </data>
   <data name="During Active Subscription:" xml:space="preserve">
     <value>有効な契約中の場合:</value>
   </data>
   <data name="Email:" xml:space="preserve">
     <value>メール:</value>
-  </data>
-  <data name="Exclusively for secure payment processing and subscription management." xml:space="preserve">
-    <value>決済処理およびサブスクリプション管理のための専用</value>
   </data>
   <data name="For Cloud-Hosted Plans (e.g., Aiursoft Substrate S1 Core):" xml:space="preserve">
     <value>クラウドホストプラン用 (例: Aiursoft Substrate S1 Core):</value>
@@ -105,9 +108,6 @@
   <data name="For on-premise deployments, cancellation simply terminates our support and update services. Your data remains entirely intact on your own servers, under your complete control." xml:space="preserve">
     <value>オンプレミス展開の場合、キャンセルによりサポートおよび更新サービスが単に終了します。データはお客様のサーバー上に完全に保持され、お客様の完全なコントロール下にあります。</value>
   </data>
-  <data name="For provisioning the underlying high-performance cloud infrastructure that powers our official websites and Cloud-Hosted (S1 Core) client instances." xml:space="preserve">
-    <value>当社の公式ウェブサイトおよびクラウドホスト型 (S1 Core) クライアントインスタンスを支える基盤となる高性能クラウドインフラストラクチャのプロビジョニングのため。</value>
-  </data>
   <data name="For services deployed on your servers or private cloud, you control the infrastructure and access permissions. Aiursoft accesses these systems only within the authorization you grant for deployment, maintenance, or support. You can revoke that access. Separately selected hosted services remain subject to the cloud-hosted terms." xml:space="preserve">
     <value>お客様のサーバーまたはプライベートクラウドに導入されたサービスについては、インフラストラクチャとアクセス権限をお客様が管理します。Aiursoftは、導入、保守、またはサポートのためにお客様から許可された範囲内でのみ、これらのシステムにアクセスします。お客様はそのアクセス許可を取り消すことができます。別途選択されたホステッドサービスには、引き続きクラウドホステッドサービスの規約が適用されます。</value>
   </data>
@@ -120,8 +120,8 @@
   <data name="In accordance with global privacy standards, including the principles outlined in regulations such as the GDPR and the Hong Kong Personal Data (Privacy) Ordinance (PDPO), you possess the following rights regarding your personal data held by Aiursoft:" xml:space="preserve">
     <value>グローバルなプライバシー基準、特にGDPRおよび香港個人データ（プライバシー）条例（PDPO）に記載された原則に従って、Aiursoftが保有するあなたの個人データに関して、以下の権利がございます。</value>
   </data>
-  <data name="Last Updated: December 2026" xml:space="preserve">
-    <value>最終更新日：2026年12月</value>
+  <data name="Last Updated: December 29, 2026" xml:space="preserve">
+    <value>最終更新日：2026年12月29日</value>
   </data>
   <data name="Last Updated: March 2026" xml:space="preserve">
     <value>最終更新日: 2026年3月</value>
@@ -140,6 +140,9 @@
   </data>
   <data name="Our software solutions are designed without concealed telemetry, advertising trackers, or behavioral profiling mechanisms." xml:space="preserve">
     <value>私たちのソフトウェアソリューションは、隠れたテレメトリ、広告トラッカー、または行動プロファイリングメカニズムを含んで設計されていません。</value>
+  </data>
+  <data name="Paddle (Paddle.com Market Limited and affiliated entities):" xml:space="preserve">
+    <value>Paddle（Paddle.com Market Limited および関連法人）：</value>
   </data>
   <data name="Product-Specific Policies:" xml:space="preserve">
     <value>製品固有のポリシー：</value>
@@ -162,9 +165,6 @@
   <data name="Strict Prohibition on AI Training:" xml:space="preserve">
     <value>AI学習への厳格な禁止</value>
   </data>
-  <data name="Stripe, Inc.:" xml:space="preserve">
-    <value>Stripe, Inc.:</value>
-  </data>
   <data name="Technical and Diagnostic Data:" xml:space="preserve">
     <value>技術的および診断データ：</value>
   </data>
@@ -183,8 +183,8 @@
   <data name="To facilitate our business relationship and manage your subscriptions, we collect the following limited categories of information:" xml:space="preserve">
     <value>ビジネス関係を円滑にし、サブスクリプションを管理するために、以下の限定されたカテゴリの情報を収集しています：</value>
   </data>
-  <data name="To facilitate subscription billing and process payments securely via Stripe." xml:space="preserve">
-    <value>サブスクリプションの請求を容易にし、Stripeを介して安全に支払いを処理する。</value>
+  <data name="To issue enterprise invoices, fulfill online orders processed through our Merchant of Record (Paddle), manage active service agreements, and comply with financial and tax record-keeping obligations." xml:space="preserve">
+    <value>法人向け請求書の発行、Merchant of Record（Paddle）を通じて処理されたオンライン注文の履行、有効なサービス契約の管理、および会計・税務上の記録保存義務の履行のため。</value>
   </data>
   <data name="To send you critical system notifications (such as scheduled maintenance alerts or downtime warnings), billing receipts, and responses to your technical support inquiries." xml:space="preserve">
     <value>重要なシステム通知（スケジュールされたメンテナンスのアラートやダウンタイムの警告など）、請求書、および技術サポートへのお問い合わせへの返信を送信します。</value>
@@ -198,8 +198,8 @@
   <data name="Upon Cancellation (On-Premise Plans):" xml:space="preserve">
     <value>キャンセル時（オンプレミスプラン）：</value>
   </data>
-  <data name="Voxihost:" xml:space="preserve">
-    <value>Voxihost:</value>
+  <data name="Vultr &amp; VoxiHost:" xml:space="preserve">
+    <value>Vultr および VoxiHost：</value>
   </data>
   <data name="We are unequivocally committed to the following principles:" xml:space="preserve">
     <value>私たちは以下の原則に断固としてコミットしています：</value>

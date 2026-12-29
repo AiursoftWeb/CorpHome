@@ -48,6 +48,9 @@
   <data name="Account Information:" xml:space="preserve">
     <value>Πληροφορίες Λογαριασμού:</value>
   </data>
+  <data name="Acts as our Merchant of Record for online retail purchases (such as AnduinOS 2 Pro), handling checkout, tax calculation, fraud prevention, and payment processing under Paddle&apos;s Privacy Policy." xml:space="preserve">
+    <value>Ενεργεί ως Merchant of Record για διαδικτυακές λιανικές αγορές (όπως το AnduinOS 2 Pro), διαχειριζόμενη την ολοκλήρωση αγοράς, τον υπολογισμό φόρων, την πρόληψη απάτης και την επεξεργασία πληρωμών βάσει της Πολιτικής Απορρήτου της Paddle.</value>
+  </data>
   <data name="Aiursoft Privacy Policy" xml:space="preserve">
     <value>Πολιτική Απορρήτου Aiursoft</value>
   </data>
@@ -63,6 +66,9 @@
   <data name="Certain standalone products and services operated by AIURSOFT LIMITED (such as AnduinOS and its licensing portal) publish their own dedicated privacy policies, which govern those products to the extent of any difference." xml:space="preserve">
     <value>Ορισμένα αυτόνομα προϊόντα και υπηρεσίες που λειτουργούν από την AIURSOFT LIMITED (όπως το AnduinOS και το portal αδειοδότησής του) δημοσιεύουν τις δικές τους ειδικές πολιτικές απορρήτου, οι οποίες διέπουν τα εν λόγω προϊόντα στο μέτρο οποιασδήποτε απόκλισης.</value>
   </data>
+  <data name="Cloud infrastructure providers used to host our official websites, core online services, and cloud-hosted (Aiursoft Substratum Core) client environments." xml:space="preserve">
+    <value>Πάροχοι υποδομής cloud που χρησιμοποιούνται για τη φιλοξενία των επίσημων ιστότοπων, των βασικών διαδικτυακών υπηρεσιών μας και των cloud-hosted περιβαλλόντων πελατών (Aiursoft Substratum Core).</value>
+  </data>
   <data name="Cloudflare, Inc.:" xml:space="preserve">
     <value>Cloudflare, Inc.:</value>
   </data>
@@ -75,17 +81,14 @@
   <data name="Company Entity: AIURSOFT LIMITED (Hong Kong)" xml:space="preserve">
     <value>Νομικό Πρόσωπο Εταιρείας: AIURSOFT LIMITED (Hong Kong)</value>
   </data>
-  <data name="Crucially, AIURSOFT LIMITED does not collect, process, or store your full credit card numbers or sensitive financial instruments on our servers. All payment transactions are securely handled by our PCI-DSS compliant third-party payment processor, Stripe, Inc. We only receive and retain non-sensitive billing information from Stripe, such as your billing address, subscription status, and the last four digits of your payment card, strictly for the purposes of issuing invoices, managing your active subscriptions, and complying with financial record-keeping laws." xml:space="preserve">
-    <value>Κρίσιμα, η AIURSOFT LIMITED δεν συλλέγει, επεξεργάζεται ή αποθηκεύει τους πλήρεις αριθμούς πιστωτικής σας κάρτας ή ευαίσθητα οικονομικά μέσα στους διακομιστές μας. Όλες οι συναλλαγές πληρωμών διαχειρίζονται με ασφάλεια από τον συμμορφούμενο με το PCI-DSS εξωτερικό μας επεξεργαστή πληρωμών, τη Stripe, Inc. Παραλαμβάνουμε και διατηρούμε μόνο μη ευαίσθητα στοιχεία χρέωσης από τη Stripe, όπως τη διεύθυνση χρέωσής σας, την κατάσταση συνδρομής σας και τους τελευταίους τέσσερις αριθμούς της κάρτας πληρωμής σας, αποκλειστικά για τους σκοπούς έκδοσης τιμολογίων, διαχείρισης των ενεργών συνδρομών σας και συμμόρφωσης με τους νόμους για τη διατήρηση οικονομικών αρχείων.</value>
+  <data name="Crucially, AIURSOFT LIMITED does not collect, process, or store your full payment card numbers or sensitive financial credentials on our servers. For online retail purchases (such as AnduinOS 2 Pro), checkout and payment processing are handled by Paddle (Paddle.com Market Limited or the applicable Paddle entity shown at checkout) as our Merchant of Record; Paddle shares only non-sensitive order and fulfillment metadata with us—such as your order reference, buyer name and email address, billing country, transaction status, amounts, and refund or dispute events. For enterprise and B2B contracts billed via invoice or bank transfer, we retain standard corporate billing and accounting records strictly for invoicing, service delivery, and complying with financial record-keeping laws." xml:space="preserve">
+    <value>Είναι κρίσιμο ότι η AIURSOFT LIMITED δεν συλλέγει, δεν επεξεργάζεται και δεν αποθηκεύει πλήρεις αριθμούς καρτών πληρωμής ή ευαίσθητα οικονομικά διαπιστευτήρια στους διακομιστές της. Για διαδικτυακές λιανικές αγορές (όπως το AnduinOS 2 Pro), την ολοκλήρωση αγοράς και την επεξεργασία πληρωμών αναλαμβάνει η Paddle (Paddle.com Market Limited ή η αρμόδια οντότητα Paddle που εμφανίζεται κατά την πληρωμή) ως Merchant of Record· η Paddle μοιράζεται μαζί μας μόνο μη ευαίσθητα μεταδεδομένα παραγγελίας και εκτέλεσης, όπως κωδικό παραγγελίας, όνομα και email αγοραστή, χώρα χρέωσης, κατάσταση συναλλαγής, ποσά και συμβάντα επιστροφής χρημάτων ή αμφισβήτησης. Για εταιρικές συμβάσεις και συμβάσεις B2B που τιμολογούνται με τιμολόγιο ή τραπεζικό έμβασμα, διατηρούμε τα συνήθη εταιρικά λογιστικά και τιμολογιακά αρχεία αποκλειστικά για τιμολόγηση, παροχή υπηρεσιών και συμμόρφωση με τη νομοθεσία τήρησης οικονομικών αρχείων.</value>
   </data>
   <data name="During Active Subscription:" xml:space="preserve">
     <value>Κατά τη διάρκεια ενεργής συνδρομής:</value>
   </data>
   <data name="Email:" xml:space="preserve">
     <value>Ηλεκτρονικό ταχυδρομείο:</value>
-  </data>
-  <data name="Exclusively for secure payment processing and subscription management." xml:space="preserve">
-    <value>Αποκλειστικά για την ασφαλή επεξεργασία πληρωμών και τη διαχείριση συνδρομών.</value>
   </data>
   <data name="For Cloud-Hosted Plans (e.g., Aiursoft Substrate S1 Core):" xml:space="preserve">
     <value>Για Σχεδιασμούς Φιλοξενίας στο Cloud (π.χ., Aiursoft Substrate S1 Core):</value>
@@ -105,9 +108,6 @@
   <data name="For on-premise deployments, cancellation simply terminates our support and update services. Your data remains entirely intact on your own servers, under your complete control." xml:space="preserve">
     <value>Για τις τοπικές εγκαταστάσεις (on-premise), η ακύρωση απλώς τερματίζει τις υπηρεσίες υποστήριξης και ενημέρωσής μας. Τα δεδομένα σας παραμένουν πλήρως άθικτα στους δικούς σας διακομιστές, υπό την πλήρη έλεγχό σας.</value>
   </data>
-  <data name="For provisioning the underlying high-performance cloud infrastructure that powers our official websites and Cloud-Hosted (S1 Core) client instances." xml:space="preserve">
-    <value>Για τη διαχείριση της υποκείμενης υποδομής cloud υψηλών επιδόσεων που τροφοδοτεί τις επίσημες ιστοσελίδες μας και τις πελατικές στιγμιότυπα Cloud-Hosted (S1 Core).</value>
-  </data>
   <data name="For services deployed on your servers or private cloud, you control the infrastructure and access permissions. Aiursoft accesses these systems only within the authorization you grant for deployment, maintenance, or support. You can revoke that access. Separately selected hosted services remain subject to the cloud-hosted terms." xml:space="preserve">
     <value>Για υπηρεσίες που αναπτύσσονται στους διακομιστές σας ή σε ιδιωτικό νέφος, εσείς ελέγχετε την υποδομή και τα δικαιώματα πρόσβασης. Η Aiursoft αποκτά πρόσβαση σε αυτά τα συστήματα μόνο στο πλαίσιο της εξουσιοδότησης που της παρέχετε για την ανάπτυξη, τη συντήρηση ή την υποστήριξη. Μπορείτε να ανακαλέσετε αυτή την πρόσβαση. Οι υπηρεσίες φιλοξενίας που επιλέγονται ξεχωριστά εξακολουθούν να διέπονται από τους όρους φιλοξενίας στο νέφος.</value>
   </data>
@@ -120,8 +120,8 @@
   <data name="In accordance with global privacy standards, including the principles outlined in regulations such as the GDPR and the Hong Kong Personal Data (Privacy) Ordinance (PDPO), you possess the following rights regarding your personal data held by Aiursoft:" xml:space="preserve">
     <value>Συμμόρφως με τα παγκόσμια πρότυπα προστασίας των προσωπικών δεδομένων, συμπεριλαμβανομένων των αρχών που καθορίζονται σε κανονισμούς όπως ο Γενικός Κανονισμός Προστασίας Δεδομένων (GDPR) και ο Νόμος περί Προστασίας Προσωπικών Δεδομένων (Προστασία) της Χονγκ Κονγκ (PDPO), έχετε τα εξής δικαιώματα σχετικά με τα προσωπικά σας δεδομένα που κατέχει η Aiursoft:</value>
   </data>
-  <data name="Last Updated: December 2026" xml:space="preserve">
-    <value>Τελευταία ενημέρωση: Δεκέμβριος 2026</value>
+  <data name="Last Updated: December 29, 2026" xml:space="preserve">
+    <value>Τελευταία ενημέρωση: 29 Δεκεμβρίου 2026</value>
   </data>
   <data name="Last Updated: March 2026" xml:space="preserve">
     <value>Τελευταία Ενημέρωση: Μάρτιος 2026</value>
@@ -140,6 +140,9 @@
   </data>
   <data name="Our software solutions are designed without concealed telemetry, advertising trackers, or behavioral profiling mechanisms." xml:space="preserve">
     <value>Οι λύσεις λογισμικού μας σχεδιάστηκαν χωρίς κρυφές τηλεμετρίες, παρακολουθητές διαφημίσεων ή μηχανισμούς προφίλ συμπεριφοράς.</value>
+  </data>
+  <data name="Paddle (Paddle.com Market Limited and affiliated entities):" xml:space="preserve">
+    <value>Paddle (Paddle.com Market Limited και συνδεδεμένες οντότητες):</value>
   </data>
   <data name="Product-Specific Policies:" xml:space="preserve">
     <value>Πολιτικές ανά προϊόν:</value>
@@ -162,9 +165,6 @@
   <data name="Strict Prohibition on AI Training:" xml:space="preserve">
     <value>Αυστηρή Απαγόρευση Εκπαίδευσης Τεχνητής Νοημοσύνης:</value>
   </data>
-  <data name="Stripe, Inc.:" xml:space="preserve">
-    <value>Stripe, Inc.:</value>
-  </data>
   <data name="Technical and Diagnostic Data:" xml:space="preserve">
     <value>Τεχνικά και Διαγνωστικά Δεδομένα:</value>
   </data>
@@ -183,8 +183,8 @@
   <data name="To facilitate our business relationship and manage your subscriptions, we collect the following limited categories of information:" xml:space="preserve">
     <value>Για να διευκολύνουμε τη συνεργασία μας και να διαχειριστούμε τις συνδρομές σας, συλλέγουμε τις εξής περιορισμένες κατηγορίες πληροφοριών:</value>
   </data>
-  <data name="To facilitate subscription billing and process payments securely via Stripe." xml:space="preserve">
-    <value>Για να διευκολυνθεί η χρέωση συνδρομής και η ασφαλή επεξεργασία πληρωμών μέσω του Stripe.</value>
+  <data name="To issue enterprise invoices, fulfill online orders processed through our Merchant of Record (Paddle), manage active service agreements, and comply with financial and tax record-keeping obligations." xml:space="preserve">
+    <value>Για την έκδοση εταιρικών τιμολογίων, την εκτέλεση διαδικτυακών παραγγελιών μέσω της Paddle ως Merchant of Record, τη διαχείριση ενεργών συμβάσεων παροχής υπηρεσιών και τη συμμόρφωση με φορολογικές και λογιστικές υποχρεώσεις τήρησης αρχείων.</value>
   </data>
   <data name="To send you critical system notifications (such as scheduled maintenance alerts or downtime warnings), billing receipts, and responses to your technical support inquiries." xml:space="preserve">
     <value>Για να σας στέλνουμε κρίσιμες ειδοποιήσεις συστήματος (όπως ειδοποιήσεις προγραμματισμένης συντήρησης ή προειδοποιήσεις διακοπής λειτουργίας), αποδείξεις χρέωσης και απαντήσεις στα αιτήματά σας για τεχνική υποστήριξη.</value>
@@ -198,8 +198,8 @@
   <data name="Upon Cancellation (On-Premise Plans):" xml:space="preserve">
     <value>Κατά την Ακύρωση (Σχέδια On-Premise):</value>
   </data>
-  <data name="Voxihost:" xml:space="preserve">
-    <value>Voxihost:</value>
+  <data name="Vultr &amp; VoxiHost:" xml:space="preserve">
+    <value>Vultr &amp; VoxiHost:</value>
   </data>
   <data name="We are unequivocally committed to the following principles:" xml:space="preserve">
     <value>Είμαστε αδιαμφισβήτητα δεσμευμένοι με τις παρακάτω αρχές:</value>

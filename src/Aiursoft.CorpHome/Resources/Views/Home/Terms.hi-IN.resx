@@ -63,12 +63,6 @@
   <data name="Aiursoft software, including deployment scripts and Template orchestration code, is provided under its published open-source licenses. Copyright ownership does not restrict the rights granted by those licenses. Third-party software retains its respective licenses. Aiursoft names, logos, and branding are separate from software licensing; modified distributions must not be presented as official products." xml:space="preserve">
     <value>Aiursoft सॉफ़्टवेयर, जिसमें परिनियोजन स्क्रिप्ट और Template ऑर्केस्ट्रेशन कोड शामिल हैं, उसके प्रकाशित ओपन-सोर्स लाइसेंसों के अंतर्गत उपलब्ध कराया जाता है। कॉपीराइट का स्वामित्व उन लाइसेंसों द्वारा दिए गए अधिकारों को सीमित नहीं करता। तृतीय-पक्ष सॉफ़्टवेयर अपने-अपने लाइसेंसों के अधीन रहता है। Aiursoft के नाम, लोगो और ब्रांडिंग सॉफ़्टवेयर लाइसेंसिंग से अलग हैं; संशोधित वितरणों को आधिकारिक उत्पादों के रूप में प्रस्तुत नहीं किया जाना चाहिए।</value>
   </data>
-  <data name="All fees are exclusive of applicable taxes, levies, or duties imposed by taxing authorities, and you shall be responsible for payment of all such taxes." xml:space="preserve">
-    <value>सभी शुल्कों में कर प्राधिकरणों द्वारा लगाए गए लागू कर, उद्ग्रहण या शुल्क शामिल नहीं हैं, और ऐसे सभी करों के भुगतान की जिम्मेदारी आपकी होगी।</value>
-  </data>
-  <data name="All payments are securely processed by our third-party payment gateway, Stripe. Aiursoft does not collect, process, or store your full credit card information on our servers." xml:space="preserve">
-    <value>सभी भुगतान हमारे तीसरे पक्ष के भुगतान गेटवे, Stripe द्वारा सुरक्षित रूप से प्रसंस्कृत किए जाते हैं। Aiursoft अपने सर्वरों पर आपकी पूर्ण क्रेडिट कार्ड जानकारी एकत्र, प्रसंस्कृत या संग्रहीत नहीं करता है।</value>
-  </data>
   <data name="An isolated deployment requires local packages, models, identity services, and other dependencies. Hosted email, cloud management, and external model APIs require connectivity and are outside the isolated environment. These services and their data flows must be agreed before activation." xml:space="preserve">
     <value>एक पृथक परिनियोजन के लिए स्थानीय पैकेज, मॉडल, पहचान सेवाएँ और अन्य निर्भरताएँ आवश्यक हैं। होस्ट की गई ईमेल सेवा, क्लाउड प्रबंधन और बाहरी मॉडल API के लिए कनेक्टिविटी आवश्यक है और ये पृथक परिवेश के दायरे से बाहर हैं। इन सेवाओं और इनके डेटा प्रवाहों पर सक्रियण से पहले सहमति होनी चाहिए।</value>
   </data>
@@ -78,11 +72,14 @@
   <data name="Attempt to bypass or compromise any security measure implemented by Aiursoft on Cloud-Hosted plans." xml:space="preserve">
     <value>Aiursoft द्वारा Cloud-Hosted प्लान्स पर लागू की गई किसी भी सुरक्षा उपाय को बायपास करने या धोखा देने की कोशिश न करें।</value>
   </data>
-  <data name="Automatic Renewal:" xml:space="preserve">
-    <value>स्वतः नवीकरण:</value>
+  <data name="Billing and payment terms depend on the product or service you purchase:" xml:space="preserve">
+    <value>बिलिंग और भुगतान की शर्तें आपके द्वारा खरीदे गए उत्पाद या सेवा पर निर्भर करती हैं:</value>
   </data>
   <data name="Certain features, such as offline AI Knowledge Base construction or hardware-based Zero Trust authentication, may require physical hardware (e.g., NVIDIA GPUs, YubiKeys). Unless explicitly stated in a custom enterprise contract, you are responsible for procuring this hardware directly from the respective manufacturers. Aiursoft acts solely as the software integration provider." xml:space="preserve">
     <value>कुछ विशेषताएं, जैसे कि ऑफ़लाइन एआई ज्ञान आधार निर्माण या हार्डवेयर-आधारित जीरो ट्रस्ट प्रमाणीकरण, शारीरिक हार्डवेयर (जैसे, NVIDIA GPUs, YubiKeys) की आवश्यकता हो सकती हैं। जब तक कि एक कस्टम उद्योग अनुबंध में स्पष्ट रूप से नहीं कहा गया है, आपको इस हार्डवेयर को संबंधित निर्माताओं से सीधे खरीदने की जिम्मेदारी है। Aiursoft केवल सॉफ़्टवेयर एकीकरण प्रदाता के रूप में कार्य करता है।</value>
+  </data>
+  <data name="Certain standalone products and services operated by AIURSOFT LIMITED—such as AnduinOS and AnduinOS 2 Pro—are governed by their own dedicated Terms of Service and Refund Policy, which prevail for those products to the extent of any difference." xml:space="preserve">
+    <value>AIURSOFT LIMITED द्वारा संचालित कुछ स्वतंत्र उत्पाद और सेवाएँ—जैसे AnduinOS और AnduinOS 2 Pro—अपनी समर्पित सेवा की शर्तों और धनवापसी नीति द्वारा शासित होते हैं, जो किसी भी अंतर की स्थिति में उन उत्पादों के लिए प्रभावी होती हैं।</value>
   </data>
   <data name="Cloud-Hosted Plans (e.g., Core):" xml:space="preserve">
     <value>क्लाउड-होस्टेड योजनाएँ (उदाहरण के लिए, Core):</value>
@@ -102,17 +99,32 @@
   <data name="Email:" xml:space="preserve">
     <value>ईमेल:</value>
   </data>
+  <data name="Enterprise Subscription Billing:" xml:space="preserve">
+    <value>एंटरप्राइज़ सदस्यता बिलिंग:</value>
+  </data>
   <data name="Enterprise services do not automatically extend an operating-system release&apos;s published security-update lifecycle. AnduinOS 2.0 standard support ends in April 2031. Your service agreement specifies included systems, supported devices, management integrations, maintenance responsibilities, and service duration." xml:space="preserve">
     <value>एंटरप्राइज़ सेवाएँ किसी ऑपरेटिंग सिस्टम रिलीज़ की प्रकाशित सुरक्षा अपडेट अवधि को अपने-आप नहीं बढ़ाती हैं। AnduinOS 2.0 के लिए मानक समर्थन अप्रैल 2031 में समाप्त होगा। आपके सेवा समझौते में शामिल सिस्टम, समर्थित डिवाइस, प्रबंधन एकीकरण, रखरखाव की ज़िम्मेदारियाँ और सेवा की अवधि निर्दिष्ट हैं।</value>
   </data>
   <data name="For On-Premise plans requiring a One-Time Setup Fee, this fee covers the manual labor of our architects (e.g., network configuration, Docker deployment, Yubikey integration). Setup fees are strictly non-refundable once the deployment and configuration process has commenced." xml:space="preserve">
     <value>उन On-Premise योजनाओं के लिए जिनमें एकमुश्त सेटअप शुल्क (One-Time Setup Fee) आवश्यक है, यह शुल्क हमारे आर्किटेक्ट्स के मैनुअल कार्य (जैसे नेटवर्क कॉन्फ़िगरेशन, Docker डिप्लॉयमेंट, Yubikey एकीकरण) को कवर करता है। डिप्लॉयमेंट और कॉन्फ़िगरेशन प्रक्रिया शुरू होने के बाद सेटअप शुल्क सख्ती से गैर-वापसी योग्य होते हैं।</value>
   </data>
-  <data name="How to Cancel:" xml:space="preserve">
-    <value>कैसे रद्द करें:</value>
+  <data name="For enterprise subscription plans, we do not provide pro-rated refunds or credits for partial billing periods, or for user accounts that were provisioned but remained inactive, except as required by applicable law or stated in your service agreement." xml:space="preserve">
+    <value>एंटरप्राइज़ सदस्यता योजनाओं के लिए हम आंशिक बिलिंग अवधि या बनाए गए किंतु निष्क्रिय उपयोगकर्ता खातों के लिए आनुपातिक धनवापसी या क्रेडिट प्रदान नहीं करते, सिवाय इसके कि लागू कानून द्वारा आवश्यक हो या आपके सेवा अनुबंध में निर्दिष्ट हो।</value>
   </data>
-  <data name="If you cancel your subscription, the cancellation will take effect at the end of your current paid billing cycle. You will retain full access to the Services until that cycle concludes." xml:space="preserve">
-    <value>यदि आप अपनी सदस्यता रद्द करते हैं, तो रद्दीकरण आपके वर्तमान भुगतान किए गए बिलिंग चक्र के अंत में प्रभावी होगा। आप उस चक्र के समाप्त होने तक सेवाओं की पूर्ण पहुंच बनाए रखेंगे।</value>
+  <data name="For enterprise subscriptions, you may cancel by notifying our team in writing in accordance with your service agreement. For online purchases processed through Paddle (such as AnduinOS 2 Pro), cancellations, statutory withdrawals, and refund requests are handled under Paddle&apos;s Refund Policy and Buyer Terms via the &quot;Manage transaction&quot; link in your Paddle receipt email or through the Paddle buyer portal." xml:space="preserve">
+    <value>एंटरप्राइज़ सदस्यताओं के लिए आप अपने सेवा अनुबंध के अनुसार हमारी टीम को लिखित सूचना देकर सदस्यता रद्द कर सकते हैं। Paddle के माध्यम से संसाधित ऑनलाइन खरीदारी (जैसे AnduinOS 2 Pro) के लिए रद्दीकरण, वैधानिक वापसी अधिकार और धनवापसी अनुरोध Paddle की रसीद ईमेल में दिए "Manage transaction" लिंक या Paddle बायर पोर्टल के माध्यम से Paddle की धनवापसी नीति और क्रेता शर्तों के तहत संभाले जाते हैं।</value>
+  </data>
+  <data name="For hosted or managed enterprise subscription plans (such as Aiursoft Substratum), fees are calculated based on the scope and active user count specified in your service agreement or order form." xml:space="preserve">
+    <value>होस्टेड या प्रबंधित एंटरप्राइज़ सदस्यता योजनाओं (जैसे Aiursoft Substratum) के लिए शुल्क की गणना आपके सेवा अनुबंध या ऑर्डर फ़ॉर्म में निर्दिष्ट कार्यक्षेत्र और सक्रिय उपयोगकर्ताओं की संख्या के आधार पर की जाती है।</value>
+  </data>
+  <data name="For online retail purchases (such as AnduinOS 2 Pro), checkout, tax calculation, and payment processing are handled by Paddle (Paddle.com Market Limited or the applicable Paddle entity shown at checkout) acting as our Merchant of Record. For enterprise subscriptions, custom deployments, and B2B contracts, payments are settled by invoice, bank transfer, or another payment method specified in your commercial agreement. AIURSOFT LIMITED does not collect, process, or store your full payment card information on our servers." xml:space="preserve">
+    <value>ऑनलाइन रिटेल खरीदारी (जैसे AnduinOS 2 Pro) के लिए चेकआउट, कर गणना और भुगतान प्रसंस्करण हमारे Merchant of Record के रूप में Paddle (Paddle.com Market Limited या चेकआउट के समय प्रदर्शित संबंधित Paddle इकाई) द्वारा किया जाता है। एंटरप्राइज़ सदस्यताओं, कस्टम परिनियोजन और B2B अनुबंधों के लिए भुगतान चालान, बैंक ट्रांसफर या आपके वाणिज्यिक अनुबंध में निर्दिष्ट किसी अन्य विधि से निपटाया जाता है। AIURSOFT LIMITED अपने सर्वर पर आपके पूर्ण भुगतान कार्ड विवरण एकत्र, संसाधित या संग्रहीत नहीं करता है।</value>
+  </data>
+  <data name="How to Cancel or Request a Refund:" xml:space="preserve">
+    <value>रद्द करने या धनवापसी का अनुरोध करने का तरीका:</value>
+  </data>
+  <data name="If you cancel an enterprise subscription, the cancellation takes effect at the end of your current paid billing cycle unless otherwise agreed in writing. You will retain full access to the Services until that cycle concludes." xml:space="preserve">
+    <value>यदि आप कोई एंटरप्राइज़ सदस्यता रद्द करते हैं, तो लिखित में अन्यथा सहमत न होने तक रद्दीकरण आपके वर्तमान भुगतान किए गए बिलिंग चक्र के अंत में प्रभावी होगा। उस चक्र के समाप्त होने तक आपकी सेवाओं तक पूर्ण पहुँच बनी रहेगी।</value>
   </data>
   <data name="If you have any questions about these Terms, please contact our executive team at:" xml:space="preserve">
     <value>यदि आपके पास इन शर्तों के बारे में कोई प्रश्न हैं, तो कृपया हमारी कार्यकारी टीम से संपर्क करें:</value>
@@ -120,14 +132,17 @@
   <data name="In no event shall Aiursoft&apos;s aggregate liability for all claims related to the services exceed the total amount paid by you to Aiursoft for the specific service in the twelve (12) months preceding the claim." xml:space="preserve">
     <value>कोई भी परिस्थिति में Aiursoft की सेवाओं से संबंधित सभी दावों के लिए समुचित जिम्मेदारी आपके द्वारा दावे से पूर्व बारह (12) महीनों में Aiursoft को विशिष्ट सेवा के लिए भुगतान की गई कुल राशि से अधिक नहीं होगी।</value>
   </data>
+  <data name="Last Updated: December 29, 2026" xml:space="preserve">
+    <value>अंतिम अद्यतन: 29 दिसंबर 2026</value>
+  </data>
   <data name="Last Updated: March 2026" xml:space="preserve">
     <value>अंतिम अद्यतन: मार्च 2026</value>
   </data>
-  <data name="Last Updated: November 13, 2026" xml:space="preserve">
-    <value>अंतिम अपडेट: 13 नवंबर 2026</value>
-  </data>
   <data name="Last Updated: September 2026" xml:space="preserve">
     <value>अंतिम अपडेट: सितंबर 2026</value>
+  </data>
+  <data name="Listed fees are exclusive of applicable taxes, levies, or duties unless otherwise stated. For purchases processed through Paddle as Merchant of Record, applicable VAT, GST, or sales taxes are calculated and collected at checkout based on your billing location." xml:space="preserve">
+    <value>अन्यथा उल्लेख न होने पर सूचीबद्ध शुल्क लागू करों, लेवी या शुल्कों से रहित हैं। Paddle के माध्यम से Merchant of Record के रूप में संसाधित खरीदारी के लिए लागू VAT, GST या बिक्री कर की गणना और वसूली आपके बिलिंग स्थान के आधार पर चेकआउट के समय की जाती है।</value>
   </data>
   <data name="No Pro-Rated Refunds:" xml:space="preserve">
     <value>कोई अनुपातिक वापसी नहीं:</value>
@@ -138,14 +153,17 @@
   <data name="One-Time Setup Fees:" xml:space="preserve">
     <value>एक बार सेटअप शुल्क:</value>
   </data>
+  <data name="One-time purchases (such as AnduinOS 2 Pro) do not automatically renew. Recurring enterprise subscriptions renew only according to the billing cycle and renewal terms specified in your service agreement or applicable checkout terms, unless cancelled prior to the renewal date." xml:space="preserve">
+    <value>एकमुश्त खरीदारी (जैसे AnduinOS 2 Pro) स्वतः नवीनीकृत नहीं होती। आवर्ती एंटरप्राइज़ सदस्यताएँ केवल आपके सेवा अनुबंध या लागू चेकआउट शर्तों में निर्दिष्ट बिलिंग चक्र और नवीनीकरण शर्तों के अनुसार ही नवीनीकृत होती हैं, जब तक कि नवीनीकरण तिथि से पहले उन्हें रद्द न किया जाए।</value>
+  </data>
   <data name="Payment Processing:" xml:space="preserve">
     <value>भुगतान प्रसंस्करण:</value>
   </data>
-  <data name="Per-User Billing:" xml:space="preserve">
-    <value>प्रति-उपयोगकर्ता बिलिंग:</value>
+  <data name="Product-Specific Terms:" xml:space="preserve">
+    <value>उत्पाद-विशिष्ट शर्तें:</value>
   </data>
-  <data name="Subscription fees are calculated based on the number of active users/accounts managed within your Aiursoft Identity Gateway per billing cycle." xml:space="preserve">
-    <value>सदस्यता शुल्क आपके Aiursoft Identity Gateway में प्रबंधित सक्रिय उपयोगकर्ताओं/खातों की संख्या के आधार पर प्रत्येक बिलिंग चक्र के लिए गणना किए जाते हैं।</value>
+  <data name="Renewals &amp; Invoicing:" xml:space="preserve">
+    <value>नवीनीकरण और चालान:</value>
   </data>
   <data name="Taxes:" xml:space="preserve">
     <value>कर:</value>
@@ -163,25 +181,22 @@
     <value>सॉफ़्टवेयर मुफ्त है:</value>
   </data>
   <data name="The software is deployed on your local servers or private cloud. You retain absolute physical control and ownership of your data (&quot;Own Your Data&quot;). Consequently, you are solely responsible for your underlying hardware, local network security, physical access control, and disaster recovery backups. Aiursoft&apos;s responsibility is limited to software-level maintenance, container updates, and technical support as defined in your plan." xml:space="preserve">
-    <value>सॉफ़्टवेयर आपके स्थानीय सर्वरों या निजी क्लाउड पर तैनात किया जाता है। आप अपने डेटा का पूर्ण भौतिक नियंत्रण और स्वामित्व बनाए रखते हैं (&quot;Own Your Data&quot;)। अतः, आप अपने अंतर्निहित हार्डवेयर, स्थानीय नेटवर्क सुरक्षा, भौतिक एक्सेस नियंत्रण और आपदा पुनर्प्राप्ति बैकअप के लिए पूर्ण रूप से जिम्मेदार हैं। Aiursoft की जिम्मेदारी केवल सॉफ़्टवेयर स्तर की रखरखाव, कंटेनर अपडेट और आपके योजना में परिभाषित तकनीकी सहायता तक सीमित है।</value>
+    <value>सॉफ़्टवेयर आपके स्थानीय सर्वरों या निजी क्लाउड पर तैनात किया जाता है। आप अपने डेटा का पूर्ण भौतिक नियंत्रण और स्वामित्व बनाए रखते हैं ("Own Your Data")। अतः, आप अपने अंतर्निहित हार्डवेयर, स्थानीय नेटवर्क सुरक्षा, भौतिक एक्सेस नियंत्रण और आपदा पुनर्प्राप्ति बैकअप के लिए पूर्ण रूप से जिम्मेदार हैं। Aiursoft की जिम्मेदारी केवल सॉफ़्टवेयर स्तर की रखरखाव, कंटेनर अपडेट और आपके योजना में परिभाषित तकनीकी सहायता तक सीमित है।</value>
   </data>
   <data name="The underlying open-source codes are subject to their respective licenses (e.g., MIT, GPL). You are free to inspect, modify, and distribute the code as permitted by those licenses." xml:space="preserve">
     <value>मूल खुला-स्रोत कोड अपने-अपने लाइसेंस (जैसे कि MIT, GPL) के अधीन हैं। आप उन लाइसेंसों द्वारा अनुमति प्राप्त होने पर कोड की जांच, संशोधन और वितरण करने के लिए स्वतंत्र हैं।</value>
   </data>
   <data name="These Terms of Service (&quot;Terms&quot;) govern your access to and use of the Aiursoft website, products, and subscription services, including but not limited to Aiursoft Substrate (Core, Startup, and Enterprise plans) (collectively, the &quot;Services&quot;). By registering for an account or purchasing a subscription, you agree to be bound by these Terms." xml:space="preserve">
-    <value>इन सेवा की शर्तें (&quot;शर्तें&quot;) आपकी Aiursoft वेबसाइट, उत्पादों और सदस्यता सेवाओं तक पहुंच और उपयोग को नियंत्रित करती हैं, जिसमें Aiursoft Substrate (Core, Startup, और Enterprise प्लान) शामिल है लेकिन इन तक सीमित नहीं है (सामूहिक रूप से, &quot;सेवाएं&quot;)। एक खाते के लिए पंजीकरण करके या सदस्यता खरीदकर, आप इन शर्तों द्वारा बंधित होने के लिए सहमत होते हैं।</value>
+    <value>इन सेवा की शर्तें ("शर्तें") आपकी Aiursoft वेबसाइट, उत्पादों और सदस्यता सेवाओं तक पहुंच और उपयोग को नियंत्रित करती हैं, जिसमें Aiursoft Substrate (Core, Startup, और Enterprise प्लान) शामिल है लेकिन इन तक सीमित नहीं है (सामूहिक रूप से, "सेवाएं")। एक खाते के लिए पंजीकरण करके या सदस्यता खरीदकर, आप इन शर्तों द्वारा बंधित होने के लिए सहमत होते हैं।</value>
   </data>
   <data name="These Terms of Service (&quot;Terms&quot;) govern your access to and use of the Aiursoft website, products, and subscription services, including but not limited to Aiursoft Substratum (Core, Startup, and Enterprise plans) (collectively, the &quot;Services&quot;). By registering for an account or purchasing a subscription, you agree to be bound by these Terms." xml:space="preserve">
-    <value>ये सेवा शर्तें (&quot;शर्तें&quot;) Aiursoft वेबसाइट, उत्पादों और सब्सक्रिप्शन सेवाओं तक आपकी पहुंच और उपयोग को नियंत्रित करती हैं, जिसमें Aiursoft Substratum (Core, Startup और Enterprise योजनाएं) शामिल लेकिन सीमित नहीं है (सामूहिक रूप से, &quot;सेवाएं&quot;)। एक खाता पंजीकृत करने या सब्सक्रिप्शन खरीदने पर, आप इन शर्तों के बंधन में रहने के लिए सहमत होते हैं।</value>
+    <value>ये सेवा शर्तें ("शर्तें") Aiursoft वेबसाइट, उत्पादों और सब्सक्रिप्शन सेवाओं तक आपकी पहुंच और उपयोग को नियंत्रित करती हैं, जिसमें Aiursoft Substratum (Core, Startup और Enterprise योजनाएं) शामिल लेकिन सीमित नहीं है (सामूहिक रूप से, "सेवाएं")। एक खाता पंजीकृत करने या सब्सक्रिप्शन खरीदने पर, आप इन शर्तों के बंधन में रहने के लिए सहमत होते हैं।</value>
   </data>
   <data name="These Terms shall be governed by and construed in accordance with the laws of the Hong Kong Special Administrative Region, without regard to its conflict of law provisions." xml:space="preserve">
     <value>इन शर्तों को हंगकांग विशेष प्रशासनिक क्षेत्र के कानूनों द्वारा शासित और व्याख्या की जाएगी, इसके विधि संघर्ष की व्यवस्थाओं को ध्यान में नहीं रखते हुए।</value>
   </data>
   <data name="These cancellation and non-refund rules apply to voluntary cancellation. They do not exclude remedies for our failure to provide the agreed services, override the specific commitments in an applicable service agreement, or limit rights that cannot be excluded under applicable law." xml:space="preserve">
     <value>ये रद्दीकरण और गैर-वापसी नियम स्वैच्छिक रद्दीकरण पर लागू होते हैं। ये हमारी सहमत सेवाओं की आपूर्ति में विफलता के लिए उपचारों को बाहर नहीं करते, किसी लागू सेवा समझौते में विशिष्ट प्रतिबद्धताओं को ओवरराइड नहीं करते, या लागू कानून के तहत हटाए जाने योग्य नहीं होने वाले अधिकारों को सीमित नहीं करते।</value>
-  </data>
-  <data name="To ensure uninterrupted service, our commercial plans operate on a recurring subscription basis." xml:space="preserve">
-    <value>अविच्छिन्न सेवा सुनिश्चित करने के लिए, हमारे वाणिज्यिक प्लान पुनरावर्ती सदस्यता के आधार पर संचालित होते हैं।</value>
   </data>
   <data name="To the maximum extent permitted by law, Aiursoft Limited shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits or revenues, whether incurred directly or indirectly, or any loss of data, use, goodwill, or other intangible losses, resulting from:" xml:space="preserve">
     <value>कानून द्वारा अनुमति प्राप्त अधिकतम सीमा तक, Aiursoft Limited किसी भी अप्रत्यक्ष, संयोगजनक, विशेष, परिणामस्वरूप या दंडात्मक क्षति के लिए, या सीधे या अप्रत्यक्ष रूप से होने वाले किसी भी लाभ या राजस्व की हानि के लिए, या डेटा, उपयोग, अच्छे इरादे (goodwill) या अन्य अमूर्त हानि के लिए जिम्मेदार नहीं होगा, जो निम्नलिखित के परिणामस्वरूप होती है:</value>
@@ -191,9 +206,6 @@
   </data>
   <data name="Use the Services to conduct any illegal, fraudulent, or malicious activities." xml:space="preserve">
     <value>किसी भी अवैध, धोखाधड़ी या दुर्भावनापूर्ण गतिविधियों को करने के लिए सेवाओं का उपयोग न करें।</value>
-  </data>
-  <data name="We do not provide refunds or credits for any partial-month subscription periods, or for user accounts that were provisioned but remained inactive." xml:space="preserve">
-    <value>हम किसी भी आंशिक-महीने की सदस्यता अवधि के लिए या उन उपयोगकर्ता खातों के लिए जो तैयार किए गए थे लेकिन निष्क्रिय रहे, कोई रीफंड या क्रेडिट प्रदान नहीं करते हैं।</value>
   </data>
   <data name="We may revise these Terms from time to time to better reflect changes to the law, new regulatory requirements, or improvements made to our Services. If an update affects your use of the Services or your legal rights as a user of our Services, we’ll notify you prior to the update&apos;s effective date by sending an email to the account owner." xml:space="preserve">
     <value>हम कानून में होने वाले बदलावों, नए नियामक आवश्यकताओं या हमारी सेवाओं में की गई सुधारों को बेहतर ढंग से दर्शाने के लिए इन शर्तों को समय-समय पर संशोधित कर सकते हैं। यदि कोई अपडेट आपके द्वारा सेवाओं का उपयोग करने या हमारी सेवाओं के उपयोगकर्ता के रूप में आपके कानूनी अधिकारों को प्रभावित करता है, तो हम अपडेट की प्रभावी तिथि से पहले खाते के मालिक को ईमेल भेजकर आपको सूचित करेंगे।</value>
@@ -213,14 +225,8 @@
   <data name="You agree not to misuse the Services or help anyone else to do so. You must not:" xml:space="preserve">
     <value>आप सहमत हैं कि आप सेवाओं का दुरुपयोग नहीं करेंगे या किसी अन्य को ऐसा करने में मदद नहीं करेंगे। आपको निम्नलिखित कार्य नहीं करने चाहिए:</value>
   </data>
-  <data name="You may cancel your subscription at any time through your Aiursoft Billing Dashboard or by contacting our support team." xml:space="preserve">
-    <value>आप किसी भी समय अपने Aiursoft बिलिंग डैशबोर्ड के माध्यम से या हमारी सहायता टीम से संपर्क करके अपनी सदस्यता रद्द कर सकते हैं।</value>
-  </data>
   <data name="Your access to or use of or inability to access or use the Services." xml:space="preserve">
     <value>आपका सेवाओं तक पहुंचना या उनका उपयोग करना या सेवाओं तक पहुंचने या उनका उपयोग करने में असमर्थता।</value>
-  </data>
-  <data name="Your subscription will automatically renew at the end of each billing cycle (monthly or annually) unless you cancel it prior to the renewal date. You authorize us (via Stripe) to charge the applicable subscription fees to your payment method on file." xml:space="preserve">
-    <value>आपकी सदस्यता प्रत्येक बिलिंग चक्र (मासिक या वार्षिक) के अंत में स्वचालित रूप से नवीनीकृत हो जाएगी, जब तक कि आप नवीनीकरण तिथि से पहले इसे रद्द न कर दें। आप हमें (Stripe के माध्यम से) अपने फाइल में मौजूद भुगतान विधि पर लागू सदस्यता शुल्क काटने की अनुमति देते हैं।</value>
   </data>
 
 </root>

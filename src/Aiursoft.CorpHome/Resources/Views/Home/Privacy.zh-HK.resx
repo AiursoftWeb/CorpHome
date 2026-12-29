@@ -48,6 +48,9 @@
   <data name="Account Information:" xml:space="preserve">
     <value>帳戶資料：</value>
   </data>
+  <data name="Acts as our Merchant of Record for online retail purchases (such as AnduinOS 2 Pro), handling checkout, tax calculation, fraud prevention, and payment processing under Paddle&apos;s Privacy Policy." xml:space="preserve">
+    <value>作為我們網上零售購買（例如 AnduinOS 2 Pro）的法定收款方（Merchant of Record），根據 Paddle 私隱政策處理結帳、稅項計算、防詐騙及付款事宜。</value>
+  </data>
   <data name="Aiursoft Privacy Policy" xml:space="preserve">
     <value>Aiursoft 隱私政策</value>
   </data>
@@ -63,6 +66,9 @@
   <data name="Certain standalone products and services operated by AIURSOFT LIMITED (such as AnduinOS and its licensing portal) publish their own dedicated privacy policies, which govern those products to the extent of any difference." xml:space="preserve">
     <value>AIURSOFT LIMITED 營運的部分獨立產品及服務（例如 AnduinOS 及其授權入口網站）設有專屬的私隱政策；如有任何差異，相關產品以該等專屬政策為準。</value>
   </data>
+  <data name="Cloud infrastructure providers used to host our official websites, core online services, and cloud-hosted (Aiursoft Substratum Core) client environments." xml:space="preserve">
+    <value>用於託管我們官方網站、核心線上服務及雲端託管（Aiursoft Substratum Core）客戶環境的雲端基礎設施供應商。</value>
+  </data>
   <data name="Cloudflare, Inc.:" xml:space="preserve">
     <value>Cloudflare, Inc.：</value>
   </data>
@@ -75,17 +81,14 @@
   <data name="Company Entity: AIURSOFT LIMITED (Hong Kong)" xml:space="preserve">
     <value>公司實體：AIURSOFT LIMITED (香港)</value>
   </data>
-  <data name="Crucially, AIURSOFT LIMITED does not collect, process, or store your full credit card numbers or sensitive financial instruments on our servers. All payment transactions are securely handled by our PCI-DSS compliant third-party payment processor, Stripe, Inc. We only receive and retain non-sensitive billing information from Stripe, such as your billing address, subscription status, and the last four digits of your payment card, strictly for the purposes of issuing invoices, managing your active subscriptions, and complying with financial record-keeping laws." xml:space="preserve">
-    <value>關鍵是，AIURSOFT LIMITED 不會在伺服器上收集、處理或儲存您的完整信用卡號碼或敏感財務工具。所有付款交易均由我們符合 PCI-DSS 標準的第三方支付處理商 Stripe, Inc. 安全處理。我們只會從 Stripe 接收及保留非敏感的帳單資料，例如您的帳單地址、訂閱狀態，以及付款卡的最後四位數字，僅用於發出發票、管理您的有效訂閱，以及遵守財務記錄保存法規。</value>
+  <data name="Crucially, AIURSOFT LIMITED does not collect, process, or store your full payment card numbers or sensitive financial credentials on our servers. For online retail purchases (such as AnduinOS 2 Pro), checkout and payment processing are handled by Paddle (Paddle.com Market Limited or the applicable Paddle entity shown at checkout) as our Merchant of Record; Paddle shares only non-sensitive order and fulfillment metadata with us—such as your order reference, buyer name and email address, billing country, transaction status, amounts, and refund or dispute events. For enterprise and B2B contracts billed via invoice or bank transfer, we retain standard corporate billing and accounting records strictly for invoicing, service delivery, and complying with financial record-keeping laws." xml:space="preserve">
+    <value>至關重要的是，AIURSOFT LIMITED 不會在自身伺服器上收集、處理或儲存您的完整付款卡號碼或敏感財務憑證。就網上零售購買（例如 AnduinOS 2 Pro）而言，結帳及付款處理由擔任我們法定收款方（Merchant of Record）的 Paddle（Paddle.com Market Limited 或結帳時顯示的適用 Paddle 實體）負責；Paddle 僅向我們分享非敏感的訂單及履約元數據，例如訂單編號、買家姓名及電郵地址、帳單國家／地區、交易狀態、金額以及退款或爭議事件。就透過發票或銀行轉帳結算的企業及 B2B 合約而言，我們保留標準企業帳單及會計紀錄，僅用於開具發票、提供服務及遵守財務紀錄保存法例。</value>
   </data>
   <data name="During Active Subscription:" xml:space="preserve">
     <value>於訂閱期間：</value>
   </data>
   <data name="Email:" xml:space="preserve">
     <value>電郵：</value>
-  </data>
-  <data name="Exclusively for secure payment processing and subscription management." xml:space="preserve">
-    <value>僅用於安全支付處理及訂閱管理。</value>
   </data>
   <data name="For Cloud-Hosted Plans (e.g., Aiursoft Substrate S1 Core):" xml:space="preserve">
     <value>針對雲端托管方案（例如：Aiursoft Substrate S1 Core）：</value>
@@ -105,9 +108,6 @@
   <data name="For on-premise deployments, cancellation simply terminates our support and update services. Your data remains entirely intact on your own servers, under your complete control." xml:space="preserve">
     <value>如選擇本地部署方案，取消訂閱僅會終止我們的支援及更新服務。您的數據會完全保存於您自己的伺服器上，完全由您控制。</value>
   </data>
-  <data name="For provisioning the underlying high-performance cloud infrastructure that powers our official websites and Cloud-Hosted (S1 Core) client instances." xml:space="preserve">
-    <value>用於部署支援我們官方網站及雲端主機（S1 Core）客戶實例的底層高性能雲端基礎設施。</value>
-  </data>
   <data name="For services deployed on your servers or private cloud, you control the infrastructure and access permissions. Aiursoft accesses these systems only within the authorization you grant for deployment, maintenance, or support. You can revoke that access. Separately selected hosted services remain subject to the cloud-hosted terms." xml:space="preserve">
     <value>對於部署在您自己的伺服器或私人雲端上的服務，您可掌控相關基礎設施及存取權限。Aiursoft 只會在您授權的範圍內存取這些系統，以進行部署、維護或提供支援。您可以撤銷該存取權限。另行選擇的託管服務仍受雲端託管條款約束。</value>
   </data>
@@ -120,8 +120,8 @@
   <data name="In accordance with global privacy standards, including the principles outlined in regulations such as the GDPR and the Hong Kong Personal Data (Privacy) Ordinance (PDPO), you possess the following rights regarding your personal data held by Aiursoft:" xml:space="preserve">
     <value>根據全球私隱標準，包括《通用資料保障規例》（GDPR）及《香港個人資料（私隱）條例》（PDPO）所載原則，您對 Aiursoft 所持有的個人資料擁有以下權利：</value>
   </data>
-  <data name="Last Updated: December 2026" xml:space="preserve">
-    <value>最後更新：2026 年 12 月</value>
+  <data name="Last Updated: December 29, 2026" xml:space="preserve">
+    <value>最後更新：2026年12月29日</value>
   </data>
   <data name="Last Updated: March 2026" xml:space="preserve">
     <value>最後更新：2026年3月</value>
@@ -140,6 +140,9 @@
   </data>
   <data name="Our software solutions are designed without concealed telemetry, advertising trackers, or behavioral profiling mechanisms." xml:space="preserve">
     <value>我們的軟件解決方案設計時不會包含隱藏式遙測、廣告追蹤器或行為分析機制。</value>
+  </data>
+  <data name="Paddle (Paddle.com Market Limited and affiliated entities):" xml:space="preserve">
+    <value>Paddle（Paddle.com Market Limited 及其關聯實體）：</value>
   </data>
   <data name="Product-Specific Policies:" xml:space="preserve">
     <value>產品專屬政策：</value>
@@ -162,9 +165,6 @@
   <data name="Strict Prohibition on AI Training:" xml:space="preserve">
     <value>嚴格禁止用於人工智能訓練：</value>
   </data>
-  <data name="Stripe, Inc.:" xml:space="preserve">
-    <value>Stripe, Inc.:</value>
-  </data>
   <data name="Technical and Diagnostic Data:" xml:space="preserve">
     <value>技術及診斷數據：</value>
   </data>
@@ -183,8 +183,8 @@
   <data name="To facilitate our business relationship and manage your subscriptions, we collect the following limited categories of information:" xml:space="preserve">
     <value>為方便我們的業務關係及管理您的訂閱服務，我們會收集以下有限類別的資料：</value>
   </data>
-  <data name="To facilitate subscription billing and process payments securely via Stripe." xml:space="preserve">
-    <value>為方便處理訂閱帳單及透過 Stripe 安全地處理付款。</value>
+  <data name="To issue enterprise invoices, fulfill online orders processed through our Merchant of Record (Paddle), manage active service agreements, and comply with financial and tax record-keeping obligations." xml:space="preserve">
+    <value>用於開具企業發票、履行透過法定收款方（Paddle）處理的網上訂單、管理有效服務協議，以及遵守財務及稅務紀錄保存義務。</value>
   </data>
   <data name="To send you critical system notifications (such as scheduled maintenance alerts or downtime warnings), billing receipts, and responses to your technical support inquiries." xml:space="preserve">
     <value>為向您發送關鍵系統通知（例如預定維護警告或服務中斷警告）、帳單收據，以及回覆您的技術支援查詢。</value>
@@ -198,8 +198,8 @@
   <data name="Upon Cancellation (On-Premise Plans):" xml:space="preserve">
     <value>取消訂閱時（本地部署方案）：</value>
   </data>
-  <data name="Voxihost:" xml:space="preserve">
-    <value>Voxihost:</value>
+  <data name="Vultr &amp; VoxiHost:" xml:space="preserve">
+    <value>Vultr 及 VoxiHost：</value>
   </data>
   <data name="We are unequivocally committed to the following principles:" xml:space="preserve">
     <value>我們絕對致力於以下原則：</value>

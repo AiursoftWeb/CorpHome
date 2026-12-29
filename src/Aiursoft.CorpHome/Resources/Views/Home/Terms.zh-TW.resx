@@ -63,12 +63,6 @@
   <data name="Aiursoft software, including deployment scripts and Template orchestration code, is provided under its published open-source licenses. Copyright ownership does not restrict the rights granted by those licenses. Third-party software retains its respective licenses. Aiursoft names, logos, and branding are separate from software licensing; modified distributions must not be presented as official products." xml:space="preserve">
     <value>Aiursoft 軟體（包括部署指令碼與 Template 協調程式碼）依據其已公布的開放原始碼授權條款提供。著作權所有權不會限制這些授權條款所授予的權利。第三方軟體仍受其各自的授權條款規範。Aiursoft 名稱、標誌與品牌識別不屬於軟體授權範圍；修改後的發行版本不得宣稱為官方產品。</value>
   </data>
-  <data name="All fees are exclusive of applicable taxes, levies, or duties imposed by taxing authorities, and you shall be responsible for payment of all such taxes." xml:space="preserve">
-    <value>所有費用均不包含適用之稅款、稅額或稅捐，該等稅款由課稅機關所課徵，您應負責支付所有相關稅款。</value>
-  </data>
-  <data name="All payments are securely processed by our third-party payment gateway, Stripe. Aiursoft does not collect, process, or store your full credit card information on our servers." xml:space="preserve">
-    <value>所有付款皆由我們的第三方支付網關 Stripe 安全處理。Aiursoft 不會在伺服器上收集、處理或儲存您完整的信用卡資訊。</value>
-  </data>
   <data name="An isolated deployment requires local packages, models, identity services, and other dependencies. Hosted email, cloud management, and external model APIs require connectivity and are outside the isolated environment. These services and their data flows must be agreed before activation." xml:space="preserve">
     <value>隔離部署需要本機套件、模型、身分識別服務及其他相依項目。代管電子郵件、雲端管理和外部模型 API 需要網路連線，因此不屬於隔離環境。啟用前，必須先就這些服務及其資料流達成共識。</value>
   </data>
@@ -78,11 +72,14 @@
   <data name="Attempt to bypass or compromise any security measure implemented by Aiursoft on Cloud-Hosted plans." xml:space="preserve">
     <value>試圖繞過或破壞 Aiursoft 在雲端主機方案上實施的任何安全措施。</value>
   </data>
-  <data name="Automatic Renewal:" xml:space="preserve">
-    <value>自動續訂：</value>
+  <data name="Billing and payment terms depend on the product or service you purchase:" xml:space="preserve">
+    <value>計費與付款條款取決於您購買的產品或服務類型：</value>
   </data>
   <data name="Certain features, such as offline AI Knowledge Base construction or hardware-based Zero Trust authentication, may require physical hardware (e.g., NVIDIA GPUs, YubiKeys). Unless explicitly stated in a custom enterprise contract, you are responsible for procuring this hardware directly from the respective manufacturers. Aiursoft acts solely as the software integration provider." xml:space="preserve">
     <value>某些功能，例如離線人工智慧知識庫建構或基於硬體的零信任驗證，可能需要實體硬體（例如：NVIDIA GPU、YubiKey）。除非在自訂企業合約中明確說明，否則您需直接向相關製造商採購此硬體。Aiursoft 僅作為軟體整合提供者。</value>
+  </data>
+  <data name="Certain standalone products and services operated by AIURSOFT LIMITED—such as AnduinOS and AnduinOS 2 Pro—are governed by their own dedicated Terms of Service and Refund Policy, which prevail for those products to the extent of any difference." xml:space="preserve">
+    <value>由 AIURSOFT LIMITED 營運的特定獨立產品與服務（例如 AnduinOS 與 AnduinOS 2 Pro）適用其專屬的服務條款與退款政策；如有差異，以該產品專屬條款為準。</value>
   </data>
   <data name="Cloud-Hosted Plans (e.g., Core):" xml:space="preserve">
     <value>雲端主機方案（例如：Core）：</value>
@@ -102,17 +99,32 @@
   <data name="Email:" xml:space="preserve">
     <value>電子郵件：</value>
   </data>
+  <data name="Enterprise Subscription Billing:" xml:space="preserve">
+    <value>企業訂閱計費：</value>
+  </data>
   <data name="Enterprise services do not automatically extend an operating-system release&apos;s published security-update lifecycle. AnduinOS 2.0 standard support ends in April 2031. Your service agreement specifies included systems, supported devices, management integrations, maintenance responsibilities, and service duration." xml:space="preserve">
     <value>企業服務不會自動延長作業系統版本所公布的安全性更新支援週期。AnduinOS 2.0 的標準支援將於 2031 年 4 月結束。您的服務合約會明確列出涵蓋的系統、支援的裝置、管理整合項目、維護責任及服務期限。</value>
   </data>
   <data name="For On-Premise plans requiring a One-Time Setup Fee, this fee covers the manual labor of our architects (e.g., network configuration, Docker deployment, Yubikey integration). Setup fees are strictly non-refundable once the deployment and configuration process has commenced." xml:space="preserve">
     <value>針對需要一次性設定費用的在地部署方案，此費用涵蓋我們架構師的手動勞務（例如：網路設定、Docker 部署、Yubikey 整合）。一旦開始部署與設定流程，設定費用將嚴格不予退還。</value>
   </data>
-  <data name="How to Cancel:" xml:space="preserve">
-    <value>取消方式：</value>
+  <data name="For enterprise subscription plans, we do not provide pro-rated refunds or credits for partial billing periods, or for user accounts that were provisioned but remained inactive, except as required by applicable law or stated in your service agreement." xml:space="preserve">
+    <value>對於企業訂閱方案，除適用法律另有強制規定或服務協議另有約定外，我們不就未滿週期的部分計費時段或已建立但未活躍的使用者帳戶提供按比例退款或折抵。</value>
   </data>
-  <data name="If you cancel your subscription, the cancellation will take effect at the end of your current paid billing cycle. You will retain full access to the Services until that cycle concludes." xml:space="preserve">
-    <value>如果您取消訂閱，取消將於當前付費帳單週期結束時生效。您將在該週期結束前，繼續享有完整的服務存取權。</value>
+  <data name="For enterprise subscriptions, you may cancel by notifying our team in writing in accordance with your service agreement. For online purchases processed through Paddle (such as AnduinOS 2 Pro), cancellations, statutory withdrawals, and refund requests are handled under Paddle&apos;s Refund Policy and Buyer Terms via the &quot;Manage transaction&quot; link in your Paddle receipt email or through the Paddle buyer portal." xml:space="preserve">
+    <value>對於企業訂閱，您可依服務協議書面通知我們的團隊取消。對於透過 Paddle 處理的線上訂單（例如 AnduinOS 2 Pro），取消、法定撤回及退款申請適用 Paddle 退款政策與買家條款，您可透過 Paddle 收據郵件中的「Manage transaction」連結或 Paddle 買家入口網站提出。</value>
+  </data>
+  <data name="For hosted or managed enterprise subscription plans (such as Aiursoft Substratum), fees are calculated based on the scope and active user count specified in your service agreement or order form." xml:space="preserve">
+    <value>對於雲端託管或代管的企業訂閱方案（例如 Aiursoft Substratum），費用依您的服務協議或訂單中所列範圍與活躍使用者數計算。</value>
+  </data>
+  <data name="For online retail purchases (such as AnduinOS 2 Pro), checkout, tax calculation, and payment processing are handled by Paddle (Paddle.com Market Limited or the applicable Paddle entity shown at checkout) acting as our Merchant of Record. For enterprise subscriptions, custom deployments, and B2B contracts, payments are settled by invoice, bank transfer, or another payment method specified in your commercial agreement. AIURSOFT LIMITED does not collect, process, or store your full payment card information on our servers." xml:space="preserve">
+    <value>對於線上零售購買（例如 AnduinOS 2 Pro），結帳、稅費計算與付款處理由擔任我們法定收款方（Merchant of Record）的 Paddle（Paddle.com Market Limited 或結帳頁面顯示的相應 Paddle 實體）處理。對於企業訂閱、客製化部署與 B2B 合約，款項透過發票、銀行匯款或商業協議約定的其他方式結算。AIURSOFT LIMITED 不會在伺服器上收集、處理或儲存您的完整付款卡資訊。</value>
+  </data>
+  <data name="How to Cancel or Request a Refund:" xml:space="preserve">
+    <value>如何取消或申請退款：</value>
+  </data>
+  <data name="If you cancel an enterprise subscription, the cancellation takes effect at the end of your current paid billing cycle unless otherwise agreed in writing. You will retain full access to the Services until that cycle concludes." xml:space="preserve">
+    <value>若您取消企業訂閱，除另有書面約定外，取消將於目前已完成付款的計費週期結束時生效，在此之前您將保有完整服務存取權。</value>
   </data>
   <data name="If you have any questions about these Terms, please contact our executive team at:" xml:space="preserve">
     <value>如對上述條款有任何疑問，請聯絡我們的執行團隊：</value>
@@ -120,14 +132,17 @@
   <data name="In no event shall Aiursoft&apos;s aggregate liability for all claims related to the services exceed the total amount paid by you to Aiursoft for the specific service in the twelve (12) months preceding the claim." xml:space="preserve">
     <value>在任何情況下，Aiursoft 對與服務相關之所有請求的合計責任均不得超過您於請求前十二（12）個月內支付給 Aiursoft 之特定服務總金額。</value>
   </data>
+  <data name="Last Updated: December 29, 2026" xml:space="preserve">
+    <value>最後更新：2026年12月29日</value>
+  </data>
   <data name="Last Updated: March 2026" xml:space="preserve">
     <value>最後更新：2026年3月</value>
   </data>
-  <data name="Last Updated: November 13, 2026" xml:space="preserve">
-    <value>最後更新：2026 年 11 月 13 日</value>
-  </data>
   <data name="Last Updated: September 2026" xml:space="preserve">
     <value>最後更新：2026 年 9 月</value>
+  </data>
+  <data name="Listed fees are exclusive of applicable taxes, levies, or duties unless otherwise stated. For purchases processed through Paddle as Merchant of Record, applicable VAT, GST, or sales taxes are calculated and collected at checkout based on your billing location." xml:space="preserve">
+    <value>除非另有說明，標示費用不含適用稅款、規費或關稅。透過 Paddle 作為法定收款方處理的訂單，適用加值稅（VAT）、商品及服務稅（GST）或銷售稅將於結帳時依您的帳單所在地計算並收取。</value>
   </data>
   <data name="No Pro-Rated Refunds:" xml:space="preserve">
     <value>無比例退費：</value>
@@ -138,14 +153,17 @@
   <data name="One-Time Setup Fees:" xml:space="preserve">
     <value>一次性設定費用：</value>
   </data>
+  <data name="One-time purchases (such as AnduinOS 2 Pro) do not automatically renew. Recurring enterprise subscriptions renew only according to the billing cycle and renewal terms specified in your service agreement or applicable checkout terms, unless cancelled prior to the renewal date." xml:space="preserve">
+    <value>一次性購買產品（例如 AnduinOS 2 Pro）不會自動續約。週期性企業訂閱僅依服務協議或適用結帳條款中的計費週期與續約規定續訂，除非於續約日前取消。</value>
+  </data>
   <data name="Payment Processing:" xml:space="preserve">
     <value>付款處理：</value>
   </data>
-  <data name="Per-User Billing:" xml:space="preserve">
-    <value>依使用者計費：</value>
+  <data name="Product-Specific Terms:" xml:space="preserve">
+    <value>特定產品條款：</value>
   </data>
-  <data name="Subscription fees are calculated based on the number of active users/accounts managed within your Aiursoft Identity Gateway per billing cycle." xml:space="preserve">
-    <value>訂閱費用會根據每個計費週期內您在 Aiursoft Identity Gateway 中管理的活躍使用者/帳戶數量來計算。</value>
+  <data name="Renewals &amp; Invoicing:" xml:space="preserve">
+    <value>續約與開票：</value>
   </data>
   <data name="Taxes:" xml:space="preserve">
     <value>稅項：</value>
@@ -180,9 +198,6 @@
   <data name="These cancellation and non-refund rules apply to voluntary cancellation. They do not exclude remedies for our failure to provide the agreed services, override the specific commitments in an applicable service agreement, or limit rights that cannot be excluded under applicable law." xml:space="preserve">
     <value>這些取消與不退費規則適用於自願取消。它們不排除我們因未能提供約定服務而應承擔的救濟措施，不取代適用服務協議中的具體承諾，也不限制適用法律下不可排除的權利。</value>
   </data>
-  <data name="To ensure uninterrupted service, our commercial plans operate on a recurring subscription basis." xml:space="preserve">
-    <value>為確保服務持續運作，我們的商業方案採用定期訂閱方式運作。</value>
-  </data>
   <data name="To the maximum extent permitted by law, Aiursoft Limited shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits or revenues, whether incurred directly or indirectly, or any loss of data, use, goodwill, or other intangible losses, resulting from:" xml:space="preserve">
     <value>在法律允許的最大範圍內，Aiursoft Limited 對任何間接、偶發、特殊、後果性或懲罰性損害，或任何利潤或收入之損失（無論直接或間接產生），或任何資料、使用權、商譽或其他無形損失，均不負賠償責任，該等損失係因下列原因所致：</value>
   </data>
@@ -191,9 +206,6 @@
   </data>
   <data name="Use the Services to conduct any illegal, fraudulent, or malicious activities." xml:space="preserve">
     <value>不得利用本服務從事任何非法、詐欺或惡意行為。</value>
-  </data>
-  <data name="We do not provide refunds or credits for any partial-month subscription periods, or for user accounts that were provisioned but remained inactive." xml:space="preserve">
-    <value>我們不會針對任何未滿月的訂閱期間，或已建立但始終未使用的使用者帳戶，提供退費或抵用金。</value>
   </data>
   <data name="We may revise these Terms from time to time to better reflect changes to the law, new regulatory requirements, or improvements made to our Services. If an update affects your use of the Services or your legal rights as a user of our Services, we’ll notify you prior to the update&apos;s effective date by sending an email to the account owner." xml:space="preserve">
     <value>我們可能會不定期修訂這些條款，以更準確地反映法律變更、新的法規要求，或我們服務的改進。若更新內容影響您使用服務的方式，或您作為服務使用者的法律權益，我們將於更新生效日期前，透過寄送電子郵件至帳戶所有者的方式通知您。</value>
@@ -213,14 +225,8 @@
   <data name="You agree not to misuse the Services or help anyone else to do so. You must not:" xml:space="preserve">
     <value>您同意不得濫用本服務，或協助他人進行此等行為。您不得：</value>
   </data>
-  <data name="You may cancel your subscription at any time through your Aiursoft Billing Dashboard or by contacting our support team." xml:space="preserve">
-    <value>您可隨時透過您的 Aiursoft 訂閱管理儀表板取消訂閱，或聯繫我們的支援團隊。</value>
-  </data>
   <data name="Your access to or use of or inability to access or use the Services." xml:space="preserve">
     <value>您對本服務的存取或使用，或無法存取或使用本服務的情況。</value>
-  </data>
-  <data name="Your subscription will automatically renew at the end of each billing cycle (monthly or annually) unless you cancel it prior to the renewal date. You authorize us (via Stripe) to charge the applicable subscription fees to your payment method on file." xml:space="preserve">
-    <value>您的訂閱將於每個計費週期結束時自動續訂（每月或每年），除非您在續訂日期前取消。您授權我們（透過 Stripe）將適用的訂閱費用扣除至您留存的付款方式。</value>
   </data>
 
 </root>

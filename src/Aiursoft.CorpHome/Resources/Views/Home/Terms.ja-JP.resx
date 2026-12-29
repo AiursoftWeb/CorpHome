@@ -63,12 +63,6 @@
   <data name="Aiursoft software, including deployment scripts and Template orchestration code, is provided under its published open-source licenses. Copyright ownership does not restrict the rights granted by those licenses. Third-party software retains its respective licenses. Aiursoft names, logos, and branding are separate from software licensing; modified distributions must not be presented as official products." xml:space="preserve">
     <value>Aiursoftのソフトウェア（デプロイスクリプトおよびTemplateオーケストレーションコードを含む）は、公開されているオープンソースライセンスに基づいて提供されます。著作権の保有によって、これらのライセンスで認められた権利が制限されることはありません。サードパーティ製ソフトウェアには、それぞれのライセンスが適用されます。Aiursoftの名称、ロゴ、ブランドはソフトウェアのライセンスとは別個のものであり、改変した配布物を公式製品として表示してはなりません。</value>
   </data>
-  <data name="All fees are exclusive of applicable taxes, levies, or duties imposed by taxing authorities, and you shall be responsible for payment of all such taxes." xml:space="preserve">
-    <value>すべての手数料は、課税当局が課す適用される税金、諸税、または関税を除くものとし、そのすべての税金の支払いについてはお客様が責任を負います。</value>
-  </data>
-  <data name="All payments are securely processed by our third-party payment gateway, Stripe. Aiursoft does not collect, process, or store your full credit card information on our servers." xml:space="preserve">
-    <value>すべての決済は、当社のサードパーティ決済ゲートウェイであるStripeによって安全に処理されます。Aiursoftは、お客様の完全なクレジットカード情報を当社のサーバー上に収集、処理、または保存しません。</value>
-  </data>
   <data name="An isolated deployment requires local packages, models, identity services, and other dependencies. Hosted email, cloud management, and external model APIs require connectivity and are outside the isolated environment. These services and their data flows must be agreed before activation." xml:space="preserve">
     <value>隔離環境への導入には、ローカルパッケージ、モデル、ID管理サービス、その他の依存コンポーネントが必要です。ホスト型メール、クラウド管理、外部モデルAPIには接続が必要であり、隔離環境の範囲外です。これらのサービスとそのデータフローについては、有効化前に合意しておく必要があります。</value>
   </data>
@@ -78,11 +72,14 @@
   <data name="Attempt to bypass or compromise any security measure implemented by Aiursoft on Cloud-Hosted plans." xml:space="preserve">
     <value>Aiursoftがクラウドホストプランに実装したセキュリティメジャーを回避または侵害しようとする行為</value>
   </data>
-  <data name="Automatic Renewal:" xml:space="preserve">
-    <value>自動更新:</value>
+  <data name="Billing and payment terms depend on the product or service you purchase:" xml:space="preserve">
+    <value>請求および支払条件は、ご購入の製品またはサービスによって異なります：</value>
   </data>
   <data name="Certain features, such as offline AI Knowledge Base construction or hardware-based Zero Trust authentication, may require physical hardware (e.g., NVIDIA GPUs, YubiKeys). Unless explicitly stated in a custom enterprise contract, you are responsible for procuring this hardware directly from the respective manufacturers. Aiursoft acts solely as the software integration provider." xml:space="preserve">
     <value>オフラインAI知識ベースの構築やハードウェアベースのゼロトラスト認証などの特定の機能は、物理的なハードウェア（例：NVIDIA GPUs、YubiKeys）を必要とする場合があります。カスタムエンタープライズ契約に明記されていない限り、このハードウェアの調達はお客様がそれぞれのメーカーから直接行う責任があります。Aiursoftはあくまでソフトウェア統合プロバイダーとしての役割を果たしています。</value>
+  </data>
+  <data name="Certain standalone products and services operated by AIURSOFT LIMITED—such as AnduinOS and AnduinOS 2 Pro—are governed by their own dedicated Terms of Service and Refund Policy, which prevail for those products to the extent of any difference." xml:space="preserve">
+    <value>AIURSOFT LIMITED が運営する一部の独立した製品・サービス（AnduinOS や AnduinOS 2 Pro など）には、専用の利用規約および返金ポリシーが適用されます。相違がある場合は、当該製品については専用規約が優先されます。</value>
   </data>
   <data name="Cloud-Hosted Plans (e.g., Core):" xml:space="preserve">
     <value>クラウドホストプラン (例: Core):</value>
@@ -102,17 +99,32 @@
   <data name="Email:" xml:space="preserve">
     <value>メール:</value>
   </data>
+  <data name="Enterprise Subscription Billing:" xml:space="preserve">
+    <value>法人向けサブスクリプション請求：</value>
+  </data>
   <data name="Enterprise services do not automatically extend an operating-system release&apos;s published security-update lifecycle. AnduinOS 2.0 standard support ends in April 2031. Your service agreement specifies included systems, supported devices, management integrations, maintenance responsibilities, and service duration." xml:space="preserve">
     <value>エンタープライズサービスによって、オペレーティングシステムの各リリースで公表されているセキュリティ更新の提供期間が自動的に延長されることはありません。AnduinOS 2.0の標準サポートは2031年4月に終了します。サービス契約には、対象システム、サポート対象デバイス、管理統合、メンテナンスの責任範囲、およびサービス期間が明記されます。</value>
   </data>
   <data name="For On-Premise plans requiring a One-Time Setup Fee, this fee covers the manual labor of our architects (e.g., network configuration, Docker deployment, Yubikey integration). Setup fees are strictly non-refundable once the deployment and configuration process has commenced." xml:space="preserve">
     <value>オンプレミスプランで一時的なセットアップ手数料が必要な場合、この手数料は当社のアーキテクトによる手作業（例：ネットワーク構成、Dockerデプロイ、Yubikey統合）をカバーします。セットアップ手数料は、デプロイおよび構成プロセスが開始されると、いかなる場合でも返金不可です。</value>
   </data>
-  <data name="How to Cancel:" xml:space="preserve">
-    <value>キャンセルの手順：</value>
+  <data name="For enterprise subscription plans, we do not provide pro-rated refunds or credits for partial billing periods, or for user accounts that were provisioned but remained inactive, except as required by applicable law or stated in your service agreement." xml:space="preserve">
+    <value>法人向けサブスクリプションプランについて、適用法令により義務付けられる場合またはサービス契約に別段の定めがある場合を除き、日割りでの返金やクレジット付与、または作成済みで未使用のユーザーアカウントに対する返金は行いません。</value>
   </data>
-  <data name="If you cancel your subscription, the cancellation will take effect at the end of your current paid billing cycle. You will retain full access to the Services until that cycle concludes." xml:space="preserve">
-    <value>購読をキャンセルする場合、キャンセルは現在の有料課金サイクルの終了時に効力が発生します。そのサイクルが終了するまで、サービスへの完全なアクセス権を保持します。</value>
+  <data name="For enterprise subscriptions, you may cancel by notifying our team in writing in accordance with your service agreement. For online purchases processed through Paddle (such as AnduinOS 2 Pro), cancellations, statutory withdrawals, and refund requests are handled under Paddle&apos;s Refund Policy and Buyer Terms via the &quot;Manage transaction&quot; link in your Paddle receipt email or through the Paddle buyer portal." xml:space="preserve">
+    <value>法人向けサブスクリプションの解約は、サービス契約に従い書面にて当社チームへご連絡ください。Paddle を通じて処理されたオンライン購入（AnduinOS 2 Pro など）のキャンセル、法定の撤回権および返金申請は、Paddle の領収書メール内の「Manage transaction」リンクまたは Paddle 購入者ポータルから、Paddle の返金ポリシーおよび購入者規約に従って手続きされます。</value>
+  </data>
+  <data name="For hosted or managed enterprise subscription plans (such as Aiursoft Substratum), fees are calculated based on the scope and active user count specified in your service agreement or order form." xml:space="preserve">
+    <value>クラウドホスト型またはマネージド型の法人向けサブスクリプションプラン（Aiursoft Substratum など）の料金は、サービス契約または注文書に定められた対象範囲とアクティブユーザー数に基づいて算定されます。</value>
+  </data>
+  <data name="For online retail purchases (such as AnduinOS 2 Pro), checkout, tax calculation, and payment processing are handled by Paddle (Paddle.com Market Limited or the applicable Paddle entity shown at checkout) acting as our Merchant of Record. For enterprise subscriptions, custom deployments, and B2B contracts, payments are settled by invoice, bank transfer, or another payment method specified in your commercial agreement. AIURSOFT LIMITED does not collect, process, or store your full payment card information on our servers." xml:space="preserve">
+    <value>オンラインでの個人向け購入（AnduinOS 2 Pro など）については、Merchant of Record である Paddle（Paddle.com Market Limited または決済画面に表示される該当の Paddle 法人）が決済、税金計算および支払処理を行います。法人向けサブスクリプション、カスタム導入および B2B 契約については、請求書払い、銀行振込その他商業契約に定める支払方法により決済されます。AIURSOFT LIMITED はお客様の完全なクレジットカード情報を自社サーバー上で収集、処理または保存しません。</value>
+  </data>
+  <data name="How to Cancel or Request a Refund:" xml:space="preserve">
+    <value>解約または返金の申請方法：</value>
+  </data>
+  <data name="If you cancel an enterprise subscription, the cancellation takes effect at the end of your current paid billing cycle unless otherwise agreed in writing. You will retain full access to the Services until that cycle concludes." xml:space="preserve">
+    <value>法人向けサブスクリプションを解約された場合、書面による別段の合意がない限り、現在の支払済み請求期間の終了をもって効力を生じます。当該期間の終了までは引き続きサービスをご利用いただけます。</value>
   </data>
   <data name="If you have any questions about these Terms, please contact our executive team at:" xml:space="preserve">
     <value>これらの利用規約についてご質問がございましたら、執行チームまでお問い合わせください：</value>
@@ -120,14 +132,17 @@
   <data name="In no event shall Aiursoft&apos;s aggregate liability for all claims related to the services exceed the total amount paid by you to Aiursoft for the specific service in the twelve (12) months preceding the claim." xml:space="preserve">
     <value>いかなる場合にも、Aiursoftのサービスに関するすべての請求に対する累計責任は、請求の直前の12（十二）か月間にあなたがAiursoftに支払った特定のサービスに対する合計金額を超えないものとします。</value>
   </data>
+  <data name="Last Updated: December 29, 2026" xml:space="preserve">
+    <value>最終更新日：2026年12月29日</value>
+  </data>
   <data name="Last Updated: March 2026" xml:space="preserve">
     <value>最終更新日: 2026年3月</value>
   </data>
-  <data name="Last Updated: November 13, 2026" xml:space="preserve">
-    <value>最終更新日: 2026年11月13日</value>
-  </data>
   <data name="Last Updated: September 2026" xml:space="preserve">
     <value>最終更新日：2026年9月</value>
+  </data>
+  <data name="Listed fees are exclusive of applicable taxes, levies, or duties unless otherwise stated. For purchases processed through Paddle as Merchant of Record, applicable VAT, GST, or sales taxes are calculated and collected at checkout based on your billing location." xml:space="preserve">
+    <value>別途明記されていない限り、表示料金には適用される税金、賦課金または関税は含まれていません。Paddle が Merchant of Record として処理する購入では、お客様の請求先所在地に基づき、適用される VAT、GST、消費税または売上税が決済時に計算・徴収されます。</value>
   </data>
   <data name="No Pro-Rated Refunds:" xml:space="preserve">
     <value>日割り返金なし：</value>
@@ -138,14 +153,17 @@
   <data name="One-Time Setup Fees:" xml:space="preserve">
     <value>一時設定手数料：</value>
   </data>
+  <data name="One-time purchases (such as AnduinOS 2 Pro) do not automatically renew. Recurring enterprise subscriptions renew only according to the billing cycle and renewal terms specified in your service agreement or applicable checkout terms, unless cancelled prior to the renewal date." xml:space="preserve">
+    <value>買い切り製品（AnduinOS 2 Pro など）は自動更新されません。継続型の法人向けサブスクリプションは、更新日前に解約されない限り、サービス契約または適用される決済条件に定められた請求サイクルおよび更新条件に従ってのみ更新されます。</value>
+  </data>
   <data name="Payment Processing:" xml:space="preserve">
     <value>支払い処理:</value>
   </data>
-  <data name="Per-User Billing:" xml:space="preserve">
-    <value>ユーザー単位の課金:</value>
+  <data name="Product-Specific Terms:" xml:space="preserve">
+    <value>製品固有の規約：</value>
   </data>
-  <data name="Subscription fees are calculated based on the number of active users/accounts managed within your Aiursoft Identity Gateway per billing cycle." xml:space="preserve">
-    <value>課金料金は、請求サイクルごとにあなたのAiursoft Identity Gatewayで管理されているアクティブなユーザー/アカウントの数に基づいて計算されます。</value>
+  <data name="Renewals &amp; Invoicing:" xml:space="preserve">
+    <value>更新および請求書発行：</value>
   </data>
   <data name="Taxes:" xml:space="preserve">
     <value>税金:</value>
@@ -180,9 +198,6 @@
   <data name="These cancellation and non-refund rules apply to voluntary cancellation. They do not exclude remedies for our failure to provide the agreed services, override the specific commitments in an applicable service agreement, or limit rights that cannot be excluded under applicable law." xml:space="preserve">
     <value>これらの解約および返金不可のルールは、自発的な解約に適用されます。これらのルールは、当社が合意したサービスを履行できなかった場合の救済策を排除したり、適用されるサービス契約に定められた具体的なコミットメントを上書きしたり、適用される法律の下で排除できない権利を制限したりするものではありません。</value>
   </data>
-  <data name="To ensure uninterrupted service, our commercial plans operate on a recurring subscription basis." xml:space="preserve">
-    <value>サービスの中断を防ぐために、当社の商用プランは継続的なサブスクリプション方式で運用されています。</value>
-  </data>
   <data name="To the maximum extent permitted by law, Aiursoft Limited shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits or revenues, whether incurred directly or indirectly, or any loss of data, use, goodwill, or other intangible losses, resulting from:" xml:space="preserve">
     <value>法令で許容される最大限の範囲内で、Aiursoft Limitedは、間接的、偶発的、特別、結果的または懲罰的損害、または直接的または間接的に発生した利益または収益の損失、データ、使用、信用、またはその他の無形の損失を含むがこれに限定されない、以下の原因による一切の責任を負わないものとする：</value>
   </data>
@@ -191,9 +206,6 @@
   </data>
   <data name="Use the Services to conduct any illegal, fraudulent, or malicious activities." xml:space="preserve">
     <value>サービスを利用して、違法、詐欺的、または悪意ある活動を行ってはいけません。</value>
-  </data>
-  <data name="We do not provide refunds or credits for any partial-month subscription periods, or for user accounts that were provisioned but remained inactive." xml:space="preserve">
-    <value>部分月のサブスクリプション期間、またはプロビジョニングはされたが非アクティブのままだったユーザー アカウントに対して、返金またはクレジットを提供することはありません。</value>
   </data>
   <data name="We may revise these Terms from time to time to better reflect changes to the law, new regulatory requirements, or improvements made to our Services. If an update affects your use of the Services or your legal rights as a user of our Services, we’ll notify you prior to the update&apos;s effective date by sending an email to the account owner." xml:space="preserve">
     <value>当該利用規約は、法律の変更、新たな規制要件、または当社のサービスの改善をより適切に反映するために、時折見直されることがあります。更新内容がサービスの利用方法、またはユーザーとしての法的権利に影響を及ぼす場合、当社は更新の効力発生日の前日までにアカウント所有者にメールで通知いたします。</value>
@@ -213,14 +225,8 @@
   <data name="You agree not to misuse the Services or help anyone else to do so. You must not:" xml:space="preserve">
     <value>サービスを不正に使用しないこと、また他人がそのような行為をしないよう助けることにも同意します。以下の行為は禁止されています：</value>
   </data>
-  <data name="You may cancel your subscription at any time through your Aiursoft Billing Dashboard or by contacting our support team." xml:space="preserve">
-    <value>ご契約は、Aiursoftの請求管理ダッシュボードからいつでもキャンセルできます。または、サポートチームにお問い合わせください。</value>
-  </data>
   <data name="Your access to or use of or inability to access or use the Services." xml:space="preserve">
     <value>サービスへのアクセスまたは利用、またはサービスへのアクセスまたは利用ができない状態</value>
-  </data>
-  <data name="Your subscription will automatically renew at the end of each billing cycle (monthly or annually) unless you cancel it prior to the renewal date. You authorize us (via Stripe) to charge the applicable subscription fees to your payment method on file." xml:space="preserve">
-    <value>ご契約は、更新日以前に解約しない限り、各課金サイクルの終了時に自動的に更新されます。お客様は、Stripeを通じて当社がお支払い方法に登録されている支払い方法に、該当する契約料金を請求することに同意します。</value>
   </data>
 
 </root>

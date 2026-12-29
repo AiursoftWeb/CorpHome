@@ -48,6 +48,9 @@
   <data name="Account Information:" xml:space="preserve">
     <value>Informação da Conta:</value>
   </data>
+  <data name="Acts as our Merchant of Record for online retail purchases (such as AnduinOS 2 Pro), handling checkout, tax calculation, fraud prevention, and payment processing under Paddle&apos;s Privacy Policy." xml:space="preserve">
+    <value>Atua como nossa Merchant of Record para compras online a retalho (como o AnduinOS 2 Pro), assegurando o checkout, cálculo fiscal, prevenção de fraude e processamento de pagamentos ao abrigo da Política de Privacidade da Paddle.</value>
+  </data>
   <data name="Aiursoft Privacy Policy" xml:space="preserve">
     <value>Política de Privacidade Aiursoft</value>
   </data>
@@ -63,6 +66,9 @@
   <data name="Certain standalone products and services operated by AIURSOFT LIMITED (such as AnduinOS and its licensing portal) publish their own dedicated privacy policies, which govern those products to the extent of any difference." xml:space="preserve">
     <value>Certos produtos e serviços autónomos operados pela AIURSOFT LIMITED (como o AnduinOS e o seu portal de licenciamento) publicam as suas próprias políticas de privacidade dedicadas, que regem esses produtos na medida em que existam diferenças.</value>
   </data>
+  <data name="Cloud infrastructure providers used to host our official websites, core online services, and cloud-hosted (Aiursoft Substratum Core) client environments." xml:space="preserve">
+    <value>Fornecedores de infraestrutura cloud utilizados para alojar os nossos websites oficiais, serviços online principais e ambientes de clientes alojados na cloud (Aiursoft Substratum Core).</value>
+  </data>
   <data name="Cloudflare, Inc.:" xml:space="preserve">
     <value>Cloudflare, Inc.:</value>
   </data>
@@ -75,17 +81,14 @@
   <data name="Company Entity: AIURSOFT LIMITED (Hong Kong)" xml:space="preserve">
     <value>Entidade da Empresa: AIURSOFT LIMITED (Hong Kong)</value>
   </data>
-  <data name="Crucially, AIURSOFT LIMITED does not collect, process, or store your full credit card numbers or sensitive financial instruments on our servers. All payment transactions are securely handled by our PCI-DSS compliant third-party payment processor, Stripe, Inc. We only receive and retain non-sensitive billing information from Stripe, such as your billing address, subscription status, and the last four digits of your payment card, strictly for the purposes of issuing invoices, managing your active subscriptions, and complying with financial record-keeping laws." xml:space="preserve">
-    <value>Crucialmente, a AIURSOFT LIMITED não recolhe, processa nem armazena os números completos dos seus cartões de crédito ou instrumentos financeiros sensíveis nos nossos servidores. Todas as transações de pagamento são geridas de forma segura pelo nosso processador de pagamentos terceirizado, a Stripe, Inc., em conformidade com o PCI-DSS. Recebemos e mantemos apenas informações de faturação não sensíveis da Stripe, tais como o seu endereço de faturação, estado da subscrição e os últimos quatro dígitos do seu cartão de pagamento, exclusivamente para os fins de emissão de faturas, gestão das suas subscrições ativas e cumprimento das leis de conservação de registos financeiros.</value>
+  <data name="Crucially, AIURSOFT LIMITED does not collect, process, or store your full payment card numbers or sensitive financial credentials on our servers. For online retail purchases (such as AnduinOS 2 Pro), checkout and payment processing are handled by Paddle (Paddle.com Market Limited or the applicable Paddle entity shown at checkout) as our Merchant of Record; Paddle shares only non-sensitive order and fulfillment metadata with us—such as your order reference, buyer name and email address, billing country, transaction status, amounts, and refund or dispute events. For enterprise and B2B contracts billed via invoice or bank transfer, we retain standard corporate billing and accounting records strictly for invoicing, service delivery, and complying with financial record-keeping laws." xml:space="preserve">
+    <value>De forma essencial, a AIURSOFT LIMITED não recolhe, trata nem armazena números completos de cartões de pagamento ou credenciais financeiras sensíveis nos seus servidores. Para compras online a retalho (como o AnduinOS 2 Pro), o checkout e o processamento de pagamentos são assegurados pela Paddle (Paddle.com Market Limited ou a entidade Paddle aplicável indicada no checkout) como nossa Merchant of Record; a Paddle partilha connosco apenas metadados não sensíveis de encomenda e execução, como referência da encomenda, nome e e-mail do comprador, país de faturação, estado da transação, montantes e eventos de reembolso ou litígio. Para contratos empresariais e B2B faturados por fatura ou transferência bancária, mantemos registos empresariais normais de faturação e contabilidade estritamente para faturação, prestação de serviços e cumprimento das leis de conservação financeira.</value>
   </data>
   <data name="During Active Subscription:" xml:space="preserve">
     <value>Durante Subscrição Ativa:</value>
   </data>
   <data name="Email:" xml:space="preserve">
     <value>Correio eletrónico:</value>
-  </data>
-  <data name="Exclusively for secure payment processing and subscription management." xml:space="preserve">
-    <value>Exclusivamente para processamento seguro de pagamentos e gestão de subscrições.</value>
   </data>
   <data name="For Cloud-Hosted Plans (e.g., Aiursoft Substrate S1 Core):" xml:space="preserve">
     <value>Para Planos Hospedados em Nuvem (por exemplo, Aiursoft Substrate S1 Core):</value>
@@ -105,9 +108,6 @@
   <data name="For on-premise deployments, cancellation simply terminates our support and update services. Your data remains entirely intact on your own servers, under your complete control." xml:space="preserve">
     <value>Para implementações locais, o cancelamento simplesmente termina os nossos serviços de suporte e atualizações. Os seus dados permanecem inteiramente intactos nos seus próprios servidores, sob o seu controlo total.</value>
   </data>
-  <data name="For provisioning the underlying high-performance cloud infrastructure that powers our official websites and Cloud-Hosted (S1 Core) client instances." xml:space="preserve">
-    <value>Para a provisão da infraestrutura em nuvem de alto desempenho subjacente que alimenta os nossos sites oficiais e instâncias de clientes alojadas em nuvem (S1 Core).</value>
-  </data>
   <data name="For services deployed on your servers or private cloud, you control the infrastructure and access permissions. Aiursoft accesses these systems only within the authorization you grant for deployment, maintenance, or support. You can revoke that access. Separately selected hosted services remain subject to the cloud-hosted terms." xml:space="preserve">
     <value>No caso dos serviços implementados nos seus servidores ou numa cloud privada, é o utilizador que controla a infraestrutura e as permissões de acesso. A Aiursoft acede a estes sistemas apenas no âmbito da autorização que concede para a implementação, manutenção ou suporte. Pode revogar esse acesso. Os serviços alojados selecionados separadamente continuam sujeitos aos termos aplicáveis aos serviços alojados na cloud.</value>
   </data>
@@ -120,8 +120,8 @@
   <data name="In accordance with global privacy standards, including the principles outlined in regulations such as the GDPR and the Hong Kong Personal Data (Privacy) Ordinance (PDPO), you possess the following rights regarding your personal data held by Aiursoft:" xml:space="preserve">
     <value>De acordo com os padrões globais de privacidade, incluindo os princípios definidos em regulamentações como o RGPD e a Lei de Proteção de Dados Pessoais de Hong Kong (PDPO), você possui os seguintes direitos relativamente aos seus dados pessoais detidos pela Aiursoft:</value>
   </data>
-  <data name="Last Updated: December 2026" xml:space="preserve">
-    <value>Última Atualização: Dezembro de 2026</value>
+  <data name="Last Updated: December 29, 2026" xml:space="preserve">
+    <value>Última atualização: 29 de dezembro de 2026</value>
   </data>
   <data name="Last Updated: March 2026" xml:space="preserve">
     <value>Última atualização: Março de 2026</value>
@@ -141,6 +141,9 @@
   <data name="Our software solutions are designed without concealed telemetry, advertising trackers, or behavioral profiling mechanisms." xml:space="preserve">
     <value>As nossas soluções de software são projetadas sem telemetria oculta, rastreadores de publicidade ou mecanismos de perfilagem comportamental.</value>
   </data>
+  <data name="Paddle (Paddle.com Market Limited and affiliated entities):" xml:space="preserve">
+    <value>Paddle (Paddle.com Market Limited e entidades afiliadas):</value>
+  </data>
   <data name="Product-Specific Policies:" xml:space="preserve">
     <value>Políticas Específicas de Produto:</value>
   </data>
@@ -151,7 +154,7 @@
     <value>Direito de Acesso:</value>
   </data>
   <data name="Right to Erasure (The &quot;Right to be Forgotten&quot;):" xml:space="preserve">
-    <value>Direito à Eliminação (O &quot;Direito ao Esquecimento&quot;):</value>
+    <value>Direito à Eliminação (O "Direito ao Esquecimento"):</value>
   </data>
   <data name="Right to Rectification:" xml:space="preserve">
     <value>Direito à Rectificação:</value>
@@ -161,9 +164,6 @@
   </data>
   <data name="Strict Prohibition on AI Training:" xml:space="preserve">
     <value>Proibição Estrita de Treino de IA:</value>
-  </data>
-  <data name="Stripe, Inc.:" xml:space="preserve">
-    <value>Stripe, Inc.:</value>
   </data>
   <data name="Technical and Diagnostic Data:" xml:space="preserve">
     <value>Dados Técnicos e de Diagnóstico:</value>
@@ -183,8 +183,8 @@
   <data name="To facilitate our business relationship and manage your subscriptions, we collect the following limited categories of information:" xml:space="preserve">
     <value>Para facilitar a nossa relação comercial e gerir as suas subscrições, recolhemos as seguintes categorias limitadas de informações:</value>
   </data>
-  <data name="To facilitate subscription billing and process payments securely via Stripe." xml:space="preserve">
-    <value>Para facilitar a faturação de subscrições e processar pagamentos de forma segura através do Stripe.</value>
+  <data name="To issue enterprise invoices, fulfill online orders processed through our Merchant of Record (Paddle), manage active service agreements, and comply with financial and tax record-keeping obligations." xml:space="preserve">
+    <value>Para emitir faturas empresariais, executar encomendas online processadas através da nossa Merchant of Record (Paddle), gerir contratos de serviço ativos e cumprir obrigações contabilísticas e fiscais.</value>
   </data>
   <data name="To send you critical system notifications (such as scheduled maintenance alerts or downtime warnings), billing receipts, and responses to your technical support inquiries." xml:space="preserve">
     <value>Para lhe enviar notificações críticas do sistema (tais como alertas de manutenção agendada ou avisos de indisponibilidade), recibos de faturação e respostas às suas consultas de suporte técnico.</value>
@@ -198,8 +198,8 @@
   <data name="Upon Cancellation (On-Premise Plans):" xml:space="preserve">
     <value>Após Cancelamento (Planos Locais):</value>
   </data>
-  <data name="Voxihost:" xml:space="preserve">
-    <value>Voxihost:</value>
+  <data name="Vultr &amp; VoxiHost:" xml:space="preserve">
+    <value>Vultr e VoxiHost:</value>
   </data>
   <data name="We are unequivocally committed to the following principles:" xml:space="preserve">
     <value>Estamos inequivocamente comprometidos com os seguintes princípios:</value>

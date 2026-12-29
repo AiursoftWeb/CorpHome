@@ -63,12 +63,6 @@
   <data name="Aiursoft software, including deployment scripts and Template orchestration code, is provided under its published open-source licenses. Copyright ownership does not restrict the rights granted by those licenses. Third-party software retains its respective licenses. Aiursoft names, logos, and branding are separate from software licensing; modified distributions must not be presented as official products." xml:space="preserve">
     <value>Software-ul Aiursoft, inclusiv scripturile de implementare și codul de orchestrare Template, este furnizat în baza licențelor sale open-source publicate. Deținerea drepturilor de autor nu restrânge drepturile acordate prin aceste licențe. Software-ul terților rămâne supus licențelor aferente. Numele, siglele și elementele de identitate vizuală Aiursoft sunt distincte de licențierea software-ului; distribuțiile modificate nu trebuie prezentate drept produse oficiale.</value>
   </data>
-  <data name="All fees are exclusive of applicable taxes, levies, or duties imposed by taxing authorities, and you shall be responsible for payment of all such taxes." xml:space="preserve">
-    <value>Toate tarifele nu includ impozitele, taxele sau taxele vamale aplicabile impuse de autoritățile fiscale, iar dumneavoastră sunteți responsabil de plata tuturor acestor taxe.</value>
-  </data>
-  <data name="All payments are securely processed by our third-party payment gateway, Stripe. Aiursoft does not collect, process, or store your full credit card information on our servers." xml:space="preserve">
-    <value>Toate plățile sunt procesate în siguranță de către portalul nostru de plată terț, Stripe. Aiursoft nu colectează, procesează sau stochează informațiile complete ale cardului dumneavoastră de credit pe serverele noastre.</value>
-  </data>
   <data name="An isolated deployment requires local packages, models, identity services, and other dependencies. Hosted email, cloud management, and external model APIs require connectivity and are outside the isolated environment. These services and their data flows must be agreed before activation." xml:space="preserve">
     <value>O implementare izolată necesită pachete locale, modele, servicii de identitate și alte dependențe. E-mailul găzduit, gestionarea în cloud și API-urile externe pentru modele necesită conectivitate și nu fac parte din mediul izolat. Aceste servicii și fluxurile lor de date trebuie convenite înainte de activare.</value>
   </data>
@@ -78,11 +72,14 @@
   <data name="Attempt to bypass or compromise any security measure implemented by Aiursoft on Cloud-Hosted plans." xml:space="preserve">
     <value>Încercarea de a ocoli sau compromite orice măsură de securitate implementată de Aiursoft pe planurile Cloud-Hosted.</value>
   </data>
-  <data name="Automatic Renewal:" xml:space="preserve">
-    <value>Reînnoire automată:</value>
+  <data name="Billing and payment terms depend on the product or service you purchase:" xml:space="preserve">
+    <value>Condițiile de facturare și plată depind de produsul sau serviciul achiziționat:</value>
   </data>
   <data name="Certain features, such as offline AI Knowledge Base construction or hardware-based Zero Trust authentication, may require physical hardware (e.g., NVIDIA GPUs, YubiKeys). Unless explicitly stated in a custom enterprise contract, you are responsible for procuring this hardware directly from the respective manufacturers. Aiursoft acts solely as the software integration provider." xml:space="preserve">
     <value>Anumite funcționalități, cum ar fi construirea unei baze de cunoștințe AI offline sau autentificarea Zero Trust bazată pe hardware, pot necesita hardware fizic (de exemplu, GPU-uri NVIDIA, YubiKeys). Cu excepția cazului în care este stipulat explicit într-un contract antreprenorial personalizat, sunteți responsabil de procurarea acestui hardware direct de la producătorii respectivi. Aiursoft acționează exclusiv ca furnizor de integrare software.</value>
+  </data>
+  <data name="Certain standalone products and services operated by AIURSOFT LIMITED—such as AnduinOS and AnduinOS 2 Pro—are governed by their own dedicated Terms of Service and Refund Policy, which prevail for those products to the extent of any difference." xml:space="preserve">
+    <value>Anumite produse și servicii independente operate de AIURSOFT LIMITED — precum AnduinOS și AnduinOS 2 Pro — sunt guvernate de propriii Termeni de utilizare și Politica de rambursare, care prevalează pentru acele produse în caz de diferențe.</value>
   </data>
   <data name="Cloud-Hosted Plans (e.g., Core):" xml:space="preserve">
     <value>Planuri găzduite în cloud (de ex. Core):</value>
@@ -102,17 +99,32 @@
   <data name="Email:" xml:space="preserve">
     <value>E-mail:</value>
   </data>
+  <data name="Enterprise Subscription Billing:" xml:space="preserve">
+    <value>Facturarea abonamentelor enterprise:</value>
+  </data>
   <data name="Enterprise services do not automatically extend an operating-system release&apos;s published security-update lifecycle. AnduinOS 2.0 standard support ends in April 2031. Your service agreement specifies included systems, supported devices, management integrations, maintenance responsibilities, and service duration." xml:space="preserve">
     <value>Serviciile pentru întreprinderi nu prelungesc automat ciclul de viață al actualizărilor de securitate publicat pentru o versiune a unui sistem de operare. Suportul standard pentru AnduinOS 2.0 se încheie în aprilie 2031. Acordul de servicii specifică sistemele incluse, dispozitivele acceptate, integrările de gestionare, responsabilitățile de mentenanță și durata serviciului.</value>
   </data>
   <data name="For On-Premise plans requiring a One-Time Setup Fee, this fee covers the manual labor of our architects (e.g., network configuration, Docker deployment, Yubikey integration). Setup fees are strictly non-refundable once the deployment and configuration process has commenced." xml:space="preserve">
     <value>Pentru planurile On-Premise care necesită o Taxă de Configurare Unică, această taxă acoperă munca manuală a arhitecților noștri (de exemplu, configurarea rețelei, implementarea Docker, integrarea Yubikey). Taxele de configurare sunt strict nerambursabile odată ce procesul de implementare și configurare a început.</value>
   </data>
-  <data name="How to Cancel:" xml:space="preserve">
-    <value>Cum să anulați:</value>
+  <data name="For enterprise subscription plans, we do not provide pro-rated refunds or credits for partial billing periods, or for user accounts that were provisioned but remained inactive, except as required by applicable law or stated in your service agreement." xml:space="preserve">
+    <value>Pentru planurile de abonament enterprise, nu oferim rambursări proporționale sau credite pentru perioade parțiale de facturare ori pentru conturile de utilizator create, dar rămase inactive, cu excepția cazurilor impuse de legea aplicabilă sau prevăzute în acordul dumneavoastră de servicii.</value>
   </data>
-  <data name="If you cancel your subscription, the cancellation will take effect at the end of your current paid billing cycle. You will retain full access to the Services until that cycle concludes." xml:space="preserve">
-    <value>Dacă anulați abonamentul, anularea va intra în vigoare la sfârșitul ciclului actual de facturare plătit. Veți păstra accesul complet la Servicii până la finalizarea acestui ciclu.</value>
+  <data name="For enterprise subscriptions, you may cancel by notifying our team in writing in accordance with your service agreement. For online purchases processed through Paddle (such as AnduinOS 2 Pro), cancellations, statutory withdrawals, and refund requests are handled under Paddle&apos;s Refund Policy and Buyer Terms via the &quot;Manage transaction&quot; link in your Paddle receipt email or through the Paddle buyer portal." xml:space="preserve">
+    <value>Pentru abonamentele enterprise, puteți anula notificând echipa noastră în scris, conform acordului dumneavoastră de servicii. Pentru achizițiile online procesate prin Paddle (precum AnduinOS 2 Pro), anulările, drepturile legale de retragere și cererile de rambursare sunt gestionate conform Politicii de rambursare și Termenilor cumpărătorului Paddle, prin linkul „Manage transaction” din e-mailul de confirmare Paddle sau prin portalul pentru cumpărători Paddle.</value>
+  </data>
+  <data name="For hosted or managed enterprise subscription plans (such as Aiursoft Substratum), fees are calculated based on the scope and active user count specified in your service agreement or order form." xml:space="preserve">
+    <value>Pentru planurile de abonament enterprise găzduite sau administrate (precum Aiursoft Substratum), tarifele se calculează în funcție de aria de acoperire și numărul de utilizatori activi specificați în acordul de servicii sau formularul de comandă.</value>
+  </data>
+  <data name="For online retail purchases (such as AnduinOS 2 Pro), checkout, tax calculation, and payment processing are handled by Paddle (Paddle.com Market Limited or the applicable Paddle entity shown at checkout) acting as our Merchant of Record. For enterprise subscriptions, custom deployments, and B2B contracts, payments are settled by invoice, bank transfer, or another payment method specified in your commercial agreement. AIURSOFT LIMITED does not collect, process, or store your full payment card information on our servers." xml:space="preserve">
+    <value>Pentru achizițiile online de retail (precum AnduinOS 2 Pro), finalizarea comenzii, calcularea taxelor și procesarea plăților sunt realizate de Paddle (Paddle.com Market Limited sau entitatea Paddle indicată la finalizarea comenzii) în calitate de Merchant of Record. Pentru abonamente enterprise, implementări personalizate și contracte B2B, plățile se achită prin factură, transfer bancar sau altă metodă convenită în contractul comercial. AIURSOFT LIMITED nu colectează, nu procesează și nu stochează datele complete ale cardului dumneavoastră de plată pe serverele noastre.</value>
+  </data>
+  <data name="How to Cancel or Request a Refund:" xml:space="preserve">
+    <value>Cum anulați sau solicitați o rambursare:</value>
+  </data>
+  <data name="If you cancel an enterprise subscription, the cancellation takes effect at the end of your current paid billing cycle unless otherwise agreed in writing. You will retain full access to the Services until that cycle concludes." xml:space="preserve">
+    <value>Dacă anulați un abonament enterprise, anularea produce efecte la finalul ciclului curent de facturare plătit, cu excepția cazului în care s-a convenit altfel în scris. Veți păstra accesul complet la Servicii până la încheierea acelui ciclu.</value>
   </data>
   <data name="If you have any questions about these Terms, please contact our executive team at:" xml:space="preserve">
     <value>Dacă aveți întrebări cu privire la acești Termeni, vă rugăm să contactați echipa noastră executivă la:</value>
@@ -120,14 +132,17 @@
   <data name="In no event shall Aiursoft&apos;s aggregate liability for all claims related to the services exceed the total amount paid by you to Aiursoft for the specific service in the twelve (12) months preceding the claim." xml:space="preserve">
     <value>În niciun caz, răspunderea cumulată a Aiursoft pentru toate plângerile legate de servicii nu va depăși suma totală plătită de dumneavoastră către Aiursoft pentru serviciul specific în cele douăsprezece (12) luni anterioare plângerii.</value>
   </data>
+  <data name="Last Updated: December 29, 2026" xml:space="preserve">
+    <value>Ultima actualizare: 29 decembrie 2026</value>
+  </data>
   <data name="Last Updated: March 2026" xml:space="preserve">
     <value>Ultima actualizare: Martie 2026</value>
   </data>
-  <data name="Last Updated: November 13, 2026" xml:space="preserve">
-    <value>Ultima actualizare: 13 noiembrie 2026</value>
-  </data>
   <data name="Last Updated: September 2026" xml:space="preserve">
     <value>Ultima actualizare: septembrie 2026</value>
+  </data>
+  <data name="Listed fees are exclusive of applicable taxes, levies, or duties unless otherwise stated. For purchases processed through Paddle as Merchant of Record, applicable VAT, GST, or sales taxes are calculated and collected at checkout based on your billing location." xml:space="preserve">
+    <value>Tarifele afișate nu includ taxele, impozitele sau taxele vamale aplicabile, dacă nu se specifică altfel. Pentru achizițiile procesate prin Paddle ca Merchant of Record, TVA, GST sau taxele pe vânzări aplicabile sunt calculate și colectate la finalizarea comenzii în funcție de locația dumneavoastră de facturare.</value>
   </data>
   <data name="No Pro-Rated Refunds:" xml:space="preserve">
     <value>Niciun ramburs parțial:</value>
@@ -138,14 +153,17 @@
   <data name="One-Time Setup Fees:" xml:space="preserve">
     <value>Taxe unice de configurare:</value>
   </data>
+  <data name="One-time purchases (such as AnduinOS 2 Pro) do not automatically renew. Recurring enterprise subscriptions renew only according to the billing cycle and renewal terms specified in your service agreement or applicable checkout terms, unless cancelled prior to the renewal date." xml:space="preserve">
+    <value>Achizițiile cu plată unică (precum AnduinOS 2 Pro) nu se reînnoiesc automat. Abonamentele enterprise recurente se reînnoiesc exclusiv conform ciclului de facturare și condițiilor de reînnoire prevăzute în acordul de servicii sau în termenii aplicabili la comandă, cu excepția cazului în care sunt anulate înainte de data reînnoirii.</value>
+  </data>
   <data name="Payment Processing:" xml:space="preserve">
     <value>Procesarea plăților:</value>
   </data>
-  <data name="Per-User Billing:" xml:space="preserve">
-    <value>Facturare pe utilizator:</value>
+  <data name="Product-Specific Terms:" xml:space="preserve">
+    <value>Termeni specifici produselor:</value>
   </data>
-  <data name="Subscription fees are calculated based on the number of active users/accounts managed within your Aiursoft Identity Gateway per billing cycle." xml:space="preserve">
-    <value>Taxele de abonament sunt calculate în funcție de numărul de utilizatori/conturi active gestionate în Aiursoft Identity Gateway-ul dumneavoastră pe fiecare ciclu de facturare.</value>
+  <data name="Renewals &amp; Invoicing:" xml:space="preserve">
+    <value>Reînnoiri și facturare:</value>
   </data>
   <data name="Taxes:" xml:space="preserve">
     <value>Taxe:</value>
@@ -163,13 +181,13 @@
     <value>Software-ul este gratuit:</value>
   </data>
   <data name="The software is deployed on your local servers or private cloud. You retain absolute physical control and ownership of your data (&quot;Own Your Data&quot;). Consequently, you are solely responsible for your underlying hardware, local network security, physical access control, and disaster recovery backups. Aiursoft&apos;s responsibility is limited to software-level maintenance, container updates, and technical support as defined in your plan." xml:space="preserve">
-    <value>Software-ul este implementat pe serverele locale sau pe cloud-ul privat. Păstrați controlul fizic absolut și proprietatea asupra datelor dumneavoastră („Dețineți-vă datele&quot;). În consecință, sunteți singurul responsabil pentru hardware-ul de bază, securitatea rețelei locale, controlul accesului fizic și copiile de rezervă pentru recuperarea în caz de dezastre. Responsabilitatea Aiursoft este limitată la mentenanța la nivel de software, actualizările containerelor și asistența tehnică, așa cum este definită în planul dumneavoastră.</value>
+    <value>Software-ul este implementat pe serverele locale sau pe cloud-ul privat. Păstrați controlul fizic absolut și proprietatea asupra datelor dumneavoastră („Dețineți-vă datele"). În consecință, sunteți singurul responsabil pentru hardware-ul de bază, securitatea rețelei locale, controlul accesului fizic și copiile de rezervă pentru recuperarea în caz de dezastre. Responsabilitatea Aiursoft este limitată la mentenanța la nivel de software, actualizările containerelor și asistența tehnică, așa cum este definită în planul dumneavoastră.</value>
   </data>
   <data name="The underlying open-source codes are subject to their respective licenses (e.g., MIT, GPL). You are free to inspect, modify, and distribute the code as permitted by those licenses." xml:space="preserve">
     <value>Codul sursă open-source subiacent este supus licențelor sale respective (de exemplu, MIT, GPL). Sunteți liberi să inspectați, să modificați și să distribuiți codul în măsura permisă de aceste licențe.</value>
   </data>
   <data name="These Terms of Service (&quot;Terms&quot;) govern your access to and use of the Aiursoft website, products, and subscription services, including but not limited to Aiursoft Substrate (Core, Startup, and Enterprise plans) (collectively, the &quot;Services&quot;). By registering for an account or purchasing a subscription, you agree to be bound by these Terms." xml:space="preserve">
-    <value>Prezenții Termeni de Serviciu („Termeni&quot;) reglementează accesul dumneavoastră la și utilizarea site-ului web, a produselor și a serviciilor de abonament Aiursoft, inclusiv, dar fără a se limita la Aiursoft Substrate (planurile Core, Startup și Enterprise) (în ansamblu, „Serviciile&quot;). Înregistrându-vă un cont sau achiziționând un abonament, sunteți de acord să fiți legat de acești Termeni.</value>
+    <value>Prezenții Termeni de Serviciu („Termeni") reglementează accesul dumneavoastră la și utilizarea site-ului web, a produselor și a serviciilor de abonament Aiursoft, inclusiv, dar fără a se limita la Aiursoft Substrate (planurile Core, Startup și Enterprise) (în ansamblu, „Serviciile"). Înregistrându-vă un cont sau achiziționând un abonament, sunteți de acord să fiți legat de acești Termeni.</value>
   </data>
   <data name="These Terms of Service (&quot;Terms&quot;) govern your access to and use of the Aiursoft website, products, and subscription services, including but not limited to Aiursoft Substratum (Core, Startup, and Enterprise plans) (collectively, the &quot;Services&quot;). By registering for an account or purchasing a subscription, you agree to be bound by these Terms." xml:space="preserve">
     <value>Prezenții Termeni și Condiții de Serviciu („Termeni”) guvernează accesul dumneavoastră la și utilizarea site-ului web Aiursoft, a produselor și a serviciilor de abonament, inclusiv, dar fără a se limita la, Aiursoft Substratum (planurile Core, Startup și Enterprise) (în ansamblul lor, „Serviciile”). Prin înregistrarea unui cont sau achiziționarea unui abonament, sunteți de acord să fiți legat de acești Termeni.</value>
@@ -180,9 +198,6 @@
   <data name="These cancellation and non-refund rules apply to voluntary cancellation. They do not exclude remedies for our failure to provide the agreed services, override the specific commitments in an applicable service agreement, or limit rights that cannot be excluded under applicable law." xml:space="preserve">
     <value>Aceste reguli de anulare și nerambursare se aplică în cazul anulării voluntare. Ele nu exclud remedii pentru neîndeplinirea noastră a serviciilor convenite, nu anulează obligațiile specifice dintr-un contract de servicii aplicabil și nu limitează drepturile care nu pot fi excluse în temeiul legislației aplicabile.</value>
   </data>
-  <data name="To ensure uninterrupted service, our commercial plans operate on a recurring subscription basis." xml:space="preserve">
-    <value>Pentru a asigura un serviciu neîntrerupt, planurile noastre comerciale funcționează pe bază de abonare recurentă.</value>
-  </data>
   <data name="To the maximum extent permitted by law, Aiursoft Limited shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits or revenues, whether incurred directly or indirectly, or any loss of data, use, goodwill, or other intangible losses, resulting from:" xml:space="preserve">
     <value>În cea mai mare măsură permisă de lege, Aiursoft Limited nu va fi răspunzătoare pentru niciun prejudiciu indirect, incidental, special, consecințial sau punitiv, nici pentru orice pierdere de profituri sau venituri, indiferent dacă acestea au fost suportate direct sau indirect, nici pentru orice pierdere de date, utilizare, reputație sau alte pierderi imateriale, rezultate din:</value>
   </data>
@@ -191,9 +206,6 @@
   </data>
   <data name="Use the Services to conduct any illegal, fraudulent, or malicious activities." xml:space="preserve">
     <value>Utilizarea Serviciilor pentru a desfășura orice activități ilegale, frauduloase sau malițioase.</value>
-  </data>
-  <data name="We do not provide refunds or credits for any partial-month subscription periods, or for user accounts that were provisioned but remained inactive." xml:space="preserve">
-    <value>Nu oferim rambursări sau credite pentru perioade parțiale de abonament lunar sau pentru conturile de utilizator care au fost create dar au rămas inactivate.</value>
   </data>
   <data name="We may revise these Terms from time to time to better reflect changes to the law, new regulatory requirements, or improvements made to our Services. If an update affects your use of the Services or your legal rights as a user of our Services, we’ll notify you prior to the update&apos;s effective date by sending an email to the account owner." xml:space="preserve">
     <value>Ne rezervăm dreptul de a revizui de la timp la timp acești Termeni pentru a reflecta mai bine modificările legislative, noile cerințe reglementare sau îmbunătățirile aduse Serviciilor noastre. Dacă o actualizare afectează utilizarea dumneavoastră a Serviciilor sau drepturile dumneavoastră legale în calitate de utilizator al Serviciilor noastre, vă vom notifica înainte de data intrării în vigoare a actualizării, trimițând un e-mail proprietarului contului.</value>
@@ -213,14 +225,8 @@
   <data name="You agree not to misuse the Services or help anyone else to do so. You must not:" xml:space="preserve">
     <value>Vă angajați să nu abuzați de Servicii și să nu ajutați pe nimeni altcineva să facă acest lucru. Nu trebuie să:</value>
   </data>
-  <data name="You may cancel your subscription at any time through your Aiursoft Billing Dashboard or by contacting our support team." xml:space="preserve">
-    <value>Puteți anula abonamentul în orice moment prin intermediul Panoului de Facturare Aiursoft sau contactând echipa noastră de suport.</value>
-  </data>
   <data name="Your access to or use of or inability to access or use the Services." xml:space="preserve">
     <value>Accesul dumneavoastră la Servicii, utilizarea acestora sau incapacitatea de a accesa sau utiliza Serviciile.</value>
-  </data>
-  <data name="Your subscription will automatically renew at the end of each billing cycle (monthly or annually) unless you cancel it prior to the renewal date. You authorize us (via Stripe) to charge the applicable subscription fees to your payment method on file." xml:space="preserve">
-    <value>Abonamentul dumneavoastră va fi reînnoit automat la sfârșitul fiecărui ciclu de facturare (lunar sau anual), cu excepția cazului în care îl anulați înainte de data reînnoirii. Ne autorizați (prin intermediul Stripe) să debităm taxele de abonament aplicabile de pe metoda de plată înregistrată a dumneavoastră.</value>
   </data>
 
 </root>

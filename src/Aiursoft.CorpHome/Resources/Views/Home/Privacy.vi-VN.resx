@@ -48,6 +48,9 @@
   <data name="Account Information:" xml:space="preserve">
     <value>Thông tin tài khoản:</value>
   </data>
+  <data name="Acts as our Merchant of Record for online retail purchases (such as AnduinOS 2 Pro), handling checkout, tax calculation, fraud prevention, and payment processing under Paddle&apos;s Privacy Policy." xml:space="preserve">
+    <value>Đóng vai trò Merchant of Record cho các giao dịch mua lẻ trực tuyến (như AnduinOS 2 Pro), xử lý bước thanh toán, tính thuế, chống gian lận và thanh toán theo Chính sách Quyền riêng tư của Paddle.</value>
+  </data>
   <data name="Aiursoft Privacy Policy" xml:space="preserve">
     <value>Chính sách Bảo mật Aiursoft</value>
   </data>
@@ -63,6 +66,9 @@
   <data name="Certain standalone products and services operated by AIURSOFT LIMITED (such as AnduinOS and its licensing portal) publish their own dedicated privacy policies, which govern those products to the extent of any difference." xml:space="preserve">
     <value>Một số sản phẩm và dịch vụ độc lập do AIURSOFT LIMITED vận hành (chẳng hạn như AnduinOS và cổng cấp phép của nó) công bố các chính sách quyền riêng tư riêng biệt của mình, trong đó các chính sách này sẽ điều chỉnh các sản phẩm đó ở mức độ có sự khác biệt.</value>
   </data>
+  <data name="Cloud infrastructure providers used to host our official websites, core online services, and cloud-hosted (Aiursoft Substratum Core) client environments." xml:space="preserve">
+    <value>Các nhà cung cấp hạ tầng đám mây được sử dụng để lưu trữ các trang web chính thức, dịch vụ trực tuyến cốt lõi và môi trường khách hàng lưu trữ trên đám mây (Aiursoft Substratum Core).</value>
+  </data>
   <data name="Cloudflare, Inc.:" xml:space="preserve">
     <value>Cloudflare, Inc.:</value>
   </data>
@@ -75,17 +81,14 @@
   <data name="Company Entity: AIURSOFT LIMITED (Hong Kong)" xml:space="preserve">
     <value>Pháp nhân: AIURSOFT LIMITED (Hồng Kông)</value>
   </data>
-  <data name="Crucially, AIURSOFT LIMITED does not collect, process, or store your full credit card numbers or sensitive financial instruments on our servers. All payment transactions are securely handled by our PCI-DSS compliant third-party payment processor, Stripe, Inc. We only receive and retain non-sensitive billing information from Stripe, such as your billing address, subscription status, and the last four digits of your payment card, strictly for the purposes of issuing invoices, managing your active subscriptions, and complying with financial record-keeping laws." xml:space="preserve">
-    <value>Một cách quan trọng, AIURSOFT LIMITED không thu thập, xử lý hoặc lưu trữ số thẻ tín dụng đầy đủ hoặc các công cụ tài chính nhạy cảm của bạn trên máy chủ của chúng tôi. Tất cả các giao dịch thanh toán được xử lý an toàn bởi nhà cung cấp thanh toán bên thứ ba tuân thủ PCI-DSS, Stripe, Inc. Chúng tôi chỉ nhận và lưu giữ thông tin hóa đơn không nhạy cảm từ Stripe, chẳng hạn như địa chỉ hóa đơn, trạng thái đăng ký và bốn chữ số cuối cùng của thẻ thanh toán của bạn, chỉ nhằm mục đích phát hành hóa đơn, quản lý các đăng ký đang hoạt động và tuân thủ các luật lệ ghi chép tài chính.</value>
+  <data name="Crucially, AIURSOFT LIMITED does not collect, process, or store your full payment card numbers or sensitive financial credentials on our servers. For online retail purchases (such as AnduinOS 2 Pro), checkout and payment processing are handled by Paddle (Paddle.com Market Limited or the applicable Paddle entity shown at checkout) as our Merchant of Record; Paddle shares only non-sensitive order and fulfillment metadata with us—such as your order reference, buyer name and email address, billing country, transaction status, amounts, and refund or dispute events. For enterprise and B2B contracts billed via invoice or bank transfer, we retain standard corporate billing and accounting records strictly for invoicing, service delivery, and complying with financial record-keeping laws." xml:space="preserve">
+    <value>Điều quan trọng là AIURSOFT LIMITED không thu thập, xử lý hay lưu trữ số thẻ thanh toán đầy đủ hoặc thông tin tài chính nhạy cảm trên máy chủ của chúng tôi. Đối với các giao dịch mua lẻ trực tuyến (như AnduinOS 2 Pro), việc thanh toán và xử lý giao dịch do Paddle (Paddle.com Market Limited hoặc pháp nhân Paddle hiển thị khi thanh toán) thực hiện với vai trò Merchant of Record của chúng tôi; Paddle chỉ chia sẻ với chúng tôi siêu dữ liệu đơn hàng và thực hiện đơn hàng không nhạy cảm—như mã tham chiếu đơn hàng, tên và địa chỉ email người mua, quốc gia thanh toán, trạng thái giao dịch, số tiền và các sự kiện hoàn tiền hoặc tranh chấp. Đối với các hợp đồng doanh nghiệp và B2B thanh toán qua hóa đơn hoặc chuyển khoản ngân hàng, chúng tôi chỉ lưu giữ hồ sơ hóa đơn và kế toán doanh nghiệp tiêu chuẩn phục vụ việc xuất hóa đơn, cung cấp dịch vụ và tuân thủ pháp luật về lưu trữ hồ sơ tài chính.</value>
   </data>
   <data name="During Active Subscription:" xml:space="preserve">
     <value>Trong thời gian đăng ký đang hoạt động:</value>
   </data>
   <data name="Email:" xml:space="preserve">
     <value>Thư điện tử:</value>
-  </data>
-  <data name="Exclusively for secure payment processing and subscription management." xml:space="preserve">
-    <value>Chỉ dùng cho xử lý thanh toán an toàn và quản lý đăng ký.</value>
   </data>
   <data name="For Cloud-Hosted Plans (e.g., Aiursoft Substrate S1 Core):" xml:space="preserve">
     <value>Đối với các gói dịch vụ được lưu trữ trên đám mây (ví dụ: Aiursoft Substrate S1 Core):</value>
@@ -105,9 +108,6 @@
   <data name="For on-premise deployments, cancellation simply terminates our support and update services. Your data remains entirely intact on your own servers, under your complete control." xml:space="preserve">
     <value>Đối với các triển khai tại chỗ, việc hủy bỏ đơn giản là chấm dứt dịch vụ hỗ trợ và cập nhật của chúng tôi. Dữ liệu của bạn vẫn nguyên vẹn hoàn toàn trên các máy chủ của bạn, dưới sự kiểm soát hoàn toàn của bạn.</value>
   </data>
-  <data name="For provisioning the underlying high-performance cloud infrastructure that powers our official websites and Cloud-Hosted (S1 Core) client instances." xml:space="preserve">
-    <value>Để triển khai hạ tầng đám mây hiệu năng cao nền tảng vận hành các trang web chính thức của chúng tôi và các phiên bản khách hàng được lưu trữ trên đám mây (S1 Core).</value>
-  </data>
   <data name="For services deployed on your servers or private cloud, you control the infrastructure and access permissions. Aiursoft accesses these systems only within the authorization you grant for deployment, maintenance, or support. You can revoke that access. Separately selected hosted services remain subject to the cloud-hosted terms." xml:space="preserve">
     <value>Đối với các dịch vụ được triển khai trên máy chủ hoặc đám mây riêng của bạn, bạn kiểm soát hạ tầng và quyền truy cập. Aiursoft chỉ truy cập các hệ thống này trong phạm vi quyền hạn bạn cấp để triển khai, bảo trì hoặc hỗ trợ. Bạn có thể thu hồi quyền truy cập đó. Các dịch vụ lưu trữ đám mây được chọn riêng vẫn chịu sự điều chỉnh của các điều khoản dành cho dịch vụ lưu trữ đám mây.</value>
   </data>
@@ -120,8 +120,8 @@
   <data name="In accordance with global privacy standards, including the principles outlined in regulations such as the GDPR and the Hong Kong Personal Data (Privacy) Ordinance (PDPO), you possess the following rights regarding your personal data held by Aiursoft:" xml:space="preserve">
     <value>Theo các tiêu chuẩn bảo mật toàn cầu, bao gồm các nguyên tắc được nêu trong các quy định như GDPR và Luật về Dữ liệu Cá nhân (Bảo mật) Hồng Kông (PDPO), bạn có các quyền sau đây đối với dữ liệu cá nhân mà Aiursoft lưu giữ:</value>
   </data>
-  <data name="Last Updated: December 2026" xml:space="preserve">
-    <value>Cập nhật lần cuối: Tháng 12 năm 2026</value>
+  <data name="Last Updated: December 29, 2026" xml:space="preserve">
+    <value>Cập nhật lần cuối: 29 tháng 12 năm 2026</value>
   </data>
   <data name="Last Updated: March 2026" xml:space="preserve">
     <value>Cập nhật lần cuối: Tháng Ba 2026</value>
@@ -140,6 +140,9 @@
   </data>
   <data name="Our software solutions are designed without concealed telemetry, advertising trackers, or behavioral profiling mechanisms." xml:space="preserve">
     <value>Các giải pháp phần mềm của chúng tôi được thiết kế mà không có hệ thống thu thập dữ liệu ẩn, công cụ theo dõi quảng cáo, hay cơ chế phân tích hành vi.</value>
+  </data>
+  <data name="Paddle (Paddle.com Market Limited and affiliated entities):" xml:space="preserve">
+    <value>Paddle (Paddle.com Market Limited và các đơn vị liên kết):</value>
   </data>
   <data name="Product-Specific Policies:" xml:space="preserve">
     <value>Chính sách riêng cho từng sản phẩm:</value>
@@ -162,9 +165,6 @@
   <data name="Strict Prohibition on AI Training:" xml:space="preserve">
     <value>Cấm tuyệt đối việc huấn luyện AI:</value>
   </data>
-  <data name="Stripe, Inc.:" xml:space="preserve">
-    <value>Stripe, Inc.:</value>
-  </data>
   <data name="Technical and Diagnostic Data:" xml:space="preserve">
     <value>Dữ liệu kỹ thuật và chẩn đoán:</value>
   </data>
@@ -183,8 +183,8 @@
   <data name="To facilitate our business relationship and manage your subscriptions, we collect the following limited categories of information:" xml:space="preserve">
     <value>Để hỗ trợ mối quan hệ kinh doanh của chúng tôi và quản lý các đăng ký của bạn, chúng tôi thu thập các danh mục thông tin hạn chế sau đây:</value>
   </data>
-  <data name="To facilitate subscription billing and process payments securely via Stripe." xml:space="preserve">
-    <value>Để hỗ trợ thanh toán định kỳ và xử lý thanh toán an toàn thông qua Stripe.</value>
+  <data name="To issue enterprise invoices, fulfill online orders processed through our Merchant of Record (Paddle), manage active service agreements, and comply with financial and tax record-keeping obligations." xml:space="preserve">
+    <value>Để xuất hóa đơn doanh nghiệp, thực hiện các đơn hàng trực tuyến xử lý qua Merchant of Record (Paddle), quản lý hợp đồng dịch vụ đang hoạt động và tuân thủ nghĩa vụ lưu trữ hồ sơ tài chính, thuế.</value>
   </data>
   <data name="To send you critical system notifications (such as scheduled maintenance alerts or downtime warnings), billing receipts, and responses to your technical support inquiries." xml:space="preserve">
     <value>Để gửi cho bạn các thông báo hệ thống quan trọng (ví dụ: cảnh báo bảo trì theo lịch trình hoặc cảnh báo thời gian ngừng hoạt động), hóa đơn thanh toán, và phản hồi cho các yêu cầu hỗ trợ kỹ thuật của bạn.</value>
@@ -198,8 +198,8 @@
   <data name="Upon Cancellation (On-Premise Plans):" xml:space="preserve">
     <value>Khi hủy bỏ (Các gói triển khai tại chỗ):</value>
   </data>
-  <data name="Voxihost:" xml:space="preserve">
-    <value>Voxihost:</value>
+  <data name="Vultr &amp; VoxiHost:" xml:space="preserve">
+    <value>Vultr &amp; VoxiHost:</value>
   </data>
   <data name="We are unequivocally committed to the following principles:" xml:space="preserve">
     <value>Chúng tôi cam kết một cách rõ ràng và tuyệt đối với các nguyên tắc sau:</value>

@@ -63,12 +63,6 @@
   <data name="Aiursoft software, including deployment scripts and Template orchestration code, is provided under its published open-source licenses. Copyright ownership does not restrict the rights granted by those licenses. Third-party software retains its respective licenses. Aiursoft names, logos, and branding are separate from software licensing; modified distributions must not be presented as official products." xml:space="preserve">
     <value>Το λογισμικό της Aiursoft, συμπεριλαμβανομένων των σεναρίων ανάπτυξης και του κώδικα ενορχήστρωσης Template, παρέχεται βάσει των δημοσιευμένων αδειών ανοιχτού κώδικα. Η κατοχή των πνευματικών δικαιωμάτων δεν περιορίζει τα δικαιώματα που παρέχουν οι εν λόγω άδειες. Το λογισμικό τρίτων εξακολουθεί να διέπεται από τις αντίστοιχες άδειές του. Οι ονομασίες, τα λογότυπα και η εμπορική ταυτότητα της Aiursoft είναι ανεξάρτητα από την αδειοδότηση του λογισμικού· οι τροποποιημένες διανομές δεν πρέπει να παρουσιάζονται ως επίσημα προϊόντα.</value>
   </data>
-  <data name="All fees are exclusive of applicable taxes, levies, or duties imposed by taxing authorities, and you shall be responsible for payment of all such taxes." xml:space="preserve">
-    <value>Όλα τα τέλη δεν περιλαμβάνουν τους εφαρμοστέους φόρους, εισφορές ή δασμούς που επιβάλλονται από τις φορολογικές αρχές, και εσείς είστε υπεύθυνοι για την πληρωμή όλων των εν λόγω φόρων.</value>
-  </data>
-  <data name="All payments are securely processed by our third-party payment gateway, Stripe. Aiursoft does not collect, process, or store your full credit card information on our servers." xml:space="preserve">
-    <value>Όλες οι πληρωμές επεξεργάζονται με ασφάλεια από την τρίτη υπηρεσία πληρωμών μας, Stripe. Η Aiursoft δεν συλλέγει, επεξεργάζεται ή αποθηκεύει τις πλήρεις πληροφορίες της πιστωτικής σας κάρτας στους διακομιστές της.</value>
-  </data>
   <data name="An isolated deployment requires local packages, models, identity services, and other dependencies. Hosted email, cloud management, and external model APIs require connectivity and are outside the isolated environment. These services and their data flows must be agreed before activation." xml:space="preserve">
     <value>Μια απομονωμένη εγκατάσταση απαιτεί τοπικά πακέτα, μοντέλα, υπηρεσίες διαχείρισης ταυτοτήτων και άλλες εξαρτήσεις. Το φιλοξενούμενο ηλεκτρονικό ταχυδρομείο, η διαχείριση μέσω cloud και τα εξωτερικά API μοντέλων απαιτούν σύνδεση και βρίσκονται εκτός του απομονωμένου περιβάλλοντος. Οι υπηρεσίες αυτές και οι ροές δεδομένων τους πρέπει να συμφωνηθούν πριν από την ενεργοποίηση.</value>
   </data>
@@ -78,11 +72,14 @@
   <data name="Attempt to bypass or compromise any security measure implemented by Aiursoft on Cloud-Hosted plans." xml:space="preserve">
     <value>Προσπάθεια παραβίασης ή υπονόμευσης οποιουδήποτε μέτρου ασφαλείας που έχει υλοποιηθεί από την Aiursoft στα σχέδια Cloud-Hosted.</value>
   </data>
-  <data name="Automatic Renewal:" xml:space="preserve">
-    <value>Αυτόματη Ανανέωση:</value>
+  <data name="Billing and payment terms depend on the product or service you purchase:" xml:space="preserve">
+    <value>Οι όροι χρέωσης και πληρωμής εξαρτώνται από το προϊόν ή την υπηρεσία που αγοράζετε:</value>
   </data>
   <data name="Certain features, such as offline AI Knowledge Base construction or hardware-based Zero Trust authentication, may require physical hardware (e.g., NVIDIA GPUs, YubiKeys). Unless explicitly stated in a custom enterprise contract, you are responsible for procuring this hardware directly from the respective manufacturers. Aiursoft acts solely as the software integration provider." xml:space="preserve">
     <value>Ορισμένες λειτουργίες, όπως η δημιουργία βάσης γνώσης Τεχνητής Νοημοσύνης (AI) εκτός σύνδεσης ή η αυθεντικοποίηση Zero Trust βασισμένη σε υλικό, ενδέχεται να απαιτούν φυσικό υλικό (π.χ. NVIDIA GPUs, YubiKeys). Εκτός αν αναφέρεται ρητά σε ένα εξατομικευμένο συμβόλαιο επιχείρησης, εσείς φέρτε την ευθύνη για την απόκτηση αυτού του υλικού απευθείας από τους αντίστοιχους κατασκευαστές. Η Aiursoft δρα αποκλειστικά ως πάροχος ολοκλήρωσης λογισμικού.</value>
+  </data>
+  <data name="Certain standalone products and services operated by AIURSOFT LIMITED—such as AnduinOS and AnduinOS 2 Pro—are governed by their own dedicated Terms of Service and Refund Policy, which prevail for those products to the extent of any difference." xml:space="preserve">
+    <value>Ορισμένα αυτόνομα προϊόντα και υπηρεσίες που λειτουργεί η AIURSOFT LIMITED — όπως το AnduinOS και το AnduinOS 2 Pro — διέπονται από τους δικούς τους ειδικούς Όρους Χρήσης και την Πολιτική Επιστροφών, οι οποίοι υπερισχύουν για τα εν λόγω προϊόντα σε περίπτωση διαφοράς.</value>
   </data>
   <data name="Cloud-Hosted Plans (e.g., Core):" xml:space="preserve">
     <value>Σχέδια φιλοξενίας στο Cloud (π.χ., Core):</value>
@@ -102,17 +99,32 @@
   <data name="Email:" xml:space="preserve">
     <value>Ηλεκτρονικό ταχυδρομείο:</value>
   </data>
+  <data name="Enterprise Subscription Billing:" xml:space="preserve">
+    <value>Χρέωση εταιρικών συνδρομών:</value>
+  </data>
   <data name="Enterprise services do not automatically extend an operating-system release&apos;s published security-update lifecycle. AnduinOS 2.0 standard support ends in April 2031. Your service agreement specifies included systems, supported devices, management integrations, maintenance responsibilities, and service duration." xml:space="preserve">
     <value>Οι εταιρικές υπηρεσίες δεν παρατείνουν αυτόματα τον δημοσιευμένο κύκλο ζωής ενημερώσεων ασφαλείας μιας έκδοσης λειτουργικού συστήματος. Η τυπική υποστήριξη του AnduinOS 2.0 λήγει τον Απρίλιο του 2031. Η σύμβαση παροχής υπηρεσιών σας καθορίζει τα συστήματα που περιλαμβάνονται, τις υποστηριζόμενες συσκευές, τις ενσωματώσεις διαχείρισης, τις ευθύνες συντήρησης και τη διάρκεια της υπηρεσίας.</value>
   </data>
   <data name="For On-Premise plans requiring a One-Time Setup Fee, this fee covers the manual labor of our architects (e.g., network configuration, Docker deployment, Yubikey integration). Setup fees are strictly non-refundable once the deployment and configuration process has commenced." xml:space="preserve">
     <value>Για τα σχέδια On-Premise που απαιτούν Μία Εφάπαξ Χρέωση Εγκατάστασης, αυτή η χρέωση καλύπτει το χειροκίνητο έργο των αρχιτεκτόνων μας (π.χ. διαμόρφωση δικτύου, έγκαιρη εγκατάσταση Docker, ολοκλήρωση Yubikey). Οι χρεώσεις εγκατάστασης είναι αυστηρά μη επιστρέψιμες μόλις ξεκινήσει η διαδικασία εγκατάστασης και διαμόρφωσης.</value>
   </data>
-  <data name="How to Cancel:" xml:space="preserve">
-    <value>Πώς να Ακυρώσετε:</value>
+  <data name="For enterprise subscription plans, we do not provide pro-rated refunds or credits for partial billing periods, or for user accounts that were provisioned but remained inactive, except as required by applicable law or stated in your service agreement." xml:space="preserve">
+    <value>Για εταιρικά προγράμματα συνδρομής δεν παρέχουμε αναλογικές επιστροφές χρημάτων ή πιστώσεις για μερικές περιόδους χρέωσης ή για λογαριασμούς χρηστών που δημιουργήθηκαν αλλά παρέμειναν ανενεργοί, εκτός εάν απαιτείται από την ισχύουσα νομοθεσία ή προβλέπεται στη σύμβαση παροχής υπηρεσιών σας.</value>
   </data>
-  <data name="If you cancel your subscription, the cancellation will take effect at the end of your current paid billing cycle. You will retain full access to the Services until that cycle concludes." xml:space="preserve">
-    <value>Αν ακυρώσετε την συνδρομή σας, η ακύρωση θα ισχύσει στο τέλος του τρέχοντος πληρωμένου κύκλου χρέωσης. Θα διατηρήσετε πλήρη πρόσβαση στις Υπηρεσίες μέχρι να ολοκληρωθεί αυτός ο κύκλος.</value>
+  <data name="For enterprise subscriptions, you may cancel by notifying our team in writing in accordance with your service agreement. For online purchases processed through Paddle (such as AnduinOS 2 Pro), cancellations, statutory withdrawals, and refund requests are handled under Paddle&apos;s Refund Policy and Buyer Terms via the &quot;Manage transaction&quot; link in your Paddle receipt email or through the Paddle buyer portal." xml:space="preserve">
+    <value>Για εταιρικές συνδρομές, μπορείτε να ακυρώσετε ενημερώνοντας εγγράφως την ομάδα μας σύμφωνα με τη σύμβαση παροχής υπηρεσιών σας. Για διαδικτυακές αγορές μέσω της Paddle (όπως το AnduinOS 2 Pro), οι ακυρώσεις, το νόμιμο δικαίωμα υπαναχώρησης και τα αιτήματα επιστροφής χρημάτων διεκπεραιώνονται βάσει της Πολιτικής Επιστροφών και των Όρων Αγοραστή της Paddle μέσω του συνδέσμου «Manage transaction» στο email απόδειξης της Paddle ή μέσω της πύλης αγοραστών της Paddle.</value>
+  </data>
+  <data name="For hosted or managed enterprise subscription plans (such as Aiursoft Substratum), fees are calculated based on the scope and active user count specified in your service agreement or order form." xml:space="preserve">
+    <value>Για φιλοξενούμενα ή διαχειριζόμενα εταιρικά προγράμματα συνδρομής (όπως το Aiursoft Substratum), οι χρεώσεις υπολογίζονται με βάση το εύρος και τον αριθμό ενεργών χρηστών που ορίζονται στη σύμβαση παροχής υπηρεσιών ή στο δελτίο παραγγελίας σας.</value>
+  </data>
+  <data name="For online retail purchases (such as AnduinOS 2 Pro), checkout, tax calculation, and payment processing are handled by Paddle (Paddle.com Market Limited or the applicable Paddle entity shown at checkout) acting as our Merchant of Record. For enterprise subscriptions, custom deployments, and B2B contracts, payments are settled by invoice, bank transfer, or another payment method specified in your commercial agreement. AIURSOFT LIMITED does not collect, process, or store your full payment card information on our servers." xml:space="preserve">
+    <value>Για διαδικτυακές λιανικές αγορές (όπως το AnduinOS 2 Pro), την ολοκλήρωση αγοράς, τον υπολογισμό φόρων και την επεξεργασία πληρωμών αναλαμβάνει η Paddle (Paddle.com Market Limited ή η αρμόδια οντότητα Paddle που εμφανίζεται κατά την πληρωμή) ως Merchant of Record. Για εταιρικές συνδρομές, προσαρμοσμένες υλοποιήσεις και συμβάσεις B2B, οι πληρωμές εξοφλούνται με τιμολόγιο, τραπεζικό έμβασμα ή άλλο τρόπο που ορίζεται στην εμπορική σας σύμβαση. Η AIURSOFT LIMITED δεν συλλέγει, δεν επεξεργάζεται και δεν αποθηκεύει πλήρη στοιχεία καρτών πληρωμής στους διακομιστές της.</value>
+  </data>
+  <data name="How to Cancel or Request a Refund:" xml:space="preserve">
+    <value>Πώς να ακυρώσετε ή να ζητήσετε επιστροφή χρημάτων:</value>
+  </data>
+  <data name="If you cancel an enterprise subscription, the cancellation takes effect at the end of your current paid billing cycle unless otherwise agreed in writing. You will retain full access to the Services until that cycle concludes." xml:space="preserve">
+    <value>Εάν ακυρώσετε μια εταιρική συνδρομή, η ακύρωση τίθεται σε ισχύ στο τέλος της τρέχουσας εξοφλημένης περιόδου χρέωσης, εκτός εάν συμφωνηθεί εγγράφως διαφορετικά. Διατηρείτε πλήρη πρόσβαση στις Υπηρεσίες έως τη λήξη αυτής της περιόδου.</value>
   </data>
   <data name="If you have any questions about these Terms, please contact our executive team at:" xml:space="preserve">
     <value>Εάν έχετε οποιεσδήποτε ερωτήσεις σχετικά με τους παρόντες Όρους, παρακαλούμε επικοινωνήστε με την ανώτατη διοίκηση μας στο:</value>
@@ -120,14 +132,17 @@
   <data name="In no event shall Aiursoft&apos;s aggregate liability for all claims related to the services exceed the total amount paid by you to Aiursoft for the specific service in the twelve (12) months preceding the claim." xml:space="preserve">
     <value>Σε καμία περίπτωση η συνολική ευθύνη της Aiursoft για όλες τις αξιώσεις που αφορούν τις υπηρεσίες δεν θα υπερβαίνει το συνολικό ποσό που έχετε πληρώσει στην Aiursoft για τη συγκεκριμένη υπηρεσία κατά τους δώδεκα (12) μήνες πριν από την αξίωση.</value>
   </data>
+  <data name="Last Updated: December 29, 2026" xml:space="preserve">
+    <value>Τελευταία ενημέρωση: 29 Δεκεμβρίου 2026</value>
+  </data>
   <data name="Last Updated: March 2026" xml:space="preserve">
     <value>Τελευταία Ενημέρωση: Μάρτιος 2026</value>
   </data>
-  <data name="Last Updated: November 13, 2026" xml:space="preserve">
-    <value>Τελευταία Ενημέρωση: 13 Νοεμβρίου 2026</value>
-  </data>
   <data name="Last Updated: September 2026" xml:space="preserve">
     <value>Τελευταία ενημέρωση: Σεπτέμβριος 2026</value>
+  </data>
+  <data name="Listed fees are exclusive of applicable taxes, levies, or duties unless otherwise stated. For purchases processed through Paddle as Merchant of Record, applicable VAT, GST, or sales taxes are calculated and collected at checkout based on your billing location." xml:space="preserve">
+    <value>Οι αναγραφόμενες τιμές δεν περιλαμβάνουν ισχύοντες φόρους, τέλη ή δασμούς, εκτός εάν αναφέρεται διαφορετικά. Για αγορές μέσω της Paddle ως Merchant of Record, ο ισχύων ΦΠΑ, GST ή φόρος πωλήσεων υπολογίζεται και εισπράττεται κατά την ολοκλήρωση της αγοράς βάσει της τοποθεσίας χρέωσής σας.</value>
   </data>
   <data name="No Pro-Rated Refunds:" xml:space="preserve">
     <value>Καμία Αναλογική Επιστροφή Χρημάτων:</value>
@@ -138,14 +153,17 @@
   <data name="One-Time Setup Fees:" xml:space="preserve">
     <value>Εφάπαξ Τέλη Εγκατάστασης:</value>
   </data>
+  <data name="One-time purchases (such as AnduinOS 2 Pro) do not automatically renew. Recurring enterprise subscriptions renew only according to the billing cycle and renewal terms specified in your service agreement or applicable checkout terms, unless cancelled prior to the renewal date." xml:space="preserve">
+    <value>Οι εφάπαξ αγορές (όπως το AnduinOS 2 Pro) δεν ανανεώνονται αυτόματα. Οι περιοδικές εταιρικές συνδρομές ανανεώνονται μόνο σύμφωνα με τον κύκλο χρέωσης και τους όρους ανανέωσης της σύμβασης παροχής υπηρεσιών ή των ισχυόντων όρων αγοράς, εκτός εάν ακυρωθούν πριν από την ημερομηνία ανανέωσης.</value>
+  </data>
   <data name="Payment Processing:" xml:space="preserve">
     <value>Επεξεργασία Πληρωμών:</value>
   </data>
-  <data name="Per-User Billing:" xml:space="preserve">
-    <value>Χρέωση ανά Χρήστη:</value>
+  <data name="Product-Specific Terms:" xml:space="preserve">
+    <value>Όροι ανά προϊόν:</value>
   </data>
-  <data name="Subscription fees are calculated based on the number of active users/accounts managed within your Aiursoft Identity Gateway per billing cycle." xml:space="preserve">
-    <value>Τα τέλη συνδρομής υπολογίζονται με βάση τον αριθμό των ενεργών χρηστών/λογαριασμών που διαχειρίζονται στο Aiursoft Identity Gateway ανά κύκλο χρέωσης.</value>
+  <data name="Renewals &amp; Invoicing:" xml:space="preserve">
+    <value>Ανανεώσεις και τιμολόγηση:</value>
   </data>
   <data name="Taxes:" xml:space="preserve">
     <value>Φόροι:</value>
@@ -172,16 +190,13 @@
     <value>Οι παρούσες Όροι Χρήσης («Όροι») διέπουν την πρόσβασή σας και τη χρήση του ιστότοπου, των προϊόντων και των υπηρεσιών συνδρομής της Aiursoft, περιλαμβανομένων αλλά όχι περιορισμένων στην Aiursoft Substrate (πλάνα Core, Startup και Enterprise) (συλλογικά, τις «Υπηρεσίες»). Καταχωρίζοντας έναν λογαριασμό ή αγοράζοντας μια συνδρομή, συμφωνείτε να δεσμεύεστε από τους παρόντες Όρους.</value>
   </data>
   <data name="These Terms of Service (&quot;Terms&quot;) govern your access to and use of the Aiursoft website, products, and subscription services, including but not limited to Aiursoft Substratum (Core, Startup, and Enterprise plans) (collectively, the &quot;Services&quot;). By registering for an account or purchasing a subscription, you agree to be bound by these Terms." xml:space="preserve">
-    <value>Οι παρούσες Όροι Χρήσης (&quot;Όροι&quot;) διέπουν την πρόσβασή σας και τη χρήση του ιστοτοπίου, των προϊόντων και των υπηρεσιών συνδρομής της Aiursoft, συμπεριλαμβανομένων αλλά όχι περιορισμένα στο Aiursoft Substratum (σχεδιασμοί Core, Startup και Enterprise) (συλλογικά, οι &quot;Υπηρεσίες&quot;). Εγγραφόμενοι για έναν λογαριασμό ή αγοράζοντας μια συνδρομή, συμφωνείτε να δεσμεύεστε από τους παρόντες Όρους.</value>
+    <value>Οι παρούσες Όροι Χρήσης ("Όροι") διέπουν την πρόσβασή σας και τη χρήση του ιστοτοπίου, των προϊόντων και των υπηρεσιών συνδρομής της Aiursoft, συμπεριλαμβανομένων αλλά όχι περιορισμένα στο Aiursoft Substratum (σχεδιασμοί Core, Startup και Enterprise) (συλλογικά, οι "Υπηρεσίες"). Εγγραφόμενοι για έναν λογαριασμό ή αγοράζοντας μια συνδρομή, συμφωνείτε να δεσμεύεστε από τους παρόντες Όρους.</value>
   </data>
   <data name="These Terms shall be governed by and construed in accordance with the laws of the Hong Kong Special Administrative Region, without regard to its conflict of law provisions." xml:space="preserve">
     <value>Οι παρούσες Όροι θα διέπονται και θα ερμηνεύονται σύμφωνα με τις διατάξεις του Νόμου της Ειδικής Διοικητικής Περιοχής Χονγκ Κονγκ, χωρίς να λαμβάνονται υπόψη οι διατάξεις του περί σύγκρουσης νόμων.</value>
   </data>
   <data name="These cancellation and non-refund rules apply to voluntary cancellation. They do not exclude remedies for our failure to provide the agreed services, override the specific commitments in an applicable service agreement, or limit rights that cannot be excluded under applicable law." xml:space="preserve">
     <value>Οι κανόνες ακύρωσης και μη επιστροφής χρημάτων αυτοί εφαρμόζονται σε εθελοντική ακύρωση. Δεν αποκλείουν τα διορθωτικά μέτρα για την αδυναμία μας να παρέχουμε τις συμφωνημένες υπηρεσίες, δεν υπερνικούν τις συγκεκριμένες δεσμεύσεις σε ένα εφαρμοστέο συμβόλαιο παροχής υπηρεσιών και δεν περιορίζουν δικαιώματα που δεν μπορούν να αποκλειστούν δυνάμει του εφαρμοστέου δικαίου.</value>
-  </data>
-  <data name="To ensure uninterrupted service, our commercial plans operate on a recurring subscription basis." xml:space="preserve">
-    <value>Για να διασφαλιστεί η αδιάλειπτη παροχή υπηρεσιών, οι εμπορικοί μας σχεδιασμοί λειτουργούν με βάση επαναλαμβανόμενη συνδρομή.</value>
   </data>
   <data name="To the maximum extent permitted by law, Aiursoft Limited shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits or revenues, whether incurred directly or indirectly, or any loss of data, use, goodwill, or other intangible losses, resulting from:" xml:space="preserve">
     <value>Σε κάθε περίπτωση που επιτρέπεται από τον νόμο, η Aiursoft Limited δεν φέρει ευθύνη για οποιαδήποτε έμμεση, τυχαία, ειδική, επακόλουθη ή ποινική ζημία, ή για οποιαδήποτε απώλεια κερδών ή εσόδων, είτε προέκυψαν άμεσα είτε έμμεσα, ή για οποιαδήποτε απώλεια δεδομένων, χρήσης, φήμης ή άλλες άυλες απώλειες, που οφείλονται σε:</value>
@@ -191,9 +206,6 @@
   </data>
   <data name="Use the Services to conduct any illegal, fraudulent, or malicious activities." xml:space="preserve">
     <value>Χρήση των Υπηρεσιών για τη διενέργεια οποιασδήποτε παράνομης, απάτης ή κακόβουλης δραστηριότητας.</value>
-  </data>
-  <data name="We do not provide refunds or credits for any partial-month subscription periods, or for user accounts that were provisioned but remained inactive." xml:space="preserve">
-    <value>Δεν παρέχουμε επιστροφές χρημάτων ή πιστώσεις για οποιεσδήποτε περιόδους συνδρομής μερικού μήνα, ούτε για λογαριασμούς χρηστών που δημιουργήθηκαν αλλά παρέμειναν ανενεργοί.</value>
   </data>
   <data name="We may revise these Terms from time to time to better reflect changes to the law, new regulatory requirements, or improvements made to our Services. If an update affects your use of the Services or your legal rights as a user of our Services, we’ll notify you prior to the update&apos;s effective date by sending an email to the account owner." xml:space="preserve">
     <value>Μπορούμε να αναθεωρούμε περιστασιακά τους παρόντες Όρους ώστε να αντανακλούν καλύτερα αλλαγές στον νόμο, νέες ρυθμιστικές απαιτήσεις ή βελτιώσεις που έχουν γίνει στις Υπηρεσίες μας. Εάν μια ενημέρωση επηρεάσει τη χρήση σας των Υπηρεσιών ή τα νομικά σας δικαιώματα ως χρήστης των Υπηρεσιών μας, θα σας ειδοποιήσουμε πριν από την ημερομηνία ισχύος της ενημέρωσης, αποστέλλοντας ένα email στον κάτοχο του λογαριασμού.</value>
@@ -213,14 +225,8 @@
   <data name="You agree not to misuse the Services or help anyone else to do so. You must not:" xml:space="preserve">
     <value>Συμφωνείτε να μην κάνετε κατάχρηση των Υπηρεσιών ή να βοηθάτε οποιονδήποτε άλλο να το κάνει. Δεν πρέπει να:</value>
   </data>
-  <data name="You may cancel your subscription at any time through your Aiursoft Billing Dashboard or by contacting our support team." xml:space="preserve">
-    <value>Μπορείτε να ακυρώσετε την συνδρομή σας οποιαδήποτε στιγμή μέσω του Πίνακα Ελέγχου Χρεώσεων Aiursoft ή επικοινωνώντας με την ομάδα υποστήριξής μας.</value>
-  </data>
   <data name="Your access to or use of or inability to access or use the Services." xml:space="preserve">
     <value>Η πρόσβασή σας ή η χρήση ή η αδυναμία πρόσβασης ή χρήσης των Υπηρεσιών.</value>
-  </data>
-  <data name="Your subscription will automatically renew at the end of each billing cycle (monthly or annually) unless you cancel it prior to the renewal date. You authorize us (via Stripe) to charge the applicable subscription fees to your payment method on file." xml:space="preserve">
-    <value>Η συνδρομή σας θα ανανεώνεται αυτόματα στο τέλος κάθε κύκλου χρέωσης (μηνιαία ή ετησίως), εκτός αν την ακυρώσετε πριν από την ημερομηνία ανανέωσης. Εξουσιοδοτείτε εμάς (μέσω της Stripe) να χρεώνουμε τα ενδεδειγμένα τέλη συνδρομής στη μέθοδο πληρωμής που έχουμε καταχωρήσει.</value>
   </data>
 
 </root>
