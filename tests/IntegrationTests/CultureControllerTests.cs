@@ -69,6 +69,51 @@ public class CultureControllerTests : TestBase
     }
 
     [TestMethod]
+    public async Task KnowUsShowsOnlyDomesticEntityForSimplifiedChinese()
+    {
+        var cultureResponse = await Http.GetAsync("/Culture/Set?culture=zh-CN&returnUrl=/know-us");
+        Assert.AreEqual(HttpStatusCode.Found, cultureResponse.StatusCode);
+
+        var response = await Http.GetAsync("/know-us");
+        response.EnsureSuccessStatusCode();
+        var html = WebUtility.HtmlDecode(await response.Content.ReadAsStringAsync());
+
+        Assert.Contains("苏州艾软科技有限公司", html);
+        Assert.Contains("91320594MAEKJK0L03", html);
+        Assert.Contains("dvorak@aiursoft.com", html);
+        Assert.DoesNotContain("AIURSOFT LIMITED", html);
+        Assert.DoesNotContain("79541265", html);
+        Assert.DoesNotContain("GLENEALY TOWER", html);
+    }
+
+    [TestMethod]
+    [DataRow("en-US")]
+    [DataRow("en-GB")]
+    [DataRow("pl-PL")]
+    [DataRow("fr-FR")]
+    [DataRow("de-DE")]
+    [DataRow("zh-HK")]
+    [DataRow("zh-TW")]
+    public async Task KnowUsShowsOnlyGlobalEntityForNonSimplifiedChinese(string culture)
+    {
+        var cultureResponse = await Http.GetAsync($"/Culture/Set?culture={culture}&returnUrl=/know-us");
+        Assert.AreEqual(HttpStatusCode.Found, cultureResponse.StatusCode);
+
+        var response = await Http.GetAsync("/know-us");
+        response.EnsureSuccessStatusCode();
+        var html = WebUtility.HtmlDecode(await response.Content.ReadAsStringAsync());
+
+        Assert.Contains("AIURSOFT LIMITED", html);
+        Assert.Contains("79541265", html);
+        Assert.Contains("leadership@aiursoft.com", html);
+        Assert.DoesNotContain("苏州艾软科技有限公司", html);
+        Assert.DoesNotContain("Suzhou Aiursoft Technology", html);
+        Assert.DoesNotContain("91320594MAEKJK0L03", html);
+        Assert.DoesNotContain("陈柏楠", html);
+        Assert.DoesNotContain("18826467886", html);
+    }
+
+    [TestMethod]
     [DataRow("zh-CN&returnUrl=/Tips/Detail/8")]
     [DataRow("not/a/culture")]
     public async Task SetCultureInvalid(string culture)
