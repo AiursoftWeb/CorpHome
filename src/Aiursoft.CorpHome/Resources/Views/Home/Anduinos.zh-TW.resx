@@ -24,8 +24,17 @@
   <data name="10-Second Boot" xml:space="preserve">
     <value>10 秒開機</value>
   </data>
+  <data name="2.0 LTS Support Until" xml:space="preserve">
+    <value>2.0 LTS 支援期限</value>
+  </data>
   <data name="27 inch" xml:space="preserve">
     <value>27 吋</value>
+  </data>
+  <data name="7×24 on-call incident support" xml:space="preserve">
+    <value>7×24 全天候事件支援</value>
+  </data>
+  <data name="A familiar, Ubuntu-based Linux desktop for x86_64 and ARM64 — free for everyone, with Pro protection and enterprise fleet support." xml:space="preserve">
+    <value>熟悉的 Ubuntu 基礎 Linux 桌面，支援 x86_64 與 ARM64 架構——免費供所有人使用，並提供 Pro 保護與企業級機隊支援。</value>
   </data>
   <data name="ARM64 Support" xml:space="preserve">
     <value>支援 ARM64</value>
@@ -41,6 +50,12 @@
   </data>
   <data name="All the power of open-source, backed by enterprise-grade support, management tools, and customisation capabilities." xml:space="preserve">
     <value>匯聚開源強大能量，並提供企業級支援、管理工具與客製化功能。</value>
+  </data>
+  <data name="AnduinOS 2 Pro" xml:space="preserve">
+    <value>AnduinOS 2 Pro</value>
+  </data>
+  <data name="AnduinOS 2 Pro ($29)" xml:space="preserve">
+    <value>AnduinOS 2 Pro（29 美元）</value>
   </data>
   <data name="AnduinOS 2.0 standard support ends in April 2031, as for the community edition. Enterprise services do not extend this release&apos;s security-update lifecycle. Service scope and subscription duration are specified in your agreement." xml:space="preserve">
     <value>AnduinOS 2.0 社群版的標準支援將於 2031 年 4 月結束。企業服務不會延長此版本的安全性更新週期。服務範圍與訂閱期限以您的合約為準。</value>
@@ -111,8 +126,14 @@
   <data name="Brand Customisation" xml:space="preserve">
     <value>品牌客製化</value>
   </data>
+  <data name="Btrfs snapshots &amp; Secure Boot" xml:space="preserve">
+    <value>Btrfs 快照與安全啟動</value>
+  </data>
   <data name="Built for business. Air-gapped by design." xml:space="preserve">
     <value>為商務而生。先天物理隔離。</value>
+  </data>
+  <data name="Built for security, recovery, and scale" xml:space="preserve">
+    <value>為安全、復原與規模化而打造</value>
   </data>
   <data name="Built on a rock-solid foundation. Designed for the enterprise." xml:space="preserve">
     <value>建立在穩固的基礎上。專為企業級應用設計。</value>
@@ -126,8 +147,26 @@
   <data name="Bulk operations for supported devices and integrations" xml:space="preserve">
     <value>支援的裝置與整合項目的批次操作</value>
   </data>
+  <data name="Buy Pro ($29)" xml:space="preserve">
+    <value>購買 Pro（$29）</value>
+  </data>
+  <data name="Capabilities" xml:space="preserve">
+    <value>功能</value>
+  </data>
+  <data name="Choose the right edition" xml:space="preserve">
+    <value>選擇適合的版本</value>
+  </data>
+  <data name="Community" xml:space="preserve">
+    <value>社群</value>
+  </data>
   <data name="Community Site" xml:space="preserve">
     <value>社群網站</value>
+  </data>
+  <data name="Community support" xml:space="preserve">
+    <value>社群支援</value>
+  </data>
+  <data name="Compact ~2.4 GB live ISO with a modern GTK 4 installer for x86_64 and ARM64." xml:space="preserve">
+    <value>輕量級約 2.4 GB 的 Live ISO，內含支援 x86_64 與 ARM64 架構的現代 GTK 4 安裝程式。</value>
   </data>
   <data name="Compatible with most x86 PCs and ARM64 UEFI devices." xml:space="preserve">
     <value>相容於大多數 x86 個人電腦與 ARM64 UEFI 裝置。</value>
@@ -159,8 +198,20 @@
   <data name="Control, customize, and secure thousands of devices with enterprise tools built for scale." xml:space="preserve">
     <value>運用專為規模化設計的企業級工具，控制、客製化並保護數以千計的裝置。</value>
   </data>
+  <data name="Corporate billing: USD/HKD via AIURSOFT LIMITED (Hong Kong) · CNY with VAT invoice (Mainland China)." xml:space="preserve">
+    <value>企業帳單：透過 AIURSOFT LIMITED（香港）以 USD/HKD 結算 · 中國內地以 CNY 結算並提供 VAT 發票。</value>
+  </data>
+  <data name="Covers the 2.x series with no subscription. GPL-v3 rights remain intact and licenses never lock your drive. Pro checkout via Paddle (Merchant of Record)." xml:space="preserve">
+    <value>涵蓋 2.x 系列，無需訂閱。GPL-v3 權利完整保留，授權絕不鎖定您的磁碟。Pro 結帳透過 Paddle（Merchant of Record）。</value>
+  </data>
   <data name="Curated internal software catalog" xml:space="preserve">
     <value>精選的內部軟體目錄</value>
+  </data>
+  <data name="Current Releases" xml:space="preserve">
+    <value>目前發布版本</value>
+  </data>
+  <data name="Custom" xml:space="preserve">
+    <value>客製化</value>
   </data>
   <data name="Custom default wallpaper and themes" xml:space="preserve">
     <value>自訂預設桌布與佈景主題</value>
@@ -173,6 +224,9 @@
   </data>
   <data name="Declarative Packaging" xml:space="preserve">
     <value>宣告式打包</value>
+  </data>
+  <data name="Dedicated LVGL recovery partition (Pro) rolls back Btrfs snapshots while keeping user files." xml:space="preserve">
+    <value>專用的 LVGL 復原分割區（Pro）可還原 Btrfs 快照，同時保留使用者檔案。</value>
   </data>
   <data name="Default Browser" xml:space="preserve">
     <value>預設瀏覽器</value>
@@ -198,6 +252,9 @@
   <data name="Device Management Integrations" xml:space="preserve">
     <value>裝置管理整合</value>
   </data>
+  <data name="Disk Encryption" xml:space="preserve">
+    <value>磁碟加密</value>
+  </data>
   <data name="Disk Space" xml:space="preserve">
     <value>磁碟空間</value>
   </data>
@@ -216,11 +273,17 @@
   <data name="Download AnduinOS" xml:space="preserve">
     <value>下載 AnduinOS</value>
   </data>
+  <data name="Download Free" xml:space="preserve">
+    <value>免費下載</value>
+  </data>
   <data name="Ecological perfection" xml:space="preserve">
     <value>生態完備</value>
   </data>
   <data name="Edge AI" xml:space="preserve">
     <value>邊緣 AI</value>
+  </data>
+  <data name="Editions" xml:space="preserve">
+    <value>版本</value>
   </data>
   <data name="End of Standard Support" xml:space="preserve">
     <value>標準支援終止時間</value>
@@ -240,8 +303,14 @@
   <data name="Enterprise Package Control" xml:space="preserve">
     <value>企業套件管控</value>
   </data>
+  <data name="Enterprise Sales" xml:space="preserve">
+    <value>企業銷售</value>
+  </data>
   <data name="Enterprise Services" xml:space="preserve">
     <value>企業服務</value>
+  </data>
+  <data name="Enterprise support covers the services and devices defined in your agreement, with optional 7×24 on-call incident escalation." xml:space="preserve">
+    <value>企業支援涵蓋協議中定義的服務與裝置，並提供可選的 7×24 小時待命事件升級服務。</value>
   </data>
   <data name="Enterprise support covers the services and devices listed in your agreement. Where purchased, 7×24 on-call support provides incident intake and escalation; severity levels, response targets, maintenance windows, and exclusions are defined in the service agreement." xml:space="preserve">
     <value>企業支援涵蓋您協議中列出的服務與裝置。若您有購買 7×24 全天候待命支援，該服務將受理並升級處理事件；事件嚴重程度等級、回應目標、維護時段及不適用範圍均以服務協議為準。</value>
@@ -255,17 +324,29 @@
   <data name="Explore Apkg" xml:space="preserve">
     <value>探索 Apkg</value>
   </data>
+  <data name="Explore Pro &amp; Preview" xml:space="preserve">
+    <value>探索 Pro 與預覽</value>
+  </data>
   <data name="Explore StatHub" xml:space="preserve">
     <value>探索 StatHub</value>
   </data>
+  <data name="Familiar &amp; Resilient" xml:space="preserve">
+    <value>熟悉且穩健</value>
+  </data>
   <data name="Familiar UX" xml:space="preserve">
     <value>直觀的使用體驗</value>
+  </data>
+  <data name="Fast Deployment" xml:space="preserve">
+    <value>快速部署</value>
   </data>
   <data name="Firmware" xml:space="preserve">
     <value>韌體</value>
   </data>
   <data name="Flash" xml:space="preserve">
     <value>燒錄</value>
+  </data>
+  <data name="Fleet &amp; OEM · SLA" xml:space="preserve">
+    <value>機隊與 OEM · SLA</value>
   </data>
   <data name="Free" xml:space="preserve">
     <value>免費</value>
@@ -276,11 +357,26 @@
   <data name="Friendly interface" xml:space="preserve">
     <value>友善的介面</value>
   </data>
+  <data name="From signed offline update packages (.atgz) and independent recovery partitions in Pro, to internal Apkg repositories, fleet monitoring, and custom OEM images in Enterprise." xml:space="preserve">
+    <value>從 Pro 版的簽名離線更新套件（.atgz）與獨立還原分區，到 Enterprise 版的內部 Apkg 儲存庫、機隊監控與自訂 OEM 映像檔。</value>
+  </data>
+  <data name="Full-disk encryption (Pro) with Secure Boot MOK signing keeps stolen drives unreadable." xml:space="preserve">
+    <value>全碟加密（Pro）搭配 Secure Boot MOK 簽章，讓被竊的硬碟無法讀取。</value>
+  </data>
   <data name="Fully On-Premise" xml:space="preserve">
     <value>完全私有化部署</value>
   </data>
+  <data name="GNOME desktop &amp; GTK 4 installer" xml:space="preserve">
+    <value>GNOME 桌面環境與 GTK 4 安裝程式</value>
+  </data>
   <data name="GPL-v3 License" xml:space="preserve">
     <value>GPL-v3 授權條款</value>
+  </data>
+  <data name="GPL-v3 with Ubuntu package compatibility and Flatpak isolation — zero vendor lock-in." xml:space="preserve">
+    <value>GPL-v3 授權，支援 Ubuntu 套件相容性與 Flatpak 隔離 — 零供應商鎖定。</value>
+  </data>
+  <data name="GPL-v3 · Open Source" xml:space="preserve">
+    <value>GPL-v3 · 開源</value>
   </data>
   <data name="Get the AnduinOS image from our site" xml:space="preserve">
     <value>從我們的網站下載 AnduinOS 映像檔</value>
@@ -303,11 +399,23 @@
   <data name="Image Size" xml:space="preserve">
     <value>映像檔大小</value>
   </data>
+  <data name="Independent LVGL Partition (Pro)" xml:space="preserve">
+    <value>獨立 LVGL 分割區（Pro）</value>
+  </data>
+  <data name="Independent Recovery" xml:space="preserve">
+    <value>獨立恢復</value>
+  </data>
+  <data name="Independent recovery (AOS_RECOVERY)" xml:space="preserve">
+    <value>獨立恢復 (AOS_RECOVERY)</value>
+  </data>
   <data name="Init System" xml:space="preserve">
     <value>初始化系統</value>
   </data>
   <data name="Install on supported hardware, configure security and update policies, and enroll devices in the management services included in your deployment." xml:space="preserve">
     <value>在支援的硬體上安裝、設定安全性與更新原則，並將裝置註冊至部署內容所包含的管理服務。</value>
+  </data>
+  <data name="Installer &amp; UI Toolkit" xml:space="preserve">
+    <value>安裝程式與 UI 工具包</value>
   </data>
   <data name="Internal package distribution via apt" xml:space="preserve">
     <value>透過 apt 進行內部套件分發</value>
@@ -318,14 +426,35 @@
   <data name="Internet access" xml:space="preserve">
     <value>網路連線</value>
   </data>
+  <data name="Intuitive GNOME desktop with built-in resource protection and automatic Btrfs snapshots." xml:space="preserve">
+    <value>直覺式 GNOME 桌面，內建資源保護與自動 Btrfs 快照。</value>
+  </data>
   <data name="Kiosk &amp; Digital Signage" xml:space="preserve">
     <value>資訊站與數位看板</value>
+  </data>
+  <data name="Kiosk &amp; signage lock-down" xml:space="preserve">
+    <value>Kiosk 與標示系統鎖定</value>
   </data>
   <data name="Kiosk mode prevents unauthorized access. Users can only interact with your approved application, keeping your deployment secure." xml:space="preserve">
     <value>自助終端模式可防止未經授權的存取。使用者僅能與您核准的應用程式互動，確保部署安全。</value>
   </data>
   <data name="LTS Support" xml:space="preserve">
     <value>長期支援</value>
+  </data>
+  <data name="LUKS2 Encryption &amp; Secure Boot" xml:space="preserve">
+    <value>LUKS2 加密與安全啟動</value>
+  </data>
+  <data name="LUKS2 FDE (Pro)" xml:space="preserve">
+    <value>LUKS2 全碟加密（Pro）</value>
+  </data>
+  <data name="LUKS2 Full-Disk Encryption (Pro)" xml:space="preserve">
+    <value>LUKS2 整磁碟加密（Pro）</value>
+  </data>
+  <data name="LUKS2 full-disk encryption" xml:space="preserve">
+    <value>LUKS2 整盤加密</value>
+  </data>
+  <data name="LVGL Recovery (Pro)" xml:space="preserve">
+    <value>LVGL 修復 (Pro)</value>
   </data>
   <data name="Lightweight Agents" xml:space="preserve">
     <value>輕量型代理程式</value>
@@ -381,14 +510,32 @@
   <data name="NVIDIA Tested" xml:space="preserve">
     <value>NVIDIA 測試通過</value>
   </data>
+  <data name="OEM branding &amp; custom images" xml:space="preserve">
+    <value>OEM 品牌識別與自訂映像</value>
+  </data>
+  <data name="Offline Updates" xml:space="preserve">
+    <value>離線更新</value>
+  </data>
+  <data name="Offline Updates (.atgz)" xml:space="preserve">
+    <value>離線更新 (.atgz)</value>
+  </data>
   <data name="Offline repository mirrors for air-gapped networks" xml:space="preserve">
     <value>適用於氣隙網絡的離線套件庫鏡像站點</value>
   </data>
   <data name="On-premises Apkg" xml:space="preserve">
     <value>本地 Apkg</value>
   </data>
+  <data name="On-premises Apkg &amp; StatHub" xml:space="preserve">
+    <value>本地部署 Apkg &amp; StatHub</value>
+  </data>
+  <data name="One-time · + applicable taxes" xml:space="preserve">
+    <value>一次購置 · 另加適用稅金</value>
+  </data>
   <data name="Open Source" xml:space="preserve">
     <value>開源</value>
+  </data>
+  <data name="Open Source Base" xml:space="preserve">
+    <value>開源基礎</value>
   </data>
   <data name="Package Distribution" xml:space="preserve">
     <value>套件分發</value>
@@ -420,11 +567,17 @@
   <data name="Private Apkg" xml:space="preserve">
     <value>私人 Apkg</value>
   </data>
+  <data name="Pro $29" xml:space="preserve">
+    <value>Pro $29</value>
+  </data>
   <data name="Processor" xml:space="preserve">
     <value>處理器</value>
   </data>
   <data name="RAM" xml:space="preserve">
     <value>記憶體</value>
+  </data>
+  <data name="Ready for work, Pro, and enterprise." xml:space="preserve">
+    <value>工作、Pro 及企業級，準備就緒。</value>
   </data>
   <data name="Ready to use" xml:space="preserve">
     <value>開箱即用</value>
@@ -440,6 +593,9 @@
   </data>
   <data name="Recommended" xml:space="preserve">
     <value>推薦</value>
+  </data>
+  <data name="Recovery Environment" xml:space="preserve">
+    <value>復原環境</value>
   </data>
   <data name="Release Date" xml:space="preserve">
     <value>發售日期</value>
@@ -471,6 +627,9 @@
   <data name="Runs smoothly on older devices. Extends hardware lifespan by being resource-efficient, so you don&apos;t need to buy new machines." xml:space="preserve">
     <value>在舊裝置上亦可流暢運行。透過節省系統資源延長硬體使用壽命，讓您無需頻繁汰換新機。</value>
   </data>
+  <data name="Same free ISO. Add Pro protection or enterprise fleet services anytime." xml:space="preserve">
+    <value>相同的免費 ISO。隨時可加入 Pro 防護或企業級車隊服務。</value>
+  </data>
   <data name="Screen" xml:space="preserve">
     <value>螢幕</value>
   </data>
@@ -494,6 +653,15 @@
   </data>
   <data name="Ship software to every AnduinOS device with Apkg" xml:space="preserve">
     <value>透過 Apkg 將軟體部署至每一部 AnduinOS 裝置</value>
+  </data>
+  <data name="Signed .atgz Bundles (Pro) / Apkg" xml:space="preserve">
+    <value>已簽章的 .atgz 套件（Pro）/ Apkg</value>
+  </data>
+  <data name="Signed .atgz bundles (Pro) for isolated PCs, or internal Apkg APT mirrors for large fleets." xml:space="preserve">
+    <value>用於隔離電腦的已簽名 .atgz 套件（Pro 版），或用於大型機群的內部 Apkg APT 鏡像。</value>
+  </data>
+  <data name="Signed offline updates (.atgz)" xml:space="preserve">
+    <value>已簽章的離線更新（.atgz）</value>
   </data>
   <data name="Simple, user-friendly. Broad compatibility with virtually all PC hardware." xml:space="preserve">
     <value>簡潔易用，廣泛相容於幾乎所有 PC 硬體。</value>
@@ -543,6 +711,9 @@
   <data name="The operating system your enterprise needs — familiar, beautiful, stable, mature, and easy to manage. AnduinOS Enterprise is built on Linux 7.0, GNOME 50, and Ubuntu 26.04, keeping your team in a comfortable, productive environment." xml:space="preserve">
     <value>您企業所需的作業系統——熟悉、美觀、穩定、成熟且易於管理。AnduinOS Enterprise 建構於 Linux 7.0、GNOME 50 與 Ubuntu 26.04 之上，讓您的團隊置身於舒適且高效的工作環境中。</value>
   </data>
+  <data name="The operating system your enterprise needs — familiar, beautiful, stable, mature, and easy to manage. Choose AnduinOS 2.0 LTS (Linux 7.0, GNOME 50, Ubuntu 26.04) for long-term stability or 2.1 (Linux 7.3, GNOME 51, Ubuntu 26.10) for the latest stack." xml:space="preserve">
+    <value>您企業所需的作業系統——熟悉、美觀、穩定、成熟且易於管理。選擇 AnduinOS 2.0 LTS（Linux 7.0、GNOME 50、Ubuntu 26.04）以獲得長期穩定性，或選擇 2.1（Linux 7.3、GNOME 51、Ubuntu 26.10）以使用最新的技術堆疊。</value>
+  </data>
   <data name="Tired of your sluggish OS slowing you down? Switch to AnduinOS for instant speed and seamless performance." xml:space="preserve">
     <value>受夠了緩慢的作業系統拖慢速度嗎？切換到 AnduinOS，享受瞬間加速與無縫流暢的效能。</value>
   </data>
@@ -557,6 +728,9 @@
   </data>
   <data name="Ubuntu Base" xml:space="preserve">
     <value>Ubuntu 基礎</value>
+  </data>
+  <data name="Up to 7 PCs · 1-year official support" xml:space="preserve">
+    <value>最多 7 台電腦 · 1 年官方支援</value>
   </data>
   <data name="Update and restart policies are configured for your deployment. Test releases before rollout and schedule maintenance for changes that require downtime." xml:space="preserve">
     <value>您的部署已設定更新與重新啟動政策。正式推出前請先測試新版本，並為需要停機的變更安排維護時段。</value>
@@ -611,6 +785,9 @@
   </data>
   <data name="with StatHub" xml:space="preserve">
     <value>使用 StatHub</value>
+  </data>
+  <data name="x86_64 &amp; ARM64 (~2.4 GB)" xml:space="preserve">
+    <value>x86_64 與 ARM64（約 2.4 GB）</value>
   </data>
 
 </root>
