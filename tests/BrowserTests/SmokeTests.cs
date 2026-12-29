@@ -172,6 +172,33 @@ public class SmokeTests : BrowserTestBase
         Assert.IsTrue(contactHit, "Mobile navbar Contact CTA was occluded after expanding menu.");
     }
 
+    [TestMethod]
+    public async Task ContactFormSolvesChallengeAndSubmitsOnDesktopAndMobile()
+    {
+        foreach (var (width, height) in new[] { (1440, 900), (390, 844) })
+        {
+            await Page.SetViewportSizeAsync(width, height);
+            await NavigateAsync("/contact");
+
+            var overflow = await Page.EvaluateAsync<int>(
+                "() => document.documentElement.scrollWidth - document.documentElement.clientWidth");
+            Assert.IsLessThanOrEqualTo(1, overflow, $"Horizontal overflow of {overflow}px on /contact at {width}x{height}.");
+
+            await Page.Locator("#FirstName").FillAsync("Alex");
+            await Page.Locator("#LastName").FillAsync("Chen");
+            await Page.Locator("#Email").FillAsync($"alex-{width}@example.invalid");
+            await Page.Locator("#ConsumeOpenSource").SelectOptionAsync("AnduinOS Pro Volume Licensing");
+            await Page.Locator("#ServicesProvided").FillAsync("Looking to purchase 50 Pro seats with corporate invoicing.");
+            await Page.Locator("#AgreeToPrivacy").CheckAsync();
+
+            var submitBtn = Page.Locator("#contact-submit-btn");
+            await submitBtn.ScrollIntoViewIfNeededAsync();
+            await submitBtn.ClickAsync();
+
+            await Expect(Page).ToHaveURLAsync(new Regex("/Home/ContactSuccess$", RegexOptions.IgnoreCase));
+        }
+    }
+
     private async Task NavigateAsync(string path)
     {
         var response = await Page.GotoAsync(path);

@@ -27,7 +27,7 @@ public class ContactIncidentReportTests
         Assert.IsNotNull(request.Content);
         Assert.Contains("Email: jane@example.invalid", request.Content);
         Assert.Contains("Organization size: 10–50", request.Content);
-        Assert.Contains("Open-source usage: We use open source", request.Content);
+        Assert.Contains("Inquiry topic: We use open source", request.Content);
         Assert.Contains("Deployment support", request.Content);
         Assert.Contains("Send a new email from your company email account.", request.Content);
         Assert.Contains("To: jane@example.invalid\nCC: follow-up@example.invalid", request.Content);

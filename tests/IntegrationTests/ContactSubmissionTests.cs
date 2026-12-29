@@ -1,4 +1,5 @@
 using System.Net;
+using System.Text.RegularExpressions;
 using Aiursoft.AlertCenter.SDK.Models;
 using Aiursoft.CorpHome.Configuration;
 using Aiursoft.CorpHome.Entities;
@@ -7,7 +8,6 @@ using Aiursoft.CorpHome.Services;
 using Aiursoft.CorpHome.Services.ContactAlerts;
 using Aiursoft.DbTools;
 using Aiursoft.WebTools.Abstractions.Models;
-using Edi.Captcha;
 using Microsoft.EntityFrameworkCore;
 using Microsoft.Extensions.DependencyInjection.Extensions;
 using static Aiursoft.WebTools.Extends;
@@ -57,12 +57,13 @@ public class ContactSubmissionTests : TestBase
         using var scope = Server!.Services.CreateScope();
         await scope.ServiceProvider.GetRequiredService<GlobalSettingsService>()
             .UpdateSettingAsync(SettingsMap.AlertCenterEnabled, "True");
-        using var response = await PostForm("/Home/Contact", ValidForm());
+        using var response = await PostForm("/Home/Contact", await ValidFormWithSolvedChallengeAsync());
         AssertRedirect(response, "/Home/ContactSuccess");
 
         var db = scope.ServiceProvider.GetRequiredService<TemplateDbContext>();
         var contact = await db.Contacts.AsNoTracking().SingleAsync();
         Assert.AreEqual("form-test@example.invalid", contact.Email);
+        Assert.AreEqual("AnduinOS Enterprise / OEM", contact.ConsumeOpenSource);
         Assert.IsNotNull(contact.AlertCenterReportId);
         Assert.AreNotEqual(Guid.Empty, contact.AlertCenterReportId.Value);
         Assert.IsNull(contact.AlertCenterReportedAtUtc);
@@ -70,15 +71,35 @@ public class ContactSubmissionTests : TestBase
     }
 
     [TestMethod]
-    [DataRow("captcha")]
+    public async Task ValidSubmissionAllowsOptionalCompanyJobTitleAndOrgSizeToBeOmitted()
+    {
+        var form = await ValidFormWithSolvedChallengeAsync();
+        form.Remove("Company");
+        form.Remove("JobTitle");
+        form.Remove("OrganizationSize");
+
+        using var response = await PostForm("/Home/Contact", form);
+        AssertRedirect(response, "/Home/ContactSuccess");
+
+        using var scope = Server!.Services.CreateScope();
+        var contact = await scope.ServiceProvider.GetRequiredService<TemplateDbContext>().Contacts.AsNoTracking().SingleAsync();
+        Assert.AreEqual(string.Empty, contact.Company);
+        Assert.AreEqual(string.Empty, contact.JobTitle);
+        Assert.AreEqual(string.Empty, contact.OrganizationSize);
+    }
+
+    [TestMethod]
+    [DataRow("challenge")]
+    [DataRow("honeypot")]
     [DataRow("privacy")]
     [DataRow("model-state")]
     public async Task InvalidSubmissionDoesNotPersistOrQueueContact(string invalidField)
     {
-        var form = ValidForm();
+        var form = await ValidFormWithSolvedChallengeAsync();
         switch (invalidField)
         {
-            case "captcha": form["CaptchaCode"] = "0000"; break;
+            case "challenge": form["ChallengeSolution"] = "invalid-solution"; break;
+            case "honeypot": form["Website"] = "https://spam.example"; break;
             case "privacy": form["AgreeToPrivacy"] = "false"; break;
             case "model-state": form["Email"] = "not-an-email"; break;
         }
@@ -91,10 +112,24 @@ public class ContactSubmissionTests : TestBase
     }
 
     [TestMethod]
+    public async Task ReplayingSameChallengeTokenIsRejected()
+    {
+        var form = await ValidFormWithSolvedChallengeAsync();
+        using var firstResponse = await PostForm("/Home/Contact", form);
+        AssertRedirect(firstResponse, "/Home/ContactSuccess");
+
+        using var replayResponse = await PostForm("/Home/Contact", form);
+        Assert.AreEqual(HttpStatusCode.OK, replayResponse.StatusCode);
+
+        using var scope = Server!.Services.CreateScope();
+        Assert.AreEqual(1, await scope.ServiceProvider.GetRequiredService<TemplateDbContext>().Contacts.CountAsync());
+    }
+
+    [TestMethod]
     public async Task ReturningCustomerCanSubmitAnotherInquiryWithDifferentInformationConsent()
     {
-        var first = ValidForm();
-        var second = ValidForm();
+        var first = await ValidFormWithSolvedChallengeAsync();
+        var second = await ValidFormWithSolvedChallengeAsync();
         second.Remove("AgreeToInformation");
         second["ServicesProvided"] = "Training for our team";
 
@@ -115,21 +150,34 @@ public class ContactSubmissionTests : TestBase
         Assert.AreNotEqual(contacts[0].AlertCenterReportId, contacts[1].AlertCenterReportId);
     }
 
-    private static Dictionary<string, string> ValidForm() => new()
+    private async Task<Dictionary<string, string>> ValidFormWithSolvedChallengeAsync()
     {
-        ["OrganizationSize"] = "10-50",
-        ["ConsumeOpenSource"] = "Use open source",
-        ["ServicesProvided"] = "Software",
-        ["FirstName"] = "Form",
-        ["LastName"] = "Test",
-        ["Company"] = "Example",
-        ["JobTitle"] = "Engineer",
-        ["Email"] = "form-test@example.invalid",
-        ["AgreeToInformation"] = "true",
-        ["AgreeToPrivacy"] = "true",
-        ["CaptchaCode"] = "1234",
-        ["CaptchaToken"] = "test-captcha-token"
-    };
+        var getResponse = await Http.GetAsync("/Home/Contact");
+        getResponse.EnsureSuccessStatusCode();
+        var html = await getResponse.Content.ReadAsStringAsync();
+
+        var salt = Regex.Match(html, @"data-challenge-salt=""([^""]+)""").Groups[1].Value;
+        var difficulty = int.Parse(Regex.Match(html, @"data-challenge-difficulty=""(\d+)""").Groups[1].Value);
+        var token = WebUtility.HtmlDecode(Regex.Match(html, @"name=""ChallengeToken""[^>]*value=""([^""]+)""").Groups[1].Value);
+        var solution = ContactChallengeService.Solve(salt, difficulty);
+
+        return new Dictionary<string, string>
+        {
+            ["OrganizationSize"] = "1-49",
+            ["ConsumeOpenSource"] = "AnduinOS Enterprise / OEM",
+            ["ServicesProvided"] = "We want to evaluate 50 AnduinOS Pro licenses.",
+            ["FirstName"] = "Form",
+            ["LastName"] = "Test",
+            ["Company"] = "Example",
+            ["JobTitle"] = "IT Manager",
+            ["Email"] = "form-test@example.invalid",
+            ["AgreeToInformation"] = "true",
+            ["AgreeToPrivacy"] = "true",
+            ["ChallengeToken"] = token,
+            ["ChallengeSolution"] = solution,
+            ["Website"] = string.Empty
+        };
+    }
 
     public sealed class ContactSubmissionStartup : Startup, IWebStartup
     {
@@ -139,23 +187,10 @@ public class ContactSubmissionTests : TestBase
             var databaseName = Guid.NewGuid().ToString();
             services.RemoveAll<DbContextOptions<InMemoryContext>>();
             services.AddDbContext<InMemoryContext>(options => options.UseInMemoryDatabase(databaseName));
-            services.Replace(ServiceDescriptor.Singleton<IStatelessCaptcha, TestCaptcha>());
             services.AddSingleton<UnexpectedIncidentClient>();
             services.Replace(ServiceDescriptor.Singleton<IContactIncidentClient>(provider =>
                 provider.GetRequiredService<UnexpectedIncidentClient>()));
         }
-    }
-
-    private sealed class TestCaptcha : IStatelessCaptcha
-    {
-        public StatelessCaptchaResult GenerateCaptcha(int width, int height) => new()
-        {
-            Token = "test-captcha-token",
-            ImageBytes = []
-        };
-
-        public bool Validate(string code, string token, bool ignoreCase) =>
-            code == "1234" && token == "test-captcha-token";
     }
 
     private sealed class UnexpectedIncidentClient : IContactIncidentClient

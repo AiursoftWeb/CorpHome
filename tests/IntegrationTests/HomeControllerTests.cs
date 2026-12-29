@@ -56,6 +56,10 @@ public class HomeControllerTests : TestBase
             Assert.Contains("href=\"/terms\"", html);
             Assert.Contains("href=\"/privacy\"", html);
             Assert.Contains("target=\"_blank\" rel=\"noopener noreferrer\"", html);
+            Assert.Contains("https://licenses.anduinos.com/Buy", html);
+            Assert.Contains("https://licenses.anduinos.com/MySupport", html);
+            Assert.Contains("data-challenge-salt=", html);
+            Assert.DoesNotContain("get-captcha-image", html);
         }
     }
 
