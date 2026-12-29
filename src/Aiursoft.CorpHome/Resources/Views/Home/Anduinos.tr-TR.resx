@@ -21,11 +21,23 @@
       <data name=".aosproj replaces a dozen arcane Debian files with a single declarative manifest. If you know .csproj, you know packaging." xml:space="preserve">
     <value>.aosproj, gizemli onlarca Debian dosyasını tek bir açıklayıcı manifest ile değiştirir. .csproj&apos;i biliyorsanız paketleme işini de biliyorsunuz.</value>
   </data>
+  <data name="2.0 LTS Support Until" xml:space="preserve">
+    <value>2.0 LTS Destek Bitiş</value>
+  </data>
   <data name="27 inch" xml:space="preserve">
     <value>27 inç</value>
   </data>
+  <data name="7×24 on-call incident support" xml:space="preserve">
+    <value>7/24 çağrı dışı olay desteği</value>
+  </data>
+  <data name="A familiar, Ubuntu-based Linux desktop for x86_64 and ARM64 — free for everyone, with Pro protection and enterprise fleet support." xml:space="preserve">
+    <value>x86_64 ve ARM64 için Ubuntu tabanlı, tanıdık bir Linux masaüstü — herkes için ücretsiz, Pro koruması ve kurumsal filo desteği ile.</value>
+  </data>
   <data name="ARM64 Support" xml:space="preserve">
     <value>ARM64 Desteği</value>
+  </data>
+  <data name="Active Series" xml:space="preserve">
+    <value>Aktif Seri</value>
   </data>
   <data name="Add to Management Cloud and go live" xml:space="preserve">
     <value>Yönetim Bulutuna Ekle ve Hayata Geçir</value>
@@ -39,8 +51,20 @@
   <data name="All the power of open-source, backed by enterprise-grade support, management tools, and customisation capabilities." xml:space="preserve">
     <value>Açık kaynağın tüm gücü, kurumsal düzeyde destek, yönetim araçları ve özelleştirme yetenekleriyle destekleniyor.</value>
   </data>
+  <data name="AnduinOS 2 Pro" xml:space="preserve">
+    <value>AnduinOS 2 Pro</value>
+  </data>
+  <data name="AnduinOS 2 Pro ($29)" xml:space="preserve">
+    <value>AnduinOS 2 Pro ($29)</value>
+  </data>
+  <data name="AnduinOS 2.0 LTS standard support ends in April 2031. Enterprise agreements define service scope and duration without extending the release&apos;s base security lifecycle." xml:space="preserve">
+    <value>AnduinOS 2.0 LTS standart desteği Nisan 2031&apos;de sona erer. Kurumsal anlaşmalar, sürümün temel güvenlik yaşam döngüsünü uzatmadan hizmet kapsamını ve süresini tanımlar.</value>
+  </data>
   <data name="AnduinOS 2.0 standard support ends in April 2031, as for the community edition. Enterprise services do not extend this release&apos;s security-update lifecycle. Service scope and subscription duration are specified in your agreement." xml:space="preserve">
     <value>Topluluk sürümünde olduğu gibi, AnduinOS 2.0 için standart destek Nisan 2031&apos;de sona erer. Kurumsal hizmetler, bu sürümün güvenlik güncellemesi yaşam döngüsünü uzatmaz. Hizmet kapsamı ve abonelik süresi sözleşmenizde belirtilmiştir.</value>
+  </data>
+  <data name="AnduinOS Desktop Screenshot" xml:space="preserve">
+    <value>AnduinOS Masaüstü Ekran Görüntüsü</value>
   </data>
   <data name="AnduinOS Enterprise" xml:space="preserve">
     <value>AnduinOS Kurumsal</value>
@@ -105,8 +129,17 @@
   <data name="Brand Customisation" xml:space="preserve">
     <value>Marka Özelleştirme</value>
   </data>
+  <data name="Btrfs snapshots &amp; Secure Boot" xml:space="preserve">
+    <value>Btrfs anlık görüntüleri ve Güvenli Önyükleme</value>
+  </data>
+  <data name="Built for air-gapped and managed deployments — agree device scope, integrations, and SLA before rollout." xml:space="preserve">
+    <value>Hava boşluklu ve yönetilen dağıtımlar için geliştirildi — dağıtım öncesinde cihaz kapsamı, entegrasyonlar ve SLA üzerinde anlaşın.</value>
+  </data>
   <data name="Built for business. Air-gapped by design." xml:space="preserve">
     <value>İş dünyası için geliştirildi. Tasarım gereği ağdan yalıtılmış.</value>
+  </data>
+  <data name="Built for security, recovery, and scale" xml:space="preserve">
+    <value>Güvenlik, kurtarma ve ölçek için tasarlandı</value>
   </data>
   <data name="Built on a rock-solid foundation. Designed for the enterprise." xml:space="preserve">
     <value>Sağlam bir temele inşa edildi. Kurumsal kullanım için tasarlandı.</value>
@@ -120,8 +153,26 @@
   <data name="Bulk operations for supported devices and integrations" xml:space="preserve">
     <value>Desteklenen cihazlar ve entegrasyonlar için toplu işlemler</value>
   </data>
+  <data name="Buy Pro ($29)" xml:space="preserve">
+    <value>Pro Satın Al ($29)</value>
+  </data>
+  <data name="Capabilities" xml:space="preserve">
+    <value>Özellikler</value>
+  </data>
+  <data name="Choose the right edition" xml:space="preserve">
+    <value>Doğru sürümü seçin</value>
+  </data>
+  <data name="Community" xml:space="preserve">
+    <value>Topluluk</value>
+  </data>
   <data name="Community Site" xml:space="preserve">
     <value>Topluluk Sitesi</value>
+  </data>
+  <data name="Community support" xml:space="preserve">
+    <value>Topluluk desteği</value>
+  </data>
+  <data name="Compact ~2.4 GB live ISO with a modern GTK 4 installer for x86_64 and ARM64." xml:space="preserve">
+    <value>x86_64 ve ARM64 için modern GTK 4 kurulum programına sahip, kompakt ~2.4 GB canlı ISO.</value>
   </data>
   <data name="Compatible with most x86 PCs and ARM64 UEFI devices." xml:space="preserve">
     <value>Çoğu x86 PC ve ARM64 UEFI cihazıyla uyumludur.</value>
@@ -153,11 +204,26 @@
   <data name="Control, customize, and secure thousands of devices with enterprise tools built for scale." xml:space="preserve">
     <value>Kurumsal ölçek için tasarlanan araçlarla binlerce cihazı yönetin, özelleştirin ve güvence altına alın.</value>
   </data>
+  <data name="Corporate billing: USD/HKD via AIURSOFT LIMITED (Hong Kong) · CNY with VAT invoice (Mainland China)." xml:space="preserve">
+    <value>Kurumsal faturalandırma: AIURSOFT LIMITED (Hong Kong) üzerinden USD/HKD · KDV faturalı CNY (Ana Kara Çin).</value>
+  </data>
+  <data name="Covers the 2.x series with no subscription. GPL-v3 rights remain intact and licenses never lock your drive. Pro checkout via Paddle (Merchant of Record)." xml:space="preserve">
+    <value>2.x serisini kapsar, abonelik gerektirmez. GPL-v3 hakları aynen korunur ve lisanslar sürücünüzü asla kilitlemez. Pro ödeme işlemi Paddle (Merchant of Record) üzerinden yapılır.</value>
+  </data>
   <data name="Curated internal software catalog" xml:space="preserve">
     <value>Özenle hazırlanmış iç yazılım kataloğu</value>
   </data>
+  <data name="Custom" xml:space="preserve">
+    <value>Özel</value>
+  </data>
   <data name="Custom default wallpaper and themes" xml:space="preserve">
     <value>Özel varsayılan duvar kağıdı ve temalar</value>
+  </data>
+  <data name="Custom logo, boot splash, and default themes" xml:space="preserve">
+    <value>Özel logo, açılış ekranı ve varsayılan temalar</value>
+  </data>
+  <data name="Customise, distribute, and monitor at scale" xml:space="preserve">
+    <value>Büyük ölçekte özelleştirin, dağıtın ve izleyin</value>
   </data>
   <data name="Data stays on your servers. Authentication and authorization ensure only your team can access your metrics." xml:space="preserve">
     <value>Veriler sunucularınızda kalır. Kimlik doğrulama ve yetkilendirme, yalnızca ekibinizin metriklerinize erişmesini sağlar.</value>
@@ -167,6 +233,12 @@
   </data>
   <data name="Declarative Packaging" xml:space="preserve">
     <value>Bildirimci Paketleme</value>
+  </data>
+  <data name="Declarative, reproducible image builds" xml:space="preserve">
+    <value>Beyan temelli, yeniden üretilebilir görüntü derlemeleri</value>
+  </data>
+  <data name="Dedicated LVGL recovery partition (Pro) rolls back Btrfs snapshots while keeping user files." xml:space="preserve">
+    <value>Özel LVGL kurtarma bölümü (Pro), kullanıcı dosyalarını koruyarak Btrfs anlık görüntülerini geri alır.</value>
   </data>
   <data name="Default Browser" xml:space="preserve">
     <value>Varsayılan Tarayıcı</value>
@@ -189,8 +261,14 @@
   <data name="Device Management Integrations" xml:space="preserve">
     <value>Cihaz Yönetimi Entegrasyonları</value>
   </data>
+  <data name="Disk Encryption" xml:space="preserve">
+    <value>Disk Şifreleme</value>
+  </data>
   <data name="Disk Space" xml:space="preserve">
     <value>Disk Alanı</value>
+  </data>
+  <data name="Display" xml:space="preserve">
+    <value>Ekran</value>
   </data>
   <data name="Display Server" xml:space="preserve">
     <value>Görüntü Sunucusu</value>
@@ -207,11 +285,17 @@
   <data name="Download AnduinOS" xml:space="preserve">
     <value>AnduinOS&apos;u İndir</value>
   </data>
+  <data name="Download Free" xml:space="preserve">
+    <value>Ücretsiz İndir</value>
+  </data>
   <data name="Ecological perfection" xml:space="preserve">
     <value>Ekosistem Mükemmelliği</value>
   </data>
   <data name="Edge AI" xml:space="preserve">
     <value>Kenar AI</value>
+  </data>
+  <data name="Editions" xml:space="preserve">
+    <value>Sürümler</value>
   </data>
   <data name="End of Standard Support" xml:space="preserve">
     <value>Standart Desteğin Sona Ermesi</value>
@@ -231,8 +315,17 @@
   <data name="Enterprise Package Control" xml:space="preserve">
     <value>Kurumsal Paket Yönetimi</value>
   </data>
+  <data name="Enterprise Sales" xml:space="preserve">
+    <value>Kurumsal Satış</value>
+  </data>
   <data name="Enterprise Services" xml:space="preserve">
     <value>Kurumsal Hizmetler</value>
+  </data>
+  <data name="Enterprise Stack" xml:space="preserve">
+    <value>Kurumsal Yığın</value>
+  </data>
+  <data name="Enterprise support covers the services and devices defined in your agreement, with optional 7×24 on-call incident escalation." xml:space="preserve">
+    <value>Kurumsal destek, anlaşmanızda tanımlanan hizmetleri ve cihazları kapsar; isteğe bağlı 7×24 nöbetçi olay yükseltme özelliği sunar.</value>
   </data>
   <data name="Enterprise support covers the services and devices listed in your agreement. Where purchased, 7×24 on-call support provides incident intake and escalation; severity levels, response targets, maintenance windows, and exclusions are defined in the service agreement." xml:space="preserve">
     <value>Kurumsal destek, sözleşmenizde listelenen hizmetleri ve cihazları kapsar. Satın alınmış olması hâlinde, 7×24 çağrı üzerine destek olay bildirimlerini alır ve gerekli üst kademelere iletir; önem dereceleri, yanıt hedefleri, bakım aralıkları ve kapsam dışı durumlar hizmet sözleşmesinde belirtilir.</value>
@@ -246,17 +339,29 @@
   <data name="Explore Apkg" xml:space="preserve">
     <value>Apkg&apos;yi Keşfet</value>
   </data>
+  <data name="Explore Pro &amp; Preview" xml:space="preserve">
+    <value>Pro&apos;yu Keşfet ve Önizle</value>
+  </data>
   <data name="Explore StatHub" xml:space="preserve">
     <value>StatHub&apos;ı Keşfet</value>
   </data>
+  <data name="Familiar &amp; Resilient" xml:space="preserve">
+    <value>Tanıdık ve Dayanıklı</value>
+  </data>
   <data name="Familiar UX" xml:space="preserve">
     <value>Tanıdık UX</value>
+  </data>
+  <data name="Fast Deployment" xml:space="preserve">
+    <value>Hızlı Dağıtım</value>
   </data>
   <data name="Firmware" xml:space="preserve">
     <value>Donanım Yazılımı (Firmware)</value>
   </data>
   <data name="Flash" xml:space="preserve">
     <value>Flash&apos;la Yaz</value>
+  </data>
+  <data name="Fleet &amp; OEM · SLA" xml:space="preserve">
+    <value>Filo &amp; OEM · SLA</value>
   </data>
   <data name="Free" xml:space="preserve">
     <value>Ücretsiz</value>
@@ -267,11 +372,23 @@
   <data name="Friendly interface" xml:space="preserve">
     <value>Kullanıcı dostu arayüz</value>
   </data>
+  <data name="Full-disk encryption (Pro) with Secure Boot MOK signing keeps stolen drives unreadable." xml:space="preserve">
+    <value>Secure Boot MOK imzalama ile tam disk şifrelemesi (Pro), çalınan sürücülerin okunamaz kalmasını sağlar.</value>
+  </data>
   <data name="Fully On-Premise" xml:space="preserve">
     <value>Tamamen Yerel</value>
   </data>
+  <data name="GNOME desktop &amp; GTK 4 installer" xml:space="preserve">
+    <value>GNOME masaüstü ve GTK 4 kurucusu</value>
+  </data>
   <data name="GPL-v3 License" xml:space="preserve">
     <value>GPL-v3 Lisansı</value>
+  </data>
+  <data name="GPL-v3 with Ubuntu package compatibility and Flatpak isolation — zero vendor lock-in." xml:space="preserve">
+    <value>GPL-v3, Ubuntu paket uyumluluğu ve Flatpak yalıtımı — sıfır tedarikçi kilitlemesi.</value>
+  </data>
+  <data name="GPL-v3 · Open Source" xml:space="preserve">
+    <value>GPL-v3 · Açık Kaynak</value>
   </data>
   <data name="Get the AnduinOS image from our site" xml:space="preserve">
     <value>AnduinOS görüntüsünü sitemizden indirin</value>
@@ -285,6 +402,9 @@
   <data name="HDR Support" xml:space="preserve">
     <value>HDR Desteği</value>
   </data>
+  <data name="Host signed internal APT repositories behind your firewall with declarative .aosproj packaging and atomic snapshots." xml:space="preserve">
+    <value>Sunucunuz, imzalı iç APT depolarını güvenlik duvarınızın arkasına yerleştirir; beyan tabanlı .aosproj paketleme ve atomik anlık görüntüler kullanır.</value>
+  </data>
   <data name="Host your own internal Apkg repository behind your firewall. Distribute approved updates and in-house software across your local network. Isolated deployments require package updates to be imported into the internal repository." xml:space="preserve">
     <value>Güvenlik duvarınızın arkasında kendi kurum içi Apkg deponuzu barındırın. Onaylanmış güncellemeleri ve kurum içinde geliştirilen yazılımları yerel ağınız üzerinden dağıtın. Yalıtılmış kurulumlarda, paket güncellemelerinin kurum içi depoya aktarılması gerekir.</value>
   </data>
@@ -294,11 +414,26 @@
   <data name="Image Size" xml:space="preserve">
     <value>Kalıp Boyutu</value>
   </data>
+  <data name="Independent LVGL Partition (Pro)" xml:space="preserve">
+    <value>Bağımsız LVGL Bölümü (Pro)</value>
+  </data>
+  <data name="Independent Recovery" xml:space="preserve">
+    <value>Bağımsız Kurtarma</value>
+  </data>
+  <data name="Independent recovery (AOS_RECOVERY)" xml:space="preserve">
+    <value>Bağımsız kurtarma (AOS_RECOVERY)</value>
+  </data>
   <data name="Init System" xml:space="preserve">
     <value>Başlatma Sistemi</value>
   </data>
+  <data name="Install Media" xml:space="preserve">
+    <value>Kurulum Ortamı</value>
+  </data>
   <data name="Install on supported hardware, configure security and update policies, and enroll devices in the management services included in your deployment." xml:space="preserve">
     <value>Desteklenen donanımlara yükleyin, güvenlik ve güncelleme ilkelerini yapılandırın ve cihazları dağıtımınıza dahil olan yönetim hizmetlerine kaydedin.</value>
+  </data>
+  <data name="Installer &amp; UI Toolkit" xml:space="preserve">
+    <value>Yükleme Programı ve UI Araç Kiti</value>
   </data>
   <data name="Internal package distribution via apt" xml:space="preserve">
     <value>apt aracılığıyla dahili paket dağıtımı</value>
@@ -309,8 +444,17 @@
   <data name="Internet access" xml:space="preserve">
     <value>İnternet erişimi</value>
   </data>
+  <data name="Internet or offline .atgz / Apkg" xml:space="preserve">
+    <value>İnternet veya çevrimdışı .atgz / Apkg</value>
+  </data>
+  <data name="Intuitive GNOME desktop with built-in resource protection and automatic Btrfs snapshots." xml:space="preserve">
+    <value>Yerleşik kaynak koruması ve otomatik Btrfs anlık görüntüleriyle sezgisel GNOME masaüstü.</value>
+  </data>
   <data name="Kiosk &amp; Digital Signage" xml:space="preserve">
     <value>Kiosk ve Dijital Tabela</value>
+  </data>
+  <data name="Kiosk &amp; signage lock-down" xml:space="preserve">
+    <value>Kiosk ve tabela kilitlenmesi</value>
   </data>
   <data name="Kiosk mode prevents unauthorized access. Users can only interact with your approved application, keeping your deployment secure." xml:space="preserve">
     <value>Kiosk modu yetkisiz erişimi engeller. Kullanıcılar yalnızca onayladığınız uygulama ile etkileşimde bulunabilir, bu sayede dağıtımınız güvenli kalır.</value>
@@ -318,14 +462,38 @@
   <data name="LTS Support" xml:space="preserve">
     <value>LTS Desteği</value>
   </data>
+  <data name="LUKS2 Encryption &amp; Secure Boot" xml:space="preserve">
+    <value>LUKS2 Şifreleme ve Güvenli Başlatma</value>
+  </data>
+  <data name="LUKS2 FDE (Pro)" xml:space="preserve">
+    <value>LUKS2 FDE (Pro)</value>
+  </data>
+  <data name="LUKS2 Full-Disk Encryption (Pro)" xml:space="preserve">
+    <value>LUKS2 Tam Disk Şifreleme (Pro)</value>
+  </data>
+  <data name="LUKS2 full-disk encryption" xml:space="preserve">
+    <value>LUKS2 tam disk şifreleme</value>
+  </data>
+  <data name="LVGL Recovery (Pro)" xml:space="preserve">
+    <value>LVGL Kurtarma (Pro)</value>
+  </data>
+  <data name="Latest builds" xml:space="preserve">
+    <value>En son derlemeler</value>
+  </data>
   <data name="Lightweight Agents" xml:space="preserve">
     <value>Hafif Ajanlar</value>
+  </data>
+  <data name="Lightweight agents with full on-prem data ownership" xml:space="preserve">
+    <value>Tam yerinde veri sahipliğine sahip hafif ajanlar</value>
   </data>
   <data name="Linux Kernel" xml:space="preserve">
     <value>Linux Çekirdeği</value>
   </data>
   <data name="Live Boot" xml:space="preserve">
     <value>Canlı Başlatma</value>
+  </data>
+  <data name="Live CPU, memory, disk, and network telemetry" xml:space="preserve">
+    <value>Canlı CPU, bellek, disk ve ağ telemetrisi</value>
   </data>
   <data name="Locked-down &amp; tamper-proof" xml:space="preserve">
     <value>Kilitli ve bozulmaz</value>
@@ -338,6 +506,9 @@
   </data>
   <data name="Managed Update Rollouts" xml:space="preserve">
     <value>Yönetilen Güncelleme Dağıtımları</value>
+  </data>
+  <data name="Memory &amp; Browser" xml:space="preserve">
+    <value>Bellek ve Tarayıcı</value>
   </data>
   <data name="Memory Compression" xml:space="preserve">
     <value>Bellek Sıkıştırma</value>
@@ -372,14 +543,38 @@
   <data name="NVIDIA Tested" xml:space="preserve">
     <value>NVIDIA Tarafından Test Edildi</value>
   </data>
+  <data name="Network" xml:space="preserve">
+    <value>Ağ</value>
+  </data>
+  <data name="OEM Brand Customisation" xml:space="preserve">
+    <value>OEM Marka Özelleştirme</value>
+  </data>
+  <data name="OEM branding &amp; custom images" xml:space="preserve">
+    <value>OEM marka kimliği ve özel görüntüler</value>
+  </data>
+  <data name="Offline Updates" xml:space="preserve">
+    <value>Çevrimdışı Güncellemeler</value>
+  </data>
+  <data name="Offline Updates (.atgz)" xml:space="preserve">
+    <value>Çevrimdışı Güncellemeler (.atgz)</value>
+  </data>
   <data name="Offline repository mirrors for air-gapped networks" xml:space="preserve">
     <value>Ağdan izole networklar için çevrimdışı depo aynaları</value>
   </data>
   <data name="On-premises Apkg" xml:space="preserve">
     <value>Yerel (On-premises) Apkg</value>
   </data>
+  <data name="On-premises Apkg &amp; StatHub" xml:space="preserve">
+    <value>Yerinde Apkg &amp; StatHub</value>
+  </data>
+  <data name="One-time · + applicable taxes" xml:space="preserve">
+    <value>Tek seferlik · + geçerli vergiler</value>
+  </data>
   <data name="Open Source" xml:space="preserve">
     <value>Açık Kaynak</value>
+  </data>
+  <data name="Open Source Base" xml:space="preserve">
+    <value>Açık Kaynak Temel</value>
   </data>
   <data name="Package Distribution" xml:space="preserve">
     <value>Paket Dağıtımı</value>
@@ -399,6 +594,9 @@
   <data name="Ports" xml:space="preserve">
     <value>Bağlantı Noktaları</value>
   </data>
+  <data name="Pre-bundled internal apps and certificates" xml:space="preserve">
+    <value>Önceden paketlenmiş dahili uygulamalar ve sertifikalar</value>
+  </data>
   <data name="Pre-install company software packages" xml:space="preserve">
     <value>Kurumsal yazılım paketlerini önceden yükle</value>
   </data>
@@ -408,11 +606,17 @@
   <data name="Privacy is no longer optional. It&apos;s essential. AnduinOS is designed to gather nothing from you. We don&apos;t track you. We don&apos;t profile you. We don&apos;t target you. You remain anonymous to the system." xml:space="preserve">
     <value>Gizlilik artık bir seçenek değil, bir zorunluluktur. AnduinOS, sizden hiçbir bilgi toplamayacak şekilde tasarlanmıştır. Sizi izlemiyoruz. Profilinizi oluşturmuyoruz. Sizi hedeflemiyoruz. Sisteme karşı anonim kalırsınız.</value>
   </data>
+  <data name="Pro $29" xml:space="preserve">
+    <value>Pro 29 $</value>
+  </data>
   <data name="Processor" xml:space="preserve">
     <value>İşlemci</value>
   </data>
   <data name="RAM" xml:space="preserve">
     <value>RAM</value>
+  </data>
+  <data name="Ready for work, Pro, and enterprise." xml:space="preserve">
+    <value>İş, Pro ve kurumsal kullanım için hazır.</value>
   </data>
   <data name="Ready to use" xml:space="preserve">
     <value>Kullanıma hazır</value>
@@ -429,6 +633,9 @@
   <data name="Recommended" xml:space="preserve">
     <value>Önerilen</value>
   </data>
+  <data name="Recovery Environment" xml:space="preserve">
+    <value>Kurtarma Ortamı</value>
+  </data>
   <data name="Release Date" xml:space="preserve">
     <value>Yayın Tarihi</value>
   </data>
@@ -440,6 +647,9 @@
   </data>
   <data name="Remote content management" xml:space="preserve">
     <value>Uzaktan içerik yönetimi</value>
+  </data>
+  <data name="Remote content updates where connected" xml:space="preserve">
+    <value>Bağlantı olduğunda uzaktan içerik güncellemeleri</value>
   </data>
   <data name="Replace system logo and boot screen" xml:space="preserve">
     <value>Sistem logosunu ve açılış ekranını değiştirin</value>
@@ -459,6 +669,9 @@
   <data name="Runs smoothly on older devices. Extends hardware lifespan by being resource-efficient, so you don&apos;t need to buy new machines." xml:space="preserve">
     <value>Eski cihazlarda sorunsuz çalışır. Kaynakları verimli kullanması donanımın ömrünü uzatır, böylece yeni cihaz satın almanıza gerek kalmaz.</value>
   </data>
+  <data name="Same free ISO. Add Pro protection or enterprise fleet services anytime." xml:space="preserve">
+    <value>Aynı ücretsiz ISO. Pro korumasını veya kurumsal filo hizmetlerini istediğiniz zaman ekleyin.</value>
+  </data>
   <data name="Screen" xml:space="preserve">
     <value>Ekran</value>
   </data>
@@ -471,11 +684,17 @@
   <data name="Secure Boot" xml:space="preserve">
     <value>Güvenli Önyükleme</value>
   </data>
+  <data name="Self-hosted, real-time monitoring for thousands of AnduinOS endpoints from a single dashboard." xml:space="preserve">
+    <value>Tek bir panelden binlerce AnduinOS uç noktası için kendi barındırmalı, gerçek zamanlı izleme.</value>
+  </data>
   <data name="Serve packages internally using standard apt. Isolated networks require upstream packages and updates to be imported into the local repository." xml:space="preserve">
     <value>Paketleri standart apt kullanarak kurum içinde sunun. Yalıtılmış ağlarda, üst kaynaklardaki paketlerin ve güncellemelerin yerel depoya aktarılması gerekir.</value>
   </data>
   <data name="Set up your system in under 5 minutes" xml:space="preserve">
     <value>Sisteminizi 5 dakikadan kısa sürede kurun</value>
+  </data>
+  <data name="Ship AnduinOS under your own brand with pre-installed software and compliance-ready defaults." xml:space="preserve">
+    <value>AnduinOS&apos;ü önceden yüklenmiş yazılımlar ve uyumlu varsayılan ayarlarla kendi markanız altında dağıtın.</value>
   </data>
   <data name="Ship software to every" xml:space="preserve">
     <value>Yazılımı her</value>
@@ -483,8 +702,20 @@
   <data name="Ship software to every AnduinOS device with Apkg" xml:space="preserve">
     <value>Apkg ile her AnduinOS cihazına yazılım dağıtın</value>
   </data>
+  <data name="Signed .atgz Bundles (Pro) / Apkg" xml:space="preserve">
+    <value>İmzalı .atgz Demetleri (Pro) / Apkg</value>
+  </data>
+  <data name="Signed .atgz bundles (Pro) for isolated PCs, or internal Apkg APT mirrors for large fleets." xml:space="preserve">
+    <value>Yalıtılmış PC&apos;ler için imzalı .atgz paketleri (Pro) veya büyük filolar için dahili Apkg APT aynaları.</value>
+  </data>
+  <data name="Signed offline updates (.atgz)" xml:space="preserve">
+    <value>İmzalı çevrimdışı güncellemeler (.atgz)</value>
+  </data>
   <data name="Simple, user-friendly. Broad compatibility with virtually all PC hardware." xml:space="preserve">
     <value>Basit, kullanıcı dostu. Neredeyse tüm PC donanımlarıyla geniş uyumluluk.</value>
+  </data>
+  <data name="Single-app locked-down kiosk mode" xml:space="preserve">
+    <value>Tek uygulama kilitli kiosksk modu</value>
   </data>
   <data name="Smaller image, friendly interface, unbeatable performance, safe and secure." xml:space="preserve">
     <value>Daha küçük boyut, kullanıcı dostu arayüz, eşi benzeri olmayan performans, güvenli ve güvende.</value>
@@ -492,14 +723,26 @@
   <data name="Source Code" xml:space="preserve">
     <value>Kaynak Kodu</value>
   </data>
+  <data name="Specifications" xml:space="preserve">
+    <value>Özellikler</value>
+  </data>
   <data name="Speedy Makeover" xml:space="preserve">
     <value>Hızlı Dönüşüm</value>
   </data>
   <data name="Stable &amp; Modern" xml:space="preserve">
     <value>Kararlı ve Modern</value>
   </data>
+  <data name="Standard apt update &amp; install across air-gapped LANs" xml:space="preserve">
+    <value>Hava kapalı LAN&apos;lar genelinde standart apt güncelleme ve kurulum</value>
+  </data>
+  <data name="Standard x86_64 and ARM64 hardware" xml:space="preserve">
+    <value>Standart x86_64 ve ARM64 donanım</value>
+  </data>
   <data name="StatHub Dashboard Screenshot" xml:space="preserve">
     <value>StatHub Gösterge Paneli Ekran Görüntüsü</value>
+  </data>
+  <data name="StatHub Fleet Monitoring" xml:space="preserve">
+    <value>StatHub Filo İzleme</value>
   </data>
   <data name="StatHub is a simple, real-time server monitoring system designed for local deployment. Keep an eye on your entire AnduinOS infrastructure with intuitive dashboards and detailed metrics — all from a single pane of glass." xml:space="preserve">
     <value>StatHub, yerel dağıtım için tasarlanmış basit, gerçek zamanlı bir sunucu izleme sistemidir. Sezgisel paneller ve ayrıntılı metrikler sayesinde tüm AnduinOS altyapınızı tek bir ekrandan takip edin.</value>
@@ -515,6 +758,9 @@
   </data>
   <data name="Technical Specifications" xml:space="preserve">
     <value>Teknik Özellikler</value>
+  </data>
+  <data name="Technical overview" xml:space="preserve">
+    <value>Teknik Genel Bakış</value>
   </data>
   <data name="The GNOME-based desktop environment has beautiful interfaces and human-computer interactions that fit user habits, allowing you to quickly get started with AnduinOS without too much learning cost." xml:space="preserve">
     <value>GNOME tabanlı masaüstü ortamı, güzel arayüzler ve kullanıcı alışkanlıklarına uygun insan-bilgisayar etkileşimleri sunar; böylece AnduinOS ile minimum öğrenme maliyetiyle hızlıca başlayabilirsiniz.</value>
@@ -540,11 +786,17 @@
   <data name="Turn any screen into a kiosk" xml:space="preserve">
     <value>Herhangi bir ekranı bir kioska dönüştürün</value>
   </data>
+  <data name="Turn standard PCs into tamper-proof kiosks, information displays, and self-service terminals." xml:space="preserve">
+    <value>Standart PC&apos;leri müdahaleye dayanıklı kiosklara, bilgi ekranlarına ve öz hizmet terminallerine dönüştürün.</value>
+  </data>
   <data name="UI Toolkit" xml:space="preserve">
     <value>Arayüz Araç Seti</value>
   </data>
   <data name="Ubuntu Base" xml:space="preserve">
     <value>Ubuntu Temeli</value>
+  </data>
+  <data name="Up to 7 PCs · 1-year official support" xml:space="preserve">
+    <value>En fazla 7 bilgisayar · 1 yıl resmî destek</value>
   </data>
   <data name="Update and restart policies are configured for your deployment. Test releases before rollout and schedule maintenance for changes that require downtime." xml:space="preserve">
     <value>Dağıtımınız için güncelleme ve yeniden başlatma ilkeleri yapılandırılmıştır. Yayına almadan önce sürümleri test edin ve kesinti gerektiren değişiklikler için bakım zamanını planlayın.</value>
@@ -554,6 +806,9 @@
   </data>
   <data name="Version pinning and controlled rollouts" xml:space="preserve">
     <value>Sürüm sabitleme ve kontrollü dağıtımlar</value>
+  </data>
+  <data name="Version pinning and staged fleet rollouts" xml:space="preserve">
+    <value>Sürüm sabitleme ve aşamalı filoya dağıtım</value>
   </data>
   <data name="Visit Community Site" xml:space="preserve">
     <value>Topluluk Sitesini Ziyaret Et</value>
@@ -599,6 +854,9 @@
   </data>
   <data name="with StatHub" xml:space="preserve">
     <value>StatHub ile</value>
+  </data>
+  <data name="x86_64 &amp; ARM64 (~2.4 GB)" xml:space="preserve">
+    <value>x86_64 &amp; ARM64 (~2,4 GB)</value>
   </data>
 
 </root>

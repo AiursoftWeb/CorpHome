@@ -39,6 +39,9 @@
   <data name="ARM64 Support" xml:space="preserve">
     <value>ARM64 Support</value>
   </data>
+  <data name="Active Series" xml:space="preserve">
+    <value>Active Series</value>
+  </data>
   <data name="Add to Management Cloud and go live" xml:space="preserve">
     <value>Add to Management Cloud and go live</value>
   </data>
@@ -57,8 +60,14 @@
   <data name="AnduinOS 2 Pro ($29)" xml:space="preserve">
     <value>AnduinOS 2 Pro ($29)</value>
   </data>
+  <data name="AnduinOS 2.0 LTS standard support ends in April 2031. Enterprise agreements define service scope and duration without extending the release&apos;s base security lifecycle." xml:space="preserve">
+    <value>AnduinOS 2.0 LTS standard support ends in April 2031. Enterprise agreements define service scope and duration without extending the release&apos;s base security lifecycle.</value>
+  </data>
   <data name="AnduinOS 2.0 standard support ends in April 2031, as for the community edition. Enterprise services do not extend this release&apos;s security-update lifecycle. Service scope and subscription duration are specified in your agreement." xml:space="preserve">
     <value>Standard support for AnduinOS 2.0 ends in April 2031, as it does for the community edition. Enterprise services do not extend this release’s security update lifecycle. The scope of services and subscription duration are specified in your agreement.</value>
+  </data>
+  <data name="AnduinOS Desktop Screenshot" xml:space="preserve">
+    <value>AnduinOS desktop screenshot</value>
   </data>
   <data name="AnduinOS Enterprise" xml:space="preserve">
     <value>AnduinOS Enterprise</value>
@@ -128,6 +137,9 @@
   </data>
   <data name="Btrfs snapshots &amp; Secure Boot" xml:space="preserve">
     <value>Btrfs snapshots &amp; Secure Boot</value>
+  </data>
+  <data name="Built for air-gapped and managed deployments — agree device scope, integrations, and SLA before rollout." xml:space="preserve">
+    <value>Built for air-gapped and managed deployments — agree device scope, integrations, and SLA before rollout.</value>
   </data>
   <data name="Built for business. Air-gapped by design." xml:space="preserve">
     <value>Built for business. Air-gapped by design.</value>
@@ -216,6 +228,12 @@
   <data name="Custom default wallpaper and themes" xml:space="preserve">
     <value>Custom default wallpaper and themes</value>
   </data>
+  <data name="Custom logo, boot splash, and default themes" xml:space="preserve">
+    <value>Custom logo, boot splash, and default themes</value>
+  </data>
+  <data name="Customise, distribute, and monitor at scale" xml:space="preserve">
+    <value>Customise, distribute, and monitor at scale</value>
+  </data>
   <data name="Data stays on your servers. Authentication and authorization ensure only your team can access your metrics." xml:space="preserve">
     <value>Data stays on your servers. Authentication and authorisation ensure only your team can access your metrics.</value>
   </data>
@@ -224,6 +242,9 @@
   </data>
   <data name="Declarative Packaging" xml:space="preserve">
     <value>Declarative Packaging</value>
+  </data>
+  <data name="Declarative, reproducible image builds" xml:space="preserve">
+    <value>Declarative, reproducible image builds</value>
   </data>
   <data name="Dedicated LVGL recovery partition (Pro) rolls back Btrfs snapshots while keeping user files." xml:space="preserve">
     <value>Dedicated LVGL recovery partition (Pro) rolls back Btrfs snapshots while keeping user files.</value>
@@ -257,6 +278,9 @@
   </data>
   <data name="Disk Space" xml:space="preserve">
     <value>Disk Space</value>
+  </data>
+  <data name="Display" xml:space="preserve">
+    <value>Display</value>
   </data>
   <data name="Display Server" xml:space="preserve">
     <value>Display Server</value>
@@ -308,6 +332,9 @@
   </data>
   <data name="Enterprise Services" xml:space="preserve">
     <value>Enterprise Services</value>
+  </data>
+  <data name="Enterprise Stack" xml:space="preserve">
+    <value>Enterprise Stack</value>
   </data>
   <data name="Enterprise support covers the services and devices defined in your agreement, with optional 7×24 on-call incident escalation." xml:space="preserve">
     <value>Enterprise support covers the services and devices defined in your agreement, with optional 7×24 on-call incident escalation.</value>
@@ -390,6 +417,9 @@
   <data name="HDR Support" xml:space="preserve">
     <value>HDR Support</value>
   </data>
+  <data name="Host signed internal APT repositories behind your firewall with declarative .aosproj packaging and atomic snapshots." xml:space="preserve">
+    <value>Host signed internal APT repositories behind your firewall with declarative .aosproj packaging and atomic snapshots.</value>
+  </data>
   <data name="Host your own internal Apkg repository behind your firewall. Distribute approved updates and in-house software across your local network. Isolated deployments require package updates to be imported into the internal repository." xml:space="preserve">
     <value>Host your own internal Apkg repository behind your firewall. Distribute approved updates and in-house software across your local network. Isolated deployments require package updates to be imported into the internal repository.</value>
   </data>
@@ -411,6 +441,9 @@
   <data name="Init System" xml:space="preserve">
     <value>Init System</value>
   </data>
+  <data name="Install Media" xml:space="preserve">
+    <value>Installation Media</value>
+  </data>
   <data name="Install on supported hardware, configure security and update policies, and enroll devices in the management services included in your deployment." xml:space="preserve">
     <value>Install on supported hardware, configure security and update policies, and enrol devices in the management services included in your deployment.</value>
   </data>
@@ -425,6 +458,9 @@
   </data>
   <data name="Internet access" xml:space="preserve">
     <value>Internet access</value>
+  </data>
+  <data name="Internet or offline .atgz / Apkg" xml:space="preserve">
+    <value>Internet or offline .atgz / Apkg</value>
   </data>
   <data name="Intuitive GNOME desktop with built-in resource protection and automatic Btrfs snapshots." xml:space="preserve">
     <value>Intuitive GNOME desktop with built-in resource protection and automatic Btrfs snapshots.</value>
@@ -456,14 +492,23 @@
   <data name="LVGL Recovery (Pro)" xml:space="preserve">
     <value>LVGL Recovery (Pro)</value>
   </data>
+  <data name="Latest builds" xml:space="preserve">
+    <value>Latest builds</value>
+  </data>
   <data name="Lightweight Agents" xml:space="preserve">
     <value>Lightweight Agents</value>
+  </data>
+  <data name="Lightweight agents with full on-prem data ownership" xml:space="preserve">
+    <value>Lightweight agents with full on-premises data ownership</value>
   </data>
   <data name="Linux Kernel" xml:space="preserve">
     <value>Linux Kernel</value>
   </data>
   <data name="Live Boot" xml:space="preserve">
     <value>Live Boot</value>
+  </data>
+  <data name="Live CPU, memory, disk, and network telemetry" xml:space="preserve">
+    <value>Live CPU, memory, disk, and network telemetry</value>
   </data>
   <data name="Locked-down &amp; tamper-proof" xml:space="preserve">
     <value>Locked-down &amp; tamper-proof</value>
@@ -476,6 +521,9 @@
   </data>
   <data name="Managed Update Rollouts" xml:space="preserve">
     <value>Managed software updates</value>
+  </data>
+  <data name="Memory &amp; Browser" xml:space="preserve">
+    <value>Memory &amp; Browser</value>
   </data>
   <data name="Memory Compression" xml:space="preserve">
     <value>Memory Compression</value>
@@ -509,6 +557,12 @@
   </data>
   <data name="NVIDIA Tested" xml:space="preserve">
     <value>NVIDIA Tested</value>
+  </data>
+  <data name="Network" xml:space="preserve">
+    <value>Network</value>
+  </data>
+  <data name="OEM Brand Customisation" xml:space="preserve">
+    <value>OEM Brand Customisation</value>
   </data>
   <data name="OEM branding &amp; custom images" xml:space="preserve">
     <value>OEM branding &amp; custom images</value>
@@ -554,6 +608,9 @@
   </data>
   <data name="Ports" xml:space="preserve">
     <value>Ports</value>
+  </data>
+  <data name="Pre-bundled internal apps and certificates" xml:space="preserve">
+    <value>Pre-bundled internal apps and certificates</value>
   </data>
   <data name="Pre-install company software packages" xml:space="preserve">
     <value>Pre-install corporate software packages</value>
@@ -609,6 +666,9 @@
   <data name="Remote content management" xml:space="preserve">
     <value>Remote content management</value>
   </data>
+  <data name="Remote content updates where connected" xml:space="preserve">
+    <value>Remote content updates where connected</value>
+  </data>
   <data name="Replace system logo and boot screen" xml:space="preserve">
     <value>Replace system logo and boot screen</value>
   </data>
@@ -642,11 +702,17 @@
   <data name="Secure Boot" xml:space="preserve">
     <value>Secure Boot</value>
   </data>
+  <data name="Self-hosted, real-time monitoring for thousands of AnduinOS endpoints from a single dashboard." xml:space="preserve">
+    <value>Self-hosted, real-time monitoring for thousands of AnduinOS endpoints from a single dashboard.</value>
+  </data>
   <data name="Serve packages internally using standard apt. Isolated networks require upstream packages and updates to be imported into the local repository." xml:space="preserve">
     <value>Serve packages internally using standard apt. Isolated networks require upstream packages and updates to be imported into the local repository.</value>
   </data>
   <data name="Set up your system in under 5 minutes" xml:space="preserve">
     <value>Set up your system in under 5 minutes</value>
+  </data>
+  <data name="Ship AnduinOS under your own brand with pre-installed software and compliance-ready defaults." xml:space="preserve">
+    <value>Ship AnduinOS under your own brand with pre-installed software and compliance-ready defaults.</value>
   </data>
   <data name="Ship software to every" xml:space="preserve">
     <value>Ship software to every</value>
@@ -666,11 +732,17 @@
   <data name="Simple, user-friendly. Broad compatibility with virtually all PC hardware." xml:space="preserve">
     <value>Simple, user-friendly. Broad compatibility with virtually all PC hardware.</value>
   </data>
+  <data name="Single-app locked-down kiosk mode" xml:space="preserve">
+    <value>Single-app locked-down kiosk mode</value>
+  </data>
   <data name="Smaller image, friendly interface, unbeatable performance, safe and secure." xml:space="preserve">
     <value>Smaller image, friendly interface, unbeatable performance, safe and secure.</value>
   </data>
   <data name="Source Code" xml:space="preserve">
     <value>Source Code</value>
+  </data>
+  <data name="Specifications" xml:space="preserve">
+    <value>Specifications</value>
   </data>
   <data name="Speedy Makeover" xml:space="preserve">
     <value>Speedy Transformation</value>
@@ -678,8 +750,17 @@
   <data name="Stable &amp; Modern" xml:space="preserve">
     <value>Stable &amp; Modern</value>
   </data>
+  <data name="Standard apt update &amp; install across air-gapped LANs" xml:space="preserve">
+    <value>Standard apt update &amp; install across air-gapped LANs</value>
+  </data>
+  <data name="Standard x86_64 and ARM64 hardware" xml:space="preserve">
+    <value>Standard x86_64 and ARM64 hardware</value>
+  </data>
   <data name="StatHub Dashboard Screenshot" xml:space="preserve">
     <value>StatHub Dashboard Screenshot</value>
+  </data>
+  <data name="StatHub Fleet Monitoring" xml:space="preserve">
+    <value>StatHub Fleet Monitoring</value>
   </data>
   <data name="StatHub is a simple, real-time server monitoring system designed for local deployment. Keep an eye on your entire AnduinOS infrastructure with intuitive dashboards and detailed metrics — all from a single pane of glass." xml:space="preserve">
     <value>StatHub is a simple, real-time server monitoring system designed for local deployment. Keep an eye on your entire AnduinOS infrastructure with intuitive dashboards and detailed metrics — all from a single pane of glass.</value>
@@ -695,6 +776,9 @@
   </data>
   <data name="Technical Specifications" xml:space="preserve">
     <value>Technical Specifications</value>
+  </data>
+  <data name="Technical overview" xml:space="preserve">
+    <value>Technical overview</value>
   </data>
   <data name="The GNOME-based desktop environment has beautiful interfaces and human-computer interactions that fit user habits, allowing you to quickly get started with AnduinOS without too much learning cost." xml:space="preserve">
     <value>The GNOME-based desktop environment features elegant interfaces and intuitive interactions that align with user habits, enabling you to get started with AnduinOS quickly and with minimal effort.</value>
@@ -723,6 +807,9 @@
   <data name="Turn any screen into a kiosk" xml:space="preserve">
     <value>Turn any screen into a kiosk</value>
   </data>
+  <data name="Turn standard PCs into tamper-proof kiosks, information displays, and self-service terminals." xml:space="preserve">
+    <value>Turn standard PCs into tamper-proof kiosks, information displays, and self-service terminals.</value>
+  </data>
   <data name="UI Toolkit" xml:space="preserve">
     <value>UI Toolkit</value>
   </data>
@@ -740,6 +827,9 @@
   </data>
   <data name="Version pinning and controlled rollouts" xml:space="preserve">
     <value>Version pinning and controlled rollouts</value>
+  </data>
+  <data name="Version pinning and staged fleet rollouts" xml:space="preserve">
+    <value>Version pinning and staged fleet rollouts</value>
   </data>
   <data name="Visit Community Site" xml:space="preserve">
     <value>Visit Community Site</value>

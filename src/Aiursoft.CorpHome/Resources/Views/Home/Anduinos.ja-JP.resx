@@ -39,6 +39,9 @@
   <data name="ARM64 Support" xml:space="preserve">
     <value>ARM64サポート</value>
   </data>
+  <data name="Active Series" xml:space="preserve">
+    <value>アクティブシリーズ</value>
+  </data>
   <data name="Add to Management Cloud and go live" xml:space="preserve">
     <value>Management Cloudに追加して運用開始</value>
   </data>
@@ -57,8 +60,14 @@
   <data name="AnduinOS 2 Pro ($29)" xml:space="preserve">
     <value>AnduinOS 2 Pro（29ドル）</value>
   </data>
+  <data name="AnduinOS 2.0 LTS standard support ends in April 2031. Enterprise agreements define service scope and duration without extending the release&apos;s base security lifecycle." xml:space="preserve">
+    <value>AnduinOS 2.0 LTS の標準サポートは 2031 年 4 月に終了します。エンタープライズ契約では、リリースのベースセキュリティライフサイクルを延長することなく、サービスの範囲と期間を定義します。</value>
+  </data>
   <data name="AnduinOS 2.0 standard support ends in April 2031, as for the community edition. Enterprise services do not extend this release&apos;s security-update lifecycle. Service scope and subscription duration are specified in your agreement." xml:space="preserve">
     <value>コミュニティエディションの場合、AnduinOS 2.0の標準サポートは2031年4月に終了します。エンタープライズサービスによって、このリリースのセキュリティ更新期間が延長されることはありません。サービスの範囲とサブスクリプション期間は、お客様との契約に定められています。</value>
+  </data>
+  <data name="AnduinOS Desktop Screenshot" xml:space="preserve">
+    <value>AnduinOS デスクトップスクリーンショット</value>
   </data>
   <data name="AnduinOS Enterprise" xml:space="preserve">
     <value>AnduinOS Enterprise</value>
@@ -128,6 +137,9 @@
   </data>
   <data name="Btrfs snapshots &amp; Secure Boot" xml:space="preserve">
     <value>Btrfsスナップショット &amp; Secure Boot</value>
+  </data>
+  <data name="Built for air-gapped and managed deployments — agree device scope, integrations, and SLA before rollout." xml:space="preserve">
+    <value>エアギャップ環境および管理されたデプロイメント向けに構築 — ロールアウト前にデバイス範囲、統合、SLAについて合意する。</value>
   </data>
   <data name="Built for business. Air-gapped by design." xml:space="preserve">
     <value>ビジネスのために構築され、設計上エアギャップを実現。</value>
@@ -216,6 +228,12 @@
   <data name="Custom default wallpaper and themes" xml:space="preserve">
     <value>デフォルトの壁紙とテーマをカスタマイズ</value>
   </data>
+  <data name="Custom logo, boot splash, and default themes" xml:space="preserve">
+    <value>カスタムロゴ、ブートスプラッシュ、デフォルトテーマ</value>
+  </data>
+  <data name="Customise, distribute, and monitor at scale" xml:space="preserve">
+    <value>大規模なカスタマイズ、配布、監視</value>
+  </data>
   <data name="Data stays on your servers. Authentication and authorization ensure only your team can access your metrics." xml:space="preserve">
     <value>データはお客様のサーバー上に保持されます。認証と認可により、お客様のチームのみがメトリクスにアクセスできるよう保護されています。</value>
   </data>
@@ -224,6 +242,9 @@
   </data>
   <data name="Declarative Packaging" xml:space="preserve">
     <value>宣言的パッケージング</value>
+  </data>
+  <data name="Declarative, reproducible image builds" xml:space="preserve">
+    <value>宣言的かつ再現可能なイメージビルド</value>
   </data>
   <data name="Dedicated LVGL recovery partition (Pro) rolls back Btrfs snapshots while keeping user files." xml:space="preserve">
     <value>専用LVGLリカバリーパーティション（Pro）は、ユーザーファイルを保持したままBtrfsスナップショットをロールバックします。</value>
@@ -257,6 +278,9 @@
   </data>
   <data name="Disk Space" xml:space="preserve">
     <value>ディスク容量</value>
+  </data>
+  <data name="Display" xml:space="preserve">
+    <value>ディスプレイ</value>
   </data>
   <data name="Display Server" xml:space="preserve">
     <value>ディスプレイサーバー</value>
@@ -308,6 +332,9 @@
   </data>
   <data name="Enterprise Services" xml:space="preserve">
     <value>エンタープライズサービス</value>
+  </data>
+  <data name="Enterprise Stack" xml:space="preserve">
+    <value>エンタープライズスタック</value>
   </data>
   <data name="Enterprise support covers the services and devices defined in your agreement, with optional 7×24 on-call incident escalation." xml:space="preserve">
     <value>エンタープライズサポートは、契約で定義されたサービスおよびデバイスを対象とし、オプションの24時間365日のオンコールによるインシデントエスカレーションを提供します。</value>
@@ -390,6 +417,9 @@
   <data name="HDR Support" xml:space="preserve">
     <value>HDR サポート</value>
   </data>
+  <data name="Host signed internal APT repositories behind your firewall with declarative .aosproj packaging and atomic snapshots." xml:space="preserve">
+    <value>宣言型の .aosproj パッケージングとアトミックスナップショットにより、ファイアウォールの奥に署名済みの内部 APT リポジトリをホストします。</value>
+  </data>
   <data name="Host your own internal Apkg repository behind your firewall. Distribute approved updates and in-house software across your local network. Isolated deployments require package updates to be imported into the internal repository." xml:space="preserve">
     <value>ファイアウォールの内側に、独自の社内 Apkg リポジトリを構築できます。承認済みのアップデートや社内ソフトウェアをローカルネットワーク内に配布できます。ネットワークから隔離された環境では、パッケージのアップデートを社内リポジトリにインポートする必要があります。</value>
   </data>
@@ -411,6 +441,9 @@
   <data name="Init System" xml:space="preserve">
     <value>初期化システム</value>
   </data>
+  <data name="Install Media" xml:space="preserve">
+    <value>インストールメディア</value>
+  </data>
   <data name="Install on supported hardware, configure security and update policies, and enroll devices in the management services included in your deployment." xml:space="preserve">
     <value>対応ハードウェアにインストールし、セキュリティと更新のポリシーを設定して、デプロイに含まれる管理サービスにデバイスを登録します。</value>
   </data>
@@ -425,6 +458,9 @@
   </data>
   <data name="Internet access" xml:space="preserve">
     <value>インターネット接続</value>
+  </data>
+  <data name="Internet or offline .atgz / Apkg" xml:space="preserve">
+    <value>インターネットまたはオフライン .atgz / Apkg</value>
   </data>
   <data name="Intuitive GNOME desktop with built-in resource protection and automatic Btrfs snapshots." xml:space="preserve">
     <value>直感的なGNOMEデスクトップに、組み込みのリソース保護と自動Btrfsスナップショット機能を搭載。</value>
@@ -456,14 +492,23 @@
   <data name="LVGL Recovery (Pro)" xml:space="preserve">
     <value>LVGL リカバリー（Pro）</value>
   </data>
+  <data name="Latest builds" xml:space="preserve">
+    <value>最新ビルド</value>
+  </data>
   <data name="Lightweight Agents" xml:space="preserve">
     <value>軽量エージェント</value>
+  </data>
+  <data name="Lightweight agents with full on-prem data ownership" xml:space="preserve">
+    <value>軽量エージェントによる完全なオンプレミスデータ所有権</value>
   </data>
   <data name="Linux Kernel" xml:space="preserve">
     <value>Linux カーネル</value>
   </data>
   <data name="Live Boot" xml:space="preserve">
     <value>ライブブート</value>
+  </data>
+  <data name="Live CPU, memory, disk, and network telemetry" xml:space="preserve">
+    <value>CPU、メモリ、ディスク、ネットワークのリアルタイムテレメトリ</value>
   </data>
   <data name="Locked-down &amp; tamper-proof" xml:space="preserve">
     <value>厳格なセキュリティ・不正操作防止</value>
@@ -476,6 +521,9 @@
   </data>
   <data name="Managed Update Rollouts" xml:space="preserve">
     <value>管理されたアップデートの展開</value>
+  </data>
+  <data name="Memory &amp; Browser" xml:space="preserve">
+    <value>メモリ &amp; ブラウザ</value>
   </data>
   <data name="Memory Compression" xml:space="preserve">
     <value>メモリ圧縮</value>
@@ -509,6 +557,12 @@
   </data>
   <data name="NVIDIA Tested" xml:space="preserve">
     <value>NVIDIAテスト済み</value>
+  </data>
+  <data name="Network" xml:space="preserve">
+    <value>ネットワーク</value>
+  </data>
+  <data name="OEM Brand Customisation" xml:space="preserve">
+    <value>OEMブランドカスタマイズ</value>
   </data>
   <data name="OEM branding &amp; custom images" xml:space="preserve">
     <value>OEMブランド &amp; カスタムイメージ</value>
@@ -554,6 +608,9 @@
   </data>
   <data name="Ports" xml:space="preserve">
     <value>ポート</value>
+  </data>
+  <data name="Pre-bundled internal apps and certificates" xml:space="preserve">
+    <value>プリバンドルされた社内アプリと証明書</value>
   </data>
   <data name="Pre-install company software packages" xml:space="preserve">
     <value>法人向けソフトウェアパッケージのプリインストール</value>
@@ -609,6 +666,9 @@
   <data name="Remote content management" xml:space="preserve">
     <value>リモートコンテンツ管理</value>
   </data>
+  <data name="Remote content updates where connected" xml:space="preserve">
+    <value>接続時にリモートコンテンツを更新</value>
+  </data>
   <data name="Replace system logo and boot screen" xml:space="preserve">
     <value>システムロゴとブート画面の差し替え</value>
   </data>
@@ -642,11 +702,17 @@
   <data name="Secure Boot" xml:space="preserve">
     <value>セキュアブート</value>
   </data>
+  <data name="Self-hosted, real-time monitoring for thousands of AnduinOS endpoints from a single dashboard." xml:space="preserve">
+    <value>セルフホスト型のリアルタイム監視。単一のダッシュボードから数千のAnduinOSエンドポイントを監視できます。</value>
+  </data>
   <data name="Serve packages internally using standard apt. Isolated networks require upstream packages and updates to be imported into the local repository." xml:space="preserve">
     <value>標準の apt を使用して、パッケージを内部向けに提供できます。隔離されたネットワークでは、上流のパッケージや更新をローカルリポジトリに取り込む必要があります。</value>
   </data>
   <data name="Set up your system in under 5 minutes" xml:space="preserve">
     <value>5分以内にシステムをセットアップ</value>
+  </data>
+  <data name="Ship AnduinOS under your own brand with pre-installed software and compliance-ready defaults." xml:space="preserve">
+    <value>プリインストールされたソフトウェアとコンプライアンス対応のデフォルト設定を備え、独自のブランドでAnduinOSを提供できます。</value>
   </data>
   <data name="Ship software to every" xml:space="preserve">
     <value>あらゆるデバイスにソフトウェアを配布</value>
@@ -666,11 +732,17 @@
   <data name="Simple, user-friendly. Broad compatibility with virtually all PC hardware." xml:space="preserve">
     <value>シンプルでユーザーフレンドリー。ほぼすべてのPCハードウェアと広範な互換性を備えています。</value>
   </data>
+  <data name="Single-app locked-down kiosk mode" xml:space="preserve">
+    <value>単一アプリ限定のキオスクモード</value>
+  </data>
   <data name="Smaller image, friendly interface, unbeatable performance, safe and secure." xml:space="preserve">
     <value>イメージサイズが小さい、使いやすいインターフェース、比類ないパフォーマンス、安全でセキュア。</value>
   </data>
   <data name="Source Code" xml:space="preserve">
     <value>ソースコード</value>
+  </data>
+  <data name="Specifications" xml:space="preserve">
+    <value>仕様</value>
   </data>
   <data name="Speedy Makeover" xml:space="preserve">
     <value>スピーディな生まれ変わり</value>
@@ -678,8 +750,17 @@
   <data name="Stable &amp; Modern" xml:space="preserve">
     <value>安定性とモダンさ</value>
   </data>
+  <data name="Standard apt update &amp; install across air-gapped LANs" xml:space="preserve">
+    <value>エアギャップ環境のLAN全体で標準的な apt update &amp; install を実行</value>
+  </data>
+  <data name="Standard x86_64 and ARM64 hardware" xml:space="preserve">
+    <value>標準的なx86_64およびARM64ハードウェア</value>
+  </data>
   <data name="StatHub Dashboard Screenshot" xml:space="preserve">
     <value>StatHub ダッシュボードのスクリーンショット</value>
+  </data>
+  <data name="StatHub Fleet Monitoring" xml:space="preserve">
+    <value>StatHub フリート監視</value>
   </data>
   <data name="StatHub is a simple, real-time server monitoring system designed for local deployment. Keep an eye on your entire AnduinOS infrastructure with intuitive dashboards and detailed metrics — all from a single pane of glass." xml:space="preserve">
     <value>StatHubは、ローカル展開向けに設計されたシンプルでリアルタイムのサーバー監視システムです。直感的なダッシュボードと詳細なメトリクスにより、すべてのAnduinOSインフラストラクチャを一箇所でまとめて監視できます。</value>
@@ -695,6 +776,9 @@
   </data>
   <data name="Technical Specifications" xml:space="preserve">
     <value>技術仕様</value>
+  </data>
+  <data name="Technical overview" xml:space="preserve">
+    <value>技術概要</value>
   </data>
   <data name="The GNOME-based desktop environment has beautiful interfaces and human-computer interactions that fit user habits, allowing you to quickly get started with AnduinOS without too much learning cost." xml:space="preserve">
     <value>GNOMEベースのデスクトップ環境は美しいインターフェースとユーザーの操作習慣に合った人間中心のインタラクションを提供し、AnduinOSを習得する際の学習コストを最小限に抑え、素早く使い始めることができます。</value>
@@ -723,6 +807,9 @@
   <data name="Turn any screen into a kiosk" xml:space="preserve">
     <value>あらゆる画面をキオスクに変換できます</value>
   </data>
+  <data name="Turn standard PCs into tamper-proof kiosks, information displays, and self-service terminals." xml:space="preserve">
+    <value>標準的なPCを、改ざん防止のキオスク、情報ディスプレイ、セルフサービス端末に変換します。</value>
+  </data>
   <data name="UI Toolkit" xml:space="preserve">
     <value>UI ツールキット</value>
   </data>
@@ -740,6 +827,9 @@
   </data>
   <data name="Version pinning and controlled rollouts" xml:space="preserve">
     <value>バージョン固定と制御されたロールアウト</value>
+  </data>
+  <data name="Version pinning and staged fleet rollouts" xml:space="preserve">
+    <value>バージョンピンニングと段階的なフリート展開</value>
   </data>
   <data name="Visit Community Site" xml:space="preserve">
     <value>コミュニティサイトへアクセス</value>

@@ -24,11 +24,23 @@
   <data name="10-Second Boot" xml:space="preserve">
     <value>Khởi động trong 10 giây</value>
   </data>
+  <data name="2.0 LTS Support Until" xml:space="preserve">
+    <value>Hỗ trợ 2.0 LTS đến</value>
+  </data>
   <data name="27 inch" xml:space="preserve">
     <value>27 inch</value>
   </data>
+  <data name="7×24 on-call incident support" xml:space="preserve">
+    <value>Hỗ trợ sự cố trực 24/7</value>
+  </data>
+  <data name="A familiar, Ubuntu-based Linux desktop for x86_64 and ARM64 — free for everyone, with Pro protection and enterprise fleet support." xml:space="preserve">
+    <value>Màn hình desktop Linux quen thuộc, dựa trên Ubuntu, dành cho x86_64 và ARM64 — miễn phí cho tất cả mọi người, với bảo vệ Pro và hỗ trợ đội tàu doanh nghiệp.</value>
+  </data>
   <data name="ARM64 Support" xml:space="preserve">
     <value>Hỗ trợ ARM64</value>
+  </data>
+  <data name="Active Series" xml:space="preserve">
+    <value>Dòng sản phẩm hiện tại</value>
   </data>
   <data name="Add to Management Cloud and go live" xml:space="preserve">
     <value>Thêm vào Management Cloud và bắt đầu sử dụng</value>
@@ -42,8 +54,20 @@
   <data name="All the power of open-source, backed by enterprise-grade support, management tools, and customisation capabilities." xml:space="preserve">
     <value>Toàn bộ sức mạnh của mã nguồn mở, được hỗ trợ bởi dịch vụ hỗ trợ, công cụ quản lý và khả năng tùy chỉnh theo chuẩn doanh nghiệp.</value>
   </data>
+  <data name="AnduinOS 2 Pro" xml:space="preserve">
+    <value>AnduinOS 2 Pro</value>
+  </data>
+  <data name="AnduinOS 2 Pro ($29)" xml:space="preserve">
+    <value>AnduinOS 2 Pro (29 USD)</value>
+  </data>
+  <data name="AnduinOS 2.0 LTS standard support ends in April 2031. Enterprise agreements define service scope and duration without extending the release&apos;s base security lifecycle." xml:space="preserve">
+    <value>Hỗ trợ tiêu chuẩn cho AnduinOS 2.0 LTS kết thúc vào tháng 4 năm 2031. Các thỏa thuận doanh nghiệp xác định phạm vi và thời hạn dịch vụ mà không làm kéo dài vòng đời bảo mật cơ bản của bản phát hành.</value>
+  </data>
   <data name="AnduinOS 2.0 standard support ends in April 2031, as for the community edition. Enterprise services do not extend this release&apos;s security-update lifecycle. Service scope and subscription duration are specified in your agreement." xml:space="preserve">
     <value>Hỗ trợ tiêu chuẩn cho AnduinOS 2.0 sẽ kết thúc vào tháng 4 năm 2031, tương tự như phiên bản cộng đồng. Các dịch vụ dành cho doanh nghiệp không kéo dài vòng đời cập nhật bảo mật của phiên bản này. Phạm vi dịch vụ và thời hạn đăng ký được quy định trong thỏa thuận của bạn.</value>
+  </data>
+  <data name="AnduinOS Desktop Screenshot" xml:space="preserve">
+    <value>Ảnh chụp màn hình AnduinOS Desktop</value>
   </data>
   <data name="AnduinOS Enterprise" xml:space="preserve">
     <value>AnduinOS Doanh nghiệp</value>
@@ -111,8 +135,17 @@
   <data name="Brand Customisation" xml:space="preserve">
     <value>Tùy chỉnh Thương hiệu</value>
   </data>
+  <data name="Btrfs snapshots &amp; Secure Boot" xml:space="preserve">
+    <value>Ảnh chụp nhanh Btrfs &amp; Khởi động an toàn</value>
+  </data>
+  <data name="Built for air-gapped and managed deployments — agree device scope, integrations, and SLA before rollout." xml:space="preserve">
+    <value>Được thiết kế cho triển khai cách ly mạng và quản lý tập trung — thống nhất phạm vi thiết bị, tích hợp và SLA trước khi triển khai.</value>
+  </data>
   <data name="Built for business. Air-gapped by design." xml:space="preserve">
     <value>Thiết kế dành cho doanh nghiệp. Cách ly mạng ngay từ bản thiết kế.</value>
+  </data>
+  <data name="Built for security, recovery, and scale" xml:space="preserve">
+    <value>Xây dựng cho bảo mật, khôi phục và mở rộng</value>
   </data>
   <data name="Built on a rock-solid foundation. Designed for the enterprise." xml:space="preserve">
     <value>Xây dựng trên nền tảng vững chắc. Thiết kế dành cho doanh nghiệp.</value>
@@ -126,8 +159,26 @@
   <data name="Bulk operations for supported devices and integrations" xml:space="preserve">
     <value>Thao tác hàng loạt trên các thiết bị và tích hợp được hỗ trợ</value>
   </data>
+  <data name="Buy Pro ($29)" xml:space="preserve">
+    <value>Mua Pro ($29)</value>
+  </data>
+  <data name="Capabilities" xml:space="preserve">
+    <value>Khả năng</value>
+  </data>
+  <data name="Choose the right edition" xml:space="preserve">
+    <value>Chọn phiên bản phù hợp</value>
+  </data>
+  <data name="Community" xml:space="preserve">
+    <value>Cộng đồng</value>
+  </data>
   <data name="Community Site" xml:space="preserve">
     <value>Trang web Cộng đồng</value>
+  </data>
+  <data name="Community support" xml:space="preserve">
+    <value>Hỗ trợ từ cộng đồng</value>
+  </data>
+  <data name="Compact ~2.4 GB live ISO with a modern GTK 4 installer for x86_64 and ARM64." xml:space="preserve">
+    <value>ISO live gọn nhẹ ~2,4 GB với trình cài đặt GTK 4 hiện đại cho x86_64 và ARM64.</value>
   </data>
   <data name="Compatible with most x86 PCs and ARM64 UEFI devices." xml:space="preserve">
     <value>Tương thích với hầu hết các PC x86 và thiết bị UEFI ARM64.</value>
@@ -156,11 +207,26 @@
   <data name="Control, customize, and secure thousands of devices with enterprise tools built for scale." xml:space="preserve">
     <value>Kiểm soát, tùy chỉnh và bảo mật hàng nghìn thiết bị với các công cụ doanh nghiệp được xây dựng để mở rộng quy mô.</value>
   </data>
+  <data name="Corporate billing: USD/HKD via AIURSOFT LIMITED (Hong Kong) · CNY with VAT invoice (Mainland China)." xml:space="preserve">
+    <value>Hóa đơn doanh nghiệp: USD/HKD qua AIURSOFT LIMITED (Hong Kong) · CNY có hóa đơn VAT (Trung Quốc đại lục).</value>
+  </data>
+  <data name="Covers the 2.x series with no subscription. GPL-v3 rights remain intact and licenses never lock your drive. Pro checkout via Paddle (Merchant of Record)." xml:space="preserve">
+    <value>Áp dụng cho dòng 2.x mà không cần đăng ký thuê bao. Các quyền GPL-v3 được giữ nguyên vẹn và giấy phép không bao giờ khóa ổ đĩa của bạn. Thanh toán Pro thông qua Paddle (Nhà cung cấp ghi nhận).</value>
+  </data>
   <data name="Curated internal software catalog" xml:space="preserve">
     <value>Danh mục phần mềm nội bộ được tuyển chọn</value>
   </data>
+  <data name="Custom" xml:space="preserve">
+    <value>Tùy chỉnh</value>
+  </data>
   <data name="Custom default wallpaper and themes" xml:space="preserve">
     <value>Tùy chỉnh hình nền và chủ đề mặc định</value>
+  </data>
+  <data name="Custom logo, boot splash, and default themes" xml:space="preserve">
+    <value>Logo tùy chỉnh, màn hình khởi động và giao diện mặc định</value>
+  </data>
+  <data name="Customise, distribute, and monitor at scale" xml:space="preserve">
+    <value>Tùy chỉnh, phân phối và giám sát ở quy mô lớn</value>
   </data>
   <data name="Data stays on your servers. Authentication and authorization ensure only your team can access your metrics." xml:space="preserve">
     <value>Dữ liệu vẫn nằm trên máy chủ của bạn. Xác thực và ủy quyền đảm bảo chỉ có đội của bạn mới có thể truy cập các chỉ số của mình.</value>
@@ -170,6 +236,12 @@
   </data>
   <data name="Declarative Packaging" xml:space="preserve">
     <value>Đóng gói khai báo</value>
+  </data>
+  <data name="Declarative, reproducible image builds" xml:space="preserve">
+    <value>Xây dựng hình ảnh khai báo, có thể tái lập</value>
+  </data>
+  <data name="Dedicated LVGL recovery partition (Pro) rolls back Btrfs snapshots while keeping user files." xml:space="preserve">
+    <value>Phân vùng khôi phục LVGL chuyên dụng (Pro) hoàn tác các bản chụp Btrfs trong khi vẫn giữ nguyên tệp tin của người dùng.</value>
   </data>
   <data name="Default Browser" xml:space="preserve">
     <value>Trình duyệt mặc định</value>
@@ -195,8 +267,14 @@
   <data name="Device Management Integrations" xml:space="preserve">
     <value>Tích hợp quản lý thiết bị</value>
   </data>
+  <data name="Disk Encryption" xml:space="preserve">
+    <value>Mã hóa ổ đĩa</value>
+  </data>
   <data name="Disk Space" xml:space="preserve">
     <value>Dung lượng đĩa</value>
+  </data>
+  <data name="Display" xml:space="preserve">
+    <value>Màn hình</value>
   </data>
   <data name="Display Server" xml:space="preserve">
     <value>Máy chủ hiển thị</value>
@@ -213,11 +291,17 @@
   <data name="Download AnduinOS" xml:space="preserve">
     <value>Tải xuống AnduinOS</value>
   </data>
+  <data name="Download Free" xml:space="preserve">
+    <value>Tải xuống miễn phí</value>
+  </data>
   <data name="Ecological perfection" xml:space="preserve">
     <value>Hệ sinh thái hoàn thiện</value>
   </data>
   <data name="Edge AI" xml:space="preserve">
     <value>AI biên</value>
+  </data>
+  <data name="Editions" xml:space="preserve">
+    <value>Phiên bản</value>
   </data>
   <data name="End of Standard Support" xml:space="preserve">
     <value>Kết thúc hỗ trợ tiêu chuẩn</value>
@@ -237,8 +321,17 @@
   <data name="Enterprise Package Control" xml:space="preserve">
     <value>Kiểm soát Gói Doanh nghiệp</value>
   </data>
+  <data name="Enterprise Sales" xml:space="preserve">
+    <value>Doanh số Doanh nghiệp</value>
+  </data>
   <data name="Enterprise Services" xml:space="preserve">
     <value>Dịch vụ Doanh nghiệp</value>
+  </data>
+  <data name="Enterprise Stack" xml:space="preserve">
+    <value>Hệ thống Doanh nghiệp</value>
+  </data>
+  <data name="Enterprise support covers the services and devices defined in your agreement, with optional 7×24 on-call incident escalation." xml:space="preserve">
+    <value>Hỗ trợ doanh nghiệp bao gồm các dịch vụ và thiết bị được xác định trong hợp đồng của bạn, với tùy chọn nâng cấp sự cố trực 7×24.</value>
   </data>
   <data name="Enterprise support covers the services and devices listed in your agreement. Where purchased, 7×24 on-call support provides incident intake and escalation; severity levels, response targets, maintenance windows, and exclusions are defined in the service agreement." xml:space="preserve">
     <value>Hỗ trợ doanh nghiệp bao gồm các dịch vụ và thiết bị được liệt kê trong thỏa thuận của bạn. Nếu đã mua dịch vụ này, hỗ trợ trực 24/7 sẽ tiếp nhận và chuyển cấp sự cố; các mức độ nghiêm trọng, mục tiêu thời gian phản hồi, khung thời gian bảo trì và các trường hợp loại trừ được quy định trong thỏa thuận dịch vụ.</value>
@@ -252,17 +345,29 @@
   <data name="Explore Apkg" xml:space="preserve">
     <value>Khám phá Apkg</value>
   </data>
+  <data name="Explore Pro &amp; Preview" xml:space="preserve">
+    <value>Khám phá Pro &amp; Bản xem trước</value>
+  </data>
   <data name="Explore StatHub" xml:space="preserve">
     <value>Khám phá StatHub</value>
   </data>
+  <data name="Familiar &amp; Resilient" xml:space="preserve">
+    <value>Quen thuộc &amp; Bền bỉ</value>
+  </data>
   <data name="Familiar UX" xml:space="preserve">
     <value>Giao diện quen thuộc</value>
+  </data>
+  <data name="Fast Deployment" xml:space="preserve">
+    <value>Triển khai nhanh</value>
   </data>
   <data name="Firmware" xml:space="preserve">
     <value>Phần mềm điều khiển</value>
   </data>
   <data name="Flash" xml:space="preserve">
     <value>Ghi ảnh</value>
+  </data>
+  <data name="Fleet &amp; OEM · SLA" xml:space="preserve">
+    <value>Fleet &amp; OEM · SLA</value>
   </data>
   <data name="Free" xml:space="preserve">
     <value>Miễn phí</value>
@@ -273,11 +378,23 @@
   <data name="Friendly interface" xml:space="preserve">
     <value>Giao diện thân thiện</value>
   </data>
+  <data name="Full-disk encryption (Pro) with Secure Boot MOK signing keeps stolen drives unreadable." xml:space="preserve">
+    <value>Mã hóa toàn bộ ổ đĩa (Pro) với ký MOK của Secure Boot giúp ổ đĩa bị đánh cắp không thể đọc được.</value>
+  </data>
   <data name="Fully On-Premise" xml:space="preserve">
     <value>Hoàn toàn On-Premise</value>
   </data>
+  <data name="GNOME desktop &amp; GTK 4 installer" xml:space="preserve">
+    <value>Trình cài đặt GNOME desktop &amp; GTK 4</value>
+  </data>
   <data name="GPL-v3 License" xml:space="preserve">
     <value>Giấy phép GPL-v3</value>
+  </data>
+  <data name="GPL-v3 with Ubuntu package compatibility and Flatpak isolation — zero vendor lock-in." xml:space="preserve">
+    <value>GPL-v3 với khả năng tương thích gói Ubuntu và cách ly Flatpak — không có sự ràng buộc nhà cung cấp nào.</value>
+  </data>
+  <data name="GPL-v3 · Open Source" xml:space="preserve">
+    <value>GPL-v3 · Mã nguồn mở</value>
   </data>
   <data name="Get the AnduinOS image from our site" xml:space="preserve">
     <value>Tải ảnh AnduinOS từ trang web của chúng tôi</value>
@@ -291,6 +408,9 @@
   <data name="HDR Support" xml:space="preserve">
     <value>Hỗ trợ HDR</value>
   </data>
+  <data name="Host signed internal APT repositories behind your firewall with declarative .aosproj packaging and atomic snapshots." xml:space="preserve">
+    <value>Lưu trữ các kho APT nội bộ đã ký tên phía sau tường lửa của bạn với đóng gói .aosproj khai báo và các bản sao chụp nguyên tử.</value>
+  </data>
   <data name="Host your own internal Apkg repository behind your firewall. Distribute approved updates and in-house software across your local network. Isolated deployments require package updates to be imported into the internal repository." xml:space="preserve">
     <value>Lưu trữ kho Apkg nội bộ của riêng bạn phía sau tường lửa. Phân phối các bản cập nhật đã được phê duyệt và phần mềm nội bộ qua mạng cục bộ. Với các môi trường triển khai biệt lập, cần nhập các bản cập nhật gói vào kho nội bộ.</value>
   </data>
@@ -300,11 +420,26 @@
   <data name="Image Size" xml:space="preserve">
     <value>Kích thước ảnh ISO</value>
   </data>
+  <data name="Independent LVGL Partition (Pro)" xml:space="preserve">
+    <value>Phân vùng LVGL độc lập (Pro)</value>
+  </data>
+  <data name="Independent Recovery" xml:space="preserve">
+    <value>Khôi phục độc lập</value>
+  </data>
+  <data name="Independent recovery (AOS_RECOVERY)" xml:space="preserve">
+    <value>Khôi phục độc lập (AOS_RECOVERY)</value>
+  </data>
   <data name="Init System" xml:space="preserve">
     <value>Hệ thống khởi tạo</value>
   </data>
+  <data name="Install Media" xml:space="preserve">
+    <value>Phương tiện cài đặt</value>
+  </data>
   <data name="Install on supported hardware, configure security and update policies, and enroll devices in the management services included in your deployment." xml:space="preserve">
     <value>Cài đặt trên phần cứng được hỗ trợ, cấu hình các chính sách bảo mật và cập nhật, đồng thời đăng ký thiết bị vào các dịch vụ quản lý có trong gói triển khai của bạn.</value>
+  </data>
+  <data name="Installer &amp; UI Toolkit" xml:space="preserve">
+    <value>Trình cài đặt &amp; Bộ công cụ giao diện người dùng</value>
   </data>
   <data name="Internal package distribution via apt" xml:space="preserve">
     <value>Phân phối gói phần mềm nội bộ qua apt</value>
@@ -315,8 +450,17 @@
   <data name="Internet access" xml:space="preserve">
     <value>Truy cập Internet</value>
   </data>
+  <data name="Internet or offline .atgz / Apkg" xml:space="preserve">
+    <value>Internet hoặc ngoại tuyến .atgz / Apkg</value>
+  </data>
+  <data name="Intuitive GNOME desktop with built-in resource protection and automatic Btrfs snapshots." xml:space="preserve">
+    <value>Màn hình GNOME trực quan với bảo vệ tài nguyên tích hợp và chụp nhanh Btrfs tự động.</value>
+  </data>
   <data name="Kiosk &amp; Digital Signage" xml:space="preserve">
     <value>Điểm Kiosk &amp; Biển Hiệu Kỹ Thuật Số</value>
+  </data>
+  <data name="Kiosk &amp; signage lock-down" xml:space="preserve">
+    <value>Chế độ khóa màn hình kiosk &amp; biển báo</value>
   </data>
   <data name="Kiosk mode prevents unauthorized access. Users can only interact with your approved application, keeping your deployment secure." xml:space="preserve">
     <value>Chế độ Kiosk ngăn chặn truy cập trái phép. Người dùng chỉ có thể tương tác với ứng dụng đã được bạn phê duyệt, giúp hệ thống triển khai của bạn luôn an toàn.</value>
@@ -324,14 +468,38 @@
   <data name="LTS Support" xml:space="preserve">
     <value>Hỗ trợ LTS</value>
   </data>
+  <data name="LUKS2 Encryption &amp; Secure Boot" xml:space="preserve">
+    <value>Mã hóa LUKS2 &amp; Khởi động an toàn</value>
+  </data>
+  <data name="LUKS2 FDE (Pro)" xml:space="preserve">
+    <value>LUKS2 FDE (Pro)</value>
+  </data>
+  <data name="LUKS2 Full-Disk Encryption (Pro)" xml:space="preserve">
+    <value>Mã hóa toàn bộ ổ đĩa LUKS2 (Pro)</value>
+  </data>
+  <data name="LUKS2 full-disk encryption" xml:space="preserve">
+    <value>LUKS2 mã hóa toàn bộ ổ đĩa</value>
+  </data>
+  <data name="LVGL Recovery (Pro)" xml:space="preserve">
+    <value>LVGL Recovery (Pro)</value>
+  </data>
+  <data name="Latest builds" xml:space="preserve">
+    <value>Bản build mới nhất</value>
+  </data>
   <data name="Lightweight Agents" xml:space="preserve">
     <value>Tác nhân Nhẹ</value>
+  </data>
+  <data name="Lightweight agents with full on-prem data ownership" xml:space="preserve">
+    <value>Tác nhân nhẹ với quyền sở hữu dữ liệu nội bộ đầy đủ</value>
   </data>
   <data name="Linux Kernel" xml:space="preserve">
     <value>Nhân Linux</value>
   </data>
   <data name="Live Boot" xml:space="preserve">
     <value>Khởi động trực tiếp</value>
+  </data>
+  <data name="Live CPU, memory, disk, and network telemetry" xml:space="preserve">
+    <value>Telemetry trực tiếp về CPU, bộ nhớ, ổ đĩa và mạng</value>
   </data>
   <data name="Locked-down &amp; tamper-proof" xml:space="preserve">
     <value>Được khóa chặt &amp; chống can thiệp</value>
@@ -344,6 +512,9 @@
   </data>
   <data name="Managed Update Rollouts" xml:space="preserve">
     <value>Quản lý triển khai các bản cập nhật</value>
+  </data>
+  <data name="Memory &amp; Browser" xml:space="preserve">
+    <value>Bộ nhớ &amp; Trình duyệt</value>
   </data>
   <data name="Memory Compression" xml:space="preserve">
     <value>Nén bộ nhớ</value>
@@ -375,14 +546,38 @@
   <data name="NVIDIA Graphics Support" xml:space="preserve">
     <value>Hỗ trợ đồ họa NVIDIA</value>
   </data>
+  <data name="Network" xml:space="preserve">
+    <value>Mạng</value>
+  </data>
+  <data name="OEM Brand Customisation" xml:space="preserve">
+    <value>Tùy chỉnh thương hiệu OEM</value>
+  </data>
+  <data name="OEM branding &amp; custom images" xml:space="preserve">
+    <value>Thương hiệu OEM &amp; hình ảnh tùy chỉnh</value>
+  </data>
+  <data name="Offline Updates" xml:space="preserve">
+    <value>Cập nhật ngoại tuyến</value>
+  </data>
+  <data name="Offline Updates (.atgz)" xml:space="preserve">
+    <value>Cập nhật ngoại tuyến (.atgz)</value>
+  </data>
   <data name="Offline repository mirrors for air-gapped networks" xml:space="preserve">
     <value>Bản sao kho lưu trữ ngoại tuyến cho mạng cách ly vật lý</value>
   </data>
   <data name="On-premises Apkg" xml:space="preserve">
     <value>Apkg cục bộ</value>
   </data>
+  <data name="On-premises Apkg &amp; StatHub" xml:space="preserve">
+    <value>Apkg &amp; StatHub tại chỗ</value>
+  </data>
+  <data name="One-time · + applicable taxes" xml:space="preserve">
+    <value>Thanh toán một lần · + thuế áp dụng</value>
+  </data>
   <data name="Open Source" xml:space="preserve">
     <value>Mã nguồn mở</value>
+  </data>
+  <data name="Open Source Base" xml:space="preserve">
+    <value>Nền tảng mã nguồn mở</value>
   </data>
   <data name="Package Distribution" xml:space="preserve">
     <value>Phân phối Gói phần mềm</value>
@@ -402,6 +597,9 @@
   <data name="Ports" xml:space="preserve">
     <value>Cổng kết nối</value>
   </data>
+  <data name="Pre-bundled internal apps and certificates" xml:space="preserve">
+    <value>Ứng dụng và chứng chỉ nội bộ được đóng gói sẵn</value>
+  </data>
   <data name="Pre-install company software packages" xml:space="preserve">
     <value>Cài đặt sẵn phần mềm của công ty</value>
   </data>
@@ -414,11 +612,17 @@
   <data name="Private Apkg" xml:space="preserve">
     <value>Apkg riêng</value>
   </data>
+  <data name="Pro $29" xml:space="preserve">
+    <value>Gói Pro $29</value>
+  </data>
   <data name="Processor" xml:space="preserve">
     <value>Bộ xử lý</value>
   </data>
   <data name="RAM" xml:space="preserve">
     <value>RAM</value>
+  </data>
+  <data name="Ready for work, Pro, and enterprise." xml:space="preserve">
+    <value>Sẵn sàng cho công việc, Pro và doanh nghiệp.</value>
   </data>
   <data name="Ready to use" xml:space="preserve">
     <value>Sẵn sàng sử dụng</value>
@@ -435,6 +639,9 @@
   <data name="Recommended" xml:space="preserve">
     <value>Được đề xuất</value>
   </data>
+  <data name="Recovery Environment" xml:space="preserve">
+    <value>Môi trường khôi phục</value>
+  </data>
   <data name="Release Date" xml:space="preserve">
     <value>Ngày phát hành</value>
   </data>
@@ -446,6 +653,9 @@
   </data>
   <data name="Remote content management" xml:space="preserve">
     <value>Quản lý nội dung từ xa</value>
+  </data>
+  <data name="Remote content updates where connected" xml:space="preserve">
+    <value>Cập nhật nội dung từ xa khi có kết nối</value>
   </data>
   <data name="Replace system logo and boot screen" xml:space="preserve">
     <value>Thay thế logo hệ thống và màn hình khởi động</value>
@@ -465,6 +675,9 @@
   <data name="Runs smoothly on older devices. Extends hardware lifespan by being resource-efficient, so you don&apos;t need to buy new machines." xml:space="preserve">
     <value>Hoạt động mượt mà trên các thiết bị cũ. Kéo dài tuổi thọ phần cứng nhờ khả năng tối ưu tài nguyên, giúp bạn không cần mua máy mới.</value>
   </data>
+  <data name="Same free ISO. Add Pro protection or enterprise fleet services anytime." xml:space="preserve">
+    <value>Cùng ISO miễn phí. Thêm bảo vệ Pro hoặc dịch vụ đội xe doanh nghiệp bất cứ lúc nào.</value>
+  </data>
   <data name="Screen" xml:space="preserve">
     <value>Màn hình</value>
   </data>
@@ -477,11 +690,17 @@
   <data name="Secure Boot" xml:space="preserve">
     <value>Khởi động an toàn</value>
   </data>
+  <data name="Self-hosted, real-time monitoring for thousands of AnduinOS endpoints from a single dashboard." xml:space="preserve">
+    <value>Giám sát thời gian thực, tự lưu trữ cho hàng nghìn điểm cuối AnduinOS từ một bảng điều khiển duy nhất.</value>
+  </data>
   <data name="Serve packages internally using standard apt. Isolated networks require upstream packages and updates to be imported into the local repository." xml:space="preserve">
     <value>Phân phối các gói phần mềm nội bộ bằng apt tiêu chuẩn. Với các mạng bị cô lập, cần nhập các gói và bản cập nhật từ kho lưu trữ thượng nguồn vào kho lưu trữ cục bộ.</value>
   </data>
   <data name="Set up your system in under 5 minutes" xml:space="preserve">
     <value>Cài đặt hệ thống của bạn trong vòng chưa đầy 5 phút</value>
+  </data>
+  <data name="Ship AnduinOS under your own brand with pre-installed software and compliance-ready defaults." xml:space="preserve">
+    <value>Phát hành AnduinOS dưới thương hiệu của bạn với phần mềm cài sẵn và các cài đặt mặc định đáp ứng yêu cầu tuân thủ.</value>
   </data>
   <data name="Ship software to every" xml:space="preserve">
     <value>Phát hành phần mềm đến mọi</value>
@@ -489,8 +708,20 @@
   <data name="Ship software to every AnduinOS device with Apkg" xml:space="preserve">
     <value>Phân phối phần mềm tới mọi thiết bị AnduinOS bằng Apkg</value>
   </data>
+  <data name="Signed .atgz Bundles (Pro) / Apkg" xml:space="preserve">
+    <value>Gói .atgz có chữ ký (Pro) / Apkg</value>
+  </data>
+  <data name="Signed .atgz bundles (Pro) for isolated PCs, or internal Apkg APT mirrors for large fleets." xml:space="preserve">
+    <value>Các gói .atgz đã ký (Pro) dành cho PC cô lập, hoặc các máy chủ APT Apkg nội bộ cho các đội máy lớn.</value>
+  </data>
+  <data name="Signed offline updates (.atgz)" xml:space="preserve">
+    <value>Cập nhật ngoại tuyến đã ký (.atgz)</value>
+  </data>
   <data name="Simple, user-friendly. Broad compatibility with virtually all PC hardware." xml:space="preserve">
     <value>Đơn giản, dễ sử dụng. Tương thích rộng rãi với hầu hết mọi phần cứng PC.</value>
+  </data>
+  <data name="Single-app locked-down kiosk mode" xml:space="preserve">
+    <value>Chế độ kiosk khóa chặt ứng dụng đơn</value>
   </data>
   <data name="Smaller image, friendly interface, unbeatable performance, safe and secure." xml:space="preserve">
     <value>Kích thước nhỏ gọn, giao diện thân thiện, hiệu suất vượt trội, an toàn và bảo mật.</value>
@@ -498,14 +729,26 @@
   <data name="Source Code" xml:space="preserve">
     <value>Mã nguồn</value>
   </data>
+  <data name="Specifications" xml:space="preserve">
+    <value>Thông số kỹ thuật</value>
+  </data>
   <data name="Speedy Makeover" xml:space="preserve">
     <value>Lột xác nhanh chóng</value>
   </data>
   <data name="Stable &amp; Modern" xml:space="preserve">
     <value>Ổn định &amp; Hiện đại</value>
   </data>
+  <data name="Standard apt update &amp; install across air-gapped LANs" xml:space="preserve">
+    <value>Cài đặt &amp; cập nhật apt chuẩn trên các mạng LAN cách ly</value>
+  </data>
+  <data name="Standard x86_64 and ARM64 hardware" xml:space="preserve">
+    <value>Phần cứng x86_64 và ARM64 tiêu chuẩn</value>
+  </data>
   <data name="StatHub Dashboard Screenshot" xml:space="preserve">
     <value>Ảnh chụp màn hình Bảng điều khiển StatHub</value>
+  </data>
+  <data name="StatHub Fleet Monitoring" xml:space="preserve">
+    <value>Giám sát đội xe StatHub</value>
   </data>
   <data name="StatHub is a simple, real-time server monitoring system designed for local deployment. Keep an eye on your entire AnduinOS infrastructure with intuitive dashboards and detailed metrics — all from a single pane of glass." xml:space="preserve">
     <value>StatHub là hệ thống giám sát máy chủ thời gian thực đơn giản, được thiết kế cho triển khai cục bộ. Theo dõi toàn bộ cơ sở hạ tầng AnduinOS của bạn với các bảng điều khiển trực quan và chỉ số chi tiết — tất cả từ một giao diện tập trung duy nhất.</value>
@@ -521,6 +764,9 @@
   </data>
   <data name="Technical Specifications" xml:space="preserve">
     <value>Thông số kỹ thuật</value>
+  </data>
+  <data name="Technical overview" xml:space="preserve">
+    <value>Tổng quan kỹ thuật</value>
   </data>
   <data name="The GNOME-based desktop environment has beautiful interfaces and human-computer interactions that fit user habits, allowing you to quickly get started with AnduinOS without too much learning cost." xml:space="preserve">
     <value>Môi trường máy tính để bàn dựa trên GNOME có giao diện đẹp mắt và tương tác người-máy phù hợp với thói quen người dùng, giúp bạn nhanh chóng làm quen với AnduinOS mà không cần tốn nhiều công sức học hỏi.</value>
@@ -546,11 +792,17 @@
   <data name="Turn any screen into a kiosk" xml:space="preserve">
     <value>Biến bất kỳ màn hình nào thành kiosk</value>
   </data>
+  <data name="Turn standard PCs into tamper-proof kiosks, information displays, and self-service terminals." xml:space="preserve">
+    <value>Biến đổi PC tiêu chuẩn thành các kiosk chống can thiệp, màn hình hiển thị thông tin và thiết bị tự phục vụ.</value>
+  </data>
   <data name="UI Toolkit" xml:space="preserve">
     <value>Bộ công cụ giao diện người dùng</value>
   </data>
   <data name="Ubuntu Base" xml:space="preserve">
     <value>Dựa trên Ubuntu</value>
+  </data>
+  <data name="Up to 7 PCs · 1-year official support" xml:space="preserve">
+    <value>Tối đa 7 máy tính · Hỗ trợ chính thức 1 năm</value>
   </data>
   <data name="Update and restart policies are configured for your deployment. Test releases before rollout and schedule maintenance for changes that require downtime." xml:space="preserve">
     <value>Các chính sách cập nhật và khởi động lại được cấu hình cho hệ thống triển khai của bạn. Hãy kiểm thử các bản phát hành trước khi triển khai rộng rãi và lên lịch bảo trì cho những thay đổi cần thời gian ngừng hoạt động.</value>
@@ -560,6 +812,9 @@
   </data>
   <data name="Version pinning and controlled rollouts" xml:space="preserve">
     <value>Cố định phiên bản và triển khai có kiểm soát</value>
+  </data>
+  <data name="Version pinning and staged fleet rollouts" xml:space="preserve">
+    <value>Ghim phiên bản và triển khai phân giai đoạn cho đội máy</value>
   </data>
   <data name="Visit Community Site" xml:space="preserve">
     <value>Thăm Trang Cộng đồng</value>
@@ -605,6 +860,9 @@
   </data>
   <data name="with StatHub" xml:space="preserve">
     <value>với StatHub</value>
+  </data>
+  <data name="x86_64 &amp; ARM64 (~2.4 GB)" xml:space="preserve">
+    <value>x86_64 &amp; ARM64 (~2,4 GB)</value>
   </data>
 
 </root>

@@ -39,6 +39,9 @@
   <data name="ARM64 Support" xml:space="preserve">
     <value>ARM64 지원</value>
   </data>
+  <data name="Active Series" xml:space="preserve">
+    <value>활성 시리즈</value>
+  </data>
   <data name="Add to Management Cloud and go live" xml:space="preserve">
     <value>Management Cloud에 추가하고 바로 사용</value>
   </data>
@@ -57,8 +60,14 @@
   <data name="AnduinOS 2 Pro ($29)" xml:space="preserve">
     <value>AnduinOS 2 Pro ($29)</value>
   </data>
+  <data name="AnduinOS 2.0 LTS standard support ends in April 2031. Enterprise agreements define service scope and duration without extending the release&apos;s base security lifecycle." xml:space="preserve">
+    <value>AnduinOS 2.0 LTS의 표준 지원은 2031년 4월에 종료됩니다. 엔터프라이즈 계약은 릴리스의 기본 보안 수명 주기를 연장하지 않으면서 서비스 범위와 기간을 정의합니다.</value>
+  </data>
   <data name="AnduinOS 2.0 standard support ends in April 2031, as for the community edition. Enterprise services do not extend this release&apos;s security-update lifecycle. Service scope and subscription duration are specified in your agreement." xml:space="preserve">
     <value>커뮤니티 에디션의 경우 AnduinOS 2.0의 표준 지원은 2031년 4월에 종료됩니다. 엔터프라이즈 서비스는 이 릴리스의 보안 업데이트 지원 기간을 연장하지 않습니다. 서비스 범위와 구독 기간은 계약서에 명시되어 있습니다.</value>
+  </data>
+  <data name="AnduinOS Desktop Screenshot" xml:space="preserve">
+    <value>AnduinOS 데스크톱 스크린샷</value>
   </data>
   <data name="AnduinOS Enterprise" xml:space="preserve">
     <value>AnduinOS Enterprise</value>
@@ -128,6 +137,9 @@
   </data>
   <data name="Btrfs snapshots &amp; Secure Boot" xml:space="preserve">
     <value>Btrfs 스냅샷 및 Secure Boot</value>
+  </data>
+  <data name="Built for air-gapped and managed deployments — agree device scope, integrations, and SLA before rollout." xml:space="preserve">
+    <value>에어갭 및 관리형 배포 환경에 최적화 — 롤아웃 전에 디바이스 범위, 통합, SLA를 합의하세요.</value>
   </data>
   <data name="Built for business. Air-gapped by design." xml:space="preserve">
     <value>비즈니스를 위해 설계되었습니다. 설계부터 에어갭.</value>
@@ -216,6 +228,12 @@
   <data name="Custom default wallpaper and themes" xml:space="preserve">
     <value>기본 배경 화면 및 테마 사용자 정의</value>
   </data>
+  <data name="Custom logo, boot splash, and default themes" xml:space="preserve">
+    <value>커스텀 로고, 부팅 스플래시, 기본 테마</value>
+  </data>
+  <data name="Customise, distribute, and monitor at scale" xml:space="preserve">
+    <value>대규모로 사용자 지정, 배포 및 모니터링</value>
+  </data>
   <data name="Data stays on your servers. Authentication and authorization ensure only your team can access your metrics." xml:space="preserve">
     <value>데이터는 귀사의 서버에 유지됩니다. 인증 및 권한 부여를 통해 귀사의 팀만 지표를 확인할 수 있습니다.</value>
   </data>
@@ -224,6 +242,9 @@
   </data>
   <data name="Declarative Packaging" xml:space="preserve">
     <value>선언형 패키징</value>
+  </data>
+  <data name="Declarative, reproducible image builds" xml:space="preserve">
+    <value>선언적 및 재현 가능한 이미지 빌드</value>
   </data>
   <data name="Dedicated LVGL recovery partition (Pro) rolls back Btrfs snapshots while keeping user files." xml:space="preserve">
     <value>전용 LVGL 복구 파티션(Pro)은 사용자 파일을 유지하면서 Btrfs 스냅샷을 롤백합니다.</value>
@@ -257,6 +278,9 @@
   </data>
   <data name="Disk Space" xml:space="preserve">
     <value>디스크 공간</value>
+  </data>
+  <data name="Display" xml:space="preserve">
+    <value>디스플레이</value>
   </data>
   <data name="Display Server" xml:space="preserve">
     <value>디스플레이 서버</value>
@@ -308,6 +332,9 @@
   </data>
   <data name="Enterprise Services" xml:space="preserve">
     <value>엔터프라이즈 서비스</value>
+  </data>
+  <data name="Enterprise Stack" xml:space="preserve">
+    <value>엔터프라이즈 스택</value>
   </data>
   <data name="Enterprise support covers the services and devices defined in your agreement, with optional 7×24 on-call incident escalation." xml:space="preserve">
     <value>엔터프라이즈 지원은 계약에서 정의된 서비스 및 기기를 포함하며, 선택적으로 7×24 시간 대기 중 인시던트 에스컬레이션이 제공됩니다.</value>
@@ -390,6 +417,9 @@
   <data name="HDR Support" xml:space="preserve">
     <value>HDR 지원</value>
   </data>
+  <data name="Host signed internal APT repositories behind your firewall with declarative .aosproj packaging and atomic snapshots." xml:space="preserve">
+    <value>방화벽 뒤에 서명된 내부 APT 저장소를 호스팅하며, 선언적 .aosproj 패키징과 원자 스냅샷을 제공합니다.</value>
+  </data>
   <data name="Host your own internal Apkg repository behind your firewall. Distribute approved updates and in-house software across your local network. Isolated deployments require package updates to be imported into the internal repository." xml:space="preserve">
     <value>방화벽 뒤에 자체 내부 Apkg 저장소를 호스팅하세요. 승인된 업데이트와 사내 소프트웨어를 로컬 네트워크에 배포할 수 있습니다. 격리된 환경에서는 패키지 업데이트를 내부 저장소로 가져와야 합니다.</value>
   </data>
@@ -411,6 +441,9 @@
   <data name="Init System" xml:space="preserve">
     <value>초기화 시스템</value>
   </data>
+  <data name="Install Media" xml:space="preserve">
+    <value>설치 미디어</value>
+  </data>
   <data name="Install on supported hardware, configure security and update policies, and enroll devices in the management services included in your deployment." xml:space="preserve">
     <value>지원되는 하드웨어에 설치하고, 보안 및 업데이트 정책을 구성한 다음, 배포에 포함된 관리 서비스에 기기를 등록하세요.</value>
   </data>
@@ -425,6 +458,9 @@
   </data>
   <data name="Internet access" xml:space="preserve">
     <value>인터넷 연결</value>
+  </data>
+  <data name="Internet or offline .atgz / Apkg" xml:space="preserve">
+    <value>인터넷 또는 오프라인 .atgz / Apkg</value>
   </data>
   <data name="Intuitive GNOME desktop with built-in resource protection and automatic Btrfs snapshots." xml:space="preserve">
     <value>직관적인 GNOME 데스크톱에 내장된 리소스 보호 및 자동 Btrfs 스냅샷</value>
@@ -456,14 +492,23 @@
   <data name="LVGL Recovery (Pro)" xml:space="preserve">
     <value>LVGL 복구 (Pro)</value>
   </data>
+  <data name="Latest builds" xml:space="preserve">
+    <value>최신 빌드</value>
+  </data>
   <data name="Lightweight Agents" xml:space="preserve">
     <value>가벼운 에이전트</value>
+  </data>
+  <data name="Lightweight agents with full on-prem data ownership" xml:space="preserve">
+    <value>완전한 온프레미스 데이터 소유권을 갖춘 경량 에이전트</value>
   </data>
   <data name="Linux Kernel" xml:space="preserve">
     <value>리눅스 커널</value>
   </data>
   <data name="Live Boot" xml:space="preserve">
     <value>라이브 부트</value>
+  </data>
+  <data name="Live CPU, memory, disk, and network telemetry" xml:space="preserve">
+    <value>실시간 CPU, 메모리, 디스크 및 네트워크 텔레메트리</value>
   </data>
   <data name="Locked-down &amp; tamper-proof" xml:space="preserve">
     <value>제한된 모드 및 조작 방지</value>
@@ -476,6 +521,9 @@
   </data>
   <data name="Managed Update Rollouts" xml:space="preserve">
     <value>업데이트 배포 관리</value>
+  </data>
+  <data name="Memory &amp; Browser" xml:space="preserve">
+    <value>메모리 &amp; 브라우저</value>
   </data>
   <data name="Memory Compression" xml:space="preserve">
     <value>메모리 압축</value>
@@ -509,6 +557,12 @@
   </data>
   <data name="NVIDIA Tested" xml:space="preserve">
     <value>NVIDIA 테스트 완료</value>
+  </data>
+  <data name="Network" xml:space="preserve">
+    <value>네트워크</value>
+  </data>
+  <data name="OEM Brand Customisation" xml:space="preserve">
+    <value>OEM 브랜드 커스터마이징</value>
   </data>
   <data name="OEM branding &amp; custom images" xml:space="preserve">
     <value>OEM 브랜딩 및 커스텀 이미지</value>
@@ -554,6 +608,9 @@
   </data>
   <data name="Ports" xml:space="preserve">
     <value>포트</value>
+  </data>
+  <data name="Pre-bundled internal apps and certificates" xml:space="preserve">
+    <value>사전 번들링된 내부 앱 및 인증서</value>
   </data>
   <data name="Pre-install company software packages" xml:space="preserve">
     <value>회사 소프트웨어 패키지가 사전 설치됩니다.</value>
@@ -609,6 +666,9 @@
   <data name="Remote content management" xml:space="preserve">
     <value>원격 콘텐츠 관리</value>
   </data>
+  <data name="Remote content updates where connected" xml:space="preserve">
+    <value>연결 시 원격 콘텐츠 업데이트</value>
+  </data>
   <data name="Replace system logo and boot screen" xml:space="preserve">
     <value>시스템 로고 및 부팅 화면 교체</value>
   </data>
@@ -642,11 +702,17 @@
   <data name="Secure Boot" xml:space="preserve">
     <value>안전한 부트</value>
   </data>
+  <data name="Self-hosted, real-time monitoring for thousands of AnduinOS endpoints from a single dashboard." xml:space="preserve">
+    <value>수천 개의 AnduinOS 엔드포인트를 단일 대시보드에서 자체 호스팅 실시간 모니터링합니다.</value>
+  </data>
   <data name="Serve packages internally using standard apt. Isolated networks require upstream packages and updates to be imported into the local repository." xml:space="preserve">
     <value>표준 apt를 사용해 패키지를 내부적으로 제공하세요. 격리된 네트워크에서는 업스트림 패키지와 업데이트를 로컬 저장소로 가져와야 합니다.</value>
   </data>
   <data name="Set up your system in under 5 minutes" xml:space="preserve">
     <value>5분 만에 시스템을 설정하세요</value>
+  </data>
+  <data name="Ship AnduinOS under your own brand with pre-installed software and compliance-ready defaults." xml:space="preserve">
+    <value>사전 설치된 소프트웨어와 컴플라이언스 대응 기본 설정이 포함된 자체 브랜드로 AnduinOS를 출시하세요.</value>
   </data>
   <data name="Ship software to every" xml:space="preserve">
     <value>모든 기기에 소프트웨어 배포</value>
@@ -666,11 +732,17 @@
   <data name="Simple, user-friendly. Broad compatibility with virtually all PC hardware." xml:space="preserve">
     <value>간단하고 사용하기 편리합니다. 거의 모든 PC 하드웨어와 광범위하게 호환됩니다.</value>
   </data>
+  <data name="Single-app locked-down kiosk mode" xml:space="preserve">
+    <value>단일 앱 잠금 키오스크 모드</value>
+  </data>
   <data name="Smaller image, friendly interface, unbeatable performance, safe and secure." xml:space="preserve">
     <value>경량화된 이미지, 친숙한 인터페이스, 압도적인 성능, 안전하고 보안이 강화됨.</value>
   </data>
   <data name="Source Code" xml:space="preserve">
     <value>소스 코드</value>
+  </data>
+  <data name="Specifications" xml:space="preserve">
+    <value>사양</value>
   </data>
   <data name="Speedy Makeover" xml:space="preserve">
     <value>빠른 탈바꿈</value>
@@ -678,8 +750,17 @@
   <data name="Stable &amp; Modern" xml:space="preserve">
     <value>안정적이고 모던한</value>
   </data>
+  <data name="Standard apt update &amp; install across air-gapped LANs" xml:space="preserve">
+    <value>에어갭 LAN 전체에서 표준 apt update 및 install</value>
+  </data>
+  <data name="Standard x86_64 and ARM64 hardware" xml:space="preserve">
+    <value>표준 x86_64 및 ARM64 하드웨어</value>
+  </data>
   <data name="StatHub Dashboard Screenshot" xml:space="preserve">
     <value>StatHub 대시보드 스크린샷</value>
+  </data>
+  <data name="StatHub Fleet Monitoring" xml:space="preserve">
+    <value>StatHub 플릿 모니터링</value>
   </data>
   <data name="StatHub is a simple, real-time server monitoring system designed for local deployment. Keep an eye on your entire AnduinOS infrastructure with intuitive dashboards and detailed metrics — all from a single pane of glass." xml:space="preserve">
     <value>StatHub는 로컬 배포용으로 설계된 간단하고 실시간인 서버 모니터링 시스템입니다. 직관적인 대시보드와 상세한 메트릭스로 전체 AnduinOS 인프라를 하나의 화면에서 쉽게 관리하세요.</value>
@@ -695,6 +776,9 @@
   </data>
   <data name="Technical Specifications" xml:space="preserve">
     <value>기술 사양</value>
+  </data>
+  <data name="Technical overview" xml:space="preserve">
+    <value>기술 개요</value>
   </data>
   <data name="The GNOME-based desktop environment has beautiful interfaces and human-computer interactions that fit user habits, allowing you to quickly get started with AnduinOS without too much learning cost." xml:space="preserve">
     <value>GNOME 기반 데스크톱 환경은 아름다운 인터페이스와 사용자 습관에 맞는 인간-컴퓨터 상호작용을 제공하여, 학습 비용 없이 AnduinOS를 빠르게 시작할 수 있습니다.</value>
@@ -723,6 +807,9 @@
   <data name="Turn any screen into a kiosk" xml:space="preserve">
     <value>모든 화면을 키오스크로 전환하세요</value>
   </data>
+  <data name="Turn standard PCs into tamper-proof kiosks, information displays, and self-service terminals." xml:space="preserve">
+    <value>표준 PC를 변조 방지 키오스크, 정보 디스플레이, 셀프 서비스 터미널로 변환하세요.</value>
+  </data>
   <data name="UI Toolkit" xml:space="preserve">
     <value>UI 킷</value>
   </data>
@@ -740,6 +827,9 @@
   </data>
   <data name="Version pinning and controlled rollouts" xml:space="preserve">
     <value>버전 고정 및 제어된 릴리스</value>
+  </data>
+  <data name="Version pinning and staged fleet rollouts" xml:space="preserve">
+    <value>버전 고정 및 단계별 플릿 롤아웃</value>
   </data>
   <data name="Visit Community Site" xml:space="preserve">
     <value>커뮤니티 사이트 방문하기</value>
