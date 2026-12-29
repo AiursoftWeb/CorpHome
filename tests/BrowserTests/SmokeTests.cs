@@ -139,6 +139,39 @@ public class SmokeTests : BrowserTestBase
         }
     }
 
+    [TestMethod]
+    public async Task KnowUsAndMobileNavbarRenderCleanlyWithoutOverflow()
+    {
+        await Page.SetViewportSizeAsync(1440, 900);
+        await NavigateAsync("/know-us");
+        var desktopOverflow = await Page.EvaluateAsync<int>(
+            "() => document.documentElement.scrollWidth - document.documentElement.clientWidth");
+        Assert.IsLessThanOrEqualTo(1, desktopOverflow, $"Desktop overflow of {desktopOverflow}px on /know-us.");
+        await Expect(Page.Locator("#corporate-info")).ToBeVisibleAsync();
+        await Expect(Page.Locator("#marketingNavbarMain")).ToBeVisibleAsync();
+
+        await Page.SetViewportSizeAsync(390, 844);
+        await NavigateAsync("/know-us");
+        var mobileOverflow = await Page.EvaluateAsync<int>(
+            "() => document.documentElement.scrollWidth - document.documentElement.clientWidth");
+        Assert.IsLessThanOrEqualTo(1, mobileOverflow, $"Mobile overflow of {mobileOverflow}px on /know-us.");
+
+        var toggler = Page.Locator("button.navbar-toggler");
+        await Expect(toggler).ToBeVisibleAsync();
+        await Expect(Page.Locator("#marketingNavbarMain")).Not.ToBeVisibleAsync();
+
+        await toggler.ClickAsync();
+        await Expect(Page.Locator("#marketingNavbarMain")).ToHaveClassAsync(new Regex(@"\bshow\b"));
+        var navContact = Page.Locator("#marketingNavbarMain a[href='/contact'], #marketingNavbarMain a[href='/Home/Contact']").First;
+        await Expect(navContact).ToBeVisibleAsync();
+        var contactHit = await navContact.EvaluateAsync<bool>(@"el => {
+            const r = el.getBoundingClientRect();
+            const hit = document.elementFromPoint(r.left + r.width / 2, r.top + r.height / 2);
+            return hit !== null && (hit === el || el.contains(hit));
+        }");
+        Assert.IsTrue(contactHit, "Mobile navbar Contact CTA was occluded after expanding menu.");
+    }
+
     private async Task NavigateAsync(string path)
     {
         var response = await Page.GotoAsync(path);

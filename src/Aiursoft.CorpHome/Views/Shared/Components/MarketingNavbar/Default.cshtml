@@ -1,147 +1,145 @@
 @model Aiursoft.CorpHome.Views.Shared.Components.MarketingNavbar.MarketingNavbarViewModel
 
-<nav class="navbar navbar-expand-md navbar-dark bg-dark landing-navbar">
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark landing-navbar">
     <div class="container">
         <a class="navbar-brand landing-brand text-white" href="/">
             <img src="@Model.LogoUrl" alt="logo" style="width: 24px; height: 24px;" />
             @Model.CompanyName
         </a>
-        <ul class="navbar-nav me-auto landing-mega-nav">
-            <li class="nav-item dropdown dropdown-mega">
-                <a class="nav-link dropdown-toggle active text-lg px-lg-3" href="#" id="navbarDropdownProducts" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                    @Localizer["Products"]
-                </a>
-                <div class="dropdown-menu dropdown-menu-dark dropdown-menu-end mega-menu-pane border-0 shadow-lg" aria-labelledby="navbarDropdownProducts">
-                    <div class="container-fluid py-3 px-4">
-                        <div class="row">
-                            <div class="col-md-6 mb-3">
-                                <a asp-controller="Home" asp-action="Anduinos" class="dropdown-item mega-item rounded p-3 d-flex align-items-start hover-bg-glass">
-                                    <div class="me-3 flex-shrink-0"><img src="~/images/app_icons/anduinos.svg" alt="AnduinOS" style="width:32px;height:32px;" /></div>
-                                    <div>
-                                        <h6 class="mb-1 fw-bold text-white">@Localizer["AnduinOS"]</h6>
-                                        <small class="text-gray-400 text-wrap">@Localizer["AnduinOS is a custom Ubuntu-based Linux distribution that offers a familiar and easy-to-use experience for anyone moving to Linux."]</small>
-                                    </div>
-                                </a>
+        <button class="navbar-toggler border-0 shadow-none"
+                type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#marketingNavbarMain"
+                aria-controls="marketingNavbarMain"
+                aria-expanded="false"
+                aria-label="@Localizer["Toggle navigation"]">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="marketingNavbarMain">
+            <ul class="navbar-nav me-auto landing-mega-nav">
+                <li class="nav-item">
+                    <a asp-controller="Home" asp-action="Anduinos" class="nav-link text-white px-lg-3">
+                        @Localizer["AnduinOS"]
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a asp-controller="Home" asp-action="Substratum" class="nav-link text-white px-lg-3">
+                        @Localizer["Substratum"]
+                    </a>
+                </li>
+                <li class="nav-item dropdown dropdown-mega">
+                    <a class="nav-link dropdown-toggle text-white px-lg-3" href="#" id="navbarDropdownOpenSource" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        @Localizer["Open Source"]
+                    </a>
+                    <div class="dropdown-menu dropdown-menu-dark dropdown-menu-end mega-menu-pane border-0 shadow-lg" aria-labelledby="navbarDropdownOpenSource">
+                        <div class="container-fluid py-3 px-4">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <a href="https://apkg.aiursoft.com" target="_blank" rel="noopener noreferrer" class="dropdown-item mega-item rounded p-3 d-flex align-items-start hover-bg-glass">
+                                        <div class="me-3 flex-shrink-0"><img src="~/images/app_icons/apkg.svg" alt="Apkg" style="width:32px;height:32px;" /></div>
+                                        <div>
+                                            <h6 class="mb-1 fw-bold text-white">@Localizer["Apkg"]</h6>
+                                            <small class="text-gray-400 text-wrap">@Localizer["Declarative APT repository platform for signed internal mirrors and .apkg packages."]</small>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <a href="https://stathub.aiursoft.com" target="_blank" rel="noopener noreferrer" class="dropdown-item mega-item rounded p-3 d-flex align-items-start hover-bg-glass">
+                                        <div class="me-3 flex-shrink-0"><img src="~/images/app_icons/stathub.svg" alt="StatHub" style="width:32px;height:32px;" /></div>
+                                        <div>
+                                            <h6 class="mb-1 fw-bold text-white">@Localizer["StatHub"]</h6>
+                                            <small class="text-gray-400 text-wrap">@Localizer["Self-hosted, real-time server and fleet monitoring dashboard."]</small>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <a href="https://ollama.aiursoft.com" target="_blank" rel="noopener noreferrer" class="dropdown-item mega-item rounded p-3 d-flex align-items-start hover-bg-glass">
+                                        <div class="me-3 flex-shrink-0"><img src="~/images/app_icons/ollamagateway.svg" alt="Ollama Gateway" style="width:32px;height:32px;" /></div>
+                                        <div>
+                                            <h6 class="mb-1 fw-bold text-white">@Localizer["Ollama Gateway"]</h6>
+                                            <small class="text-gray-400 text-wrap">@Localizer["Private enterprise AI gateway with API authentication and request auditing."]</small>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <a href="https://template.aiursoft.com" target="_blank" rel="noopener noreferrer" class="dropdown-item mega-item rounded p-3 d-flex align-items-start hover-bg-glass">
+                                        <div class="me-3 flex-shrink-0"><img src="~/images/app_icons/template.svg" alt="Aiursoft Template" style="width:32px;height:32px;" /></div>
+                                        <div>
+                                            <h6 class="mb-1 fw-bold text-white">Aiursoft Template</h6>
+                                            <small class="text-gray-400 text-wrap">@Localizer["Open-source .NET enterprise web application framework."]</small>
+                                        </div>
+                                    </a>
+                                </div>
                             </div>
-                            <div class="col-md-6 mb-3">
-                                <a href="https://template.aiursoft.com" class="dropdown-item mega-item rounded p-3 d-flex align-items-start hover-bg-glass">
-                                    <div class="me-3 flex-shrink-0"><img src="~/images/app_icons/template.svg" alt="Aiursoft Template" style="width:32px;height:32px;" /></div>
-                                    <div>
-                                        <h6 class="mb-1 fw-bold text-white">Aiursoft Template</h6>
-                                        <small class="text-gray-400 text-wrap">@Localizer["Enterprise business framework for the Open-source & AI era."]</small>
-                                    </div>
-                                </a>
-                            </div>
-                            <div class="col-md-6 mb-3">
-                                <a href="https://ollama.aiursoft.com" class="dropdown-item mega-item rounded p-3 d-flex align-items-start hover-bg-glass">
-                                    <div class="me-3 flex-shrink-0"><img src="~/images/app_icons/ollamagateway.svg" alt="OllamaGateway" style="width:32px;height:32px;" /></div>
-                                    <div>
-                                        <h6 class="mb-1 fw-bold text-white">@Localizer["Ollama Gateway"]</h6>
-                                        <small class="text-gray-400 text-wrap">@Localizer["Supercharge your native Ollama with enterprise-grade API authentication, request auditing, and virtual model management—your secure, private AI gateway."]</small>
-                                    </div>
-                                </a>
-                            </div>
-                            <div class="col-md-6 mb-3">
-                                <a href="https://kanban.aiursoft.com" class="dropdown-item mega-item rounded p-3 d-flex align-items-start hover-bg-glass">
-                                    <div class="me-3 flex-shrink-0"><img src="~/images/app_icons/kanban.svg" alt="Kanban" style="width:32px;height:32px;" /></div>
-                                    <div>
-                                        <h6 class="mb-1 fw-bold text-white">@Localizer["Kanban"]</h6>
-                                        <small class="text-gray-400 text-wrap">@Localizer["A lightweight, self-hosted Kanban workspace for planning boards, tracking cards, assigning work, and sharing progress across your team."]</small>
-                                    </div>
-                                </a>
-                            </div>
-                            <div class="col-md-6 mb-3">
-                                <a href="https://stathub.aiursoft.com" class="dropdown-item mega-item rounded p-3 d-flex align-items-start hover-bg-glass">
-                                    <div class="me-3 flex-shrink-0"><img src="~/images/app_icons/stathub.svg" alt="StatHub" style="width:32px;height:32px;" /></div>
-                                    <div>
-                                        <h6 class="mb-1 fw-bold text-white">@Localizer["StatHub"]</h6>
-                                        <small class="text-gray-400 text-wrap">@Localizer["A simple, real-time server monitoring system designed for local deployment. Keep an eye on your infrastructure with intuitive dashboards and detailed metrics."]</small>
-                                    </div>
-                                </a>
-                            </div>
-                            <div class="col-md-6 mb-3">
-                                <a href="https://employee.aiursoft.com" class="dropdown-item mega-item rounded p-3 d-flex align-items-start hover-bg-glass">
-                                    <div class="me-3 flex-shrink-0"><img src="~/images/app_icons/employee.svg" alt="Aiursoft Employee Center" style="width:32px;height:32px;" /></div>
-                                    <div>
-                                        <h6 class="mb-1 fw-bold text-white">Aiursoft Employee Center</h6>
-                                        <small class="text-gray-400 text-wrap">@Localizer["A fast, free, open-source and offline-deployable enterprise office hub enhanced with agentic RAG — streamline HR, finance, and operations for your SMB."]</small>
-                                    </div>
-                                </a>
-                            </div>
-                            <div class="col-md-6 mb-3">
-                                <a href="https://apkg.aiursoft.com" class="dropdown-item mega-item rounded p-3 d-flex align-items-start hover-bg-glass">
-                                    <div class="me-3 flex-shrink-0"><img src="~/images/app_icons/apkg.svg" alt="Apkg" style="width:32px;height:32px;" /></div>
-                                    <div>
-                                        <h6 class="mb-1 fw-bold text-white">@Localizer["Apkg"]</h6>
-                                        <small class="text-gray-400 text-wrap">@Localizer["Declarative APT repository platform. Ship Debian packages, mirror upstream archives, and publish .apkg bundles — fully on-premise."]</small>
-                                    </div>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </li>
-            <li class="nav-item dropdown dropdown-mega">
-                <a class="nav-link dropdown-toggle active text-lg px-lg-3" href="#" id="navbarDropdownSolutions" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                    @Localizer["Solutions"]
-                </a>
-                <div class="dropdown-menu dropdown-menu-dark dropdown-menu-end mega-menu-pane border-0 shadow-lg" aria-labelledby="navbarDropdownSolutions">
-                    <div class="container-fluid py-3 px-4">
-                        <div class="row">
-                            <div class="col-md-6 mb-3">
-                                <a asp-controller="Home" asp-action="Substratum" class="dropdown-item mega-item rounded p-3 d-flex align-items-start hover-bg-glass">
-                                    <div class="me-3 flex-shrink-0"><img src="/favicon.svg" alt="Substratum" style="width:32px;height:32px;" /></div>
-                                    <div>
-                                        <h6 class="mb-1 fw-bold text-white">@Localizer["Substratum"]</h6>
-                                        <small class="text-gray-400 text-wrap">@Localizer["Unified endpoint management (UEM), identity management (IAM), and collaboration tools (OA) in one package. All on your local servers!"]</small>
-                                    </div>
-                                </a>
-                            </div>
-                            <div class="col-md-6 mb-3">
-                                <a asp-controller="Home" asp-action="Anduinos" class="dropdown-item mega-item rounded p-3 d-flex align-items-start hover-bg-glass">
-                                    <div class="me-3 flex-shrink-0"><img src="~/images/app_icons/anduinos.svg" alt="AnduinOS" style="width:32px;height:32px;" /></div>
-                                    <div>
-                                        <h6 class="mb-1 fw-bold text-white">@Localizer["AnduinOS Enterprise"]</h6>
-                                        <small class="text-gray-400 text-wrap">@Localizer["A custom Ubuntu-based Linux distribution with enterprise-grade endpoint management, zero-trust security, and seamless open-source integration."]</small>
-                                    </div>
+                            <div class="border-top border-white-10 pt-3 mt-1">
+                                <a href="https://github.com/AiursoftWeb" target="_blank" rel="noopener noreferrer" class="small text-primary text-decoration-none fw-medium">
+                                    <i class="fa-brands fa-github me-1"></i>@Localizer["Browse all open-source projects on GitHub"] →
                                 </a>
                             </div>
                         </div>
                     </div>
-                </div>
-            </li>
-            <li class="nav-item dropdown dropdown-mega">
-                <a class="nav-link dropdown-toggle active text-lg px-lg-3" href="#" id="navbarDropdownCompany" role="button" data-bs-toggle="dropdown" aria-expanded="false">
-                    @Localizer["Company"]
-                </a>
-                <div class="dropdown-menu dropdown-menu-dark dropdown-menu-end mega-menu-pane border-0 shadow-lg" aria-labelledby="navbarDropdownCompany">
-                    <div class="container-fluid py-3 px-4">
-                        <div class="row">
-                            <div class="col-md-6 mb-3">
-                                <a href="https://news.aiursoft.com" target="_blank" class="dropdown-item mega-item rounded p-3 d-flex align-items-start hover-bg-glass">
-                                    <div class="me-3 flex-shrink-0"><img src="~/images/app_icons/news.svg" alt="News" style="width:32px;height:32px;" /></div>
-                                    <div>
-                                        <h6 class="mb-1 fw-bold text-white">@Localizer["News"]</h6>
-                                        <small class="text-gray-400 text-wrap">@Localizer["Stay up to date with the latest announcements, product updates, and stories from the Aiursoft team."]</small>
-                                    </div>
-                                </a>
-                            </div>
-                            <div class="col-md-6 mb-3">
-                                <a asp-controller="Home" asp-action="KnowUs" class="dropdown-item mega-item rounded p-3 d-flex align-items-start hover-bg-glass">
-                                    <div class="me-3 flex-shrink-0"><img src="~/images/app_icons/know-us.svg" alt="Get to know us" style="width:32px;height:32px;" /></div>
-                                    <div>
-                                        <h6 class="mb-1 fw-bold text-white">@Localizer["Get to know us"]</h6>
-                                        <small class="text-gray-400 text-wrap">@Localizer["Learn about the team, mission, and values behind Aiursoft."]</small>
-                                    </div>
-                                </a>
+                </li>
+                <li class="nav-item dropdown dropdown-mega">
+                    <a class="nav-link dropdown-toggle text-white px-lg-3" href="#" id="navbarDropdownCompany" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                        @Localizer["Company"]
+                    </a>
+                    <div class="dropdown-menu dropdown-menu-dark dropdown-menu-end mega-menu-pane border-0 shadow-lg" aria-labelledby="navbarDropdownCompany">
+                        <div class="container-fluid py-3 px-4">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <a asp-controller="Home" asp-action="KnowUs" class="dropdown-item mega-item rounded p-3 d-flex align-items-start hover-bg-glass">
+                                        <div class="me-3 flex-shrink-0"><img src="~/images/app_icons/know-us.svg" alt="@Localizer["Get to know us"]" style="width:32px;height:32px;" /></div>
+                                        <div>
+                                            <h6 class="mb-1 fw-bold text-white">@Localizer["Get to know us"]</h6>
+                                            <small class="text-gray-400 text-wrap">@Localizer["Our story, engineering principles, and corporate information."]</small>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <a href="https://news.aiursoft.com" target="_blank" rel="noopener noreferrer" class="dropdown-item mega-item rounded p-3 d-flex align-items-start hover-bg-glass">
+                                        <div class="me-3 flex-shrink-0"><img src="~/images/app_icons/news.svg" alt="@Localizer["News"]" style="width:32px;height:32px;" /></div>
+                                        <div>
+                                            <h6 class="mb-1 fw-bold text-white">@Localizer["News"]</h6>
+                                            <small class="text-gray-400 text-wrap">@Localizer["Announcements, product updates, and stories from the team."]</small>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <a asp-controller="Home" asp-action="ChopInsight" class="dropdown-item mega-item rounded p-3 d-flex align-items-start hover-bg-glass">
+                                        <div class="icon-box-sm align-self-start bg-primary-subtle text-primary rounded-3 me-3 flex-shrink-0">
+                                            <i data-lucide="briefcase"></i>
+                                        </div>
+                                        <div>
+                                            <h6 class="mb-1 fw-bold text-white">@Localizer["Case Study: ChopInsight"]</h6>
+                                            <small class="text-gray-400 text-wrap">@Localizer["How ChopInsight built an AI-ready private research platform."]</small>
+                                        </div>
+                                    </a>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <a asp-controller="Home" asp-action="Egret" class="dropdown-item mega-item rounded p-3 d-flex align-items-start hover-bg-glass">
+                                        <div class="icon-box-sm align-self-start bg-success-subtle text-success rounded-3 me-3 flex-shrink-0">
+                                            <i data-lucide="building-2"></i>
+                                        </div>
+                                        <div>
+                                            <h6 class="mb-1 fw-bold text-white">@Localizer["Case Study: Egret"]</h6>
+                                            <small class="text-gray-400 text-wrap">@Localizer["Self-hosted enterprise infrastructure deployed at scale."]</small>
+                                        </div>
+                                    </a>
+                                </div>
                             </div>
                         </div>
                     </div>
-                </div>
-            </li>
-        </ul>
-<a href="https://github.com/AiursoftWeb" target="_blank" rel="noopener noreferrer" class="btn btn-lg btn-outline-light btn-pill my-2 my-sm-0 ms-3">
-            <i class="fa-brands fa-github me-1"></i> @Localizer["GitHub"]
-        </a>
+                </li>
+            </ul>
+            <div class="d-flex flex-column flex-lg-row align-items-stretch align-items-lg-center gap-2 mt-3 mt-lg-0">
+                <a href="https://github.com/AiursoftWeb" target="_blank" rel="noopener noreferrer" class="btn btn-outline-light btn-pill px-3" title="GitHub">
+                    <i class="fa-brands fa-github me-1"></i> GitHub
+                </a>
+                <a asp-controller="Home" asp-action="Contact" class="btn btn-primary btn-pill px-3">
+                    @Localizer["Contact"]
+                </a>
+            </div>
+        </div>
     </div>
 </nav>
