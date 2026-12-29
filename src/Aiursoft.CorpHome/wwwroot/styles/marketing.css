@@ -664,6 +664,11 @@
    Canonical-style Mega Nav
    ========================================= */
 
+.landing-navbar {
+    position: relative;
+    z-index: 1030;
+}
+
 .landing-mega-nav .nav-link {
     font-weight: 500;
 }
@@ -687,7 +692,7 @@
 }
 
 /* Hover-triggered dropdown for desktop */
-@media (min-width: 768px) {
+@media (min-width: 992px) {
     .landing-mega-nav .dropdown-mega:hover .mega-menu-pane {
         display: block;
         animation: fadeinDown 0.3s cubic-bezier(0.165, 0.84, 0.44, 1) forwards;
@@ -757,14 +762,18 @@
     transform: translateY(-2px);
 }
 
-/* Mobile Adjustments */
-@media (max-width: 767px) {
+/* Mobile & Tablet Collapse Adjustments */
+@media (max-width: 991.98px) {
     .landing-mega-nav .mega-menu-pane {
         width: 100%;
+        margin-top: 0 !important;
         box-shadow: none !important;
-        border-radius: 0;
+        border-radius: 6px;
         border: none !important;
-        background-color: rgba(0, 0, 0, 0.2);
+        background-color: rgba(255, 255, 255, 0.04);
+    }
+    .landing-mega-nav .mega-menu-pane::before {
+        display: none;
     }
     .landing-mega-nav .hover-bg-glass:hover {
         transform: none; /* disable horizontal nudge on mobile to prevent overflow/flicker */

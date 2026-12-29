@@ -11,204 +11,187 @@
 
 <vc:marketing-navbar></vc:marketing-navbar>
 
+@* ═══════════════════════════════════════════════════════════════════════════════
+   SECTION 1: Hero
+   ═══════════════════════════════════════════════════════════════════════════════ *@
 <section class="landing-intro text-bg-dark pt-5 pt-lg-6 pb-5 pb-lg-7">
     <div class="landing-intro-content container h-100">
         <div class="row">
             <div class="col-lg-8 mx-auto text-center">
-                <span class="badge badge-subtle-primary p-1">@Localizer["About Aiursoft"]</span>
-                <h1 class="my-4 text-white" style="font-size: 2.5rem;">
-                    @Localizer["Aiursoft is dedicated to bringing the spirit of open-source and free software to every enterprise and individual."]
+                <span class="badge badge-subtle-primary px-3 py-2 rounded-pill">@Localizer["About Aiursoft"]</span>
+                <h1 class="my-4 text-white" style="font-size: 2.65rem;">
+                    @Localizer["Bringing the spirit of open-source and free software to every enterprise and individual."]
                 </h1>
-            </div>
-        </div>
-    </div>
-</section>
-
-@* Our Story *@
-<section class="py-6 bg-white">
-    <div class="container">
-        <div class="row justify-content-center">
-            <div class="col-lg-8">
-                <p class="fs-5 text-muted mb-0">
-                    @Localizer["Aiursoft's story is closely linked to the communities that shape us, including the global community of open source contributors and enthusiasts who are part of our team. Since 2025, we have built an operating system called AnduinOS — designed to be clean, simple, and accessible to everyone."]
+                <p class="lead text-white-50 mb-0">
+                    @Localizer["We build AnduinOS and the self-hosted, open-source infrastructure behind it."]
                 </p>
             </div>
         </div>
     </div>
 </section>
 
-@* Company Culture *@
+@* ═══════════════════════════════════════════════════════════════════════════════
+   SECTION 2: Our Story
+   ═══════════════════════════════════════════════════════════════════════════════ *@
 <section class="py-6 bg-white">
     <div class="container">
-        <div class="text-center mb-5">
-            <h2 class="h1">@Localizer["Our Culture"]</h2>
-        </div>
-        <div class="row g-4">
-            <div class="col-lg-4">
-                <div class="text-center p-4">
-                    <div class="icon-box-lg bg-primary-subtle text-primary rounded-circle mx-auto mb-4">
-                        <i data-lucide="lock-open" style="width: 1.75rem; height: 1.75rem;"></i>
-                    </div>
-                    <h3 class="fw-bold">@Localizer["Freedom"]</h3>
-                    <p class="text-muted">@Localizer["We open-source everything we build. We reject vendor lock-in and ecosystem entrapment. We respect open standards, champion offline-first operation, and believe every right to the code belongs to the customer and the device owner. We build nothing that stands between software users and their freedom to tinker — no barriers, no gatekeeping, no artificial constraints on what a hacker or user can do with the tools we create."]</p>
-                </div>
-            </div>
-            <div class="col-lg-4">
-                <div class="text-center p-4">
-                    <div class="icon-box-lg bg-success-subtle text-success rounded-circle mx-auto mb-4">
-                        <i data-lucide="sprout" style="width: 1.75rem; height: 1.75rem;"></i>
-                    </div>
-                    <h3 class="fw-bold">@Localizer["Growth"]</h3>
-                    <p class="text-muted">@Localizer["For every team member, personal growth comes first — above profit, above deadlines. We design work so that it is accessible without deep prior familiarity: the best learning happens through hands-on exploration, not prerequisites. We value playfulness and genuine curiosity — the kind that makes you lose track of time. When our people grow, the company grows as a natural consequence, not the other way around."]</p>
-                </div>
-            </div>
-            <div class="col-lg-4">
-                <div class="text-center p-4">
-                    <div class="icon-box-lg bg-warning-subtle text-warning rounded-circle mx-auto mb-4">
-                        <i data-lucide="clock" style="width: 1.75rem; height: 1.75rem;"></i>
-                    </div>
-                    <h3 class="fw-bold">@Localizer["Long-term"]</h3>
-                    <p class="text-muted">@Localizer["Aiursoft is built to last a century. We are just getting started. Every decision we make serves a blueprint measured in decades, not quarters. We resist the urge to chase short-term hype or fleeting trends. Our choices are deliberate, steady, and patient — because the work that truly matters takes time, and we intend to be here for all of it."]</p>
-                </div>
+        <div class="row justify-content-center">
+            <div class="col-lg-8">
+                <span class="text-uppercase text-primary text-sm fw-medium mb-2 d-block">@Localizer["Our Story"]</span>
+                <h2 class="h1 mb-4">@Localizer["Built with the open-source community, engineered to last."]</h2>
+                <p class="fs-5 text-muted mb-3">
+                    @Localizer["Aiursoft grew out of a global community of open-source contributors who believe software should belong to its users — built on open standards, offline-first by default, and free from vendor lock-in."]
+                </p>
+                <p class="fs-5 text-muted mb-0">
+                    @Localizer["In 2025, we launched AnduinOS to bring a clean, familiar Linux desktop to everyday PCs. Today, we build and support the entire stack around it — from AnduinOS Community, Pro, and Enterprise to self-hosted infrastructure tools including Substratum, Apkg, and StatHub."]
+                </p>
             </div>
         </div>
     </div>
 </section>
 
-@* Where to find us *@
+@* ═══════════════════════════════════════════════════════════════════════════════
+   SECTION 3: Values & Craft
+   ═══════════════════════════════════════════════════════════════════════════════ *@
 <section class="py-6 bg-light">
     <div class="container">
-        <div class="text-center mb-5">
-            <h2 class="h1">@Localizer["Where to find us"]</h2>
-        </div>
-        <div class="row justify-content-center">
-            @if (isChineseCulture)
-            {
-                @* Mainland China Entity (zh-CN only) *@
-                <div class="col-lg-8">
-                    <div class="card border-0 shadow-sm h-100">
-                        <div class="card-header bg-white border-bottom-0 pt-4">
-                            <h4 class="mb-0">@Localizer["苏州艾软科技有限公司"]</h4>
-                            <small class="text-muted">Suzhou Aiursoft Technology Co Ltd</small>
+        <div class="row">
+            <div class="col-lg-10 mx-auto">
+                <div class="text-center mb-5">
+                    <span class="text-uppercase text-primary text-sm fw-medium mb-1 d-block">@Localizer["Values & Craft"]</span>
+                    <h2 class="h1 mb-2">@Localizer["How we build and work"]</h2>
+                    <p class="text-muted fs-lg mb-0">@Localizer["Principles that guide our products, our engineering decisions, and our team."]</p>
+                </div>
+                <div class="row g-4">
+                    <div class="col-md-6">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="card-body p-4 d-flex flex-column">
+                                <div class="icon-box-sm align-self-start bg-primary-subtle text-primary rounded-3 mb-3">
+                                    <i data-lucide="lock-open"></i>
+                                </div>
+                                <h4 class="fw-bold mb-2">@Localizer["Open & Free"]</h4>
+                                <p class="text-muted mb-0">@Localizer["We open-source what we build, respect open standards, and champion offline-first operation. Customers own their devices, data, and freedom to tinker."]</p>
+                            </div>
                         </div>
-                        <div class="card-body">
-                            <dl class="row mb-0 small">
-                                <dt class="col-sm-4 text-muted fw-normal">@Localizer["Entity Code"]</dt>
-                                <dd class="col-sm-8">91320594MAEKJK0L03</dd>
-                                <dt class="col-sm-4 text-muted fw-normal align-self-center">@Localizer["Director"]</dt>
-                                <dd class="col-sm-8">
-                                    <div class="d-flex align-items-center p-3 bg-light rounded-3 border">
-                                        <img src="~/images/team/dvorak.jpg" alt="Dvorak Chen" class="rounded-circle border border-2 border-white shadow-sm me-3 flex-shrink-0" style="width: 52px; height: 52px; object-fit: cover;" />
-                                        <div class="flex-grow-1">
-                                            <div class="fw-semibold">陈柏楠</div>
-                                            <div class="text-muted small">CHEN BAINAN · @Localizer["Legal Representative"]</div>
-                                        </div>
-                                        <a href="https://cn.linkedin.com/in/dvorakchen" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm rounded-pill flex-shrink-0">
-                                            <i class="fa-brands fa-linkedin me-1"></i>@Localizer["Contact"]
-                                        </a>
-                                    </div>
-                                </dd>
-                                <dt class="col-sm-4 text-muted fw-normal">@Localizer["Address"]</dt>
-                                <dd class="col-sm-8">中国（江苏）自由贸易试验区苏州片区苏州工业园区东长路88号D1栋3层C区C02</dd>
-                                <dt class="col-sm-4 text-muted fw-normal">@Localizer["Contact"]</dt>
-                                <dd class="col-sm-8"><a href="mailto:dvorak@aiursoft.com">dvorak@aiursoft.com</a></dd>
-                                <dt class="col-sm-4 text-muted fw-normal">@Localizer["Tel"]</dt>
-                                <dd class="col-sm-8">+86 18826467886</dd>
-                            </dl>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="card-body p-4 d-flex flex-column">
+                                <div class="icon-box-sm align-self-start bg-warning-subtle text-warning rounded-3 mb-3">
+                                    <i data-lucide="clock"></i>
+                                </div>
+                                <h4 class="fw-bold mb-2">@Localizer["Long-term Craft"]</h4>
+                                <p class="text-muted mb-0">@Localizer["Every decision serves a blueprint measured in decades, not quarters. We resist short-term hype in favor of steady, deliberate, maintainable engineering."]</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="card-body p-4 d-flex flex-column">
+                                <div class="icon-box-sm align-self-start bg-success-subtle text-success rounded-3 mb-3">
+                                    <i data-lucide="book-open"></i>
+                                </div>
+                                <h4 class="fw-bold mb-2">@Localizer["Learn & Document"]</h4>
+                                <p class="text-muted mb-0">@Localizer["Curiosity and hands-on growth come first. We capture decisions and lessons clearly so documentation compounds into lasting team knowledge."]</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card border-0 shadow-sm h-100">
+                            <div class="card-body p-4 d-flex flex-column">
+                                <div class="icon-box-sm align-self-start bg-info-subtle text-info rounded-3 mb-3">
+                                    <i data-lucide="target"></i>
+                                </div>
+                                <h4 class="fw-bold mb-2">@Localizer["Impact Over Busywork"]</h4>
+                                <p class="text-muted mb-0">@Localizer["Being busy is not the same as creating value. We prioritize the work that genuinely moves the needle for users and the open-source community."]</p>
+                            </div>
                         </div>
                     </div>
                 </div>
-            }
-            else
-            {
-                @* Global Headquarters Entity (all non-zh-CN cultures) *@
-                <div class="col-lg-8">
-                    <div class="card border-0 shadow-sm h-100">
-                        <div class="card-header bg-white border-bottom-0 pt-4">
-                            <h4 class="mb-0">AIURSOFT LIMITED</h4>
-                            <small class="text-muted">@Localizer["Headquarters — Hong Kong"]</small>
-                        </div>
-                        <div class="card-body">
-                            <dl class="row mb-0 small">
-                                <dt class="col-sm-4 text-muted fw-normal">@Localizer["Entity Code"]</dt>
-                                <dd class="col-sm-8">79541265</dd>
-                                <dt class="col-sm-4 text-muted fw-normal align-self-center">@Localizer["Director"]</dt>
-                                <dd class="col-sm-8">
-                                    <div class="d-flex align-items-center p-3 bg-light rounded-3 border">
-                                        <img src="~/images/team/anduin.jpg" alt="Anduin Xue" class="rounded-circle border border-2 border-white shadow-sm me-3 flex-shrink-0" style="width: 52px; height: 52px; object-fit: cover;" />
-                                        <div class="flex-grow-1">
-                                            <div class="fw-semibold">Anduin Xue</div>
-                                            <div class="text-muted small">@Localizer["Legal Representative"]</div>
-                                        </div>
-                                        <a href="https://hk.linkedin.com/in/anduin2017" target="_blank" rel="noopener noreferrer" class="btn btn-outline-primary btn-sm rounded-pill flex-shrink-0">
-                                            <i class="fa-brands fa-linkedin me-1"></i>@Localizer["Contact"]
-                                        </a>
-                                    </div>
-                                </dd>
-                                <dt class="col-sm-4 text-muted fw-normal">@Localizer["Registered Address"]</dt>
-                                <dd class="col-sm-8">UNIT 2A, 17/F GLENEALY TOWER NO.1 GLENEALY CENTRAL HONG KONG</dd>
-                                <dt class="col-sm-4 text-muted fw-normal">@Localizer["Contact"]</dt>
-                                <dd class="col-sm-8"><a href="mailto:leadership@aiursoft.com">leadership@aiursoft.com</a></dd>
-                            </dl>
-                        </div>
-                    </div>
-                </div>
-            }
+            </div>
         </div>
     </div>
 </section>
 
-@* Social *@
-<section class="py-4 bg-white border-top">
-    <div class="container text-center">
-        <p class="text-muted small mb-3">@Localizer["Follow us"]</p>
-        <div class="d-flex justify-content-center gap-4 mb-4">
-            <a href="https://github.com/aiursoftweb" target="_blank" class="text-muted fs-4" title="GitHub">
-                <i class="fa-brands fa-github"></i>
-            </a>
-            <a href="https://www.linkedin.com/company/aiursoft-limited/" target="_blank" class="text-muted fs-4" title="LinkedIn">
-                <i class="fa-brands fa-linkedin"></i>
-            </a>
-        </div>
-        <a asp-controller="Home" asp-action="Contact" class="btn btn-primary btn-pill px-4">
-            <i class="align-middle me-2" data-lucide="mail"></i>@Localizer["Contact us"]
-        </a>
-    </div>
-</section>
-
-@* What we expect from our people *@
+@* ═══════════════════════════════════════════════════════════════════════════════
+   SECTION 4: Contact CTA & Corporate Information
+   ═══════════════════════════════════════════════════════════════════════════════ *@
 <section class="py-6 bg-white">
     <div class="container">
-        <div class="text-center mb-5">
-            <h2 class="h1">@Localizer["What We Expect from Our People"]</h2>
-            <p class="text-muted">@Localizer["We look for teammates who share our commitment to craftsmanship and continuous improvement."]</p>
-        </div>
-        <div class="row g-4">
-            <div class="col-lg-4">
-                <div class="text-center p-4">
-                    <div class="icon-box-lg bg-primary-subtle text-primary rounded-circle mx-auto mb-4">
-                        <i data-lucide="book-open" style="width: 1.75rem; height: 1.75rem;"></i>
+        <div class="row justify-content-center">
+            <div class="col-lg-10">
+                <div class="text-center pb-5">
+                    <h2 class="h2 mb-3">@Localizer["Work with Aiursoft"]</h2>
+                    <p class="text-muted fs-lg mb-4">@Localizer["Questions about AnduinOS Enterprise, volume licensing, or self-hosted infrastructure? Reach out anytime."]</p>
+                    <div class="d-flex flex-wrap justify-content-center align-items-center gap-3">
+                        <a asp-controller="Home" asp-action="Contact" class="btn btn-primary btn-lg btn-pill px-4">
+                            <i class="align-middle me-2" data-lucide="mail"></i>@Localizer["Contact us"]
+                        </a>
+                        <a href="https://github.com/aiursoftweb" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary btn-lg btn-pill px-4">
+                            <i class="fa-brands fa-github me-2"></i>GitHub
+                        </a>
+                        <a href="https://www.linkedin.com/company/aiursoft-limited/" target="_blank" rel="noopener noreferrer" class="btn btn-outline-secondary btn-lg btn-pill px-4">
+                            <i class="fa-brands fa-linkedin me-2"></i>LinkedIn
+                        </a>
                     </div>
-                    <h3 class="fw-bold">@Localizer["Never Stop Learning"]</h3>
-                    <p class="text-muted">@Localizer["Learning is at the core of everything we do. Technology evolves rapidly, and we expect every team member to stay curious, explore new ideas, and grow alongside the tools we build. We invest in your growth because your growth is our growth."]</p>
                 </div>
-            </div>
-            <div class="col-lg-4">
-                <div class="text-center p-4">
-                    <div class="icon-box-lg bg-success-subtle text-success rounded-circle mx-auto mb-4">
-                        <i data-lucide="file-text" style="width: 1.75rem; height: 1.75rem;"></i>
+
+                @* Low-key Corporate Information (preserves zh-CN vs Global HQ culture isolation) *@
+                <div class="border-top pt-5" id="corporate-info">
+                    <div class="text-uppercase text-muted small fw-semibold mb-3" style="letter-spacing: 0.06em;">
+                        @Localizer["Corporate Information"]
                     </div>
-                    <h3 class="fw-bold">@Localizer["Document Your Work and Achievements"]</h3>
-                    <p class="text-muted">@Localizer["Clear documentation and thoughtful records are how great teams scale. We expect everyone to capture their decisions, share their learnings, and make their work visible. Good documentation compounds over time into institutional knowledge that benefits the entire team."]</p>
-                </div>
-            </div>
-            <div class="col-lg-4">
-                <div class="text-center p-4">
-                    <div class="icon-box-lg bg-warning-subtle text-warning rounded-circle mx-auto mb-4">
-                        <i data-lucide="target" style="width: 1.75rem; height: 1.75rem;"></i>
-                    </div>
-                    <h3 class="fw-bold">@Localizer["Focus on Impact, Not Just Effort"]</h3>
-                    <p class="text-muted">@Localizer["Being busy is not the same as creating value. We expect our people to think strategically about what moves the needle — for our users, for the open-source community, and for the team. Prioritization is a skill we value as much as technical ability."]</p>
+                    @if (isChineseCulture)
+                    {
+                        <div class="row g-3 small text-muted">
+                            <div class="col-md-6 col-lg-3">
+                                <div class="fw-semibold text-dark">@Localizer["苏州艾软科技有限公司"]</div>
+                                <div>Suzhou Aiursoft Technology Co Ltd</div>
+                                <div class="mt-1">@Localizer["Entity Code"]: 91320594MAEKJK0L03</div>
+                            </div>
+                            <div class="col-md-6 col-lg-3">
+                                <div class="fw-semibold text-dark">@Localizer["Legal Representative"]</div>
+                                <div>陈柏楠 (CHEN BAINAN)</div>
+                                <div class="mt-1">
+                                    <a href="https://cn.linkedin.com/in/dvorakchen" target="_blank" rel="noopener noreferrer" class="text-muted text-decoration-none">LinkedIn ↗</a>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-3">
+                                <div class="fw-semibold text-dark">@Localizer["Registered Address"]</div>
+                                <div>中国（江苏）自由贸易试验区苏州片区苏州工业园区东长路88号D1栋3层C区C02</div>
+                            </div>
+                            <div class="col-md-6 col-lg-3">
+                                <div class="fw-semibold text-dark">@Localizer["Contact"]</div>
+                                <div><a href="mailto:dvorak@aiursoft.com" class="text-muted text-decoration-none">dvorak@aiursoft.com</a></div>
+                                <div class="mt-1">+86 18826467886</div>
+                            </div>
+                        </div>
+                    }
+                    else
+                    {
+                        <div class="row g-3 small text-muted">
+                            <div class="col-md-6 col-lg-3">
+                                <div class="fw-semibold text-dark">AIURSOFT LIMITED</div>
+                                <div>@Localizer["Headquarters — Hong Kong"]</div>
+                                <div class="mt-1">@Localizer["Entity Code"]: 79541265</div>
+                            </div>
+                            <div class="col-md-6 col-lg-3">
+                                <div class="fw-semibold text-dark">@Localizer["Director"]</div>
+                                <div>Anduin Xue · @Localizer["Legal Representative"]</div>
+                                <div class="mt-1">
+                                    <a href="https://hk.linkedin.com/in/anduin2017" target="_blank" rel="noopener noreferrer" class="text-muted text-decoration-none">LinkedIn ↗</a>
+                                </div>
+                            </div>
+                            <div class="col-md-6 col-lg-3">
+                                <div class="fw-semibold text-dark">@Localizer["Registered Address"]</div>
+                                <div>UNIT 2A, 17/F GLENEALY TOWER NO.1 GLENEALY CENTRAL HONG KONG</div>
+                            </div>
+                            <div class="col-md-6 col-lg-3">
+                                <div class="fw-semibold text-dark">@Localizer["Contact"]</div>
+                                <div><a href="mailto:leadership@aiursoft.com" class="text-muted text-decoration-none">leadership@aiursoft.com</a></div>
+                            </div>
+                        </div>
+                    }
                 </div>
             </div>
         </div>
@@ -216,7 +199,3 @@
 </section>
 
 <vc:marketing-footer></vc:marketing-footer>
-
-@* ReSharper disable once Razor.SectionNotResolved *@
-@section scripts {
-}

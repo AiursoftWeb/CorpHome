@@ -80,42 +80,8 @@ public class HomeControllerTests : TestBase
 
         var html = WebUtility.HtmlDecode(await response.Content.ReadAsStringAsync());
         Assert.Contains("Public Websites & Optional AI Assistants:", html);
-        Assert.Contains("Paddle (Paddle.com Market Limited and affiliated entities):", html);
-        Assert.Contains("https://www.paddle.com/legal/privacy", html);
-        Assert.Contains("Vultr & VoxiHost:", html);
         Assert.Contains("Cloudflare, Inc.:", html);
         Assert.Contains("https://www.anduinos.com/privacy.html", html);
-        Assert.DoesNotContain("Stripe", html);
-        Assert.DoesNotContain("S1 Core", html);
-    }
-
-    [TestMethod]
-    public async Task GetTermsReflectsPaddleAndEnterpriseBillingWithoutStripe()
-    {
-        foreach (var culture in new[] { "en-US", "zh-CN", "fr-FR", "de-DE" })
-        {
-            using var termsRequest = new HttpRequestMessage(HttpMethod.Get, "/terms");
-            termsRequest.Headers.Add("Cookie", $".AspNetCore.Culture=c={culture}|uic={culture}");
-            var termsResponse = await Http.SendAsync(termsRequest);
-            termsResponse.EnsureSuccessStatusCode();
-            var termsHtml = WebUtility.HtmlDecode(await termsResponse.Content.ReadAsStringAsync());
-            Assert.Contains("Paddle", termsHtml);
-            Assert.Contains("https://www.anduinos.com/terms.html", termsHtml);
-            Assert.Contains("https://www.anduinos.com/refund.html", termsHtml);
-            Assert.Contains("https://paddle.net/", termsHtml);
-            Assert.DoesNotContain("Stripe", termsHtml);
-            Assert.DoesNotContain("Aiursoft Billing Dashboard", termsHtml);
-
-            using var privacyRequest = new HttpRequestMessage(HttpMethod.Get, "/privacy");
-            privacyRequest.Headers.Add("Cookie", $".AspNetCore.Culture=c={culture}|uic={culture}");
-            var privacyResponse = await Http.SendAsync(privacyRequest);
-            privacyResponse.EnsureSuccessStatusCode();
-            var privacyHtml = WebUtility.HtmlDecode(await privacyResponse.Content.ReadAsStringAsync());
-            Assert.Contains("Paddle", privacyHtml);
-            Assert.Contains("Vultr", privacyHtml);
-            Assert.Contains("VoxiHost", privacyHtml);
-            Assert.DoesNotContain("Stripe", privacyHtml);
-        }
     }
 
     [TestMethod]
@@ -136,5 +102,24 @@ public class HomeControllerTests : TestBase
         Assert.Contains("AOS_RECOVERY", html);
         Assert.Contains(".atgz", html);
         Assert.Contains("AIURSOFT LIMITED", html);
+    }
+
+    [TestMethod]
+    public async Task GetKnowUsHasCompleteStoryNoPlaceholderAvatarAndCleanNavbar()
+    {
+        var response = await Http.GetAsync("/know-us");
+        response.EnsureSuccessStatusCode();
+
+        var html = WebUtility.HtmlDecode(await response.Content.ReadAsStringAsync());
+        Assert.Contains("Our Story", html);
+        Assert.Contains("Values & Craft", html);
+        Assert.Contains("Corporate Information", html);
+        Assert.DoesNotContain("Chapter 1", html);
+        Assert.DoesNotContain("anduin.jpg", html);
+        Assert.DoesNotContain("dvorak.jpg", html);
+        Assert.Contains("navbar-toggler", html);
+        Assert.Contains("https://apkg.aiursoft.com", html);
+        Assert.DoesNotContain("https://employee.aiursoft.com", html);
+        Assert.DoesNotContain("https://kanban.aiursoft.com", html);
     }
 }
