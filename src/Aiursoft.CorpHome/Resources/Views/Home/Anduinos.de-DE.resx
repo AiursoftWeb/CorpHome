@@ -24,11 +24,23 @@
   <data name="10-Second Boot" xml:space="preserve">
     <value>10-Sekunden-Start</value>
   </data>
+  <data name="2.0 LTS Support Until" xml:space="preserve">
+    <value>2.0 LTS-Support bis</value>
+  </data>
   <data name="27 inch" xml:space="preserve">
     <value>27 Zoll</value>
   </data>
+  <data name="7×24 on-call incident support" xml:space="preserve">
+    <value>24/7-Notfall-Support</value>
+  </data>
+  <data name="A familiar, Ubuntu-based Linux desktop for x86_64 and ARM64 — free for everyone, with Pro protection and enterprise fleet support." xml:space="preserve">
+    <value>Ein vertrautes, auf Ubuntu basierendes Linux-Desktop für x86_64 und ARM64 — kostenlos für alle, mit Pro-Schutz und Enterprise-Flottenunterstützung.</value>
+  </data>
   <data name="ARM64 Support" xml:space="preserve">
     <value>ARM64-Unterstützung</value>
+  </data>
+  <data name="Active Series" xml:space="preserve">
+    <value>Aktive Serie</value>
   </data>
   <data name="Add to Management Cloud and go live" xml:space="preserve">
     <value>Zur Management Cloud hinzufügen und loslegen</value>
@@ -42,8 +54,20 @@
   <data name="All the power of open-source, backed by enterprise-grade support, management tools, and customisation capabilities." xml:space="preserve">
     <value>Die gesamte Leistung von Open-Source, unterstützt durch Support, Management-Tools und Anpassungsmöglichkeiten auf Unternehmensebene.</value>
   </data>
+  <data name="AnduinOS 2 Pro" xml:space="preserve">
+    <value>AnduinOS 2 Pro</value>
+  </data>
+  <data name="AnduinOS 2 Pro ($29)" xml:space="preserve">
+    <value>AnduinOS 2 Pro (29 $)</value>
+  </data>
+  <data name="AnduinOS 2.0 LTS standard support ends in April 2031. Enterprise agreements define service scope and duration without extending the release&apos;s base security lifecycle." xml:space="preserve">
+    <value>Der Standard-Support für AnduinOS 2.0 LTS endet im April 2031. Enterprise-Vereinbarungen definieren Leistungsumfang und Dauer, ohne die grundlegende Sicherheitslebensdauer der Release zu verlängern.</value>
+  </data>
   <data name="AnduinOS 2.0 standard support ends in April 2031, as for the community edition. Enterprise services do not extend this release&apos;s security-update lifecycle. Service scope and subscription duration are specified in your agreement." xml:space="preserve">
     <value>Der Standardsupport für AnduinOS 2.0 endet im April 2031 – wie bei der Community Edition. Enterprise-Services verlängern den Zeitraum, in dem diese Version mit Sicherheitsupdates versorgt wird, nicht. Leistungsumfang und Abonnementlaufzeit sind in Ihrer Vereinbarung festgelegt.</value>
+  </data>
+  <data name="AnduinOS Desktop Screenshot" xml:space="preserve">
+    <value>AnduinOS-Desktop-Screenshot</value>
   </data>
   <data name="AnduinOS Enterprise" xml:space="preserve">
     <value>AnduinOS Enterprise</value>
@@ -111,8 +135,17 @@
   <data name="Brand Customisation" xml:space="preserve">
     <value>Markenanpassung</value>
   </data>
+  <data name="Btrfs snapshots &amp; Secure Boot" xml:space="preserve">
+    <value>Btrfs-Snapshots &amp; Secure Boot</value>
+  </data>
+  <data name="Built for air-gapped and managed deployments — agree device scope, integrations, and SLA before rollout." xml:space="preserve">
+    <value>Entwickelt für isolierte und verwaltete Bereitstellungen – Geräteumfang, Integrationen und SLA vor dem Rollout vereinbaren.</value>
+  </data>
   <data name="Built for business. Air-gapped by design." xml:space="preserve">
     <value>Für Unternehmen gebaut. Von Grund auf für Air-Gap-Umgebungen konzipiert.</value>
+  </data>
+  <data name="Built for security, recovery, and scale" xml:space="preserve">
+    <value>Entwickelt für Sicherheit, Wiederherstellung und Skalierbarkeit</value>
   </data>
   <data name="Built on a rock-solid foundation. Designed for the enterprise." xml:space="preserve">
     <value>Auf einem soliden Fundament aufgebaut. Für Unternehmen entwickelt.</value>
@@ -126,8 +159,26 @@
   <data name="Bulk operations for supported devices and integrations" xml:space="preserve">
     <value>Massenaktionen für unterstützte Geräte und Integrationen</value>
   </data>
+  <data name="Buy Pro ($29)" xml:space="preserve">
+    <value>Pro (29 $) kaufen</value>
+  </data>
+  <data name="Capabilities" xml:space="preserve">
+    <value>Funktionen</value>
+  </data>
+  <data name="Choose the right edition" xml:space="preserve">
+    <value>Wählen Sie die richtige Edition</value>
+  </data>
+  <data name="Community" xml:space="preserve">
+    <value>Community</value>
+  </data>
   <data name="Community Site" xml:space="preserve">
     <value>Community-Seite</value>
+  </data>
+  <data name="Community support" xml:space="preserve">
+    <value>Community-Support</value>
+  </data>
+  <data name="Compact ~2.4 GB live ISO with a modern GTK 4 installer for x86_64 and ARM64." xml:space="preserve">
+    <value>Kompakte Live-ISO (~2,4 GB) mit einem modernen GTK-4-Installer für x86_64 und ARM64.</value>
   </data>
   <data name="Compatible with most x86 PCs and ARM64 UEFI devices." xml:space="preserve">
     <value>Kompatibel mit den meisten x86-PCs und ARM64-UEFI-Geräten.</value>
@@ -156,11 +207,26 @@
   <data name="Control, customize, and secure thousands of devices with enterprise tools built for scale." xml:space="preserve">
     <value>Steuern, anpassen und sichern Sie Tausende von Geräten mit skalierbaren Enterprise-Tools.</value>
   </data>
+  <data name="Corporate billing: USD/HKD via AIURSOFT LIMITED (Hong Kong) · CNY with VAT invoice (Mainland China)." xml:space="preserve">
+    <value>Unternehmensabrechnung: USD/HKD über AIURSOFT LIMITED (Hongkong) · CNY mit USt-Rechnung (Festlandchina).</value>
+  </data>
+  <data name="Covers the 2.x series with no subscription. GPL-v3 rights remain intact and licenses never lock your drive. Pro checkout via Paddle (Merchant of Record)." xml:space="preserve">
+    <value>Gilt für die 2.x-Serie ohne Abo. Die GPL-v3-Rechte bleiben unverändert und Lizenzen sperren Ihr Laufwerk niemals. Pro-Checkout über Paddle (Merchant of Record).</value>
+  </data>
   <data name="Curated internal software catalog" xml:space="preserve">
     <value>Kuratierter interner Softwarekatalog</value>
   </data>
+  <data name="Custom" xml:space="preserve">
+    <value>Individuell</value>
+  </data>
   <data name="Custom default wallpaper and themes" xml:space="preserve">
     <value>Benutzerdefinierte Standardhintergründe und Designs</value>
+  </data>
+  <data name="Custom logo, boot splash, and default themes" xml:space="preserve">
+    <value>Eigenes Logo, Boot-Splash und Standard-Themen</value>
+  </data>
+  <data name="Customise, distribute, and monitor at scale" xml:space="preserve">
+    <value>Anpassen, verteilen und im großen Maßstab überwachen</value>
   </data>
   <data name="Data stays on your servers. Authentication and authorization ensure only your team can access your metrics." xml:space="preserve">
     <value>Daten verbleiben auf Ihren Servern. Authentifizierung und Autorisierung stellen sicher, dass nur Ihr Team auf Ihre Metriken zugreifen kann.</value>
@@ -170,6 +236,12 @@
   </data>
   <data name="Declarative Packaging" xml:space="preserve">
     <value>Deklarative Paketierung</value>
+  </data>
+  <data name="Declarative, reproducible image builds" xml:space="preserve">
+    <value>Declarative, reproduzierbare Image-Builds</value>
+  </data>
+  <data name="Dedicated LVGL recovery partition (Pro) rolls back Btrfs snapshots while keeping user files." xml:space="preserve">
+    <value>Dedizierte LVGL-Wiederherstellungspartion (Pro) rollt Btrfs-Snapshots zurück und behält dabei die Benutzerdateien bei.</value>
   </data>
   <data name="Default Browser" xml:space="preserve">
     <value>Standard-Browser</value>
@@ -195,8 +267,14 @@
   <data name="Device Management Integrations" xml:space="preserve">
     <value>Integrationen für die Geräteverwaltung</value>
   </data>
+  <data name="Disk Encryption" xml:space="preserve">
+    <value>Datensicherung</value>
+  </data>
   <data name="Disk Space" xml:space="preserve">
     <value>Festplattenspeicher</value>
+  </data>
+  <data name="Display" xml:space="preserve">
+    <value>Anzeige</value>
   </data>
   <data name="Display Server" xml:space="preserve">
     <value>Anzeigedienst</value>
@@ -213,11 +291,17 @@
   <data name="Download AnduinOS" xml:space="preserve">
     <value>AnduinOS herunterladen</value>
   </data>
+  <data name="Download Free" xml:space="preserve">
+    <value>Kostenlos herunterladen</value>
+  </data>
   <data name="Ecological perfection" xml:space="preserve">
     <value>Ökosystem-Vollständigkeit</value>
   </data>
   <data name="Edge AI" xml:space="preserve">
     <value>Edge-KI</value>
+  </data>
+  <data name="Editions" xml:space="preserve">
+    <value>Editionen</value>
   </data>
   <data name="End of Standard Support" xml:space="preserve">
     <value>Ende des Standardsupports</value>
@@ -237,8 +321,17 @@
   <data name="Enterprise Package Control" xml:space="preserve">
     <value>Unternehmens-Paketverwaltung</value>
   </data>
+  <data name="Enterprise Sales" xml:space="preserve">
+    <value>Unternehmensverkauf</value>
+  </data>
   <data name="Enterprise Services" xml:space="preserve">
     <value>Unternehmensdienste</value>
+  </data>
+  <data name="Enterprise Stack" xml:space="preserve">
+    <value>Enterprise-Stack</value>
+  </data>
+  <data name="Enterprise support covers the services and devices defined in your agreement, with optional 7×24 on-call incident escalation." xml:space="preserve">
+    <value>Der Enterprise-Support umfasst die in Ihrem Vertrag definierten Dienste und Geräte, mit optionaler 24/7-Eskalation bei Störungen.</value>
   </data>
   <data name="Enterprise support covers the services and devices listed in your agreement. Where purchased, 7×24 on-call support provides incident intake and escalation; severity levels, response targets, maintenance windows, and exclusions are defined in the service agreement." xml:space="preserve">
     <value>Der Enterprise-Support umfasst die in Ihrer Vereinbarung aufgeführten Dienste und Geräte. Sofern gebucht, bietet der 7×24-Bereitschaftssupport die Annahme und Eskalation von Vorfällen; Schweregrade, Reaktionsziele, Wartungsfenster und Ausschlüsse sind in der Servicevereinbarung festgelegt.</value>
@@ -252,17 +345,29 @@
   <data name="Explore Apkg" xml:space="preserve">
     <value>Apkg erkunden</value>
   </data>
+  <data name="Explore Pro &amp; Preview" xml:space="preserve">
+    <value>Pro &amp; Preview erkunden</value>
+  </data>
   <data name="Explore StatHub" xml:space="preserve">
     <value>StatHub erkunden</value>
   </data>
+  <data name="Familiar &amp; Resilient" xml:space="preserve">
+    <value>Bekannt &amp; robust</value>
+  </data>
   <data name="Familiar UX" xml:space="preserve">
     <value>Vertraute Bedienung</value>
+  </data>
+  <data name="Fast Deployment" xml:space="preserve">
+    <value>Schnelle Bereitstellung</value>
   </data>
   <data name="Firmware" xml:space="preserve">
     <value>Firmware</value>
   </data>
   <data name="Flash" xml:space="preserve">
     <value>Schreiben</value>
+  </data>
+  <data name="Fleet &amp; OEM · SLA" xml:space="preserve">
+    <value>Fleet &amp; OEM · SLA</value>
   </data>
   <data name="Free" xml:space="preserve">
     <value>Kostenlos</value>
@@ -273,11 +378,23 @@
   <data name="Friendly interface" xml:space="preserve">
     <value>Benutzerfreundliche Oberfläche</value>
   </data>
+  <data name="Full-disk encryption (Pro) with Secure Boot MOK signing keeps stolen drives unreadable." xml:space="preserve">
+    <value>Volldiskverschlüsselung (Pro) mit Secure-Boot-MOK-Signierung macht gestohlene Laufwerke unlesbar.</value>
+  </data>
   <data name="Fully On-Premise" xml:space="preserve">
     <value>Vollständig On-Premise</value>
   </data>
+  <data name="GNOME desktop &amp; GTK 4 installer" xml:space="preserve">
+    <value>GNOME-Desktop &amp; GTK-4-Installer</value>
+  </data>
   <data name="GPL-v3 License" xml:space="preserve">
     <value>GPL-v3-Lizenz</value>
+  </data>
+  <data name="GPL-v3 with Ubuntu package compatibility and Flatpak isolation — zero vendor lock-in." xml:space="preserve">
+    <value>GPL-v3 mit Ubuntu-Paketkompatibilität und Flatpak-Isolierung – kein Vendor-Lock-in.</value>
+  </data>
+  <data name="GPL-v3 · Open Source" xml:space="preserve">
+    <value>GPL-v3 · Open Source</value>
   </data>
   <data name="Get the AnduinOS image from our site" xml:space="preserve">
     <value>Laden Sie das AnduinOS-Image von unserer Website herunter</value>
@@ -291,6 +408,9 @@
   <data name="HDR Support" xml:space="preserve">
     <value>HDR-Unterstützung</value>
   </data>
+  <data name="Host signed internal APT repositories behind your firewall with declarative .aosproj packaging and atomic snapshots." xml:space="preserve">
+    <value>Bereitstellen signierter interner APT-Repositories hinter Ihrer Firewall mit deklarativem .aosproj-Packaging und atomaren Snapshots.</value>
+  </data>
   <data name="Host your own internal Apkg repository behind your firewall. Distribute approved updates and in-house software across your local network. Isolated deployments require package updates to be imported into the internal repository." xml:space="preserve">
     <value>Betreiben Sie ein eigenes internes Apkg-Repository hinter Ihrer Firewall. Verteilen Sie freigegebene Updates und intern entwickelte Software über Ihr lokales Netzwerk. Bei isolierten Installationen müssen Paketupdates in das interne Repository importiert werden.</value>
   </data>
@@ -300,11 +420,26 @@
   <data name="Image Size" xml:space="preserve">
     <value>Image-Größe</value>
   </data>
+  <data name="Independent LVGL Partition (Pro)" xml:space="preserve">
+    <value>Unabhängige LVGL-Partition (Pro)</value>
+  </data>
+  <data name="Independent Recovery" xml:space="preserve">
+    <value>Unabhängige Wiederherstellung</value>
+  </data>
+  <data name="Independent recovery (AOS_RECOVERY)" xml:space="preserve">
+    <value>Unabhängige Wiederherstellung (AOS_RECOVERY)</value>
+  </data>
   <data name="Init System" xml:space="preserve">
     <value>Init-System</value>
   </data>
+  <data name="Install Media" xml:space="preserve">
+    <value>Installationsmedium</value>
+  </data>
   <data name="Install on supported hardware, configure security and update policies, and enroll devices in the management services included in your deployment." xml:space="preserve">
     <value>Installieren Sie die Software auf unterstützter Hardware, konfigurieren Sie Sicherheits- und Update-Richtlinien und registrieren Sie die Geräte bei den in Ihrer Bereitstellung enthaltenen Verwaltungsdiensten.</value>
+  </data>
+  <data name="Installer &amp; UI Toolkit" xml:space="preserve">
+    <value>Installer &amp; UI-Toolkit</value>
   </data>
   <data name="Internal package distribution via apt" xml:space="preserve">
     <value>Interne Paketverteilung über apt</value>
@@ -315,8 +450,17 @@
   <data name="Internet access" xml:space="preserve">
     <value>Internetverbindung</value>
   </data>
+  <data name="Internet or offline .atgz / Apkg" xml:space="preserve">
+    <value>Internet oder offline .atgz / Apkg</value>
+  </data>
+  <data name="Intuitive GNOME desktop with built-in resource protection and automatic Btrfs snapshots." xml:space="preserve">
+    <value>Intuitive GNOME-Desktop mit integrierter Ressourcenschutzfunktion und automatischen Btrfs-Snapshots.</value>
+  </data>
   <data name="Kiosk &amp; Digital Signage" xml:space="preserve">
     <value>Kiosk &amp; Digital Signage</value>
+  </data>
+  <data name="Kiosk &amp; signage lock-down" xml:space="preserve">
+    <value>Kiosk- &amp; Beschilderungs-Sperre</value>
   </data>
   <data name="Kiosk mode prevents unauthorized access. Users can only interact with your approved application, keeping your deployment secure." xml:space="preserve">
     <value>Der Kiosk-Modus verhindert unbefugten Zugriff. Nutzer können nur mit Ihrer freigegebenen Anwendung interagieren, wodurch Ihre Bereitstellung sicher bleibt.</value>
@@ -324,14 +468,38 @@
   <data name="LTS Support" xml:space="preserve">
     <value>LTS-Support</value>
   </data>
+  <data name="LUKS2 Encryption &amp; Secure Boot" xml:space="preserve">
+    <value>LUKS2-Verschlüsselung &amp; Secure Boot</value>
+  </data>
+  <data name="LUKS2 FDE (Pro)" xml:space="preserve">
+    <value>LUKS2 FDE (Pro)</value>
+  </data>
+  <data name="LUKS2 Full-Disk Encryption (Pro)" xml:space="preserve">
+    <value>LUKS2-Gesamtdiskverschlüsselung (Pro)</value>
+  </data>
+  <data name="LUKS2 full-disk encryption" xml:space="preserve">
+    <value>LUKS2-Verschlüsselung der gesamten Festplatte</value>
+  </data>
+  <data name="LVGL Recovery (Pro)" xml:space="preserve">
+    <value>LVGL Recovery (Pro)</value>
+  </data>
+  <data name="Latest builds" xml:space="preserve">
+    <value>Neueste Builds</value>
+  </data>
   <data name="Lightweight Agents" xml:space="preserve">
     <value>Leichtgewichtige Agenten</value>
+  </data>
+  <data name="Lightweight agents with full on-prem data ownership" xml:space="preserve">
+    <value>Leichte Agenten mit vollständiger On-Premises-Datenhoheit</value>
   </data>
   <data name="Linux Kernel" xml:space="preserve">
     <value>Linux-Kernel</value>
   </data>
   <data name="Live Boot" xml:space="preserve">
     <value>Live-Systemstart</value>
+  </data>
+  <data name="Live CPU, memory, disk, and network telemetry" xml:space="preserve">
+    <value>Echtzeit-Telemetrie für CPU, Speicher, Festplatte und Netzwerk</value>
   </data>
   <data name="Locked-down &amp; tamper-proof" xml:space="preserve">
     <value>Abgesichert &amp; manipulationssicher</value>
@@ -344,6 +512,9 @@
   </data>
   <data name="Managed Update Rollouts" xml:space="preserve">
     <value>Verwaltete Update-Einführungen</value>
+  </data>
+  <data name="Memory &amp; Browser" xml:space="preserve">
+    <value>Arbeitsspeicher &amp; Browser</value>
   </data>
   <data name="Memory Compression" xml:space="preserve">
     <value>Speicherkomprimierung</value>
@@ -375,14 +546,38 @@
   <data name="NVIDIA Graphics Support" xml:space="preserve">
     <value>Unterstützung für NVIDIA-Grafikkarten</value>
   </data>
+  <data name="Network" xml:space="preserve">
+    <value>Netzwerk</value>
+  </data>
+  <data name="OEM Brand Customisation" xml:space="preserve">
+    <value>OEM-Branding und Anpassung</value>
+  </data>
+  <data name="OEM branding &amp; custom images" xml:space="preserve">
+    <value>OEM-Branding &amp; benutzerdefinierte Images</value>
+  </data>
+  <data name="Offline Updates" xml:space="preserve">
+    <value>Offline-Updates</value>
+  </data>
+  <data name="Offline Updates (.atgz)" xml:space="preserve">
+    <value>Offline-Updates (.atgz)</value>
+  </data>
   <data name="Offline repository mirrors for air-gapped networks" xml:space="preserve">
     <value>Offline-Repository-Mirrors für isolierte Netzwerke (Air-Gap)</value>
   </data>
   <data name="On-premises Apkg" xml:space="preserve">
     <value>On-Premises Apkg</value>
   </data>
+  <data name="On-premises Apkg &amp; StatHub" xml:space="preserve">
+    <value>On-premises-Apkg &amp; StatHub</value>
+  </data>
+  <data name="One-time · + applicable taxes" xml:space="preserve">
+    <value>Einmalig · + ggf. anfallende Steuern</value>
+  </data>
   <data name="Open Source" xml:space="preserve">
     <value>Open Source</value>
+  </data>
+  <data name="Open Source Base" xml:space="preserve">
+    <value>Open-Source-Basis</value>
   </data>
   <data name="Package Distribution" xml:space="preserve">
     <value>Paketverteilung</value>
@@ -402,6 +597,9 @@
   <data name="Ports" xml:space="preserve">
     <value>Anschlüsse</value>
   </data>
+  <data name="Pre-bundled internal apps and certificates" xml:space="preserve">
+    <value>Vorinstallierte interne Apps und Zertifikate</value>
+  </data>
   <data name="Pre-install company software packages" xml:space="preserve">
     <value>Unternehmenssoftwarepakete vorinstallieren</value>
   </data>
@@ -414,11 +612,17 @@
   <data name="Private Apkg" xml:space="preserve">
     <value>Privates Apkg</value>
   </data>
+  <data name="Pro $29" xml:space="preserve">
+    <value>Pro 29 $</value>
+  </data>
   <data name="Processor" xml:space="preserve">
     <value>Prozessor</value>
   </data>
   <data name="RAM" xml:space="preserve">
     <value>RAM</value>
+  </data>
+  <data name="Ready for work, Pro, and enterprise." xml:space="preserve">
+    <value>Bereit für Arbeit, Pro und Enterprise.</value>
   </data>
   <data name="Ready to use" xml:space="preserve">
     <value>Bereit zur Nutzung</value>
@@ -435,6 +639,9 @@
   <data name="Recommended" xml:space="preserve">
     <value>Empfohlen</value>
   </data>
+  <data name="Recovery Environment" xml:space="preserve">
+    <value>Wiederherstellungsumgebung</value>
+  </data>
   <data name="Release Date" xml:space="preserve">
     <value>Erscheinungsdatum</value>
   </data>
@@ -446,6 +653,9 @@
   </data>
   <data name="Remote content management" xml:space="preserve">
     <value>Fernverwaltung von Inhalten</value>
+  </data>
+  <data name="Remote content updates where connected" xml:space="preserve">
+    <value>Remote-Content-Updates bei Verbindung</value>
   </data>
   <data name="Replace system logo and boot screen" xml:space="preserve">
     <value>System-Logo und Startbildschirm ersetzen</value>
@@ -465,6 +675,9 @@
   <data name="Runs smoothly on older devices. Extends hardware lifespan by being resource-efficient, so you don&apos;t need to buy new machines." xml:space="preserve">
     <value>Läuft reibungslos auf älteren Geräten. Verlängert die Lebensdauer der Hardware durch ressourcenschonende Arbeitsweise, sodass Sie keine neuen Geräte kaufen müssen.</value>
   </data>
+  <data name="Same free ISO. Add Pro protection or enterprise fleet services anytime." xml:space="preserve">
+    <value>Dasselbe kostenlose ISO-Image. Fügen Sie Pro-Schutz oder Enterprise-Fleet-Dienste jederzeit hinzu.</value>
+  </data>
   <data name="Screen" xml:space="preserve">
     <value>Bildschirm</value>
   </data>
@@ -477,11 +690,17 @@
   <data name="Secure Boot" xml:space="preserve">
     <value>Sicherer Start</value>
   </data>
+  <data name="Self-hosted, real-time monitoring for thousands of AnduinOS endpoints from a single dashboard." xml:space="preserve">
+    <value>Selbst gehostetes, Echtzeit-Monitoring für Tausende von AnduinOS-Endpunkten aus einem einzigen Dashboard.</value>
+  </data>
   <data name="Serve packages internally using standard apt. Isolated networks require upstream packages and updates to be imported into the local repository." xml:space="preserve">
     <value>Stellen Sie Pakete intern mit dem standardmäßigen apt bereit. In isolierten Netzwerken müssen Pakete aus Upstream-Quellen und Updates in das lokale Repository importiert werden.</value>
   </data>
   <data name="Set up your system in under 5 minutes" xml:space="preserve">
     <value>Richten Sie Ihr System in weniger als 5 Minuten ein</value>
+  </data>
+  <data name="Ship AnduinOS under your own brand with pre-installed software and compliance-ready defaults." xml:space="preserve">
+    <value>Bieten Sie AnduinOS unter Ihrer eigenen Marke mit vorinstallierter Software und compliancekonformen Standardwerten an.</value>
   </data>
   <data name="Ship software to every" xml:space="preserve">
     <value>Software auf jedes Gerät bereitstellen</value>
@@ -489,8 +708,20 @@
   <data name="Ship software to every AnduinOS device with Apkg" xml:space="preserve">
     <value>Software mit Apkg auf jedes AnduinOS-Gerät ausrollen</value>
   </data>
+  <data name="Signed .atgz Bundles (Pro) / Apkg" xml:space="preserve">
+    <value>Signierte .atgz-Bundles (Pro) / Apkg</value>
+  </data>
+  <data name="Signed .atgz bundles (Pro) for isolated PCs, or internal Apkg APT mirrors for large fleets." xml:space="preserve">
+    <value>Signierte .atgz-Bundles (Pro) für isolierte PCs oder interne Apkg-APT-Spiegel für große Flotten.</value>
+  </data>
+  <data name="Signed offline updates (.atgz)" xml:space="preserve">
+    <value>Signierte Offline-Updates (.atgz)</value>
+  </data>
   <data name="Simple, user-friendly. Broad compatibility with virtually all PC hardware." xml:space="preserve">
     <value>Einfach und benutzerfreundlich. Breite Kompatibilität mit praktisch allen PC-Hardware-Komponenten.</value>
+  </data>
+  <data name="Single-app locked-down kiosk mode" xml:space="preserve">
+    <value>Eingesperrter Kiosk-Modus für eine einzelne App</value>
   </data>
   <data name="Smaller image, friendly interface, unbeatable performance, safe and secure." xml:space="preserve">
     <value>Kompaktes Image, benutzerfreundliche Oberfläche, unübertroffene Leistung, sicher und geschützt.</value>
@@ -498,14 +729,26 @@
   <data name="Source Code" xml:space="preserve">
     <value>Quellcode</value>
   </data>
+  <data name="Specifications" xml:space="preserve">
+    <value>Spezifikationen</value>
+  </data>
   <data name="Speedy Makeover" xml:space="preserve">
     <value>Schnelles Facelift</value>
   </data>
   <data name="Stable &amp; Modern" xml:space="preserve">
     <value>Stabil &amp; Modern</value>
   </data>
+  <data name="Standard apt update &amp; install across air-gapped LANs" xml:space="preserve">
+    <value>Standardmäßige apt update &amp; install in isolierten LANs</value>
+  </data>
+  <data name="Standard x86_64 and ARM64 hardware" xml:space="preserve">
+    <value>Standard-Hardware x86_64 und ARM64</value>
+  </data>
   <data name="StatHub Dashboard Screenshot" xml:space="preserve">
     <value>StatHub-Dashboard-Bildschirmfoto</value>
+  </data>
+  <data name="StatHub Fleet Monitoring" xml:space="preserve">
+    <value>StatHub-Fleet-Monitoring</value>
   </data>
   <data name="StatHub is a simple, real-time server monitoring system designed for local deployment. Keep an eye on your entire AnduinOS infrastructure with intuitive dashboards and detailed metrics — all from a single pane of glass." xml:space="preserve">
     <value>StatHub ist ein einfaches, echtzeitfähiges Server-Monitoring-System, das für den lokalen Einsatz entwickelt wurde. Behalten Sie Ihre gesamte AnduinOS-Infrastruktur dank intuitiver Dashboards und detaillierter Metriken im Blick – alles aus einer einzigen Zentrale heraus.</value>
@@ -521,6 +764,9 @@
   </data>
   <data name="Technical Specifications" xml:space="preserve">
     <value>Technische Spezifikationen</value>
+  </data>
+  <data name="Technical overview" xml:space="preserve">
+    <value>Technischer Überblick</value>
   </data>
   <data name="The GNOME-based desktop environment has beautiful interfaces and human-computer interactions that fit user habits, allowing you to quickly get started with AnduinOS without too much learning cost." xml:space="preserve">
     <value>Die auf GNOME basierende Desktop-Umgebung bietet ansprechende Oberflächen und eine nutzerfreundliche Interaktion, sodass Sie AnduinOS schnell nutzen können, ohne viel lernen zu müssen.</value>
@@ -546,11 +792,17 @@
   <data name="Turn any screen into a kiosk" xml:space="preserve">
     <value>Verwandeln Sie jeden Bildschirm in einen Kiosk</value>
   </data>
+  <data name="Turn standard PCs into tamper-proof kiosks, information displays, and self-service terminals." xml:space="preserve">
+    <value>Verwandeln Sie Standard-PCs in manipulationssichere Kioske, Informationsdisplays und Self-Service-Terminals.</value>
+  </data>
   <data name="UI Toolkit" xml:space="preserve">
     <value>UI-Toolkit</value>
   </data>
   <data name="Ubuntu Base" xml:space="preserve">
     <value>Ubuntu-Basis</value>
+  </data>
+  <data name="Up to 7 PCs · 1-year official support" xml:space="preserve">
+    <value>Bis zu 7 PCs · 1 Jahr offizieller Support</value>
   </data>
   <data name="Update and restart policies are configured for your deployment. Test releases before rollout and schedule maintenance for changes that require downtime." xml:space="preserve">
     <value>Update- und Neustartrichtlinien sind für Ihre Bereitstellung konfiguriert. Testen Sie Releases vor der Einführung und planen Sie Wartungsarbeiten für Änderungen ein, die Ausfallzeiten erfordern.</value>
@@ -560,6 +812,9 @@
   </data>
   <data name="Version pinning and controlled rollouts" xml:space="preserve">
     <value>Versionsfestlegung und gesteuerte Rollouts</value>
+  </data>
+  <data name="Version pinning and staged fleet rollouts" xml:space="preserve">
+    <value>Versionsfestlegung und gestaffelte Flottenrollouts</value>
   </data>
   <data name="Visit Community Site" xml:space="preserve">
     <value>Community-Website besuchen</value>
@@ -605,6 +860,9 @@
   </data>
   <data name="with StatHub" xml:space="preserve">
     <value>mit StatHub</value>
+  </data>
+  <data name="x86_64 &amp; ARM64 (~2.4 GB)" xml:space="preserve">
+    <value>x86_64 &amp; ARM64 (ca. 2,4 GB)</value>
   </data>
 
 </root>

@@ -39,6 +39,9 @@
   <data name="ARM64 Support" xml:space="preserve">
     <value>ARM64 支持</value>
   </data>
+  <data name="Active Series" xml:space="preserve">
+    <value>当前系列</value>
+  </data>
   <data name="Add to Management Cloud and go live" xml:space="preserve">
     <value>加入管理云并投入使用</value>
   </data>
@@ -57,8 +60,14 @@
   <data name="AnduinOS 2 Pro ($29)" xml:space="preserve">
     <value>AnduinOS 2 Pro（29 美元）</value>
   </data>
+  <data name="AnduinOS 2.0 LTS standard support ends in April 2031. Enterprise agreements define service scope and duration without extending the release&apos;s base security lifecycle." xml:space="preserve">
+    <value>AnduinOS 2.0 LTS 标准支持将于 2031 年 4 月结束。企业协议将界定服务范围与期限，但不会延长该版本的基础安全生命周期。</value>
+  </data>
   <data name="AnduinOS 2.0 standard support ends in April 2031, as for the community edition. Enterprise services do not extend this release&apos;s security-update lifecycle. Service scope and subscription duration are specified in your agreement." xml:space="preserve">
     <value>AnduinOS 2.0 社区版的标准支持将于 2031 年 4 月结束。企业服务不会延长此版本的安全更新周期。服务范围和订阅期限以您的协议为准。</value>
+  </data>
+  <data name="AnduinOS Desktop Screenshot" xml:space="preserve">
+    <value>AnduinOS 桌面截图</value>
   </data>
   <data name="AnduinOS Enterprise" xml:space="preserve">
     <value>AnduinOS 企业版</value>
@@ -128,6 +137,9 @@
   </data>
   <data name="Btrfs snapshots &amp; Secure Boot" xml:space="preserve">
     <value>Btrfs 快照与安全启动</value>
+  </data>
+  <data name="Built for air-gapped and managed deployments — agree device scope, integrations, and SLA before rollout." xml:space="preserve">
+    <value>专为隔离网络和受管部署而设计——在部署前确定设备范围、集成方案和服务级别协议（SLA）。</value>
   </data>
   <data name="Built for business. Air-gapped by design." xml:space="preserve">
     <value>专为企业打造。设计上实现物理隔离。</value>
@@ -216,6 +228,12 @@
   <data name="Custom default wallpaper and themes" xml:space="preserve">
     <value>自定义默认壁纸和主题</value>
   </data>
+  <data name="Custom logo, boot splash, and default themes" xml:space="preserve">
+    <value>自定义徽标、启动画面和默认主题</value>
+  </data>
+  <data name="Customise, distribute, and monitor at scale" xml:space="preserve">
+    <value>大规模定制、分发与监控</value>
+  </data>
   <data name="Data stays on your servers. Authentication and authorization ensure only your team can access your metrics." xml:space="preserve">
     <value>数据保留在您的服务器上。身份验证和授权确保只有您的团队可以访问您的指标。</value>
   </data>
@@ -224,6 +242,9 @@
   </data>
   <data name="Declarative Packaging" xml:space="preserve">
     <value>声明式打包</value>
+  </data>
+  <data name="Declarative, reproducible image builds" xml:space="preserve">
+    <value>声明式、可复现的镜像构建</value>
   </data>
   <data name="Dedicated LVGL recovery partition (Pro) rolls back Btrfs snapshots while keeping user files." xml:space="preserve">
     <value>专用 LVGL 恢复分区（专业版）可回滚 Btrfs 快照，同时保留用户文件。</value>
@@ -257,6 +278,9 @@
   </data>
   <data name="Disk Space" xml:space="preserve">
     <value>磁盘空间</value>
+  </data>
+  <data name="Display" xml:space="preserve">
+    <value>显示器</value>
   </data>
   <data name="Display Server" xml:space="preserve">
     <value>显示服务器</value>
@@ -308,6 +332,9 @@
   </data>
   <data name="Enterprise Services" xml:space="preserve">
     <value>企业服务</value>
+  </data>
+  <data name="Enterprise Stack" xml:space="preserve">
+    <value>企业级技术栈</value>
   </data>
   <data name="Enterprise support covers the services and devices defined in your agreement, with optional 7×24 on-call incident escalation." xml:space="preserve">
     <value>企业支持涵盖协议中定义的服务和设备，并可选提供 7×24 小时待命事件升级服务。</value>
@@ -390,6 +417,9 @@
   <data name="HDR Support" xml:space="preserve">
     <value>HDR 支持</value>
   </data>
+  <data name="Host signed internal APT repositories behind your firewall with declarative .aosproj packaging and atomic snapshots." xml:space="preserve">
+    <value>在防火墙后托管经过签名的内部 APT 软件仓库，支持声明式 .aosproj 打包和原子快照。</value>
+  </data>
   <data name="Host your own internal Apkg repository behind your firewall. Distribute approved updates and in-house software across your local network. Isolated deployments require package updates to be imported into the internal repository." xml:space="preserve">
     <value>在防火墙后搭建自己的内部 Apkg 软件仓库。通过本地网络分发经过批准的更新和内部开发的软件。对于隔离部署，需要将软件包更新导入内部仓库。</value>
   </data>
@@ -411,6 +441,9 @@
   <data name="Init System" xml:space="preserve">
     <value>初始化系统</value>
   </data>
+  <data name="Install Media" xml:space="preserve">
+    <value>安装介质</value>
+  </data>
   <data name="Install on supported hardware, configure security and update policies, and enroll devices in the management services included in your deployment." xml:space="preserve">
     <value>在受支持的硬件上安装，配置安全和更新策略，并将设备注册到部署中包含的管理服务。</value>
   </data>
@@ -425,6 +458,9 @@
   </data>
   <data name="Internet access" xml:space="preserve">
     <value>互联网接入</value>
+  </data>
+  <data name="Internet or offline .atgz / Apkg" xml:space="preserve">
+    <value>联网或离线 .atgz / Apkg</value>
   </data>
   <data name="Intuitive GNOME desktop with built-in resource protection and automatic Btrfs snapshots." xml:space="preserve">
     <value>直观的 GNOME 桌面，内置资源保护和自动 Btrfs 快照功能。</value>
@@ -456,14 +492,23 @@
   <data name="LVGL Recovery (Pro)" xml:space="preserve">
     <value>LVGL 恢复环境（专业版）</value>
   </data>
+  <data name="Latest builds" xml:space="preserve">
+    <value>最新版本</value>
+  </data>
   <data name="Lightweight Agents" xml:space="preserve">
     <value>轻量级代理</value>
+  </data>
+  <data name="Lightweight agents with full on-prem data ownership" xml:space="preserve">
+    <value>轻量级代理，完全掌握本地数据所有权</value>
   </data>
   <data name="Linux Kernel" xml:space="preserve">
     <value>Linux 内核</value>
   </data>
   <data name="Live Boot" xml:space="preserve">
     <value>即时启动</value>
+  </data>
+  <data name="Live CPU, memory, disk, and network telemetry" xml:space="preserve">
+    <value>实时 CPU、内存、磁盘和网络遥测</value>
   </data>
   <data name="Locked-down &amp; tamper-proof" xml:space="preserve">
     <value>封闭锁定，防篡改</value>
@@ -476,6 +521,9 @@
   </data>
   <data name="Managed Update Rollouts" xml:space="preserve">
     <value>受管理的更新部署</value>
+  </data>
+  <data name="Memory &amp; Browser" xml:space="preserve">
+    <value>内存与浏览器</value>
   </data>
   <data name="Memory Compression" xml:space="preserve">
     <value>内存压缩</value>
@@ -509,6 +557,12 @@
   </data>
   <data name="NVIDIA Tested" xml:space="preserve">
     <value>通过 NVIDIA 测试</value>
+  </data>
+  <data name="Network" xml:space="preserve">
+    <value>网络</value>
+  </data>
+  <data name="OEM Brand Customisation" xml:space="preserve">
+    <value>OEM 品牌定制</value>
   </data>
   <data name="OEM branding &amp; custom images" xml:space="preserve">
     <value>OEM 品牌定制与自定义镜像</value>
@@ -554,6 +608,9 @@
   </data>
   <data name="Ports" xml:space="preserve">
     <value>端口</value>
+  </data>
+  <data name="Pre-bundled internal apps and certificates" xml:space="preserve">
+    <value>预装内部应用和证书</value>
   </data>
   <data name="Pre-install company software packages" xml:space="preserve">
     <value>预装公司软件包</value>
@@ -609,6 +666,9 @@
   <data name="Remote content management" xml:space="preserve">
     <value>远程内容管理</value>
   </data>
+  <data name="Remote content updates where connected" xml:space="preserve">
+    <value>联网时远程更新内容</value>
+  </data>
   <data name="Replace system logo and boot screen" xml:space="preserve">
     <value>替换系统徽标和启动画面</value>
   </data>
@@ -642,11 +702,17 @@
   <data name="Secure Boot" xml:space="preserve">
     <value>安全启动</value>
   </data>
+  <data name="Self-hosted, real-time monitoring for thousands of AnduinOS endpoints from a single dashboard." xml:space="preserve">
+    <value>自托管，通过单一仪表盘实时监控数千个 AnduinOS 端点。</value>
+  </data>
   <data name="Serve packages internally using standard apt. Isolated networks require upstream packages and updates to be imported into the local repository." xml:space="preserve">
     <value>使用标准 apt 在内部提供软件包。对于隔离网络，需要将上游软件包和更新导入本地仓库。</value>
   </data>
   <data name="Set up your system in under 5 minutes" xml:space="preserve">
     <value>5 分钟内完成系统设置</value>
+  </data>
+  <data name="Ship AnduinOS under your own brand with pre-installed software and compliance-ready defaults." xml:space="preserve">
+    <value>以自有品牌发布 AnduinOS，预装软件并配置符合合规要求的默认设置。</value>
   </data>
   <data name="Ship software to every" xml:space="preserve">
     <value>将软件交付至每一台</value>
@@ -666,11 +732,17 @@
   <data name="Simple, user-friendly. Broad compatibility with virtually all PC hardware." xml:space="preserve">
     <value>简洁易用。广泛兼容几乎所有 PC 硬件。</value>
   </data>
+  <data name="Single-app locked-down kiosk mode" xml:space="preserve">
+    <value>单应用锁定模式</value>
+  </data>
   <data name="Smaller image, friendly interface, unbeatable performance, safe and secure." xml:space="preserve">
     <value>镜像精简，界面友好，性能卓越，安全稳固。</value>
   </data>
   <data name="Source Code" xml:space="preserve">
     <value>源代码</value>
+  </data>
+  <data name="Specifications" xml:space="preserve">
+    <value>规格</value>
   </data>
   <data name="Speedy Makeover" xml:space="preserve">
     <value>极速焕新</value>
@@ -678,8 +750,17 @@
   <data name="Stable &amp; Modern" xml:space="preserve">
     <value>稳定且现代</value>
   </data>
+  <data name="Standard apt update &amp; install across air-gapped LANs" xml:space="preserve">
+    <value>在隔离局域网中执行标准 apt update 和安装</value>
+  </data>
+  <data name="Standard x86_64 and ARM64 hardware" xml:space="preserve">
+    <value>标准 x86_64 和 ARM64 硬件</value>
+  </data>
   <data name="StatHub Dashboard Screenshot" xml:space="preserve">
     <value>StatHub 仪表板截图</value>
+  </data>
+  <data name="StatHub Fleet Monitoring" xml:space="preserve">
+    <value>StatHub 设备群监控</value>
   </data>
   <data name="StatHub is a simple, real-time server monitoring system designed for local deployment. Keep an eye on your entire AnduinOS infrastructure with intuitive dashboards and detailed metrics — all from a single pane of glass." xml:space="preserve">
     <value>StatHub 是一款专为本地部署设计的简洁实时服务器监控系统。通过直观的仪表板和详尽的指标，您只需一个界面即可全面掌控整个 AnduinOS 基础设施。</value>
@@ -695,6 +776,9 @@
   </data>
   <data name="Technical Specifications" xml:space="preserve">
     <value>技术规格</value>
+  </data>
+  <data name="Technical overview" xml:space="preserve">
+    <value>技术概览</value>
   </data>
   <data name="The GNOME-based desktop environment has beautiful interfaces and human-computer interactions that fit user habits, allowing you to quickly get started with AnduinOS without too much learning cost." xml:space="preserve">
     <value>基于 GNOME 的桌面环境拥有美观的界面和符合用户习惯的人机交互，让您无需过多学习即可快速上手 AnduinOS。</value>
@@ -723,6 +807,9 @@
   <data name="Turn any screen into a kiosk" xml:space="preserve">
     <value>将任意屏幕变为自助终端</value>
   </data>
+  <data name="Turn standard PCs into tamper-proof kiosks, information displays, and self-service terminals." xml:space="preserve">
+    <value>将标准 PC 转换为防篡改的自助终端、信息显示屏和自助服务终端。</value>
+  </data>
   <data name="UI Toolkit" xml:space="preserve">
     <value>UI 工具包</value>
   </data>
@@ -740,6 +827,9 @@
   </data>
   <data name="Version pinning and controlled rollouts" xml:space="preserve">
     <value>版本锁定与受控发布</value>
+  </data>
+  <data name="Version pinning and staged fleet rollouts" xml:space="preserve">
+    <value>版本锁定与分阶段批量部署</value>
   </data>
   <data name="Visit Community Site" xml:space="preserve">
     <value>访问社区网站</value>
