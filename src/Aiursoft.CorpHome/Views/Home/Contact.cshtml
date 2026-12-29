@@ -1,4 +1,8 @@
 @model Aiursoft.CorpHome.Models.HomeViewModels.ContactViewModel
+@using Aiursoft.CorpHome.Services
+@{
+    var isChineseCulture = GlobalSettingsService.IsChineseCulture();
+}
 
 @* ReSharper disable once Razor.SectionNotResolved *@
 @section styles {
@@ -10,45 +14,132 @@
 
 <section class="py-6 bg-light" style="min-height: calc(100vh - 300px);">
     <div class="container">
-        <div class="row justify-content-center">
-            <div class="col-lg-8 col-xl-6">
+        <div class="row g-5 align-items-start justify-content-center">
+            @* Left: Routing & Direct Channels *@
+            <div class="col-lg-5">
+                <span class="text-uppercase text-primary text-sm fw-medium mb-2 d-block">@Localizer["Contact Us"]</span>
+                <h1 class="h1 mb-3">@Localizer["Talk to our team"]</h1>
+                <p class="text-muted fs-lg mb-4">@Localizer["Please fill out the form below and our team will get back to you shortly."]</p>
+
+                <div class="d-flex flex-column gap-3 mb-4">
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body p-3 d-flex align-items-start gap-3">
+                            <div class="icon-box-sm align-self-start bg-primary-subtle text-primary rounded-3">
+                                <i data-lucide="key-round"></i>
+                            </div>
+                            <div>
+                                <div class="fw-semibold">@Localizer["Buying AnduinOS 2 Pro?"]</div>
+                                <div class="text-muted small mb-1">@Localizer["Individuals and small teams can purchase a $29 one-time license directly online (up to 7 PCs)."]</div>
+                                <a href="https://licenses.anduinos.com/Buy" target="_blank" rel="noopener noreferrer" class="small text-primary text-decoration-none fw-medium">
+                                    @Localizer["Buy Pro in Licensing Center"] ↗
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body p-3 d-flex align-items-start gap-3">
+                            <div class="icon-box-sm align-self-start bg-success-subtle text-success rounded-3">
+                                <i data-lucide="life-buoy"></i>
+                            </div>
+                            <div>
+                                <div class="fw-semibold">@Localizer["Need Pro technical support?"]</div>
+                                <div class="text-muted small mb-1">@Localizer["Existing AnduinOS 2 Pro license holders can open private tickets with logs and screenshots."]</div>
+                                <a href="https://licenses.anduinos.com/MySupport" target="_blank" rel="noopener noreferrer" class="small text-primary text-decoration-none fw-medium">
+                                    @Localizer["Open Support Portal"] ↗
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card border-0 shadow-sm">
+                        <div class="card-body p-3 d-flex align-items-start gap-3">
+                            <div class="icon-box-sm align-self-start bg-info-subtle text-info rounded-3">
+                                <i data-lucide="mail"></i>
+                            </div>
+                            <div>
+                                <div class="fw-semibold">@Localizer["Direct email & corporate billing"]</div>
+                                @if (isChineseCulture)
+                                {
+                                    <div class="text-muted small mb-1">@Localizer["Mainland China CNY corporate settlement with VAT invoicing (苏州艾软科技有限公司)."]</div>
+                                    <div class="small">
+                                        <a href="mailto:dvorak@aiursoft.com" class="text-primary text-decoration-none fw-medium">dvorak@aiursoft.com</a>
+                                        <span class="text-muted mx-1">·</span>
+                                        <span class="text-muted">+86 18826467886</span>
+                                    </div>
+                                }
+                                else
+                                {
+                                    <div class="text-muted small mb-1">@Localizer["International USD/HKD corporate wire & commercial invoicing via AIURSOFT LIMITED (Hong Kong)."]</div>
+                                    <div class="small">
+                                        <a href="mailto:leadership@aiursoft.com" class="text-primary text-decoration-none fw-medium">leadership@aiursoft.com</a>
+                                    </div>
+                                }
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            @* Right: Streamlined B2B Inquiry Form *@
+            <div class="col-lg-7 col-xl-6">
                 <div class="card shadow-sm border-0">
                     <div class="card-body p-4 p-md-5">
-                        <h2 class="h3 mb-4 text-center">@Localizer["Contact Us"]</h2>
-                        <p class="text-muted text-center mb-4">@Localizer["Please fill out the form below and our team will get back to you shortly."]</p>
-
-                        <form asp-controller="Home" asp-action="Contact" method="post">
+                        <form id="contact-form"
+                              asp-controller="Home"
+                              asp-action="Contact"
+                              method="post"
+                              data-challenge-salt="@Model.ChallengeSalt"
+                              data-challenge-difficulty="@Model.ChallengeDifficulty">
                             <div asp-validation-summary="ModelOnly" class="text-danger mb-3"></div>
+
+                            <input type="hidden" asp-for="ChallengeToken" />
+                            <input type="hidden" asp-for="ChallengeSolution" id="challenge-solution" />
+
+                            @* Honeypot field (hidden off-screen for humans, catches automated bots) *@
+                            <div aria-hidden="true" style="position: absolute; left: -10000px; top: auto; width: 1px; height: 1px; overflow: hidden;">
+                                <label asp-for="Website">Website</label>
+                                <input asp-for="Website" tabindex="-1" autocomplete="off" />
+                            </div>
 
                             <div class="row g-3">
                                 <div class="col-md-6">
                                     <label asp-for="FirstName" class="form-label"></label>
-                                    <input asp-for="FirstName" class="form-control" />
-                                    <span asp-validation-for="FirstName" class="text-danger"></span>
+                                    <input asp-for="FirstName" class="form-control" autocomplete="given-name" />
+                                    <span asp-validation-for="FirstName" class="text-danger small"></span>
                                 </div>
                                 <div class="col-md-6">
                                     <label asp-for="LastName" class="form-label"></label>
-                                    <input asp-for="LastName" class="form-control" />
-                                    <span asp-validation-for="LastName" class="text-danger"></span>
+                                    <input asp-for="LastName" class="form-control" autocomplete="family-name" />
+                                    <span asp-validation-for="LastName" class="text-danger small"></span>
                                 </div>
+
                                 <div class="col-12">
                                     <label asp-for="Email" class="form-label"></label>
-                                    <input asp-for="Email" class="form-control" type="email" />
-                                    <span asp-validation-for="Email" class="text-danger"></span>
+                                    <input asp-for="Email" class="form-control" type="email" autocomplete="email" placeholder="name@company.com" />
+                                    <span asp-validation-for="Email" class="text-danger small"></span>
                                 </div>
-                                <div class="col-md-6">
-                                    <label asp-for="Company" class="form-label"></label>
-                                    <input asp-for="Company" class="form-control" />
-                                    <span asp-validation-for="Company" class="text-danger"></span>
-                                </div>
-                                <div class="col-md-6">
-                                    <label asp-for="JobTitle" class="form-label"></label>
-                                    <input asp-for="JobTitle" class="form-control" />
-                                    <span asp-validation-for="JobTitle" class="text-danger"></span>
+
+                                <div class="col-12">
+                                    <label asp-for="ConsumeOpenSource" class="form-label"></label>
+                                    <select asp-for="ConsumeOpenSource" class="form-select">
+                                        <option value="">@Localizer["Please select..."]</option>
+                                        <option value="AnduinOS Enterprise / OEM">@Localizer["AnduinOS Enterprise / OEM"]</option>
+                                        <option value="AnduinOS Pro Volume Licensing">@Localizer["AnduinOS Pro Volume Licensing"]</option>
+                                        <option value="Aiursoft Substratum">@Localizer["Aiursoft Substratum"]</option>
+                                        <option value="Partnership / Media">@Localizer["Partnership / Media"]</option>
+                                        <option value="General Inquiry">@Localizer["General Inquiry"]</option>
+                                    </select>
+                                    <span asp-validation-for="ConsumeOpenSource" class="text-danger small"></span>
                                 </div>
 
                                 <div class="col-md-6">
-                                    <label asp-for="OrganizationSize" class="form-label"></label>
+                                    <label asp-for="Company" class="form-label">@Localizer["Company"] <span class="text-muted small">(@Localizer["optional"])</span></label>
+                                    <input asp-for="Company" class="form-control" autocomplete="organization" />
+                                    <span asp-validation-for="Company" class="text-danger small"></span>
+                                </div>
+                                <div class="col-md-6">
+                                    <label asp-for="OrganizationSize" class="form-label">@Localizer["Organization Size"] <span class="text-muted small">(@Localizer["optional"])</span></label>
                                     <select asp-for="OrganizationSize" class="form-select">
                                         <option value="">@Localizer["Please select..."]</option>
                                         <option value="1-49">@Localizer["1-49 employees"]</option>
@@ -56,34 +147,22 @@
                                         <option value="250-999">@Localizer["250-999 employees"]</option>
                                         <option value="1000+">@Localizer["1000+ employees"]</option>
                                     </select>
-                                    <span asp-validation-for="OrganizationSize" class="text-danger"></span>
+                                    <span asp-validation-for="OrganizationSize" class="text-danger small"></span>
                                 </div>
-                                <div class="col-md-6">
-                                    <label asp-for="ConsumeOpenSource" class="form-label"></label>
-                                    <input asp-for="ConsumeOpenSource" class="form-control" />
-                                    <span asp-validation-for="ConsumeOpenSource" class="text-danger"></span>
+
+                                <div class="col-12">
+                                    <label asp-for="JobTitle" class="form-label">@Localizer["Job Title"] <span class="text-muted small">(@Localizer["optional"])</span></label>
+                                    <input asp-for="JobTitle" class="form-control" autocomplete="organization-title" />
+                                    <span asp-validation-for="JobTitle" class="text-danger small"></span>
                                 </div>
 
                                 <div class="col-12">
                                     <label asp-for="ServicesProvided" class="form-label"></label>
-                                    <textarea asp-for="ServicesProvided" class="form-control" rows="3"></textarea>
-                                    <span asp-validation-for="ServicesProvided" class="text-danger"></span>
+                                    <textarea asp-for="ServicesProvided" class="form-control" rows="4" placeholder="@Localizer["Tell us about your team size, deployment goals, or questions..."]"></textarea>
+                                    <span asp-validation-for="ServicesProvided" class="text-danger small"></span>
                                 </div>
 
-                                <div class="col-12">
-                                    <label asp-for="CaptchaCode" class="form-label"></label>
-                                    <div class="input-group">
-                                        <img id="img-captcha" src="" alt="@Localizer["Captcha"]" class="border rounded-start" style="height: 38px;" />
-                                        <button type="button" class="btn btn-outline-secondary" onclick="refreshCaptcha()" title="@Localizer["Refresh captcha"]">
-                                            <i class="fas fa-sync-alt"></i>
-                                        </button>
-                                        <input asp-for="CaptchaCode" class="form-control" placeholder="@Localizer["Enter code"]" autocomplete="off" maxlength="4" />
-                                    </div>
-                                    <span asp-validation-for="CaptchaCode" class="text-danger"></span>
-                                    <input type="hidden" asp-for="CaptchaToken" id="captcha-token" />
-                                </div>
-
-                                <div class="col-12 mt-4">
+                                <div class="col-12 mt-3">
                                     <div class="form-check">
                                         <input asp-for="AgreeToInformation" class="form-check-input" />
                                         <label asp-for="AgreeToInformation" class="form-check-label text-muted small"></label>
@@ -96,12 +175,17 @@
                                             <span class="text-muted mx-1">&middot;</span>
                                             <a asp-controller="Home" asp-action="Privacy" target="_blank" rel="noopener noreferrer" class="text-decoration-underline">@Localizer["Privacy Policy"]</a>
                                         </div>
-                                        <span asp-validation-for="AgreeToPrivacy" class="text-danger d-block"></span>
+                                        <span asp-validation-for="AgreeToPrivacy" class="text-danger small d-block"></span>
                                     </div>
                                 </div>
 
-                                <div class="col-12 mt-4 text-center">
-                                    <button type="submit" class="btn btn-primary btn-lg btn-pill px-5">@Localizer["Submit"]</button>
+                                <div class="col-12 mt-4">
+                                    <div class="d-grid">
+                                        <button type="submit" id="contact-submit-btn" class="btn btn-primary btn-lg btn-pill">@Localizer["Submit"]</button>
+                                    </div>
+                                    <div class="text-muted small text-center mt-3">
+                                        <i data-lucide="shield-check" class="me-1" style="width: 14px; height: 14px;"></i>@Localizer["Protected by privacy-first spam verification — no CAPTCHA puzzle required."]
+                                    </div>
                                 </div>
                             </div>
                         </form>
@@ -112,22 +196,13 @@
     </div>
 </section>
 
-<script>
-    async function refreshCaptcha() {
-        try {
-            const response = await fetch('/get-captcha-image');
-            const data = await response.json();
-            document.getElementById('captcha-token').value = data.token;
-            document.getElementById('img-captcha').src = `data:image/png;base64,${data.imageBase64}`;
-            document.getElementById('CaptchaCode').value = '';
-        } catch (error) {
-            console.error('Error refreshing captcha:', error);
-        }
-    }
-
-    document.addEventListener('DOMContentLoaded', function () {
-        refreshCaptcha();
-    });
-</script>
+<div id="loc-data" hidden>
+    <span data-key="verifying">@Localizer["Verifying..."]</span>
+</div>
 
 <vc:marketing-footer></vc:marketing-footer>
+
+@* ReSharper disable once Razor.SectionNotResolved *@
+@section scripts {
+    <script src="~/scripts/contact-challenge.js" asp-append-version="true"></script>
+}
