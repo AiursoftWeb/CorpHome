@@ -48,6 +48,9 @@
   <data name="Account Information:" xml:space="preserve">
     <value>Informasi Akun:</value>
   </data>
+  <data name="Acts as our Merchant of Record for online retail purchases (such as AnduinOS 2 Pro), handling checkout, tax calculation, fraud prevention, and payment processing under Paddle&apos;s Privacy Policy." xml:space="preserve">
+    <value>Bertindak sebagai Merchant of Record kami untuk pembelian ritel daring (seperti AnduinOS 2 Pro), menangani checkout, perhitungan pajak, pencegahan penipuan, dan pemrosesan pembayaran sesuai Kebijakan Privasi Paddle.</value>
+  </data>
   <data name="Aiursoft Privacy Policy" xml:space="preserve">
     <value>Kebijakan Privasi Aiursoft</value>
   </data>
@@ -63,6 +66,9 @@
   <data name="Certain standalone products and services operated by AIURSOFT LIMITED (such as AnduinOS and its licensing portal) publish their own dedicated privacy policies, which govern those products to the extent of any difference." xml:space="preserve">
     <value>Produk dan layanan mandiri tertentu yang dioperasikan oleh AIURSOFT LIMITED (seperti AnduinOS dan portal lisensinya) menerbitkan kebijakan privasi khusus mereka sendiri, yang mengatur produk-produk tersebut sejauh ada perbedaan.</value>
   </data>
+  <data name="Cloud infrastructure providers used to host our official websites, core online services, and cloud-hosted (Aiursoft Substratum Core) client environments." xml:space="preserve">
+    <value>Penyedia infrastruktur cloud yang digunakan untuk menghosting situs web resmi kami, layanan daring inti, serta lingkungan klien berbasis cloud (Aiursoft Substratum Core).</value>
+  </data>
   <data name="Cloudflare, Inc.:" xml:space="preserve">
     <value>Cloudflare, Inc.:</value>
   </data>
@@ -75,17 +81,14 @@
   <data name="Company Entity: AIURSOFT LIMITED (Hong Kong)" xml:space="preserve">
     <value>Entitas Perusahaan: AIURSOFT LIMITED (Hong Kong)</value>
   </data>
-  <data name="Crucially, AIURSOFT LIMITED does not collect, process, or store your full credit card numbers or sensitive financial instruments on our servers. All payment transactions are securely handled by our PCI-DSS compliant third-party payment processor, Stripe, Inc. We only receive and retain non-sensitive billing information from Stripe, such as your billing address, subscription status, and the last four digits of your payment card, strictly for the purposes of issuing invoices, managing your active subscriptions, and complying with financial record-keeping laws." xml:space="preserve">
-    <value>Secara krusial, AIURSOFT LIMITED tidak mengumpulkan, memproses, atau menyimpan nomor kartu kredit lengkap atau instrumen keuangan sensitif Anda di server kami. Semua transaksi pembayaran ditangani dengan aman oleh penyedia layanan pembayaran pihak ketiga kami yang sesuai dengan standar PCI-DSS, yaitu Stripe, Inc. Kami hanya menerima dan menyimpan informasi penagihan yang tidak sensitif dari Stripe, seperti alamat penagihan Anda, status langganan, dan empat digit terakhir kartu pembayaran Anda, secara ketat hanya untuk tujuan menerbitkan faktur, mengelola langganan aktif Anda, dan mematuhi hukum pencatatan keuangan.</value>
+  <data name="Crucially, AIURSOFT LIMITED does not collect, process, or store your full payment card numbers or sensitive financial credentials on our servers. For online retail purchases (such as AnduinOS 2 Pro), checkout and payment processing are handled by Paddle (Paddle.com Market Limited or the applicable Paddle entity shown at checkout) as our Merchant of Record; Paddle shares only non-sensitive order and fulfillment metadata with us—such as your order reference, buyer name and email address, billing country, transaction status, amounts, and refund or dispute events. For enterprise and B2B contracts billed via invoice or bank transfer, we retain standard corporate billing and accounting records strictly for invoicing, service delivery, and complying with financial record-keeping laws." xml:space="preserve">
+    <value>Yang paling penting, AIURSOFT LIMITED tidak mengumpulkan, memproses, atau menyimpan nomor kartu pembayaran lengkap maupun kredensial keuangan sensitif Anda di server kami. Untuk pembelian ritel daring (seperti AnduinOS 2 Pro), checkout dan pemrosesan pembayaran ditangani oleh Paddle (Paddle.com Market Limited atau entitas Paddle yang ditampilkan saat checkout) sebagai Merchant of Record kami; Paddle hanya membagikan metadata pesanan dan pemenuhan yang tidak sensitif kepada kami—seperti referensi pesanan, nama dan alamat email pembeli, negara penagihan, status transaksi, jumlah pembayaran, serta peristiwa pengembalian dana atau sengketa. Untuk kontrak perusahaan dan B2B yang ditagih melalui faktur atau transfer bank, kami menyimpan catatan penagihan dan akuntansi perusahaan standar khusus untuk penagihan, penyediaan layanan, dan kepatuhan terhadap hukum penyimpanan catatan keuangan.</value>
   </data>
   <data name="During Active Subscription:" xml:space="preserve">
     <value>Selama Berlangganan Aktif:</value>
   </data>
   <data name="Email:" xml:space="preserve">
     <value>Surel:</value>
-  </data>
-  <data name="Exclusively for secure payment processing and subscription management." xml:space="preserve">
-    <value>Hanya untuk pemrosesan pembayaran yang aman dan manajemen langganan.</value>
   </data>
   <data name="For Cloud-Hosted Plans (e.g., Aiursoft Substrate S1 Core):" xml:space="preserve">
     <value>Untuk Paket Berbasis Cloud (misalnya, Aiursoft Substrate S1 Core):</value>
@@ -105,9 +108,6 @@
   <data name="For on-premise deployments, cancellation simply terminates our support and update services. Your data remains entirely intact on your own servers, under your complete control." xml:space="preserve">
     <value>Untuk implementasi on-premise, pembatalan hanya mengakhiri layanan dukungan dan pembaruan kami. Data Anda tetap utuh sepenuhnya di server Anda sendiri, di bawah kendali penuh Anda.</value>
   </data>
-  <data name="For provisioning the underlying high-performance cloud infrastructure that powers our official websites and Cloud-Hosted (S1 Core) client instances." xml:space="preserve">
-    <value>Untuk penyediaan infrastruktur cloud berkinerja tinggi yang mendasari yang menggerakkan situs web resmi kami dan instance klien Cloud-Hosted (S1 Core).</value>
-  </data>
   <data name="For services deployed on your servers or private cloud, you control the infrastructure and access permissions. Aiursoft accesses these systems only within the authorization you grant for deployment, maintenance, or support. You can revoke that access. Separately selected hosted services remain subject to the cloud-hosted terms." xml:space="preserve">
     <value>Untuk layanan yang diterapkan di server atau cloud privat Anda, Anda mengendalikan infrastruktur dan izin aksesnya. Aiursoft mengakses sistem tersebut hanya sesuai dengan otorisasi yang Anda berikan untuk penerapan, pemeliharaan, atau dukungan. Anda dapat mencabut akses tersebut. Layanan hosting yang dipilih secara terpisah tetap tunduk pada ketentuan layanan cloud-hosted.</value>
   </data>
@@ -120,8 +120,8 @@
   <data name="In accordance with global privacy standards, including the principles outlined in regulations such as the GDPR and the Hong Kong Personal Data (Privacy) Ordinance (PDPO), you possess the following rights regarding your personal data held by Aiursoft:" xml:space="preserve">
     <value>Sesuai dengan standar privasi global, termasuk prinsip-prinsip yang diuraikan dalam peraturan seperti GDPR dan Ordonansi Data Pribadi (Privasi) Hong Kong (PDPO), Anda memiliki hak-hak berikut terkait data pribadi Anda yang disimpan oleh Aiursoft:</value>
   </data>
-  <data name="Last Updated: December 2026" xml:space="preserve">
-    <value>Terakhir Diperbarui: Desember 2026</value>
+  <data name="Last Updated: December 29, 2026" xml:space="preserve">
+    <value>Terakhir diperbarui: 29 Desember 2026</value>
   </data>
   <data name="Last Updated: March 2026" xml:space="preserve">
     <value>Terakhir Diperbarui: Maret 2026</value>
@@ -141,6 +141,9 @@
   <data name="Our software solutions are designed without concealed telemetry, advertising trackers, or behavioral profiling mechanisms." xml:space="preserve">
     <value>Solusi perangkat lunak kami dirancang tanpa telemetri tersembunyi, pelacak iklan, atau mekanisme profil perilaku.</value>
   </data>
+  <data name="Paddle (Paddle.com Market Limited and affiliated entities):" xml:space="preserve">
+    <value>Paddle (Paddle.com Market Limited dan entitas afiliasinya):</value>
+  </data>
   <data name="Product-Specific Policies:" xml:space="preserve">
     <value>Kebijakan Khusus Produk:</value>
   </data>
@@ -151,7 +154,7 @@
     <value>Hak Akses:</value>
   </data>
   <data name="Right to Erasure (The &quot;Right to be Forgotten&quot;):" xml:space="preserve">
-    <value>Hak Penghapusan (&quot;Hak untuk Dilupakan&quot;):</value>
+    <value>Hak Penghapusan ("Hak untuk Dilupakan"):</value>
   </data>
   <data name="Right to Rectification:" xml:space="preserve">
     <value>Hak untuk Perbaikan:</value>
@@ -161,9 +164,6 @@
   </data>
   <data name="Strict Prohibition on AI Training:" xml:space="preserve">
     <value>Larangan Ketat terhadap Pelatihan AI:</value>
-  </data>
-  <data name="Stripe, Inc.:" xml:space="preserve">
-    <value>Stripe, Inc.:</value>
   </data>
   <data name="Technical and Diagnostic Data:" xml:space="preserve">
     <value>Data Teknis dan Diagnostik:</value>
@@ -183,8 +183,8 @@
   <data name="To facilitate our business relationship and manage your subscriptions, we collect the following limited categories of information:" xml:space="preserve">
     <value>Untuk memfasilitasi hubungan bisnis kami dan mengelola langganan Anda, kami mengumpulkan kategori informasi terbatas berikut:</value>
   </data>
-  <data name="To facilitate subscription billing and process payments securely via Stripe." xml:space="preserve">
-    <value>Untuk memfasilitasi penagihan langganan dan memproses pembayaran dengan aman melalui Stripe.</value>
+  <data name="To issue enterprise invoices, fulfill online orders processed through our Merchant of Record (Paddle), manage active service agreements, and comply with financial and tax record-keeping obligations." xml:space="preserve">
+    <value>Untuk menerbitkan faktur perusahaan, memenuhi pesanan daring yang diproses melalui Merchant of Record kami (Paddle), mengelola perjanjian layanan aktif, serta mematuhi kewajiban pencatatan keuangan dan perpajakan.</value>
   </data>
   <data name="To send you critical system notifications (such as scheduled maintenance alerts or downtime warnings), billing receipts, and responses to your technical support inquiries." xml:space="preserve">
     <value>Untuk mengirimkan notifikasi sistem penting kepada Anda (seperti peringatan pemeliharaan terjadwal atau peringatan waktu henti), kuitansi tagihan, dan tanggapan atas pertanyaan dukungan teknis Anda.</value>
@@ -198,8 +198,8 @@
   <data name="Upon Cancellation (On-Premise Plans):" xml:space="preserve">
     <value>Saat Pembatalan (Rencana On-Premise):</value>
   </data>
-  <data name="Voxihost:" xml:space="preserve">
-    <value>Voxihost:</value>
+  <data name="Vultr &amp; VoxiHost:" xml:space="preserve">
+    <value>Vultr &amp; VoxiHost:</value>
   </data>
   <data name="We are unequivocally committed to the following principles:" xml:space="preserve">
     <value>Kami berkomitmen tanpa syarat terhadap prinsip-prinsip berikut:</value>

@@ -63,12 +63,6 @@
   <data name="Aiursoft software, including deployment scripts and Template orchestration code, is provided under its published open-source licenses. Copyright ownership does not restrict the rights granted by those licenses. Third-party software retains its respective licenses. Aiursoft names, logos, and branding are separate from software licensing; modified distributions must not be presented as official products." xml:space="preserve">
     <value>Aiursoft softver, uključujući skripte za implementaciju i kôd za orkestraciju predloška, dostavlja se pod njegovim objavljenim licencama otvorenog koda. Autorsko pravo ne ograničava prava dodijeljena tim licencama. Softver trećih strana zadržava svoje pripadajuće licence. Imena, logotipi i brendiranje Aiursofta odvojeni su od licenciranja softvera; izmijenjene distribucije ne smiju se predstavljati kao službeni proizvodi.</value>
   </data>
-  <data name="All fees are exclusive of applicable taxes, levies, or duties imposed by taxing authorities, and you shall be responsible for payment of all such taxes." xml:space="preserve">
-    <value>Sve naknade ne uključuju primjenjive poreze, dažbine ili carine koje nameću poreski organi, a vi ste odgovorni za plaćanje svih takvih poreza.</value>
-  </data>
-  <data name="All payments are securely processed by our third-party payment gateway, Stripe. Aiursoft does not collect, process, or store your full credit card information on our servers." xml:space="preserve">
-    <value>Sva plaćanja sigurno se obrađuju putem našeg platnog pristupnika treće strane, Stripe. Aiursoft ne prikuplja, ne obrađuje i ne pohranjuje vaše potpune podatke o kreditnoj kartici na našim poslužiteljima.</value>
-  </data>
   <data name="An isolated deployment requires local packages, models, identity services, and other dependencies. Hosted email, cloud management, and external model APIs require connectivity and are outside the isolated environment. These services and their data flows must be agreed before activation." xml:space="preserve">
     <value>Izolirana implementacija zahtijeva lokalne pakete, modele, usluge identiteta i druge ovisnosti. Hostana e-pošta, upravljanje u oblaku i vanjski API-ji modela zahtijevaju povezanost i nalaze se izvan izoliranog okruženja. Ove usluge i njihovi tokovi podataka moraju se dogovoriti prije aktivacije.</value>
   </data>
@@ -78,11 +72,14 @@
   <data name="Attempt to bypass or compromise any security measure implemented by Aiursoft on Cloud-Hosted plans." xml:space="preserve">
     <value>Pokušati zaobići ili narušiti bilo koju sigurnosnu mjeru koju je Aiursoft implementirao na Cloud-Hosted planovima.</value>
   </data>
-  <data name="Automatic Renewal:" xml:space="preserve">
-    <value>Automatsko obnavljanje:</value>
+  <data name="Billing and payment terms depend on the product or service you purchase:" xml:space="preserve">
+    <value>Uvjeti naplate i plaćanja ovise o proizvodu ili usluzi koju kupujete:</value>
   </data>
   <data name="Certain features, such as offline AI Knowledge Base construction or hardware-based Zero Trust authentication, may require physical hardware (e.g., NVIDIA GPUs, YubiKeys). Unless explicitly stated in a custom enterprise contract, you are responsible for procuring this hardware directly from the respective manufacturers. Aiursoft acts solely as the software integration provider." xml:space="preserve">
     <value>Neke značajke, poput izgradnje offline AI baze znanja ili hardverske Zero Trust autentifikacije, mogu zahtijevati fizičku hardversku opremu (npr. NVIDIA GPU-ove, YubiKey ključeve). Osim ako to nije izričito navedeno u prilagođenom ugovoru za poduzeća, odgovorni ste za nabavu ove opreme izravno od odgovarajućih proizvođača. Aiursoft djeluje isključivo kao pružatelj usluga integracije softvera.</value>
+  </data>
+  <data name="Certain standalone products and services operated by AIURSOFT LIMITED—such as AnduinOS and AnduinOS 2 Pro—are governed by their own dedicated Terms of Service and Refund Policy, which prevail for those products to the extent of any difference." xml:space="preserve">
+    <value>Određeni samostalni proizvodi i usluge kojima upravlja AIURSOFT LIMITED — poput AnduinOS-a i AnduinOS 2 Pro — uređeni su vlastitim Uvjetima korištenja i Politikom povrata, koji imaju prednost za te proizvode u slučaju bilo kakvog neslaganja.</value>
   </data>
   <data name="Cloud-Hosted Plans (e.g., Core):" xml:space="preserve">
     <value>Planovi s cloud hostingom (npr. Core):</value>
@@ -102,17 +99,32 @@
   <data name="Email:" xml:space="preserve">
     <value>E-pošta:</value>
   </data>
+  <data name="Enterprise Subscription Billing:" xml:space="preserve">
+    <value>Naplata poslovnih pretplata:</value>
+  </data>
   <data name="Enterprise services do not automatically extend an operating-system release&apos;s published security-update lifecycle. AnduinOS 2.0 standard support ends in April 2031. Your service agreement specifies included systems, supported devices, management integrations, maintenance responsibilities, and service duration." xml:space="preserve">
     <value>Poduzetničke usluge ne produljuju automatski objavljeni životni ciklus sigurnosnih ažuriranja za izdanje operativnog sustava. Standardna podrška za AnduinOS 2.0 završava u travnju 2031. Vaša ugovorna dokumentacija o uslugama navodi uključene sustave, podržane uređaje, integracije za upravljanje, odgovornosti za održavanje i trajanje usluge.</value>
   </data>
   <data name="For On-Premise plans requiring a One-Time Setup Fee, this fee covers the manual labor of our architects (e.g., network configuration, Docker deployment, Yubikey integration). Setup fees are strictly non-refundable once the deployment and configuration process has commenced." xml:space="preserve">
     <value>Za On-Premise planove koji zahtijevaju jednokratnu naknadu za postavljanje, ta naknada pokriva ručni rad naših arhitekata (npr. konfiguracija mreže, Docker postavljanje, Yubikey integracija). Naknade za postavljanje su strogo neopozive čim je proces postavljanja i konfiguracije započeo.</value>
   </data>
-  <data name="How to Cancel:" xml:space="preserve">
-    <value>Kako odustati:</value>
+  <data name="For enterprise subscription plans, we do not provide pro-rated refunds or credits for partial billing periods, or for user accounts that were provisioned but remained inactive, except as required by applicable law or stated in your service agreement." xml:space="preserve">
+    <value>Za poslovne pretplatničke planove ne odobravamo razmjerne povrate ni kredite za nepotpuna obračunska razdoblja niti za kreirane, ali neaktivne korisničke račune, osim ako to zahtijeva primjenjivo pravo ili je predviđeno vašim ugovorom o uslugama.</value>
   </data>
-  <data name="If you cancel your subscription, the cancellation will take effect at the end of your current paid billing cycle. You will retain full access to the Services until that cycle concludes." xml:space="preserve">
-    <value>Ako otkažete svoju pretplatu, otkazivanje će stupiti na snagu na kraju vašeg trenutnog plaćenog obračunskog ciklusa. Zadržavat ćete puni pristup Uslugama dok taj ciklus ne završi.</value>
+  <data name="For enterprise subscriptions, you may cancel by notifying our team in writing in accordance with your service agreement. For online purchases processed through Paddle (such as AnduinOS 2 Pro), cancellations, statutory withdrawals, and refund requests are handled under Paddle&apos;s Refund Policy and Buyer Terms via the &quot;Manage transaction&quot; link in your Paddle receipt email or through the Paddle buyer portal." xml:space="preserve">
+    <value>Poslovne pretplate možete otkazati pisanom obaviješću našem timu u skladu s vašim ugovorom o uslugama. Za internetske kupnje obrađene putem Paddlea (kao što je AnduinOS 2 Pro) otkazivanja, zakonsko pravo na raskid i zahtjevi za povrat obrađuju se prema Paddleovoj Politici povrata i Uvjetima za kupce putem poveznice "Manage transaction" u e-pošti s Paddle računom ili putem Paddle portala za kupce.</value>
+  </data>
+  <data name="For hosted or managed enterprise subscription plans (such as Aiursoft Substratum), fees are calculated based on the scope and active user count specified in your service agreement or order form." xml:space="preserve">
+    <value>Za hostane ili upravljane poslovne pretplatničke planove (kao što je Aiursoft Substratum) naknade se obračunavaju na temelju opsega i broja aktivnih korisnika navedenih u vašem ugovoru o uslugama ili narudžbenici.</value>
+  </data>
+  <data name="For online retail purchases (such as AnduinOS 2 Pro), checkout, tax calculation, and payment processing are handled by Paddle (Paddle.com Market Limited or the applicable Paddle entity shown at checkout) acting as our Merchant of Record. For enterprise subscriptions, custom deployments, and B2B contracts, payments are settled by invoice, bank transfer, or another payment method specified in your commercial agreement. AIURSOFT LIMITED does not collect, process, or store your full payment card information on our servers." xml:space="preserve">
+    <value>Za maloprodajne internetske kupnje (kao što je AnduinOS 2 Pro) naplatu, obračun poreza i obradu plaćanja provodi Paddle (Paddle.com Market Limited ili odgovarajući Paddle subjekt prikazan na blagajni) u svojstvu našeg Merchant of Recorda. Za poslovne pretplate, prilagođene implementacije i B2B ugovore plaćanja se podmiruju putem računa, bankovne doznake ili drugog načina plaćanja navedenog u vašem komercijalnom ugovoru. AIURSOFT LIMITED ne prikuplja, ne obrađuje niti pohranjuje potpune podatke vaših platnih kartica na svojim poslužiteljima.</value>
+  </data>
+  <data name="How to Cancel or Request a Refund:" xml:space="preserve">
+    <value>Kako otkazati ili zatražiti povrat novca:</value>
+  </data>
+  <data name="If you cancel an enterprise subscription, the cancellation takes effect at the end of your current paid billing cycle unless otherwise agreed in writing. You will retain full access to the Services until that cycle concludes." xml:space="preserve">
+    <value>Ako otkažete poslovnu pretplatu, otkaz stupa na snagu na kraju vašeg tekućeg plaćenog obračunskog ciklusa, osim ako nije pisano dogovoreno drukčije. Zadržavate puni pristup Uslugama do završetka tog ciklusa.</value>
   </data>
   <data name="If you have any questions about these Terms, please contact our executive team at:" xml:space="preserve">
     <value>Ako imate bilo kakvih pitanja u vezi s ovim Uvjetima, slobodno kontaktirajte naš upravljački tim na:</value>
@@ -120,8 +132,11 @@
   <data name="In no event shall Aiursoft&apos;s aggregate liability for all claims related to the services exceed the total amount paid by you to Aiursoft for the specific service in the twelve (12) months preceding the claim." xml:space="preserve">
     <value>U nijednom slučaju ukupna odgovornost tvrtke Aiursoft za sve zahtjeve u vezi s Uslugama ne smije premašiti ukupan iznos koji ste platili tvrtki Aiursoft za konkretnu uslugu u prethodnih dvanaest (12) mjeseci od podnošenja zahtjeva.</value>
   </data>
-  <data name="Last Updated: November 13, 2026" xml:space="preserve">
-    <value>Posljednje ažuriranje: 13. studenog 2026.</value>
+  <data name="Last Updated: December 29, 2026" xml:space="preserve">
+    <value>Posljednje ažuriranje: 29. prosinca 2026.</value>
+  </data>
+  <data name="Listed fees are exclusive of applicable taxes, levies, or duties unless otherwise stated. For purchases processed through Paddle as Merchant of Record, applicable VAT, GST, or sales taxes are calculated and collected at checkout based on your billing location." xml:space="preserve">
+    <value>Navedene naknade ne uključuju primjenjive poreze, pristojbe ili carine, osim ako je drukčije navedeno. Za kupnje koje obrađuje Paddle kao Merchant of Record primjenjivi PDV (VAT), GST ili porez na promet izračunava se i naplaćuje pri plaćanju prema vašoj lokaciji naplate.</value>
   </data>
   <data name="No Pro-Rated Refunds:" xml:space="preserve">
     <value>Bez proračunatih povrata:</value>
@@ -132,14 +147,17 @@
   <data name="One-Time Setup Fees:" xml:space="preserve">
     <value>Naknade za jednokratno postavljanje:</value>
   </data>
+  <data name="One-time purchases (such as AnduinOS 2 Pro) do not automatically renew. Recurring enterprise subscriptions renew only according to the billing cycle and renewal terms specified in your service agreement or applicable checkout terms, unless cancelled prior to the renewal date." xml:space="preserve">
+    <value>Jednokratne kupnje (kao što je AnduinOS 2 Pro) ne obnavljaju se automatski. Periodične poslovne pretplate obnavljaju se isključivo u skladu s obračunskim ciklusom i uvjetima obnove navedenima u vašem ugovoru o uslugama ili primjenjivim uvjetima naplate, osim ako se ne otkažu prije datuma obnove.</value>
+  </data>
   <data name="Payment Processing:" xml:space="preserve">
     <value>Obrada naplata:</value>
   </data>
-  <data name="Per-User Billing:" xml:space="preserve">
-    <value>Naplata po korisniku:</value>
+  <data name="Product-Specific Terms:" xml:space="preserve">
+    <value>Uvjeti specifični za pojedine proizvode:</value>
   </data>
-  <data name="Subscription fees are calculated based on the number of active users/accounts managed within your Aiursoft Identity Gateway per billing cycle." xml:space="preserve">
-    <value>Naknade za pretplatu izračunavaju se na temelju broja aktivnih korisnika/računa kojima se upravlja unutar vašeg Aiursoft Identity Gatewayja po obračunskom ciklusu.</value>
+  <data name="Renewals &amp; Invoicing:" xml:space="preserve">
+    <value>Obnove i izdavanje računa:</value>
   </data>
   <data name="Taxes:" xml:space="preserve">
     <value>Porezi:</value>
@@ -154,7 +172,7 @@
     <value>Softver je besplatan:</value>
   </data>
   <data name="The software is deployed on your local servers or private cloud. You retain absolute physical control and ownership of your data (&quot;Own Your Data&quot;). Consequently, you are solely responsible for your underlying hardware, local network security, physical access control, and disaster recovery backups. Aiursoft&apos;s responsibility is limited to software-level maintenance, container updates, and technical support as defined in your plan." xml:space="preserve">
-    <value>Softver se razvija na vašim lokalnim poslužiteljima ili privatnom oblaku. Zadržavate apsolutnu fizičku kontrolu i vlasništvo nad svojim podacima (&quot;Vlastiti podaci&quot;). Posljedično, isključivo ste odgovorni za svoju osnovnu hardversku opremu, sigurnost lokalne mreže, fizičku kontrolu pristupa i sigurnosne kopije za oporavak od katastrofe. Odgovornost tvrtke Aiursoft ograničena je na održavanje na razini softvera, ažuriranja spremnika i tehničku podršku kako je definirano u vašem planu.</value>
+    <value>Softver se razvija na vašim lokalnim poslužiteljima ili privatnom oblaku. Zadržavate apsolutnu fizičku kontrolu i vlasništvo nad svojim podacima ("Vlastiti podaci"). Posljedično, isključivo ste odgovorni za svoju osnovnu hardversku opremu, sigurnost lokalne mreže, fizičku kontrolu pristupa i sigurnosne kopije za oporavak od katastrofe. Odgovornost tvrtke Aiursoft ograničena je na održavanje na razini softvera, ažuriranja spremnika i tehničku podršku kako je definirano u vašem planu.</value>
   </data>
   <data name="The underlying open-source codes are subject to their respective licenses (e.g., MIT, GPL). You are free to inspect, modify, and distribute the code as permitted by those licenses." xml:space="preserve">
     <value>Podložni izvorni kodovi podliježu njihovim odredbama licenci (npr. MIT, GPL). Slobodni ste pregledati, izmijeniti i distribuirati kod kako to dopuštaju te licence.</value>
@@ -168,9 +186,6 @@
   <data name="These cancellation and non-refund rules apply to voluntary cancellation. They do not exclude remedies for our failure to provide the agreed services, override the specific commitments in an applicable service agreement, or limit rights that cannot be excluded under applicable law." xml:space="preserve">
     <value>Ova pravila o otkazivanju i nepovratu sredstava primjenjuju se na dobrovoljno otkazivanje. Ona ne isključuju pravne lijekove za naš neuspjeh u pružanju dogovorenih usluga, ne nadjačavaju specifične obveze u primjenjivom ugovoru o usluzi niti ograničavaju prava koja se ne mogu isključiti prema primjenjivom zakonu.</value>
   </data>
-  <data name="To ensure uninterrupted service, our commercial plans operate on a recurring subscription basis." xml:space="preserve">
-    <value>Kako bismo osigurali neprekinutu uslugu, naši komercijalni planovi rade na temelju ponovljivog pretplatničkog modela.</value>
-  </data>
   <data name="To the maximum extent permitted by law, Aiursoft Limited shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits or revenues, whether incurred directly or indirectly, or any loss of data, use, goodwill, or other intangible losses, resulting from:" xml:space="preserve">
     <value>U najvećoj mjeri koju dopušta zakon, Aiursoft Limited neće biti odgovoran za bilo kakvu neizravnu, slučajnu, posebnu, posljedičnu ili kaznenu štetu, niti za bilo kakav gubitak profita ili prihoda, bilo da je nastao izravno ili neizravno, niti za bilo kakav gubitak podataka, upotrebe, dobrog imena ili drugih nematerijalnih gubitaka, nastalih iz:</value>
   </data>
@@ -179,9 +194,6 @@
   </data>
   <data name="Use the Services to conduct any illegal, fraudulent, or malicious activities." xml:space="preserve">
     <value>Koristiti Usluge za obavljanje bilo kakvih nezakonitih, prijevarnih ili zlonamjernih aktivnosti.</value>
-  </data>
-  <data name="We do not provide refunds or credits for any partial-month subscription periods, or for user accounts that were provisioned but remained inactive." xml:space="preserve">
-    <value>Ne nudimo povrate novca niti kredite za bilo koja djelomična mjesečna pretplatnička razdoblja, niti za korisničke račune koji su aktivirani, ali su ostali neaktivni.</value>
   </data>
   <data name="We may revise these Terms from time to time to better reflect changes to the law, new regulatory requirements, or improvements made to our Services. If an update affects your use of the Services or your legal rights as a user of our Services, we’ll notify you prior to the update&apos;s effective date by sending an email to the account owner." xml:space="preserve">
     <value>Možemo povremeno izmijeniti ove Uvjete kako bismo bolje odražili promjene u zakonodavstvu, nove regulatorne zahtjeve ili poboljšanja napravljena u našim Uslugama. Ako ažuriranje utječe na vaše korištenje Usluga ili na vaša zakonska prava kao korisnika naših Usluga, obavijestit ćemo vas prije datuma stupanja na snagu ažuriranja slanjem e-pošte vlasniku računa.</value>
@@ -201,14 +213,8 @@
   <data name="You agree not to misuse the Services or help anyone else to do so. You must not:" xml:space="preserve">
     <value>Suglasni ste da ne zlostavljate Usluge niti da pomažete bilo kome drugom da to učini. Ne smijete:</value>
   </data>
-  <data name="You may cancel your subscription at any time through your Aiursoft Billing Dashboard or by contacting our support team." xml:space="preserve">
-    <value>Možete otkazati svoju pretplatu u bilo kojem trenutku putem svog Aiursoft Billing Dashboarda ili kontaktiranjem našeg tima za podršku.</value>
-  </data>
   <data name="Your access to or use of or inability to access or use the Services." xml:space="preserve">
     <value>Vaš pristup Uslugama ili korištenje Usluga ili nemogućnost pristupa ili korištenja Usluga.</value>
-  </data>
-  <data name="Your subscription will automatically renew at the end of each billing cycle (monthly or annually) unless you cancel it prior to the renewal date. You authorize us (via Stripe) to charge the applicable subscription fees to your payment method on file." xml:space="preserve">
-    <value>Vaša pretplata će se automatski obnoviti na kraju svakog obračunskog razdoblja (mjesečno ili godišnje) osim ako je ne otkažete prije datuma obnove. Ovlaštavate nas (putem Stripea) da naplatimo primjenjive pretplatne naknade s vašeg pohranjenog načina plaćanja.</value>
   </data>
 
 </root>

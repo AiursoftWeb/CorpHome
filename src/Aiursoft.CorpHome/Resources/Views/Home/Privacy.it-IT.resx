@@ -46,7 +46,10 @@
     <value>AIURSOFT LIMITED</value>
   </data>
   <data name="Account Information:" xml:space="preserve">
-    <value>Informazioni dell&apos;account:</value>
+    <value>Informazioni dell'account:</value>
+  </data>
+  <data name="Acts as our Merchant of Record for online retail purchases (such as AnduinOS 2 Pro), handling checkout, tax calculation, fraud prevention, and payment processing under Paddle&apos;s Privacy Policy." xml:space="preserve">
+    <value>Agisce come nostro Merchant of Record per gli acquisti online al dettaglio (come AnduinOS 2 Pro), gestendo checkout, calcolo fiscale, prevenzione delle frodi ed elaborazione dei pagamenti secondo l'Informativa sulla privacy di Paddle.</value>
   </data>
   <data name="Aiursoft Privacy Policy" xml:space="preserve">
     <value>Aiursoft Informativa sulla privacy</value>
@@ -63,6 +66,9 @@
   <data name="Certain standalone products and services operated by AIURSOFT LIMITED (such as AnduinOS and its licensing portal) publish their own dedicated privacy policies, which govern those products to the extent of any difference." xml:space="preserve">
     <value>Alcuni prodotti e servizi autonomi gestiti da AIURSOFT LIMITED (come AnduinOS e il suo portale di licenze) pubblicano le proprie specifiche policy sulla privacy, che regolano tali prodotti nella misura in cui vi siano differenze.</value>
   </data>
+  <data name="Cloud infrastructure providers used to host our official websites, core online services, and cloud-hosted (Aiursoft Substratum Core) client environments." xml:space="preserve">
+    <value>Fornitori di infrastruttura cloud utilizzati per ospitare i nostri siti web ufficiali, i servizi online principali e gli ambienti client ospitati nel cloud (Aiursoft Substratum Core).</value>
+  </data>
   <data name="Cloudflare, Inc.:" xml:space="preserve">
     <value>Cloudflare, Inc.:</value>
   </data>
@@ -75,17 +81,14 @@
   <data name="Company Entity: AIURSOFT LIMITED (Hong Kong)" xml:space="preserve">
     <value>Entità aziendale: AIURSOFT LIMITED (Hong Kong)</value>
   </data>
-  <data name="Crucially, AIURSOFT LIMITED does not collect, process, or store your full credit card numbers or sensitive financial instruments on our servers. All payment transactions are securely handled by our PCI-DSS compliant third-party payment processor, Stripe, Inc. We only receive and retain non-sensitive billing information from Stripe, such as your billing address, subscription status, and the last four digits of your payment card, strictly for the purposes of issuing invoices, managing your active subscriptions, and complying with financial record-keeping laws." xml:space="preserve">
-    <value>In modo cruciale, AIURSOFT LIMITED non raccoglie, elabora né memorizza i numeri completi delle vostre carte di credito o strumenti finanziari sensibili sui nostri server. Tutte le transazioni di pagamento vengono gestite in modo sicuro dal nostro processore di pagamento di terza parte conforme allo standard PCI-DSS, Stripe, Inc. Riceviamo e conserviamo esclusivamente informazioni non sensibili relative alla fatturazione da parte di Stripe, come l&apos;indirizzo di fatturazione, lo stato di abbonamento e gli ultimi quattro numeri della vostra carta di pagamento, esclusivamente per gli scopi di emissione delle fatture, gestione degli abbonamenti attivi e rispetto delle normative sulla conservazione dei documenti contabili.</value>
+  <data name="Crucially, AIURSOFT LIMITED does not collect, process, or store your full payment card numbers or sensitive financial credentials on our servers. For online retail purchases (such as AnduinOS 2 Pro), checkout and payment processing are handled by Paddle (Paddle.com Market Limited or the applicable Paddle entity shown at checkout) as our Merchant of Record; Paddle shares only non-sensitive order and fulfillment metadata with us—such as your order reference, buyer name and email address, billing country, transaction status, amounts, and refund or dispute events. For enterprise and B2B contracts billed via invoice or bank transfer, we retain standard corporate billing and accounting records strictly for invoicing, service delivery, and complying with financial record-keeping laws." xml:space="preserve">
+    <value>Aspetto fondamentale: AIURSOFT LIMITED non raccoglie, tratta né memorizza numeri completi di carte di pagamento o credenziali finanziarie sensibili sui propri server. Per gli acquisti online al dettaglio (come AnduinOS 2 Pro), checkout ed elaborazione dei pagamenti sono gestiti da Paddle (Paddle.com Market Limited o l'entità Paddle indicata al checkout) in qualità di nostro Merchant of Record; Paddle condivide con noi esclusivamente metadati non sensibili relativi all'ordine e alla sua evasione, quali riferimento d'ordine, nome ed e-mail dell'acquirente, paese di fatturazione, stato della transazione, importi ed eventi di rimborso o contestazione. Per i contratti aziendali e B2B regolati tramite fattura o bonifico bancario, conserviamo i normali registri contabili e di fatturazione aziendale esclusivamente per la fatturazione, l'erogazione del servizio e l'adempimento degli obblighi di legge sulla conservazione contabile.</value>
   </data>
   <data name="During Active Subscription:" xml:space="preserve">
     <value>Durante abbonamento attivo:</value>
   </data>
   <data name="Email:" xml:space="preserve">
     <value>E-mail:</value>
-  </data>
-  <data name="Exclusively for secure payment processing and subscription management." xml:space="preserve">
-    <value>Esclusivamente per il trattamento sicuro dei pagamenti e la gestione delle sottoscrizioni.</value>
   </data>
   <data name="For Cloud-Hosted Plans (e.g., Aiursoft Substrate S1 Core):" xml:space="preserve">
     <value>Per i piani ospitati in cloud (ad esempio, Aiursoft Substrate S1 Core):</value>
@@ -105,9 +108,6 @@
   <data name="For on-premise deployments, cancellation simply terminates our support and update services. Your data remains entirely intact on your own servers, under your complete control." xml:space="preserve">
     <value>Per le implementazioni in locale, la cancellazione interrompe semplicemente i nostri servizi di supporto e aggiornamento. I tuoi dati rimangono interamente integri sui tuoi server, sotto il tuo completo controllo.</value>
   </data>
-  <data name="For provisioning the underlying high-performance cloud infrastructure that powers our official websites and Cloud-Hosted (S1 Core) client instances." xml:space="preserve">
-    <value>Per il provisioning dell&apos;infrastruttura cloud ad alte prestazioni sottostante che alimenta i nostri siti ufficiali e le istanze clienti Cloud-Hosted (S1 Core).</value>
-  </data>
   <data name="For services deployed on your servers or private cloud, you control the infrastructure and access permissions. Aiursoft accesses these systems only within the authorization you grant for deployment, maintenance, or support. You can revoke that access. Separately selected hosted services remain subject to the cloud-hosted terms." xml:space="preserve">
     <value>Per i servizi distribuiti sui tuoi server o sul tuo cloud privato, controlli l’infrastruttura e le autorizzazioni di accesso. Aiursoft accede a questi sistemi esclusivamente nei limiti dell’autorizzazione che concedi per la distribuzione, la manutenzione o il supporto. Puoi revocare tale accesso. I servizi ospitati selezionati separatamente restano soggetti alle condizioni applicabili ai servizi ospitati nel cloud.</value>
   </data>
@@ -118,10 +118,10 @@
     <value>Se hai domande, preoccupazioni o richieste riguardo questa Informativa sulla privacy o sulle nostre pratiche di gestione dei dati, contatta il nostro team esecutivo:</value>
   </data>
   <data name="In accordance with global privacy standards, including the principles outlined in regulations such as the GDPR and the Hong Kong Personal Data (Privacy) Ordinance (PDPO), you possess the following rights regarding your personal data held by Aiursoft:" xml:space="preserve">
-    <value>In conformità con gli standard globali sulla privacy, inclusi i principi stabiliti in normative come il GDPR e l&apos;Ordinanza sulla privacy dei dati personali di Hong Kong (PDPO), hai i seguenti diritti riguardo ai tuoi dati personali detenuti da Aiursoft:</value>
+    <value>In conformità con gli standard globali sulla privacy, inclusi i principi stabiliti in normative come il GDPR e l'Ordinanza sulla privacy dei dati personali di Hong Kong (PDPO), hai i seguenti diritti riguardo ai tuoi dati personali detenuti da Aiursoft:</value>
   </data>
-  <data name="Last Updated: December 2026" xml:space="preserve">
-    <value>Ultimo aggiornamento: dicembre 2026</value>
+  <data name="Last Updated: December 29, 2026" xml:space="preserve">
+    <value>Ultimo aggiornamento: 29 dicembre 2026</value>
   </data>
   <data name="Last Updated: March 2026" xml:space="preserve">
     <value>Ultimo aggiornamento: marzo 2026</value>
@@ -141,6 +141,9 @@
   <data name="Our software solutions are designed without concealed telemetry, advertising trackers, or behavioral profiling mechanisms." xml:space="preserve">
     <value>Le nostre soluzioni software sono progettate senza telemetria nascosta, tracker pubblicitari o meccanismi di profilazione comportamentale.</value>
   </data>
+  <data name="Paddle (Paddle.com Market Limited and affiliated entities):" xml:space="preserve">
+    <value>Paddle (Paddle.com Market Limited ed entità affiliate):</value>
+  </data>
   <data name="Product-Specific Policies:" xml:space="preserve">
     <value>Politiche specifiche del prodotto:</value>
   </data>
@@ -151,7 +154,7 @@
     <value>Diritto di accesso:</value>
   </data>
   <data name="Right to Erasure (The &quot;Right to be Forgotten&quot;):" xml:space="preserve">
-    <value>Diritto alla cancellazione (il &quot;diritto all&apos;oblio&quot;):</value>
+    <value>Diritto alla cancellazione (il "diritto all'oblio"):</value>
   </data>
   <data name="Right to Rectification:" xml:space="preserve">
     <value>Diritto alla rettifica:</value>
@@ -160,10 +163,7 @@
     <value>Fornitura del servizio:</value>
   </data>
   <data name="Strict Prohibition on AI Training:" xml:space="preserve">
-    <value>Divieto assoluto sull&apos;addestramento dell&apos;IA:</value>
-  </data>
-  <data name="Stripe, Inc.:" xml:space="preserve">
-    <value>Stripe, Inc.:</value>
+    <value>Divieto assoluto sull'addestramento dell'IA:</value>
   </data>
   <data name="Technical and Diagnostic Data:" xml:space="preserve">
     <value>Dati tecnici e di diagnostica:</value>
@@ -172,10 +172,10 @@
     <value>I dati limitati che raccogliamo vengono utilizzati esclusivamente per le seguenti legittime finalità aziendali:</value>
   </data>
   <data name="To clearly understand how your data is handled, it is crucial to differentiate between the types of deployment plans we offer, as our legal and technical relationship to your data changes significantly based on your chosen architecture:" xml:space="preserve">
-    <value>Per comprendere chiaramente come vengono gestiti i tuoi dati, è fondamentale distinguere tra i tipi di piani di implementazione che offriamo, poiché il nostro rapporto legale e tecnico nei confronti dei tuoi dati cambia in modo significativo in base all&apos;architettura scelta.</value>
+    <value>Per comprendere chiaramente come vengono gestiti i tuoi dati, è fondamentale distinguere tra i tipi di piani di implementazione che offriamo, poiché il nostro rapporto legale e tecnico nei confronti dei tuoi dati cambia in modo significativo in base all'architettura scelta.</value>
   </data>
   <data name="To create your account, configure your chosen deployment (whether cloud-hosted or coordinating on-premise setup), and authenticate your access." xml:space="preserve">
-    <value>Per creare il tuo account, configurare la distribuzione scelta (sia in hosting cloud che in configurazione coordinata in locale), e autenticare l&apos;accesso.</value>
+    <value>Per creare il tuo account, configurare la distribuzione scelta (sia in hosting cloud che in configurazione coordinata in locale), e autenticare l'accesso.</value>
   </data>
   <data name="To exercise any of these rights, please contact us using the information provided below or manage your preferences directly within your Aiursoft account dashboard." xml:space="preserve">
     <value>Per esercitare uno qualsiasi di questi diritti, contattaci utilizzando le informazioni fornite di seguito oppure gestisci le tue preferenze direttamente dal tuo pannello del tuo account Aiursoft.</value>
@@ -183,8 +183,8 @@
   <data name="To facilitate our business relationship and manage your subscriptions, we collect the following limited categories of information:" xml:space="preserve">
     <value>Per facilitare la nostra relazione commerciale e gestire le tue sottoscrizioni, raccogliamo le seguenti categorie limitate di informazioni:</value>
   </data>
-  <data name="To facilitate subscription billing and process payments securely via Stripe." xml:space="preserve">
-    <value>Per facilitare la fatturazione delle sottoscrizioni e gestire i pagamenti in modo sicuro tramite Stripe.</value>
+  <data name="To issue enterprise invoices, fulfill online orders processed through our Merchant of Record (Paddle), manage active service agreements, and comply with financial and tax record-keeping obligations." xml:space="preserve">
+    <value>Per emettere fatture aziendali, evadere ordini online elaborati tramite il nostro Merchant of Record (Paddle), gestire contratti di servizio attivi e adempiere agli obblighi contabili e fiscali.</value>
   </data>
   <data name="To send you critical system notifications (such as scheduled maintenance alerts or downtime warnings), billing receipts, and responses to your technical support inquiries." xml:space="preserve">
     <value>Per inviarti notifiche di sistema critiche (ad esempio avvisi di manutenzione programmata o avvisi di interruzione del servizio), ricevute di fatturazione e risposte alle tue richieste di supporto tecnico.</value>
@@ -196,16 +196,16 @@
     <value>Al momento della cancellazione (piani ospitati in cloud):</value>
   </data>
   <data name="Upon Cancellation (On-Premise Plans):" xml:space="preserve">
-    <value>Al momento dell&apos;annullamento (Piani On-Premise):</value>
+    <value>Al momento dell'annullamento (Piani On-Premise):</value>
   </data>
-  <data name="Voxihost:" xml:space="preserve">
-    <value>Voxihost:</value>
+  <data name="Vultr &amp; VoxiHost:" xml:space="preserve">
+    <value>Vultr e VoxiHost:</value>
   </data>
   <data name="We are unequivocally committed to the following principles:" xml:space="preserve">
     <value>Siamo fermamente impegnati ai seguenti principi:</value>
   </data>
   <data name="We categorically state that your private data, documents, and communications are never used to train our AI models or any third-party Large Language Models (LLMs). Our AI solutions, particularly in the Custom Enterprise tier, are designed to run locally and train exclusively on data you explicitly provide within your secure environment." xml:space="preserve">
-    <value>Affermiamo categoricamente che i tuoi dati privati, documenti e comunicazioni non vengono mai utilizzati per addestrare i nostri modelli di intelligenza artificiale o alcun modello linguistico di grandi dimensioni (LLMs) di terze parti. Le nostre soluzioni di intelligenza artificiale, in particolare nella fascia Custom Enterprise, sono progettate per funzionare in locale e addestrarsi esclusivamente sui dati che tu fornisci esplicitamente all&apos;interno del tuo ambiente sicuro.</value>
+    <value>Affermiamo categoricamente che i tuoi dati privati, documenti e comunicazioni non vengono mai utilizzati per addestrare i nostri modelli di intelligenza artificiale o alcun modello linguistico di grandi dimensioni (LLMs) di terze parti. Le nostre soluzioni di intelligenza artificiale, in particolare nella fascia Custom Enterprise, sono progettate per funzionare in locale e addestrarsi esclusivamente sui dati che tu fornisci esplicitamente all'interno del tuo ambiente sicuro.</value>
   </data>
   <data name="We collect only the absolute minimum data necessary to provide you with secure, reliable, and functional services." xml:space="preserve">
     <value>Raccogliamo unicamente i dati assolutamente minimi necessari per offrirti servizi sicuri, affidabili e funzionali.</value>
@@ -220,13 +220,13 @@
     <value>Non vendiamo, affittiamo né concediamo in locazione i tuoi dati personali o aziendali a terzi, né lo faremo mai.</value>
   </data>
   <data name="We securely retain your account and hosted data for the duration of your active subscription to ensure continuous service delivery." xml:space="preserve">
-    <value>Conserviamo in modo sicuro il tuo account e i tuoi dati ospitati per la durata della tua sottoscrizione attiva per garantire un&apos;erogazione continua del servizio.</value>
+    <value>Conserviamo in modo sicuro il tuo account e i tuoi dati ospitati per la durata della tua sottoscrizione attiva per garantire un'erogazione continua del servizio.</value>
   </data>
   <data name="When you elect to deploy our solutions on your own local servers or private cloud environments, You are in absolute control. In these deployments, Aiursoft has Zero Access to your physical servers, networks, files, emails, or locally constructed AI knowledge bases. Because the data physically resides within your perimeter, we cannot collect, view, or process it. Your privacy is guaranteed by physical and network isolation." xml:space="preserve">
-    <value>Quando scegli di distribuire le nostre soluzioni sui tuoi server locali o negli ambienti cloud privati, tu hai il controllo assoluto. In queste distribuzioni, Aiursoft non ha accesso alcuno ai tuoi server fisici, reti, file, email o basi di conoscenza AI costruite localmente. Poiché i dati risiedono fisicamente all&apos;interno del tuo perimetro, non possiamo raccoglierli, visualizzarli o elaborarli. La tua privacy è garantita dall&apos;isolamento fisico e di rete.</value>
+    <value>Quando scegli di distribuire le nostre soluzioni sui tuoi server locali o negli ambienti cloud privati, tu hai il controllo assoluto. In queste distribuzioni, Aiursoft non ha accesso alcuno ai tuoi server fisici, reti, file, email o basi di conoscenza AI costruite localmente. Poiché i dati risiedono fisicamente all'interno del tuo perimetro, non possiamo raccoglierli, visualizzarli o elaborarli. La tua privacy è garantita dall'isolamento fisico e di rete.</value>
   </data>
   <data name="When you register for an Aiursoft commercial account or engage with our sales team, we collect necessary contact details, including your name, your work email address, and your company name. This information is used strictly for account administration and communication." xml:space="preserve">
-    <value>Quando ti registri per un account commerciale Aiursoft o ti metti in contatto con il nostro team di vendite, raccogliamo i dati di contatto necessari, inclusi il tuo nome, il tuo indirizzo email professionale e il nome della tua azienda. Queste informazioni vengono utilizzate esclusivamente per la gestione dell&apos;account e la comunicazione.</value>
+    <value>Quando ti registri per un account commerciale Aiursoft o ti metti in contatto con il nostro team di vendite, raccogliamo i dati di contatto necessari, inclusi il tuo nome, il tuo indirizzo email professionale e il nome della tua azienda. Queste informazioni vengono utilizzate esclusivamente per la gestione dell'account e la comunicazione.</value>
   </data>
   <data name="When you use optional AI assistants on our public websites (such as recipe or documentation assistants), the questions you voluntarily submit—together with relevant page context—are processed via our AI gateway (primarily on self-hosted models operated by AIURSOFT LIMITED, with vetted cloud-model fallback where needed for availability or context limits) solely to generate your real-time response. We do not use these conversations to train AI models. Please avoid entering sensitive personal, financial, or confidential data into public website assistants." xml:space="preserve">
     <value>Quando si utilizzano gli assistenti AI opzionali sui nostri siti web pubblici (come gli assistenti per ricette o documentazione), le domande che si inviano volontariamente, insieme al contesto della pagina pertinente, vengono elaborate tramite il nostro gateway AI (principalmente su modelli self-hosted gestiti da AIURSOFT LIMITED, con fallback su modelli cloud verificati quando necessario per limiti di disponibilità o di contesto) esclusivamente per generare la risposta in tempo reale. Non utilizziamo queste conversazioni per addestrare i modelli AI. Si prega di evitare di inserire dati personali, finanziari o confidenziali sensibili negli assistenti dei siti web pubblici.</value>
@@ -235,10 +235,10 @@
     <value>Quando utilizzate la nostra infrastruttura ospitata nel cloud (come le istanze di Mailcow, Nextcloud o Authentik gestite sui nostri server), AIURSOFT LIMITED agisce in qualità di responsabile del trattamento dei dati. Voi rimanete i titolari del trattamento. Gli amministratori dell’infrastruttura possono avere accesso tecnico ai sistemi ospitati, ai database e ai backup. Limitiamo l’accesso al personale autorizzato e alle attività di servizio. L’accesso ai contenuti aziendali per una richiesta di assistenza richiede la vostra esplicita autorizzazione, è limitato a tale richiesta e viene revocato al termine dell’intervento.</value>
   </data>
   <data name="When you utilize our cloud-hosted infrastructure (such as Mailcow, Nextcloud, or Authentik instances managed on our servers), AIURSOFT LIMITED acts as a Data Processor. You remain the Data Controller. We host and maintain the infrastructure to ensure uptime and security, but our personnel possess absolutely zero access to your underlying business data (e.g., the contents of your emails, your stored files, or your internal chat logs) unless you explicitly grant us temporary, revocable access for the sole purpose of resolving a technical support ticket you have initiated." xml:space="preserve">
-    <value>Quando utilizzi la nostra infrastruttura ospitata in cloud (ad esempio istanze di Mailcow, Nextcloud o Authentik gestite sui nostri server), AIURSOFT LIMITED agisce come Responsabile del trattamento dei dati. Tu rimani il Titolare del trattamento. Ospitiamo e manteniamo l&apos;infrastruttura per garantire disponibilità e sicurezza, ma il nostro personale non ha assolutamente alcun accesso ai tuoi dati aziendali sottostanti (ad esempio il contenuto dei tuoi messaggi di posta elettronica, i tuoi file archiviati o i tuoi log di chat interni) a meno che tu non ci conceda esplicitamente un accesso temporaneo e revocabile esclusivamente per risolvere un ticket di supporto tecnico che hai aperto.</value>
+    <value>Quando utilizzi la nostra infrastruttura ospitata in cloud (ad esempio istanze di Mailcow, Nextcloud o Authentik gestite sui nostri server), AIURSOFT LIMITED agisce come Responsabile del trattamento dei dati. Tu rimani il Titolare del trattamento. Ospitiamo e manteniamo l'infrastruttura per garantire disponibilità e sicurezza, ma il nostro personale non ha assolutamente alcun accesso ai tuoi dati aziendali sottostanti (ad esempio il contenuto dei tuoi messaggi di posta elettronica, i tuoi file archiviati o i tuoi log di chat interni) a meno che tu non ci conceda esplicitamente un accesso temporaneo e revocabile esclusivamente per risolvere un ticket di supporto tecnico che hai aperto.</value>
   </data>
   <data name="When you visit our public-facing websites (e.g., aiursoft.com), our web servers automatically log standard technical information, such as your IP address, browser type, and access times. This data is utilized exclusively for security monitoring (e.g., preventing DDoS attacks), ensuring the stability of our web infrastructure, and basic, anonymized traffic analysis. We do not employ invasive third-party tracking cookies for behavioral advertising." xml:space="preserve">
-    <value>Quando visiti i nostri siti web accessibili al pubblico (ad esempio, aiursoft.com), i nostri server web registrano automaticamente informazioni tecniche standard, come il tuo indirizzo IP, il tipo di browser e i tempi di accesso. Questi dati vengono utilizzati esclusivamente per il monitoraggio della sicurezza (ad esempio, per prevenire attacchi DDoS), per garantire la stabilità della nostra infrastruttura web e per un&apos;analisi di traffico base e anonimizzata. Non utilizziamo cookie di tracciamento di terze parti invasivi per la pubblicità comportamentale.</value>
+    <value>Quando visiti i nostri siti web accessibili al pubblico (ad esempio, aiursoft.com), i nostri server web registrano automaticamente informazioni tecniche standard, come il tuo indirizzo IP, il tipo di browser e i tempi di accesso. Questi dati vengono utilizzati esclusivamente per il monitoraggio della sicurezza (ad esempio, per prevenire attacchi DDoS), per garantire la stabilità della nostra infrastruttura web e per un'analisi di traffico base e anonimizzata. Non utilizziamo cookie di tracciamento di terze parti invasivi per la pubblicità comportamentale.</value>
   </data>
   <data name="You may request a copy of the personal data we hold about you." xml:space="preserve">
     <value>Puoi richiedere una copia dei dati personali che abbiamo riguardo a te.</value>

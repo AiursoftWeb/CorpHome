@@ -80,8 +80,42 @@ public class HomeControllerTests : TestBase
 
         var html = WebUtility.HtmlDecode(await response.Content.ReadAsStringAsync());
         Assert.Contains("Public Websites & Optional AI Assistants:", html);
+        Assert.Contains("Paddle (Paddle.com Market Limited and affiliated entities):", html);
+        Assert.Contains("https://www.paddle.com/legal/privacy", html);
+        Assert.Contains("Vultr & VoxiHost:", html);
         Assert.Contains("Cloudflare, Inc.:", html);
         Assert.Contains("https://www.anduinos.com/privacy.html", html);
+        Assert.DoesNotContain("Stripe", html);
+        Assert.DoesNotContain("S1 Core", html);
+    }
+
+    [TestMethod]
+    public async Task GetTermsReflectsPaddleAndEnterpriseBillingWithoutStripe()
+    {
+        foreach (var culture in new[] { "en-US", "zh-CN", "fr-FR", "de-DE" })
+        {
+            using var termsRequest = new HttpRequestMessage(HttpMethod.Get, "/terms");
+            termsRequest.Headers.Add("Cookie", $".AspNetCore.Culture=c={culture}|uic={culture}");
+            var termsResponse = await Http.SendAsync(termsRequest);
+            termsResponse.EnsureSuccessStatusCode();
+            var termsHtml = WebUtility.HtmlDecode(await termsResponse.Content.ReadAsStringAsync());
+            Assert.Contains("Paddle", termsHtml);
+            Assert.Contains("https://www.anduinos.com/terms.html", termsHtml);
+            Assert.Contains("https://www.anduinos.com/refund.html", termsHtml);
+            Assert.Contains("https://paddle.net/", termsHtml);
+            Assert.DoesNotContain("Stripe", termsHtml);
+            Assert.DoesNotContain("Aiursoft Billing Dashboard", termsHtml);
+
+            using var privacyRequest = new HttpRequestMessage(HttpMethod.Get, "/privacy");
+            privacyRequest.Headers.Add("Cookie", $".AspNetCore.Culture=c={culture}|uic={culture}");
+            var privacyResponse = await Http.SendAsync(privacyRequest);
+            privacyResponse.EnsureSuccessStatusCode();
+            var privacyHtml = WebUtility.HtmlDecode(await privacyResponse.Content.ReadAsStringAsync());
+            Assert.Contains("Paddle", privacyHtml);
+            Assert.Contains("Vultr", privacyHtml);
+            Assert.Contains("VoxiHost", privacyHtml);
+            Assert.DoesNotContain("Stripe", privacyHtml);
+        }
     }
 
     [TestMethod]

@@ -63,12 +63,6 @@
   <data name="Aiursoft software, including deployment scripts and Template orchestration code, is provided under its published open-source licenses. Copyright ownership does not restrict the rights granted by those licenses. Third-party software retains its respective licenses. Aiursoft names, logos, and branding are separate from software licensing; modified distributions must not be presented as official products." xml:space="preserve">
     <value>Aiursofts programvara, inklusive distributionsskript och orkestreringskod för Template, tillhandahålls under sina publicerade licenser för öppen källkod. Upphovsrätten begränsar inte de rättigheter som dessa licenser ger. Programvara från tredje part omfattas av respektive licens. Aiursofts namn, logotyper och varumärkesprofil omfattas inte av programvarulicenserna. Modifierade distributioner får inte presenteras som officiella produkter.</value>
   </data>
-  <data name="All fees are exclusive of applicable taxes, levies, or duties imposed by taxing authorities, and you shall be responsible for payment of all such taxes." xml:space="preserve">
-    <value>Alla avgifter är exklusive tillämpliga skatter, avgifter eller tullar som fastställs av skattemyndigheter, och du är ansvarig för betalning av alla sådana skatter.</value>
-  </data>
-  <data name="All payments are securely processed by our third-party payment gateway, Stripe. Aiursoft does not collect, process, or store your full credit card information on our servers." xml:space="preserve">
-    <value>Alla betalningar behandlas säkert av vår tredjeparts betalningsgateway, Stripe. Aiursoft samlar inte in, behandlar eller lagrar din fullständiga kreditkortsinformation på våra servrar.</value>
-  </data>
   <data name="An isolated deployment requires local packages, models, identity services, and other dependencies. Hosted email, cloud management, and external model APIs require connectivity and are outside the isolated environment. These services and their data flows must be agreed before activation." xml:space="preserve">
     <value>En isolerad driftsättning kräver lokala paket, modeller, identitetstjänster och andra beroenden. E-post som driftas externt, molnhantering och externa modell-API:er kräver nätverksanslutning och ingår inte i den isolerade miljön. Dessa tjänster och deras dataflöden måste godkännas innan de aktiveras.</value>
   </data>
@@ -78,11 +72,14 @@
   <data name="Attempt to bypass or compromise any security measure implemented by Aiursoft on Cloud-Hosted plans." xml:space="preserve">
     <value>Försök att omgå eller skada någon säkerhetsfunktion som implementerats av Aiursoft på molnhostade plan.</value>
   </data>
-  <data name="Automatic Renewal:" xml:space="preserve">
-    <value>Automatisk förnyelse:</value>
+  <data name="Billing and payment terms depend on the product or service you purchase:" xml:space="preserve">
+    <value>Fakturerings- och betalningsvillkor beror på vilken produkt eller tjänst du köper:</value>
   </data>
   <data name="Certain features, such as offline AI Knowledge Base construction or hardware-based Zero Trust authentication, may require physical hardware (e.g., NVIDIA GPUs, YubiKeys). Unless explicitly stated in a custom enterprise contract, you are responsible for procuring this hardware directly from the respective manufacturers. Aiursoft acts solely as the software integration provider." xml:space="preserve">
     <value>Vissa funktioner, till exempel byggandet av en offline AI-kunskapsbas eller autentisering baserad på hårdvara (t.ex. NVIDIA GPU:er, YubiKeys), kan kräva fysisk hårdvara. Såvida inte detta uttryckligen anges i en anpassad företagsavtal, är du ansvarig för att skaffa denna hårdvara direkt från respektive tillverkare. Aiursoft verkar endast som leverantör av mjukvaruintegration.</value>
+  </data>
+  <data name="Certain standalone products and services operated by AIURSOFT LIMITED—such as AnduinOS and AnduinOS 2 Pro—are governed by their own dedicated Terms of Service and Refund Policy, which prevail for those products to the extent of any difference." xml:space="preserve">
+    <value>Vissa fristående produkter och tjänster som drivs av AIURSOFT LIMITED — såsom AnduinOS och AnduinOS 2 Pro — omfattas av egna användarvillkor och en egen återbetalningspolicy, vilka har företräde för dessa produkter vid eventuella avvikelser.</value>
   </data>
   <data name="Cloud-Hosted Plans (e.g., Core):" xml:space="preserve">
     <value>Molnhostade plan (t.ex. Core):</value>
@@ -102,17 +99,32 @@
   <data name="Email:" xml:space="preserve">
     <value>E-post:</value>
   </data>
+  <data name="Enterprise Subscription Billing:" xml:space="preserve">
+    <value>Fakturering av företagsabonnemang:</value>
+  </data>
   <data name="Enterprise services do not automatically extend an operating-system release&apos;s published security-update lifecycle. AnduinOS 2.0 standard support ends in April 2031. Your service agreement specifies included systems, supported devices, management integrations, maintenance responsibilities, and service duration." xml:space="preserve">
     <value>Företagstjänster förlänger inte automatiskt den publicerade livscykeln för säkerhetsuppdateringar för en operativsystemsversion. Standardsupporten för AnduinOS 2.0 upphör i april 2031. Ditt serviceavtal anger vilka system som ingår, vilka enheter som stöds, vilka hanteringsintegrationer som ingår, underhållsansvar och tjänstens varaktighet.</value>
   </data>
   <data name="For On-Premise plans requiring a One-Time Setup Fee, this fee covers the manual labor of our architects (e.g., network configuration, Docker deployment, Yubikey integration). Setup fees are strictly non-refundable once the deployment and configuration process has commenced." xml:space="preserve">
     <value>För lokala planer som kräver en engångsavgift för installation täcker denna avgift det manuella arbetet från våra arkitekter (t.ex. nätverkskonfiguration, Docker-distribution, Yubikey-integration). Installationsavgifter är strikt ej återbetalningsbara när distributions- och konfigurationsprocessen väl har påbörjats.</value>
   </data>
-  <data name="How to Cancel:" xml:space="preserve">
-    <value>Så här avbokar du:</value>
+  <data name="For enterprise subscription plans, we do not provide pro-rated refunds or credits for partial billing periods, or for user accounts that were provisioned but remained inactive, except as required by applicable law or stated in your service agreement." xml:space="preserve">
+    <value>För företagsabonnemang erbjuder vi inte proportionella återbetalningar eller krediteringar för del av faktureringsperiod eller för skapade men inaktiva användarkonton, utom när det krävs enligt tillämplig lag eller anges i ditt serviceavtal.</value>
   </data>
-  <data name="If you cancel your subscription, the cancellation will take effect at the end of your current paid billing cycle. You will retain full access to the Services until that cycle concludes." xml:space="preserve">
-    <value>Om du avbryter din prenumeration kommer avbrytandet att träda i kraft vid slutet av din nuvarande betalda faktureringscykel. Du kommer att behålla full tillgång till tjänsterna tills denna cykel är avslutad.</value>
+  <data name="For enterprise subscriptions, you may cancel by notifying our team in writing in accordance with your service agreement. For online purchases processed through Paddle (such as AnduinOS 2 Pro), cancellations, statutory withdrawals, and refund requests are handled under Paddle&apos;s Refund Policy and Buyer Terms via the &quot;Manage transaction&quot; link in your Paddle receipt email or through the Paddle buyer portal." xml:space="preserve">
+    <value>För företagsabonnemang kan du säga upp avtalet genom att meddela vårt team skriftligen i enlighet med ditt serviceavtal. För onlineköp som behandlats via Paddle (såsom AnduinOS 2 Pro) hanteras avbokningar, lagstadgad ångerrätt och återbetalningsbegäranden enligt Paddles återbetalningspolicy och köparvillkor via länken "Manage transaction" i ditt Paddle-kvittomejl eller via Paddles köparportal.</value>
+  </data>
+  <data name="For hosted or managed enterprise subscription plans (such as Aiursoft Substratum), fees are calculated based on the scope and active user count specified in your service agreement or order form." xml:space="preserve">
+    <value>För driftade eller hanterade företagsabonnemang (såsom Aiursoft Substratum) beräknas avgifterna utifrån den omfattning och det antal aktiva användare som anges i ditt serviceavtal eller din beställning.</value>
+  </data>
+  <data name="For online retail purchases (such as AnduinOS 2 Pro), checkout, tax calculation, and payment processing are handled by Paddle (Paddle.com Market Limited or the applicable Paddle entity shown at checkout) acting as our Merchant of Record. For enterprise subscriptions, custom deployments, and B2B contracts, payments are settled by invoice, bank transfer, or another payment method specified in your commercial agreement. AIURSOFT LIMITED does not collect, process, or store your full payment card information on our servers." xml:space="preserve">
+    <value>För onlineköp till slutkund (såsom AnduinOS 2 Pro) hanteras kassa, skatteberäkning och betalningshantering av Paddle (Paddle.com Market Limited eller tillämplig Paddle-enhet som visas i kassan) i egenskap av vår Merchant of Record. För företagsabonnemang, skräddarsydda installationer och B2B-avtal sker betalning via faktura, banköverföring eller annan betalningsmetod som anges i ert kommersiella avtal. AIURSOFT LIMITED samlar inte in, behandlar eller lagrar dina fullständiga betalkortsuppgifter på våra servrar.</value>
+  </data>
+  <data name="How to Cancel or Request a Refund:" xml:space="preserve">
+    <value>Så säger du upp eller begär återbetalning:</value>
+  </data>
+  <data name="If you cancel an enterprise subscription, the cancellation takes effect at the end of your current paid billing cycle unless otherwise agreed in writing. You will retain full access to the Services until that cycle concludes." xml:space="preserve">
+    <value>Om du säger upp ett företagsabonnemang träder uppsägningen i kraft vid slutet av din innevarande betalda faktureringsperiod, om inte annat skriftligen avtalats. Du behåller full åtkomst till Tjänsterna tills perioden löper ut.</value>
   </data>
   <data name="If you have any questions about these Terms, please contact our executive team at:" xml:space="preserve">
     <value>Om du har några frågor om dessa villkor, kontakta vårt exekutivteam på:</value>
@@ -120,14 +132,17 @@
   <data name="In no event shall Aiursoft&apos;s aggregate liability for all claims related to the services exceed the total amount paid by you to Aiursoft for the specific service in the twelve (12) months preceding the claim." xml:space="preserve">
     <value>I inget fall skall Aiursofts sammanlagda ansvar för alla krav som rör tjänsterna överstiga det totala belopp som du betalat till Aiursoft för den specifika tjänsten under de tolv (12) månader som föregår kravet.</value>
   </data>
+  <data name="Last Updated: December 29, 2026" xml:space="preserve">
+    <value>Senast uppdaterad: 29 december 2026</value>
+  </data>
   <data name="Last Updated: March 2026" xml:space="preserve">
     <value>Senast uppdaterad: Mars 2026</value>
   </data>
-  <data name="Last Updated: November 13, 2026" xml:space="preserve">
-    <value>Senast uppdaterad: 13 november 2026</value>
-  </data>
   <data name="Last Updated: September 2026" xml:space="preserve">
     <value>Senast uppdaterad: september 2026</value>
+  </data>
+  <data name="Listed fees are exclusive of applicable taxes, levies, or duties unless otherwise stated. For purchases processed through Paddle as Merchant of Record, applicable VAT, GST, or sales taxes are calculated and collected at checkout based on your billing location." xml:space="preserve">
+    <value>Angivna avgifter är exklusive tillämpliga skatter, pålagor eller tullar om inget annat anges. För köp som behandlas via Paddle som Merchant of Record beräknas och debiteras tillämplig moms (VAT), GST eller omsättningsskatt i kassan baserat på ditt faktureringsland.</value>
   </data>
   <data name="No Pro-Rated Refunds:" xml:space="preserve">
     <value>Ingen pro-rata återbetalningar:</value>
@@ -138,14 +153,17 @@
   <data name="One-Time Setup Fees:" xml:space="preserve">
     <value>Engångsavgifter för installation:</value>
   </data>
+  <data name="One-time purchases (such as AnduinOS 2 Pro) do not automatically renew. Recurring enterprise subscriptions renew only according to the billing cycle and renewal terms specified in your service agreement or applicable checkout terms, unless cancelled prior to the renewal date." xml:space="preserve">
+    <value>Engångsköp (såsom AnduinOS 2 Pro) förnyas inte automatiskt. Återkommande företagsabonnemang förnyas endast enligt den faktureringscykel och de förnyelsevillkor som anges i ditt serviceavtal eller tillämpliga kassavillkor, såvida de inte sägs upp före förnyelsedatumet.</value>
+  </data>
   <data name="Payment Processing:" xml:space="preserve">
     <value>Betalningsbearbetning:</value>
   </data>
-  <data name="Per-User Billing:" xml:space="preserve">
-    <value>Användarpris:</value>
+  <data name="Product-Specific Terms:" xml:space="preserve">
+    <value>Produktspecifika villkor:</value>
   </data>
-  <data name="Subscription fees are calculated based on the number of active users/accounts managed within your Aiursoft Identity Gateway per billing cycle." xml:space="preserve">
-    <value>Prenumerationsavgifter beräknas utifrån antalet aktiva användare/konton som hanteras inom ditt Aiursoft Identity Gateway per faktureringscykel.</value>
+  <data name="Renewals &amp; Invoicing:" xml:space="preserve">
+    <value>Förnyelser och fakturering:</value>
   </data>
   <data name="Taxes:" xml:space="preserve">
     <value>Skatter:</value>
@@ -163,25 +181,22 @@
     <value>Programvaran är gratis:</value>
   </data>
   <data name="The software is deployed on your local servers or private cloud. You retain absolute physical control and ownership of your data (&quot;Own Your Data&quot;). Consequently, you are solely responsible for your underlying hardware, local network security, physical access control, and disaster recovery backups. Aiursoft&apos;s responsibility is limited to software-level maintenance, container updates, and technical support as defined in your plan." xml:space="preserve">
-    <value>Programvaran distribueras på dina lokala servrar eller i ditt privata moln. Du behåller absolut fysisk kontroll och äganderätt till dina data (&quot;Äg dina data&quot;). Därför är du ensam ansvarig för din underliggande hårdvara, lokal nätverkssäkerhet, fysisk åtkomstkontroll och säkerhetskopior för katastrofåterställning. Aiursofts ansvar är begränsat till underhåll på programvarunivå, containeruppdateringar och teknisk support enligt din plan.</value>
+    <value>Programvaran distribueras på dina lokala servrar eller i ditt privata moln. Du behåller absolut fysisk kontroll och äganderätt till dina data ("Äg dina data"). Därför är du ensam ansvarig för din underliggande hårdvara, lokal nätverkssäkerhet, fysisk åtkomstkontroll och säkerhetskopior för katastrofåterställning. Aiursofts ansvar är begränsat till underhåll på programvarunivå, containeruppdateringar och teknisk support enligt din plan.</value>
   </data>
   <data name="The underlying open-source codes are subject to their respective licenses (e.g., MIT, GPL). You are free to inspect, modify, and distribute the code as permitted by those licenses." xml:space="preserve">
     <value>De underliggande källkoderna är föremål för deras respektive licenser (t.ex. MIT, GPL). Du får granska, ändra och distribuera koden enligt vad dessa licenser tillåter.</value>
   </data>
   <data name="These Terms of Service (&quot;Terms&quot;) govern your access to and use of the Aiursoft website, products, and subscription services, including but not limited to Aiursoft Substrate (Core, Startup, and Enterprise plans) (collectively, the &quot;Services&quot;). By registering for an account or purchasing a subscription, you agree to be bound by these Terms." xml:space="preserve">
-    <value>Dessa användarvillkor (&quot;Villkor&quot;) reglerar din tillgång till och användning av Aiursofts webbplats, produkter och prenumerations-tjänster, inklusive men inte begränsat till Aiursoft Substrate (Core, Startup och Enterprise-planer) (kollektivt &quot;Tjänsterna&quot;). Genom att registrera ett konto eller köpa en prenumeration godkänner du att bindas av dessa Villkor.</value>
+    <value>Dessa användarvillkor ("Villkor") reglerar din tillgång till och användning av Aiursofts webbplats, produkter och prenumerations-tjänster, inklusive men inte begränsat till Aiursoft Substrate (Core, Startup och Enterprise-planer) (kollektivt "Tjänsterna"). Genom att registrera ett konto eller köpa en prenumeration godkänner du att bindas av dessa Villkor.</value>
   </data>
   <data name="These Terms of Service (&quot;Terms&quot;) govern your access to and use of the Aiursoft website, products, and subscription services, including but not limited to Aiursoft Substratum (Core, Startup, and Enterprise plans) (collectively, the &quot;Services&quot;). By registering for an account or purchasing a subscription, you agree to be bound by these Terms." xml:space="preserve">
-    <value>Dessa Villkor för tjänster (&quot;Villkoren&quot;) reglerar din åtkomst till och användning av Aiursofts webbplats, produkter och prenumerationstjänster, inklusive men inte begränsat till Aiursoft Substratum (planerna Core, Startup och Enterprise) (gemensamt kallade &quot;Tjänsterna&quot;). Genom att registrera ett konto eller köpa en prenumeration samtycker du att bindas av dessa villkor.</value>
+    <value>Dessa Villkor för tjänster ("Villkoren") reglerar din åtkomst till och användning av Aiursofts webbplats, produkter och prenumerationstjänster, inklusive men inte begränsat till Aiursoft Substratum (planerna Core, Startup och Enterprise) (gemensamt kallade "Tjänsterna"). Genom att registrera ett konto eller köpa en prenumeration samtycker du att bindas av dessa villkor.</value>
   </data>
   <data name="These Terms shall be governed by and construed in accordance with the laws of the Hong Kong Special Administrative Region, without regard to its conflict of law provisions." xml:space="preserve">
     <value>Dessa villkor skall regleras av och tolkas enligt lagen för den specialadministrativa regionen Hongkong, utan hänsyn till dess bestämmelser om konflikt av lagar.</value>
   </data>
   <data name="These cancellation and non-refund rules apply to voluntary cancellation. They do not exclude remedies for our failure to provide the agreed services, override the specific commitments in an applicable service agreement, or limit rights that cannot be excluded under applicable law." xml:space="preserve">
     <value>Dessa regler för avbokning och icke-återbetalning gäller vid frivillig avbokning. De utesluter inte rättsmedel vid vår brist på att tillhandahålla de avtalade tjänsterna, åsidosätter inte de specifika åtagandena i ett tillämpligt tjänsteavtal eller begränsar rättigheter som inte kan uteslutas enligt tillämplig lag.</value>
-  </data>
-  <data name="To ensure uninterrupted service, our commercial plans operate on a recurring subscription basis." xml:space="preserve">
-    <value>För att säkerställa oavbruten tjänst fungerar våra kommersiella planer på återkommande prenumerationsbasis.</value>
   </data>
   <data name="To the maximum extent permitted by law, Aiursoft Limited shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits or revenues, whether incurred directly or indirectly, or any loss of data, use, goodwill, or other intangible losses, resulting from:" xml:space="preserve">
     <value>Inom den gräns som tillåts av lagen ska Aiursoft Limited inte ansvara för några indirekta, tillfälliga, speciella, följdskadade eller straffrättsliga skador, eller någon förlust av vinster eller intäkter, oavsett om de uppstått direkt eller indirekt, eller någon förlust av data, användning, goda relationer eller andra immateriella förluster, som följer av:</value>
@@ -191,9 +206,6 @@
   </data>
   <data name="Use the Services to conduct any illegal, fraudulent, or malicious activities." xml:space="preserve">
     <value>Använd tjänsterna för att genomföra några olagliga, bedrägliga eller skadliga verksamheter.</value>
-  </data>
-  <data name="We do not provide refunds or credits for any partial-month subscription periods, or for user accounts that were provisioned but remained inactive." xml:space="preserve">
-    <value>Vi erbjuder inte återbetalningar eller krediter för några delmånadspremieperioder, eller för användarkonton som skapats men förblev inaktiva.</value>
   </data>
   <data name="We may revise these Terms from time to time to better reflect changes to the law, new regulatory requirements, or improvements made to our Services. If an update affects your use of the Services or your legal rights as a user of our Services, we’ll notify you prior to the update&apos;s effective date by sending an email to the account owner." xml:space="preserve">
     <value>Vi kan revidera dessa villkor från tid till annan för att bättre reflektera förändringar i lagstiftningen, nya regleringskrav eller förbättringar av våra tjänster. Om en uppdatering påverkar din användning av tjänsterna eller dina rättigheter som användare av våra tjänster, kommer vi att informera dig innan uppdateringens giltighetsdatum genom att skicka ett e-postmeddelande till kontots ägare.</value>
@@ -213,14 +225,8 @@
   <data name="You agree not to misuse the Services or help anyone else to do so. You must not:" xml:space="preserve">
     <value>Du godkänner att inte missbruka tjänsterna eller hjälpa någon annan att göra det. Du får inte:</value>
   </data>
-  <data name="You may cancel your subscription at any time through your Aiursoft Billing Dashboard or by contacting our support team." xml:space="preserve">
-    <value>Du kan avboka din prenumeration när som helst genom din Aiursoft Billing Dashboard eller genom att kontakta vårt supportteam.</value>
-  </data>
   <data name="Your access to or use of or inability to access or use the Services." xml:space="preserve">
     <value>Din tillgång till eller användning av eller otillräcklig tillgång till eller användning av tjänsterna.</value>
-  </data>
-  <data name="Your subscription will automatically renew at the end of each billing cycle (monthly or annually) unless you cancel it prior to the renewal date. You authorize us (via Stripe) to charge the applicable subscription fees to your payment method on file." xml:space="preserve">
-    <value>Din prenumeration förnyas automatiskt vid slutet av varje faktureringscykel (månadsvis eller årsvis) om du inte säger upp den före förnyelsedatumet. Du ger oss (via Stripe) tillstånd att debitera tillämpliga prenumerationsavgifter på din sparade betalningsmetod.</value>
   </data>
 
 </root>

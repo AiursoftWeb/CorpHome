@@ -63,12 +63,6 @@
   <data name="Aiursoft software, including deployment scripts and Template orchestration code, is provided under its published open-source licenses. Copyright ownership does not restrict the rights granted by those licenses. Third-party software retains its respective licenses. Aiursoft names, logos, and branding are separate from software licensing; modified distributions must not be presented as official products." xml:space="preserve">
     <value>تُقدَّم برامج Aiursoft، بما في ذلك نصوص النشر وشيفرة تنسيق Template، بموجب تراخيصها المنشورة مفتوحة المصدر. ولا تقيّد ملكية حقوق الطبع والنشر الحقوق التي تمنحها تلك التراخيص. وتظل برامج الجهات الخارجية خاضعة لتراخيصها الخاصة. وتُعد أسماء Aiursoft وشعاراتها وعلامتها التجارية منفصلة عن تراخيص البرامج؛ ويجب عدم تقديم التوزيعات المعدّلة على أنها منتجات رسمية.</value>
   </data>
-  <data name="All fees are exclusive of applicable taxes, levies, or duties imposed by taxing authorities, and you shall be responsible for payment of all such taxes." xml:space="preserve">
-    <value>جميع الرسوم لا تشمل الضرائب أو الرسوم أو الرسوم الجمركية المطبقة من قبل الجهات الضريبية، وتتحمل أنت مسؤولية دفع جميع هذه الضرائب.</value>
-  </data>
-  <data name="All payments are securely processed by our third-party payment gateway, Stripe. Aiursoft does not collect, process, or store your full credit card information on our servers." xml:space="preserve">
-    <value>تتم معالجة جميع المدفوعات بشكل آمن من خلال بوابة الدفع الخارجية لدينا، سترايب. لا تقوم شركة أيورسوفت بجمع أو معالجة أو تخزين معلومات بطاقتك الائتمانية الكاملة على خوادمنا.</value>
-  </data>
   <data name="An isolated deployment requires local packages, models, identity services, and other dependencies. Hosted email, cloud management, and external model APIs require connectivity and are outside the isolated environment. These services and their data flows must be agreed before activation." xml:space="preserve">
     <value>يتطلب النشر المعزول توفير الحزم والنماذج وخدمات الهوية وغيرها من التبعيات محليًا. ويتطلب البريد الإلكتروني المستضاف وإدارة السحابة وواجهات برمجة التطبيقات الخارجية للنماذج اتصالًا بالشبكة، وهي خارج البيئة المعزولة. يجب الاتفاق على هذه الخدمات وتدفقات البيانات الخاصة بها قبل تفعيلها.</value>
   </data>
@@ -78,11 +72,14 @@
   <data name="Attempt to bypass or compromise any security measure implemented by Aiursoft on Cloud-Hosted plans." xml:space="preserve">
     <value>المحاولة لتجاوز أو الإضرار بأي إجراء أمني تم تنفيذه من قبل Aiursoft على خطط الاستضافة السحابية.</value>
   </data>
-  <data name="Automatic Renewal:" xml:space="preserve">
-    <value>التجديد التلقائي:</value>
+  <data name="Billing and payment terms depend on the product or service you purchase:" xml:space="preserve">
+    <value>تعتمد شروط الفوترة والدفع على المنتج أو الخدمة التي تشتريها:</value>
   </data>
   <data name="Certain features, such as offline AI Knowledge Base construction or hardware-based Zero Trust authentication, may require physical hardware (e.g., NVIDIA GPUs, YubiKeys). Unless explicitly stated in a custom enterprise contract, you are responsible for procuring this hardware directly from the respective manufacturers. Aiursoft acts solely as the software integration provider." xml:space="preserve">
     <value>قد تتطلب بعض الميزات، مثل بناء قاعدة معرفة ذكاء اصطناعي خارج الإنترنت أو المصادقة الصفرية القائمة على الأجهزة، أجهزة مادية (مثل وحدات معالجة الرسوميات NVIDIA، وأجهزة YubiKeys). ما لم يُذكر صراحةً في عقد مؤسسي مخصص، فأنت مسؤول عن شراء هذه الأجهزة مباشرةً من المصنعين المعنيين. تعمل شركة Aiursoft فقط كمزوّد للتكامل البرمجي.</value>
+  </data>
+  <data name="Certain standalone products and services operated by AIURSOFT LIMITED—such as AnduinOS and AnduinOS 2 Pro—are governed by their own dedicated Terms of Service and Refund Policy, which prevail for those products to the extent of any difference." xml:space="preserve">
+    <value>تخضع بعض المنتجات والخدمات المستقلة التي تديرها شركة AIURSOFT LIMITED — مثل AnduinOS وAnduinOS 2 Pro — لشروط الخدمة وسياسة الاسترداد الخاصة بها، والتي تسود على هذه الشروط بالنسبة لتلك المنتجات في حال وجود أي تعارض.</value>
   </data>
   <data name="Cloud-Hosted Plans (e.g., Core):" xml:space="preserve">
     <value>خطط الاستضافة السحابية (مثلاً: الأساسية):</value>
@@ -102,17 +99,32 @@
   <data name="Email:" xml:space="preserve">
     <value>البريد الإلكتروني:</value>
   </data>
+  <data name="Enterprise Subscription Billing:" xml:space="preserve">
+    <value>فوترة اشتراكات المؤسسات:</value>
+  </data>
   <data name="Enterprise services do not automatically extend an operating-system release&apos;s published security-update lifecycle. AnduinOS 2.0 standard support ends in April 2031. Your service agreement specifies included systems, supported devices, management integrations, maintenance responsibilities, and service duration." xml:space="preserve">
     <value>لا تؤدي خدمات المؤسسات تلقائيًا إلى تمديد دورة تحديثات الأمان المنشورة لإصدار نظام التشغيل. ينتهي الدعم القياسي لنظام AnduinOS 2.0 في أبريل 2031. تحدد اتفاقية الخدمة الأنظمة المشمولة والأجهزة المدعومة وعمليات التكامل مع أنظمة الإدارة ومسؤوليات الصيانة ومدة الخدمة.</value>
   </data>
   <data name="For On-Premise plans requiring a One-Time Setup Fee, this fee covers the manual labor of our architects (e.g., network configuration, Docker deployment, Yubikey integration). Setup fees are strictly non-refundable once the deployment and configuration process has commenced." xml:space="preserve">
     <value>بالنسبة للخطط المحلية التي تتطلب رسوم إعداد لمرة واحدة، تغطي هذه الرسوم العمل اليدوي لمهندسينا (مثل إعداد الشبكة، ونشر Docker، وتكامل Yubikey). ورسوم الإعداد غير قابلة للاسترداد بشكل صارم بمجرد بدء عملية النشر والإعداد.</value>
   </data>
-  <data name="How to Cancel:" xml:space="preserve">
-    <value>كيفية الإلغاء:</value>
+  <data name="For enterprise subscription plans, we do not provide pro-rated refunds or credits for partial billing periods, or for user accounts that were provisioned but remained inactive, except as required by applicable law or stated in your service agreement." xml:space="preserve">
+    <value>بالنسبة لخطط اشتراكات المؤسسات، لا نقدم استرداداً تناسبياً أو أرصدة عن الفترات الجزئية أو عن حسابات المستخدمين المنشأة التي بقيت غير نشطة، إلا بالقدر الذي يفرضه القانون المعمول به أو تنص عليه اتفاقية الخدمة الخاصة بك.</value>
   </data>
-  <data name="If you cancel your subscription, the cancellation will take effect at the end of your current paid billing cycle. You will retain full access to the Services until that cycle concludes." xml:space="preserve">
-    <value>إذا قمت بإلغاء اشتراكك، فإن الإلغاء سيكون نافذًا في نهاية دورة الفوترة المدفوعة الحالية. ستظل تمتلك الوصول الكامل إلى الخدمات حتى انتهاء هذه الدورة.</value>
+  <data name="For enterprise subscriptions, you may cancel by notifying our team in writing in accordance with your service agreement. For online purchases processed through Paddle (such as AnduinOS 2 Pro), cancellations, statutory withdrawals, and refund requests are handled under Paddle&apos;s Refund Policy and Buyer Terms via the &quot;Manage transaction&quot; link in your Paddle receipt email or through the Paddle buyer portal." xml:space="preserve">
+    <value>بالنسبة لاشتراكات المؤسسات، يمكنك الإلغاء عبر إخطار فريقنا كتابياً وفقاً لاتفاقية الخدمة الخاصة بك. أما بالنسبة للمشتريات عبر الإنترنت التي تتم عبر Paddle (مثل AnduinOS 2 Pro)، فتُعالج طلبات الإلغاء وحقوق الانسحاب القانونية وطلبات الاسترداد وفق سياسة الاسترداد وشروط المشتري الخاصة بشركة Paddle عبر رابط "Manage transaction" في رسالة إيصال Paddle أو من خلال بوابة المشتري لدى Paddle.</value>
+  </data>
+  <data name="For hosted or managed enterprise subscription plans (such as Aiursoft Substratum), fees are calculated based on the scope and active user count specified in your service agreement or order form." xml:space="preserve">
+    <value>بالنسبة لخطط اشتراكات المؤسسات المستضافة أو المُدارة (مثل Aiursoft Substratum)، تُحسب الرسوم بناءً على النطاق وعدد المستخدمين النشطين المحدد في اتفاقية الخدمة أو نموذج الطلب الخاص بك.</value>
+  </data>
+  <data name="For online retail purchases (such as AnduinOS 2 Pro), checkout, tax calculation, and payment processing are handled by Paddle (Paddle.com Market Limited or the applicable Paddle entity shown at checkout) acting as our Merchant of Record. For enterprise subscriptions, custom deployments, and B2B contracts, payments are settled by invoice, bank transfer, or another payment method specified in your commercial agreement. AIURSOFT LIMITED does not collect, process, or store your full payment card information on our servers." xml:space="preserve">
+    <value>بالنسبة للمشتريات الفردية عبر الإنترنت (مثل AnduinOS 2 Pro)، تتولى Paddle (شركة Paddle.com Market Limited أو كيان Paddle المعني الموضح عند إتمام الشراء) إتمام الدفع وحساب الضرائب ومعالجة المدفوعات بصفتها البائع المسجل (Merchant of Record). أما بالنسبة لاشتراكات المؤسسات وعمليات النشر المخصصة وعقود الأعمال (B2B)، فتُسوى المدفوعات عبر الفواتير أو التحويل البنكي أو أي وسيلة دفع أخرى متفق عليها في عقدك التجاري. لا تقوم AIURSOFT LIMITED بجمع أو معالجة أو تخزين بيانات بطاقات الدفع الكاملة الخاصة بك على خوادمها.</value>
+  </data>
+  <data name="How to Cancel or Request a Refund:" xml:space="preserve">
+    <value>كيفية الإلغاء أو طلب الاسترداد:</value>
+  </data>
+  <data name="If you cancel an enterprise subscription, the cancellation takes effect at the end of your current paid billing cycle unless otherwise agreed in writing. You will retain full access to the Services until that cycle concludes." xml:space="preserve">
+    <value>عند إلغاء اشتراك المؤسسة، يسري الإلغاء في نهاية دورة الفوترة المدفوعة الحالية ما لم يُتفق كتابياً على خلاف ذلك، وتحتفظ بكامل الوصول إلى الخدمات حتى نهاية تلك الدورة.</value>
   </data>
   <data name="If you have any questions about these Terms, please contact our executive team at:" xml:space="preserve">
     <value>إذا كانت لديك أي أسئلة حول هذه الشروط، يُرجى الاتصال بفريقنا التنفيذي على العنوان التالي:</value>
@@ -120,14 +132,17 @@
   <data name="In no event shall Aiursoft&apos;s aggregate liability for all claims related to the services exceed the total amount paid by you to Aiursoft for the specific service in the twelve (12) months preceding the claim." xml:space="preserve">
     <value>في أي حال، لن تتجاوز مسؤولية Aiursoft الإجمالية عن جميع المطالبات المتعلقة بالخدمات المبلغ الإجمالي المدفوع من قبلك إلى Aiursoft مقابل الخدمة المحددة خلال الاثني عشر (12) شهرًا السابقة للمطالبة.</value>
   </data>
+  <data name="Last Updated: December 29, 2026" xml:space="preserve">
+    <value>آخر تحديث: 29 ديسمبر 2026</value>
+  </data>
   <data name="Last Updated: March 2026" xml:space="preserve">
     <value>آخر تحديث: مارس 2026</value>
   </data>
-  <data name="Last Updated: November 13, 2026" xml:space="preserve">
-    <value>آخر تحديث: 13 نوفمبر 2026</value>
-  </data>
   <data name="Last Updated: September 2026" xml:space="preserve">
     <value>آخر تحديث: سبتمبر 2026</value>
+  </data>
+  <data name="Listed fees are exclusive of applicable taxes, levies, or duties unless otherwise stated. For purchases processed through Paddle as Merchant of Record, applicable VAT, GST, or sales taxes are calculated and collected at checkout based on your billing location." xml:space="preserve">
+    <value>الرسوم المدرجة لا تشمل الضرائب أو الرسوم الحكومية المطبقة ما لم يُنص على خلاف ذلك. وبالنسبة للمشتريات التي تتم عبر Paddle بصفتها البائع المسجل، تُحسب ضريبة القيمة المضافة أو ضريبة السلع والخدمات أو ضرائب المبيعات المطبقة وتُحصَّل عند الدفع وفق موقع الفوترة الخاص بك.</value>
   </data>
   <data name="No Pro-Rated Refunds:" xml:space="preserve">
     <value>لا توجد استردادات مُتناسبة حسب المدة:</value>
@@ -138,14 +153,17 @@
   <data name="One-Time Setup Fees:" xml:space="preserve">
     <value>رسوم الإعداد لمرة واحدة:</value>
   </data>
+  <data name="One-time purchases (such as AnduinOS 2 Pro) do not automatically renew. Recurring enterprise subscriptions renew only according to the billing cycle and renewal terms specified in your service agreement or applicable checkout terms, unless cancelled prior to the renewal date." xml:space="preserve">
+    <value>لا تُجدد المشتريات التي تُدفع لمرة واحدة (مثل AnduinOS 2 Pro) تلقائياً. ولا تتجدد اشتراكات المؤسسات الدورية إلا وفق دورة الفوترة وشروط التجديد المنصوص عليها في اتفاقية الخدمة أو شروط الدفع المطبقة، ما لم يتم إلغاؤها قبل تاريخ التجديد.</value>
+  </data>
   <data name="Payment Processing:" xml:space="preserve">
     <value>معالجة الدفع:</value>
   </data>
-  <data name="Per-User Billing:" xml:space="preserve">
-    <value>الدفع حسب المستخدم:</value>
+  <data name="Product-Specific Terms:" xml:space="preserve">
+    <value>الشروط الخاصة بالمنتجات:</value>
   </data>
-  <data name="Subscription fees are calculated based on the number of active users/accounts managed within your Aiursoft Identity Gateway per billing cycle." xml:space="preserve">
-    <value>تُحسب رسوم الاشتراك بناءً على عدد المستخدمين النشطين/الحسابات التي يتم إدارتها ضمن بوابة الهوية الخاصة بك في Aiursoft في كل دورة فوترة.</value>
+  <data name="Renewals &amp; Invoicing:" xml:space="preserve">
+    <value>التجديد وإصدار الفواتير:</value>
   </data>
   <data name="Taxes:" xml:space="preserve">
     <value>الضرائب:</value>
@@ -163,25 +181,22 @@
     <value>البرمجيات مجانية:</value>
   </data>
   <data name="The software is deployed on your local servers or private cloud. You retain absolute physical control and ownership of your data (&quot;Own Your Data&quot;). Consequently, you are solely responsible for your underlying hardware, local network security, physical access control, and disaster recovery backups. Aiursoft&apos;s responsibility is limited to software-level maintenance, container updates, and technical support as defined in your plan." xml:space="preserve">
-    <value>يتم نشر البرنامج على خوادمك المحلية أو سحابة خاصة. تُحتفظ بتحكم مادي مطلق وملكية بياناتك (&quot;أمتلك بياناتك&quot;). وبالتالي، أنت المسؤول الوحيد عن الأجهزة الأساسية، وأمن الشبكة المحلية، وتحكم الوصول المادي، ونسخ الاستعادة من الكوارث. تقتصر مسؤولية Aiursoft على الصيانة على مستوى البرنامج، وتحديثات الحاويات، والدعم الفني حسب ما هو محدد في خطتك.</value>
+    <value>يتم نشر البرنامج على خوادمك المحلية أو سحابة خاصة. تُحتفظ بتحكم مادي مطلق وملكية بياناتك ("أمتلك بياناتك"). وبالتالي، أنت المسؤول الوحيد عن الأجهزة الأساسية، وأمن الشبكة المحلية، وتحكم الوصول المادي، ونسخ الاستعادة من الكوارث. تقتصر مسؤولية Aiursoft على الصيانة على مستوى البرنامج، وتحديثات الحاويات، والدعم الفني حسب ما هو محدد في خطتك.</value>
   </data>
   <data name="The underlying open-source codes are subject to their respective licenses (e.g., MIT, GPL). You are free to inspect, modify, and distribute the code as permitted by those licenses." xml:space="preserve">
     <value>الكود المفتوح الأساسي خاضع لترخيصه الخاص (مثل: MIT، GPL). يحق لك فحص الكود وتعديلها وتوزيعها وفقًا لما يسمح به تلك التراخيص.</value>
   </data>
   <data name="These Terms of Service (&quot;Terms&quot;) govern your access to and use of the Aiursoft website, products, and subscription services, including but not limited to Aiursoft Substrate (Core, Startup, and Enterprise plans) (collectively, the &quot;Services&quot;). By registering for an account or purchasing a subscription, you agree to be bound by these Terms." xml:space="preserve">
-    <value>تُنظّم شروط الخدمة هذه (&quot;الشروط&quot;) وصولك إلى واستخدامك لموقع Aiursoft الإلكتروني، والمنتجات، وخدمات الاشتراك، بما في ذلك على سبيل المثال لا الحصر Aiursoft Substrate (خطط Core وStartup وEnterprise) (ويُشار إليها مجتمعةً بـ &quot;الخدمات&quot;). من خلال التسجيل لحساب أو شراء اشتراك، فإنك توافق على الالتزام بهذه الشروط.</value>
+    <value>تُنظّم شروط الخدمة هذه ("الشروط") وصولك إلى واستخدامك لموقع Aiursoft الإلكتروني، والمنتجات، وخدمات الاشتراك، بما في ذلك على سبيل المثال لا الحصر Aiursoft Substrate (خطط Core وStartup وEnterprise) (ويُشار إليها مجتمعةً بـ "الخدمات"). من خلال التسجيل لحساب أو شراء اشتراك، فإنك توافق على الالتزام بهذه الشروط.</value>
   </data>
   <data name="These Terms of Service (&quot;Terms&quot;) govern your access to and use of the Aiursoft website, products, and subscription services, including but not limited to Aiursoft Substratum (Core, Startup, and Enterprise plans) (collectively, the &quot;Services&quot;). By registering for an account or purchasing a subscription, you agree to be bound by these Terms." xml:space="preserve">
-    <value>تحكم شروط الخدمة هذه (&quot;الشروط&quot;) وصولك إلى واستخدامك لموقع Aiursoft الإلكتروني، ومنتجاته، وخدمات الاشتراك، بما في ذلك على سبيل المثال لا الحصر Aiursoft Substratum (خطط Core وStartup وEnterprise) (ويُشار إليها مجتمعةً بـ &quot;الخدمات&quot;). من خلال تسجيل حساب أو شراء اشتراك، فإنك توافق على الالتزام بهذه الشروط.</value>
+    <value>تحكم شروط الخدمة هذه ("الشروط") وصولك إلى واستخدامك لموقع Aiursoft الإلكتروني، ومنتجاته، وخدمات الاشتراك، بما في ذلك على سبيل المثال لا الحصر Aiursoft Substratum (خطط Core وStartup وEnterprise) (ويُشار إليها مجتمعةً بـ "الخدمات"). من خلال تسجيل حساب أو شراء اشتراك، فإنك توافق على الالتزام بهذه الشروط.</value>
   </data>
   <data name="These Terms shall be governed by and construed in accordance with the laws of the Hong Kong Special Administrative Region, without regard to its conflict of law provisions." xml:space="preserve">
     <value>تخضع هذه الشروط ويُفسر وفقًا لقوانين منطقة هونغ كونغ الإدارية الخاصة، دون اعتبار لأحكام تضارب القوانين فيها.</value>
   </data>
   <data name="These cancellation and non-refund rules apply to voluntary cancellation. They do not exclude remedies for our failure to provide the agreed services, override the specific commitments in an applicable service agreement, or limit rights that cannot be excluded under applicable law." xml:space="preserve">
     <value>تسري قواعد الإلغاء وعدم استرداد الأموال هذه على الإلغاء الطوعي. وهي لا تستبعد سبل الانتصاف عن إخفاقنا في تقديم الخدمات المتفق عليها، ولا تلغي الالتزامات المحددة في اتفاقية الخدمة المعمول بها، ولا تقيد الحقوق التي لا يمكن استبعادها بموجب القانون المعمول به.</value>
-  </data>
-  <data name="To ensure uninterrupted service, our commercial plans operate on a recurring subscription basis." xml:space="preserve">
-    <value>لضمان خدمة غير منقطعة، تعمل خططنا التجارية على أساس اشتراك متكرر.</value>
   </data>
   <data name="To the maximum extent permitted by law, Aiursoft Limited shall not be liable for any indirect, incidental, special, consequential, or punitive damages, or any loss of profits or revenues, whether incurred directly or indirectly, or any loss of data, use, goodwill, or other intangible losses, resulting from:" xml:space="preserve">
     <value>إلى أقصى حد يسمح به القانون، لن تكون شركة Aiursoft Limited مسؤولة عن أي أضرار غير مباشرة، أو عرضية، أو خاصة، أو تبعية، أو تأديبية، أو أي خسارة في الأرباح أو الإيرادات، سواء كانت ناتجة مباشرة أو غير مباشرة، أو أي خسارة في البيانات، أو الاستخدام، أو السمعة، أو أي خسائر غير ملموسة أخرى، الناتجة عن:</value>
@@ -191,9 +206,6 @@
   </data>
   <data name="Use the Services to conduct any illegal, fraudulent, or malicious activities." xml:space="preserve">
     <value>استخدام الخدمات في إجراء أي أنشطة غير قانونية أو احتيالية أو ضارة.</value>
-  </data>
-  <data name="We do not provide refunds or credits for any partial-month subscription periods, or for user accounts that were provisioned but remained inactive." xml:space="preserve">
-    <value>نحن لا نقدم استردادًا للدفع أو ائتمانات لأي فترات اشتراك جزئية من الشهر، أو لحسابات المستخدمين التي تم تخصيصها ولكن بقيت غير نشطة.</value>
   </data>
   <data name="We may revise these Terms from time to time to better reflect changes to the law, new regulatory requirements, or improvements made to our Services. If an update affects your use of the Services or your legal rights as a user of our Services, we’ll notify you prior to the update&apos;s effective date by sending an email to the account owner." xml:space="preserve">
     <value>قد نُعدِّل هذه الشروط من وقت لآخر لتتوافق بشكل أفضل مع التغيرات في القانون أو المتطلبات التنظيمية الجديدة أو التحسينات التي نُجريها على خدماتنا. إذا أثر تحديث ما على استخدامك للخدمات أو حقوقك القانونية كمستخدم لخدماتنا، فسنُبلغك قبل تاريخ سريان التحديث عن طريق إرسال بريد إلكتروني إلى مالك الحساب.</value>
@@ -213,14 +225,8 @@
   <data name="You agree not to misuse the Services or help anyone else to do so. You must not:" xml:space="preserve">
     <value>أنت توافق على عدم استخدام الخدمة بشكل غير مشروع أو المساعدة في ذلك من قبل أي شخص آخر. لا يُسمح لك بـ:</value>
   </data>
-  <data name="You may cancel your subscription at any time through your Aiursoft Billing Dashboard or by contacting our support team." xml:space="preserve">
-    <value>يمكنك إلغاء اشتراكك في أي وقت من خلال لوحة تحكم Aiursoft للدفع أو عن طريق التواصل مع فريق الدعم الخاص بنا.</value>
-  </data>
   <data name="Your access to or use of or inability to access or use the Services." xml:space="preserve">
     <value>وصولك إلى الخدمة أو استخدامك لها أو عدم قدرتك على الوصول إليها أو استخدامها.</value>
-  </data>
-  <data name="Your subscription will automatically renew at the end of each billing cycle (monthly or annually) unless you cancel it prior to the renewal date. You authorize us (via Stripe) to charge the applicable subscription fees to your payment method on file." xml:space="preserve">
-    <value>سيتم تجديد اشتراكك تلقائيًا في نهاية كل دورة فوترة (شهريًا أو سنويًا) ما لم تقم بإلغائه قبل تاريخ التجديد. وأنت تفوّضنا (من خلال Stripe) بخصم رسوم الاشتراك المطبقة من طريقة الدفع المسجلة لديك.</value>
   </data>
 
 </root>
