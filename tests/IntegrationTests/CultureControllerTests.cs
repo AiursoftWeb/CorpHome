@@ -84,6 +84,8 @@ public class CultureControllerTests : TestBase
         Assert.DoesNotContain("AIURSOFT LIMITED", html);
         Assert.DoesNotContain("79541265", html);
         Assert.DoesNotContain("GLENEALY TOWER", html);
+        Assert.DoesNotContain("Chapter 1", html);
+        Assert.DoesNotContain("第一章", html);
     }
 
     [TestMethod]
@@ -111,6 +113,7 @@ public class CultureControllerTests : TestBase
         Assert.DoesNotContain("91320594MAEKJK0L03", html);
         Assert.DoesNotContain("陈柏楠", html);
         Assert.DoesNotContain("18826467886", html);
+        Assert.DoesNotContain("Chapter 1", html);
     }
 
     [TestMethod]
