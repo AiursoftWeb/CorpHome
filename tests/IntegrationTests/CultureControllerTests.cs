@@ -64,7 +64,7 @@ public class CultureControllerTests : TestBase
         response.EnsureSuccessStatusCode();
         var html = WebUtility.HtmlDecode(await response.Content.ReadAsStringAsync());
 
-        Assert.Contains("Aiursoft Corporation", html);
+        Assert.Contains("AIURSOFT LIMITED", html);
         Assert.DoesNotContain("苏州艾软科技有限公司", html);
     }
 
