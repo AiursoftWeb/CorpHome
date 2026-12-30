@@ -101,6 +101,8 @@ public class HomeControllerTests : TestBase
         Assert.DoesNotContain("2.54 GB", html);
         Assert.DoesNotContain("float-in", html);
         Assert.Contains("https://www.anduinos.com/pro", html);
+        Assert.Contains("https://www.anduinos.com/pro/offline-update-package", html);
+        Assert.DoesNotContain("https://www.anduinos.com/offline-updates", html);
         Assert.Contains("https://licenses.anduinos.com/Buy", html);
         Assert.Contains("LUKS2", html);
         Assert.Contains("AOS_RECOVERY", html);
@@ -116,6 +118,8 @@ public class HomeControllerTests : TestBase
 
         var html = WebUtility.HtmlDecode(await response.Content.ReadAsStringAsync());
         Assert.Contains("Our Story", html);
+        Assert.Contains("In 2024, we launched AnduinOS", html);
+        Assert.DoesNotContain("In 2025, we launched AnduinOS", html);
         Assert.Contains("Values & Craft", html);
         Assert.Contains("Corporate Information", html);
         Assert.DoesNotContain("Chapter 1", html);
@@ -125,5 +129,46 @@ public class HomeControllerTests : TestBase
         Assert.Contains("https://apkg.aiursoft.com", html);
         Assert.DoesNotContain("https://employee.aiursoft.com", html);
         Assert.DoesNotContain("https://kanban.aiursoft.com", html);
+    }
+
+    [TestMethod]
+    public async Task GetKnowUsAndContactFullyLocalizedInChinese()
+    {
+        using var knowUsReq = new HttpRequestMessage(HttpMethod.Get, "/know-us");
+        knowUsReq.Headers.Add("Cookie", ".AspNetCore.Culture=c=zh-CN|uic=zh-CN");
+        var knowUsResp = await Http.SendAsync(knowUsReq);
+        knowUsResp.EnsureSuccessStatusCode();
+        var knowUsHtml = WebUtility.HtmlDecode(await knowUsResp.Content.ReadAsStringAsync());
+        Assert.Contains("我们的故事", knowUsHtml);
+        Assert.Contains("2024 年，我们发布了 AnduinOS", knowUsHtml);
+        Assert.Contains("公司信息", knowUsHtml);
+        Assert.Contains("开源项目", knowUsHtml);
+
+        using var contactReq = new HttpRequestMessage(HttpMethod.Get, "/contact");
+        contactReq.Headers.Add("Cookie", ".AspNetCore.Culture=c=zh-CN|uic=zh-CN");
+        var contactResp = await Http.SendAsync(contactReq);
+        contactResp.EnsureSuccessStatusCode();
+        var contactHtml = WebUtility.HtmlDecode(await contactResp.Content.ReadAsStringAsync());
+        Assert.Contains("中国大陆支持人民币对公结算并开具增值税发票（苏州艾软科技有限公司）。", contactHtml);
+        Assert.Contains("采用隐私优先的反垃圾验证，无需拼图验证码。", contactHtml);
+    }
+
+    [TestMethod]
+    public async Task GetSubstratumUsesConsistentCurrencyAndAccuratePlans()
+    {
+        using var zhReq = new HttpRequestMessage(HttpMethod.Get, "/Home/Substratum");
+        zhReq.Headers.Add("Cookie", ".AspNetCore.Culture=c=zh-CN|uic=zh-CN");
+        var zhResp = await Http.SendAsync(zhReq);
+        zhResp.EnsureSuccessStatusCode();
+        var zhHtml = WebUtility.HtmlDecode(await zhResp.Content.ReadAsStringAsync());
+        Assert.Contains("¥15", zhHtml);
+        Assert.Contains("¥23", zhHtml);
+        Assert.Contains("¥39", zhHtml);
+        Assert.DoesNotContain("$2.49", zhHtml);
+        Assert.DoesNotContain("$3.99", zhHtml);
+        Assert.DoesNotContain("$6.49", zhHtml);
+        Assert.Contains("包含 Core 版的全部功能", zhHtml);
+        Assert.DoesNotContain("Includes everything in Starter", zhHtml);
+        Assert.Contains("GitLab, Ollama 网关", zhHtml);
     }
 }

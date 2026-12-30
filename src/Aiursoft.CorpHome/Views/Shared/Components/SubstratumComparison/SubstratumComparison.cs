@@ -4,5 +4,5 @@ namespace Aiursoft.CorpHome.Views.Shared.Components.SubstratumComparison;
 
 public class SubstratumComparison : ViewComponent
 {
-    public IViewComponentResult Invoke() => View();
+    public IViewComponentResult Invoke() => View(SubstratumPricing.SubstratumPricing.GetPricingForCurrentCulture());
 }

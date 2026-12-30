@@ -1,3 +1,4 @@
+@model Aiursoft.CorpHome.Views.Shared.Components.SubstratumPricing.SubstratumPricingViewModel
 <section class="py-6 bg-light">
     <div class="container">
 
@@ -21,15 +22,15 @@
                         <th class="text-start" style="min-width: 220px;">@Localizer["Service / Feature"]</th>
                         <th>
                             <div class="fw-bold">@Localizer["Core"]</div>
-                            <div class="fw-normal small text-gray-300">$2.49 / @Localizer["user"] / @Localizer["mo"]</div>
+                            <div class="fw-normal small text-gray-300">@Model.PriceStarter / @Localizer["mo"]</div>
                         </th>
                         <th>
                             <div class="fw-bold">@Localizer["Startup"]</div>
-                            <div class="fw-normal small text-gray-300">$3.99 / @Localizer["user"] / @Localizer["mo"]</div>
+                            <div class="fw-normal small text-gray-300">@Model.PriceStartup / @Localizer["user"] / @Localizer["mo"]</div>
                         </th>
                         <th>
                             <div class="fw-bold">@Localizer["Enterprise"]</div>
-                            <div class="fw-normal small text-gray-300">$6.49 / @Localizer["user"] / @Localizer["mo"]</div>
+                            <div class="fw-normal small text-gray-300">@Model.PriceCustom / @Localizer["user"] / @Localizer["mo"]</div>
                         </th>
                     </tr>
                 </thead>
