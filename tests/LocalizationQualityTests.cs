@@ -15,6 +15,7 @@ public class LocalizationQualityTests
     private static readonly Regex KanaRegex = new(@"[\u3040-\u30ff]", RegexOptions.Compiled);
     private static readonly Regex HangulRegex = new(@"[\uac00-\ud7af\u1100-\u11ff\u3130-\u318f]", RegexOptions.Compiled);
     private static readonly Regex CjkRegex = new(@"[\u4e00-\u9fff]", RegexOptions.Compiled);
+    private static readonly Regex CjkRunRegex = new(@"[\u4e00-\u9fff]+", RegexOptions.Compiled);
     private static readonly Regex CyrillicRegex = new(@"[\u0400-\u04ff]", RegexOptions.Compiled);
     private static readonly Regex ArabicRegex = new(@"[\u0600-\u06ff]", RegexOptions.Compiled);
     private static readonly Regex ThaiRegex = new(@"[\u0e00-\u0e7f]", RegexOptions.Compiled);
@@ -221,10 +222,12 @@ public class LocalizationQualityTests
         {
             foreach (var (key, value) in entries)
             {
+                var valueWithoutSourceCjk = StripSourceCjkRuns(value, key);
+
                 if (!culture.StartsWith("zh", StringComparison.OrdinalIgnoreCase)
                     && !culture.Equals("ja-JP", StringComparison.OrdinalIgnoreCase)
                     && !culture.Equals("ko-KR", StringComparison.OrdinalIgnoreCase)
-                    && CjkRegex.IsMatch(value))
+                    && CjkRegex.IsMatch(valueWithoutSourceCjk))
                 {
                     errors.Add($"{relativePath} [{culture}]: CJK leak in '{key}' => '{value}'");
                 }
@@ -268,13 +271,13 @@ public class LocalizationQualityTests
 
                 if ((culture.Equals("zh-TW", StringComparison.OrdinalIgnoreCase)
                      || culture.Equals("zh-HK", StringComparison.OrdinalIgnoreCase))
-                    && SimplifiedOnlyForTcRegex.IsMatch(value))
+                    && SimplifiedOnlyForTcRegex.IsMatch(valueWithoutSourceCjk))
                 {
                     errors.Add($"{relativePath} [{culture}]: Simplified Chinese character in '{key}' => '{value}'");
                 }
 
                 if (culture.Equals("ja-JP", StringComparison.OrdinalIgnoreCase)
-                    && SimplifiedOnlyForJaRegex.IsMatch(value))
+                    && SimplifiedOnlyForJaRegex.IsMatch(valueWithoutSourceCjk))
                 {
                     errors.Add($"{relativePath} [{culture}]: Simplified Chinese character in Japanese '{key}' => '{value}'");
                 }
@@ -341,6 +344,47 @@ public class LocalizationQualityTests
         }
 
         Assert.IsEmpty(errors, "Forbidden translation patterns found:\n" + string.Join("\n", errors.Take(30)));
+    }
+
+    [TestMethod]
+    public void StripSourceCjkRunsExemptsVerbatimSourceCjkButRetainsLeakedCjk()
+    {
+        const string sourceKey = "Operated by Aiursoft (上海艾尔软件开发有限公司).";
+
+        var validEnTranslation = StripSourceCjkRuns("Operated by Aiursoft (上海艾尔软件开发有限公司).", sourceKey);
+        Assert.IsFalse(CjkRegex.IsMatch(validEnTranslation));
+
+        var validTcTranslation = StripSourceCjkRuns("由 Aiursoft（上海艾尔软件开发有限公司）營運。", sourceKey);
+        Assert.IsFalse(SimplifiedOnlyForTcRegex.IsMatch(validTcTranslation));
+
+        var validJaTranslation = StripSourceCjkRuns("Aiursoft（上海艾尔软件开发有限公司）が運営しています。", sourceKey);
+        Assert.IsFalse(SimplifiedOnlyForJaRegex.IsMatch(validJaTranslation));
+
+        var leakedEnTranslation = StripSourceCjkRuns("Operated by Aiursoft (上海艾尔软件开发有限公司) 欢迎访问.", sourceKey);
+        Assert.IsTrue(CjkRegex.IsMatch(leakedEnTranslation));
+
+        var leakedTcTranslation = StripSourceCjkRuns("由 Aiursoft（上海艾尔软件开发有限公司）软件运营。", sourceKey);
+        Assert.IsTrue(SimplifiedOnlyForTcRegex.IsMatch(leakedTcTranslation));
+
+        var leakedJaTranslation = StripSourceCjkRuns("Aiursoft（上海艾尔软件开发有限公司）の软件開発。", sourceKey);
+        Assert.IsTrue(SimplifiedOnlyForJaRegex.IsMatch(leakedJaTranslation));
+    }
+
+    private static string StripSourceCjkRuns(string value, string key)
+    {
+        var matches = CjkRunRegex.Matches(key);
+        if (matches.Count == 0)
+        {
+            return value;
+        }
+
+        var result = value;
+        foreach (var run in matches.Select(m => m.Value).Distinct(StringComparer.Ordinal).OrderByDescending(s => s.Length))
+        {
+            result = result.Replace(run, string.Empty, StringComparison.Ordinal);
+        }
+
+        return result;
     }
 
     private static int CountOccurrences(string source, string value)
