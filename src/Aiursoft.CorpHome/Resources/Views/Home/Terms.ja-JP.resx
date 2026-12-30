@@ -105,7 +105,7 @@
   <data name="Enterprise services do not automatically extend an operating-system release&apos;s published security-update lifecycle. AnduinOS 2.0 standard support ends in April 2031. Your service agreement specifies included systems, supported devices, management integrations, maintenance responsibilities, and service duration." xml:space="preserve">
     <value>エンタープライズサービスによって、オペレーティングシステムの各リリースで公表されているセキュリティ更新の提供期間が自動的に延長されることはありません。AnduinOS 2.0の標準サポートは2031年4月に終了します。サービス契約には、対象システム、サポート対象デバイス、管理統合、メンテナンスの責任範囲、およびサービス期間が明記されます。</value>
   </data>
-  <data name="For On-Premise plans requiring a One-Time Setup Fee, this fee covers the manual labor of our architects (e.g., network configuration, Docker deployment, Yubikey integration). Setup fees are strictly non-refundable once the deployment and configuration process has commenced." xml:space="preserve">
+  <data name="For On-Premises plans requiring a One-Time Setup Fee, this fee covers the manual labor of our architects (e.g., network configuration, Docker deployment, Yubikey integration). Setup fees are strictly non-refundable once the deployment and configuration process has commenced." xml:space="preserve">
     <value>オンプレミスプランで一時的なセットアップ手数料が必要な場合、この手数料は当社のアーキテクトによる手作業（例：ネットワーク構成、Dockerデプロイ、Yubikey統合）をカバーします。セットアップ手数料は、デプロイおよび構成プロセスが開始されると、いかなる場合でも返金不可です。</value>
   </data>
   <data name="For enterprise subscription plans, we do not provide pro-rated refunds or credits for partial billing periods, or for user accounts that were provisioned but remained inactive, except as required by applicable law or stated in your service agreement." xml:space="preserve">
@@ -147,13 +147,13 @@
   <data name="No Pro-Rated Refunds:" xml:space="preserve">
     <value>日割り返金なし：</value>
   </data>
-  <data name="On-Premise Plans (e.g., Startup, Custom Enterprise):" xml:space="preserve">
+  <data name="On-Premises Plans (e.g., Startup, Custom Enterprise):" xml:space="preserve">
     <value>オンプレミスプラン (例: Startup、カスタムエンタープライズ):</value>
   </data>
   <data name="One-Time Setup Fees:" xml:space="preserve">
     <value>一時設定手数料：</value>
   </data>
-  <data name="One-time purchases (such as AnduinOS 2 Pro) do not automatically renew. Recurring enterprise subscriptions renew only according to the billing cycle and renewal terms specified in your service agreement or applicable checkout terms, unless cancelled prior to the renewal date." xml:space="preserve">
+  <data name="One-time purchases (such as AnduinOS 2 Pro) do not automatically renew. Recurring enterprise subscriptions renew only according to the billing cycle and renewal terms specified in your service agreement or applicable checkout terms, unless canceled prior to the renewal date." xml:space="preserve">
     <value>買い切り製品（AnduinOS 2 Pro など）は自動更新されません。継続型の法人向けサブスクリプションは、更新日前に解約されない限り、サービス契約または適用される決済条件に定められた請求サイクルおよび更新条件に従ってのみ更新されます。</value>
   </data>
   <data name="Payment Processing:" xml:space="preserve">

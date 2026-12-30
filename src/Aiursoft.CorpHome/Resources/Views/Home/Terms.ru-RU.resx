@@ -105,7 +105,7 @@
   <data name="Enterprise services do not automatically extend an operating-system release&apos;s published security-update lifecycle. AnduinOS 2.0 standard support ends in April 2031. Your service agreement specifies included systems, supported devices, management integrations, maintenance responsibilities, and service duration." xml:space="preserve">
     <value>Корпоративные услуги не продлевают автоматически опубликованный срок предоставления обновлений безопасности для выпуска операционной системы. Стандартная поддержка AnduinOS 2.0 заканчивается в апреле 2031 года. В вашем соглашении об обслуживании указаны включённые в него системы, поддерживаемые устройства, интеграции с системами управления, обязанности по обслуживанию и срок предоставления услуг.</value>
   </data>
-  <data name="For On-Premise plans requiring a One-Time Setup Fee, this fee covers the manual labor of our architects (e.g., network configuration, Docker deployment, Yubikey integration). Setup fees are strictly non-refundable once the deployment and configuration process has commenced." xml:space="preserve">
+  <data name="For On-Premises plans requiring a One-Time Setup Fee, this fee covers the manual labor of our architects (e.g., network configuration, Docker deployment, Yubikey integration). Setup fees are strictly non-refundable once the deployment and configuration process has commenced." xml:space="preserve">
     <value>Для планов локальной установки, требующих единовременную плату за настройку, данная плата покрывает ручную работу наших архитекторов (например, настройка сети, развертывание Docker, интеграция Yubikey). Плата за настройку строго не подлежит возврату после начала процесса развертывания и настройки.</value>
   </data>
   <data name="For enterprise subscription plans, we do not provide pro-rated refunds or credits for partial billing periods, or for user accounts that were provisioned but remained inactive, except as required by applicable law or stated in your service agreement." xml:space="preserve">
@@ -147,13 +147,13 @@
   <data name="No Pro-Rated Refunds:" xml:space="preserve">
     <value>Нет пропорциональных возвратов средств:</value>
   </data>
-  <data name="On-Premise Plans (e.g., Startup, Custom Enterprise):" xml:space="preserve">
+  <data name="On-Premises Plans (e.g., Startup, Custom Enterprise):" xml:space="preserve">
     <value>Планы локальной установки (например, Стартап, Пользовательская корпоративная):</value>
   </data>
   <data name="One-Time Setup Fees:" xml:space="preserve">
     <value>Единовременные расходы на настройку:</value>
   </data>
-  <data name="One-time purchases (such as AnduinOS 2 Pro) do not automatically renew. Recurring enterprise subscriptions renew only according to the billing cycle and renewal terms specified in your service agreement or applicable checkout terms, unless cancelled prior to the renewal date." xml:space="preserve">
+  <data name="One-time purchases (such as AnduinOS 2 Pro) do not automatically renew. Recurring enterprise subscriptions renew only according to the billing cycle and renewal terms specified in your service agreement or applicable checkout terms, unless canceled prior to the renewal date." xml:space="preserve">
     <value>Разовые покупки (такие как AnduinOS 2 Pro) не продлеваются автоматически. Регулярные корпоративные подписки продлеваются только в соответствии с расчетным периодом и условиями продления, указанными в вашем договоре об оказании услуг или применимых условиях оформления заказа, если они не отменены до даты продления.</value>
   </data>
   <data name="Payment Processing:" xml:space="preserve">
