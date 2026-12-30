@@ -142,7 +142,7 @@ public class SettingsMap
             Name = Localizer["Project Name"],
             Description = Localizer["The name of the project displayed in the frontend."],
             Type = SettingType.Text,
-            DefaultValue = "Aiursoft Corporation"
+            DefaultValue = "AIURSOFT LIMITED"
         },
         new GlobalSettingDefinition
         {
@@ -150,7 +150,7 @@ public class SettingsMap
             Name = Localizer["Brand Name"],
             Description = Localizer["The brand name displayed in the footer."],
             Type = SettingType.Text,
-            DefaultValue = "Aiursoft Corporation"
+            DefaultValue = "AIURSOFT LIMITED"
         },
         new GlobalSettingDefinition
         {
