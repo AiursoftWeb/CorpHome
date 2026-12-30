@@ -105,7 +105,7 @@
   <data name="Enterprise services do not automatically extend an operating-system release&apos;s published security-update lifecycle. AnduinOS 2.0 standard support ends in April 2031. Your service agreement specifies included systems, supported devices, management integrations, maintenance responsibilities, and service duration." xml:space="preserve">
     <value>एंटरप्राइज़ सेवाएँ किसी ऑपरेटिंग सिस्टम रिलीज़ की प्रकाशित सुरक्षा अपडेट अवधि को अपने-आप नहीं बढ़ाती हैं। AnduinOS 2.0 के लिए मानक समर्थन अप्रैल 2031 में समाप्त होगा। आपके सेवा समझौते में शामिल सिस्टम, समर्थित डिवाइस, प्रबंधन एकीकरण, रखरखाव की ज़िम्मेदारियाँ और सेवा की अवधि निर्दिष्ट हैं।</value>
   </data>
-  <data name="For On-Premise plans requiring a One-Time Setup Fee, this fee covers the manual labor of our architects (e.g., network configuration, Docker deployment, Yubikey integration). Setup fees are strictly non-refundable once the deployment and configuration process has commenced." xml:space="preserve">
+  <data name="For On-Premises plans requiring a One-Time Setup Fee, this fee covers the manual labor of our architects (e.g., network configuration, Docker deployment, Yubikey integration). Setup fees are strictly non-refundable once the deployment and configuration process has commenced." xml:space="preserve">
     <value>उन On-Premise योजनाओं के लिए जिनमें एकमुश्त सेटअप शुल्क (One-Time Setup Fee) आवश्यक है, यह शुल्क हमारे आर्किटेक्ट्स के मैनुअल कार्य (जैसे नेटवर्क कॉन्फ़िगरेशन, Docker डिप्लॉयमेंट, Yubikey एकीकरण) को कवर करता है। डिप्लॉयमेंट और कॉन्फ़िगरेशन प्रक्रिया शुरू होने के बाद सेटअप शुल्क सख्ती से गैर-वापसी योग्य होते हैं।</value>
   </data>
   <data name="For enterprise subscription plans, we do not provide pro-rated refunds or credits for partial billing periods, or for user accounts that were provisioned but remained inactive, except as required by applicable law or stated in your service agreement." xml:space="preserve">
@@ -147,13 +147,13 @@
   <data name="No Pro-Rated Refunds:" xml:space="preserve">
     <value>कोई अनुपातिक वापसी नहीं:</value>
   </data>
-  <data name="On-Premise Plans (e.g., Startup, Custom Enterprise):" xml:space="preserve">
+  <data name="On-Premises Plans (e.g., Startup, Custom Enterprise):" xml:space="preserve">
     <value>ऑन-प्रीमिस योजनाएँ (उदाहरण के लिए, स्टार्टअप, कस्टम एंटरप्राइज़):</value>
   </data>
   <data name="One-Time Setup Fees:" xml:space="preserve">
     <value>एक बार सेटअप शुल्क:</value>
   </data>
-  <data name="One-time purchases (such as AnduinOS 2 Pro) do not automatically renew. Recurring enterprise subscriptions renew only according to the billing cycle and renewal terms specified in your service agreement or applicable checkout terms, unless cancelled prior to the renewal date." xml:space="preserve">
+  <data name="One-time purchases (such as AnduinOS 2 Pro) do not automatically renew. Recurring enterprise subscriptions renew only according to the billing cycle and renewal terms specified in your service agreement or applicable checkout terms, unless canceled prior to the renewal date." xml:space="preserve">
     <value>एकमुश्त खरीदारी (जैसे AnduinOS 2 Pro) स्वतः नवीनीकृत नहीं होती। आवर्ती एंटरप्राइज़ सदस्यताएँ केवल आपके सेवा अनुबंध या लागू चेकआउट शर्तों में निर्दिष्ट बिलिंग चक्र और नवीनीकरण शर्तों के अनुसार ही नवीनीकृत होती हैं, जब तक कि नवीनीकरण तिथि से पहले उन्हें रद्द न किया जाए।</value>
   </data>
   <data name="Payment Processing:" xml:space="preserve">
