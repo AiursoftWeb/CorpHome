@@ -30,11 +30,20 @@
   <data name="First Name" xml:space="preserve">
     <value>Ім&apos;я</value>
   </data>
+  <data name="How can we help?" xml:space="preserve">
+    <value>Чим ми можемо допомогти?</value>
+  </data>
   <data name="How do you consume open source?" xml:space="preserve">
     <value>Як ви використовуєте відкритий код?</value>
   </data>
   <data name="I agree to receive information about Aiursoft&apos;s products and services." xml:space="preserve">
     <value>Я погоджуюся отримувати інформацію про продукти та послуги Aiursoft.</value>
+  </data>
+  <data name="I agree to receive product updates and news from Aiursoft (optional)." xml:space="preserve">
+    <value>Я погоджуюся отримувати оновлення продуктів та новини від Aiursoft (необов&apos;язково).</value>
+  </data>
+  <data name="Inquiry Topic" xml:space="preserve">
+    <value>Тема запиту</value>
   </data>
   <data name="Job Title" xml:space="preserve">
     <value>Посада</value>
@@ -62,6 +71,9 @@
   </data>
   <data name="What services do you provide?" xml:space="preserve">
     <value>Які послуги ви надаєте?</value>
+  </data>
+  <data name="Work Email" xml:space="preserve">
+    <value>Робоча електронна пошта</value>
   </data>
 
 </root>

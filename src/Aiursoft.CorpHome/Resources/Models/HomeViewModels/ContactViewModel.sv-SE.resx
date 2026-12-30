@@ -30,11 +30,20 @@
   <data name="First Name" xml:space="preserve">
     <value>Förnamn</value>
   </data>
+  <data name="How can we help?" xml:space="preserve">
+    <value>Hur kan vi hjälpa?</value>
+  </data>
   <data name="How do you consume open source?" xml:space="preserve">
     <value>Hur använder du öppen källkod?</value>
   </data>
   <data name="I agree to receive information about Aiursoft&apos;s products and services." xml:space="preserve">
     <value>Jag godkänner att få information om Aiursofts produkter och tjänster.</value>
+  </data>
+  <data name="I agree to receive product updates and news from Aiursoft (optional)." xml:space="preserve">
+    <value>Jag godkänner att ta emot produktuppdateringar och nyheter från Aiursoft (valfritt).</value>
+  </data>
+  <data name="Inquiry Topic" xml:space="preserve">
+    <value>Frågeämne</value>
   </data>
   <data name="Job Title" xml:space="preserve">
     <value>Yrkesbenämning</value>
@@ -62,6 +71,9 @@
   </data>
   <data name="What services do you provide?" xml:space="preserve">
     <value>Vilka tjänster erbjuder ni?</value>
+  </data>
+  <data name="Work Email" xml:space="preserve">
+    <value>Arbets e-post</value>
   </data>
 
 </root>

@@ -42,14 +42,32 @@
   <data name="AnduinOS is a custom Ubuntu-based Linux distribution that offers a familiar and easy-to-use experience for anyone moving to Linux." xml:space="preserve">
     <value>AnduinOS คือการแจกจ่าย Linux แบบกำหนดเองที่อิงตาม Ubuntu ซึ่งมอบประสบการณ์ที่คุ้นเคยและใช้งานง่ายสำหรับทุกคนที่เปลี่ยนมาใช้ Linux</value>
   </data>
+  <data name="Announcements, product updates, and stories from the team." xml:space="preserve">
+    <value>ประกาศ อัปเดตผลิตภัณฑ์ และเรื่องราวจากทีม</value>
+  </data>
   <data name="Apkg" xml:space="preserve">
     <value>Apkg</value>
+  </data>
+  <data name="Browse all open-source projects on GitHub" xml:space="preserve">
+    <value>ดูโปรเจกต์โอเพนซอร์สทั้งหมดบน GitHub</value>
+  </data>
+  <data name="Case Study: ChopInsight" xml:space="preserve">
+    <value>กรณีศึกษา: ChopInsight</value>
+  </data>
+  <data name="Case Study: Egret" xml:space="preserve">
+    <value>กรณีศึกษา: Egret</value>
   </data>
   <data name="Community" xml:space="preserve">
     <value>ชุมชน</value>
   </data>
   <data name="Company" xml:space="preserve">
     <value>บริษัท</value>
+  </data>
+  <data name="Contact" xml:space="preserve">
+    <value>ติดต่อเรา</value>
+  </data>
+  <data name="Declarative APT repository platform for signed internal mirrors and .apkg packages." xml:space="preserve">
+    <value>แพลตฟอร์มคลัง APT แบบประกาศสำหรับมิเรอร์ภายในที่มีลายเซ็นและแพ็กเกจ .apkg</value>
   </data>
   <data name="Declarative APT repository platform. Ship Debian packages, mirror upstream archives, and publish .apkg bundles — fully on-premise." xml:space="preserve">
     <value>แพลตฟอร์มเก็บคลัง APT แบบ Declarative จัดจำหน่ายแพ็กเกจ Debian ทำการ Mirror คลังต้นทาง และเผยแพร่ .apkg bundles — แบบ On-premise เต็มรูปแบบ</value>
@@ -72,6 +90,9 @@
   <data name="GitHub" xml:space="preserve">
     <value>GitHub</value>
   </data>
+  <data name="How ChopInsight built an AI-ready private research platform." xml:space="preserve">
+    <value>ChopInsight สร้างแพลตฟอร์มวิจัยส่วนตัวที่พร้อมสำหรับ AI ได้อย่างไร</value>
+  </data>
   <data name="Join our partner ecosystem." xml:space="preserve">
     <value>เข้าร่วมระบบพันธมิตรของเรา</value>
   </data>
@@ -87,11 +108,29 @@
   <data name="Ollama Gateway" xml:space="preserve">
     <value>Ollama Gateway</value>
   </data>
+  <data name="Open Source" xml:space="preserve">
+    <value>โอเพนซอร์ส</value>
+  </data>
+  <data name="Open-source .NET enterprise web application framework." xml:space="preserve">
+    <value>เฟรมเวิร์กเว็บแอปพลิเคชันองค์กรแบบโอเพนซอร์สบน .NET</value>
+  </data>
+  <data name="Our story, engineering principles, and corporate information." xml:space="preserve">
+    <value>เรื่องราวของเรา หลักการด้านวิศวกรรม และข้อมูลองค์กร</value>
+  </data>
   <data name="Partners" xml:space="preserve">
     <value>พาร์ทเนอร์</value>
   </data>
+  <data name="Private enterprise AI gateway with API authentication and request auditing." xml:space="preserve">
+    <value>เกตเวย์ AI สำหรับองค์กรแบบส่วนตัว พร้อมการรับรองความถูกต้องของ API และการตรวจสอบคำขอ</value>
+  </data>
   <data name="Products" xml:space="preserve">
     <value>ผลิตภัณฑ์</value>
+  </data>
+  <data name="Self-hosted enterprise infrastructure deployed at scale." xml:space="preserve">
+    <value>โครงสร้างพื้นฐานองค์กรแบบโฮสต์เองที่ติดตั้งในระดับขนาดใหญ่</value>
+  </data>
+  <data name="Self-hosted, real-time server and fleet monitoring dashboard." xml:space="preserve">
+    <value>แดชบอร์ดตรวจสอบสถานะเซิร์ฟเวอร์และกลุ่มอุปกรณ์แบบเรียลไทม์ที่โฮสต์เอง</value>
   </data>
   <data name="Solutions" xml:space="preserve">
     <value>โซลูชัน</value>
@@ -113,6 +152,9 @@
   </data>
   <data name="Template" xml:space="preserve">
     <value>เทมเพลต</value>
+  </data>
+  <data name="Toggle navigation" xml:space="preserve">
+    <value>สลับการนำทาง</value>
   </data>
   <data name="Try the dashboard" xml:space="preserve">
     <value>ลองใช้แดชบอร์ด</value>

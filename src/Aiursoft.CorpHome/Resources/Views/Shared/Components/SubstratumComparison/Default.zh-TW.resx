@@ -108,9 +108,6 @@
   <data name="HR &amp; Org Portal" xml:space="preserve">
     <value>人資與組織入口網站</value>
   </data>
-  <data name="Source" xml:space="preserve">
-    <value>原始碼</value>
-  </data>
   <data name="Hardware key enforcement" xml:space="preserve">
     <value>硬體金鑰強制執行</value>
   </data>
@@ -221,6 +218,9 @@
   </data>
   <data name="Single-site on-premise" xml:space="preserve">
     <value>單點本地部署</value>
+  </data>
+  <data name="Source" xml:space="preserve">
+    <value>原始碼</value>
   </data>
   <data name="Source Control &amp; CI/CD" xml:space="preserve">
     <value>版本控制與持續整合/持續部署</value>

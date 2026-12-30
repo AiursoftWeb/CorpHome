@@ -87,6 +87,9 @@
   <data name="Includes Collaboration + Email + Identity Gateway" xml:space="preserve">
     <value>Включает совместную работу, электронную почту и шлюз идентификации</value>
   </data>
+  <data name="Includes everything in Core" xml:space="preserve">
+    <value>Включает всё из тарифа Core</value>
+  </data>
   <data name="Includes everything in Starter" xml:space="preserve">
     <value>Включает всё, что есть в Starter</value>
   </data>
@@ -111,11 +114,11 @@
   <data name="Max 1000 accounts" xml:space="preserve">
     <value>Макс. 1000 аккаунтов</value>
   </data>
-  <data name="On-premises AnduinOS Apkg" xml:space="preserve">
-    <value>Локальная установка AnduinOS Apkg</value>
-  </data>
   <data name="On-premise offline deployment" xml:space="preserve">
     <value>Локальное автономное развертывание</value>
+  </data>
+  <data name="On-premises AnduinOS Apkg" xml:space="preserve">
+    <value>Локальная установка AnduinOS Apkg</value>
   </data>
   <data name="One-time Setup Fee" xml:space="preserve">
     <value>Разовый платеж за настройку</value>
@@ -138,6 +141,9 @@
   <data name="Strengthen your business with flexible open-source projects run by Aiursoft." xml:space="preserve">
     <value>Укрепите свой бизнес с помощью гибких проектов с открытым исходным кодом, которые работают на базе Aiursoft.</value>
   </data>
+  <data name="Tailored to your business needs" xml:space="preserve">
+    <value>адаптировано под нужды вашего бизнеса</value>
+  </data>
   <data name="Talk to an Architect" xml:space="preserve">
     <value>Поговорите с архитектором</value>
   </data>
@@ -147,11 +153,5 @@
   <data name="Zero Trust YubiKey Auth" xml:space="preserve">
     <value>Аутентификация по YubiKey с моделью Zero Trust</value>
   </data>
-  <data name="Tailored to your business needs" xml:space="preserve">
-    <value>адаптировано под нужды вашего бизнеса</value>
-  </data>
 
-  <data name="Includes everything in Core" xml:space="preserve">
-    <value>Включает всё из тарифа Core</value>
-  </data>
 </root>

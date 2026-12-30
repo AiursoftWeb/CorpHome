@@ -87,6 +87,9 @@
   <data name="Includes Collaboration + Email + Identity Gateway" xml:space="preserve">
     <value>협업 + 이메일 + 신원 게이트웨이 포함</value>
   </data>
+  <data name="Includes everything in Core" xml:space="preserve">
+    <value>Core의 모든 기능 포함</value>
+  </data>
   <data name="Includes everything in Starter" xml:space="preserve">
     <value>스타터 버전의 모든 기능이 포함됨</value>
   </data>
@@ -111,11 +114,11 @@
   <data name="Max 1000 accounts" xml:space="preserve">
     <value>최대 1000 계정</value>
   </data>
-  <data name="On-premises AnduinOS Apkg" xml:space="preserve">
-    <value>온프레미스 AnduinOS Apkg</value>
-  </data>
   <data name="On-premise offline deployment" xml:space="preserve">
     <value>온프레미스 오프라인 배포</value>
+  </data>
+  <data name="On-premises AnduinOS Apkg" xml:space="preserve">
+    <value>온프레미스 AnduinOS Apkg</value>
   </data>
   <data name="One-time Setup Fee" xml:space="preserve">
     <value>일회성 설정 비용</value>
@@ -138,6 +141,9 @@
   <data name="Strengthen your business with flexible open-source projects run by Aiursoft." xml:space="preserve">
     <value>유연한 오픈 소스 프로젝트를 통해 비즈니스를 강화하세요. Aiursoft 가 운영합니다.</value>
   </data>
+  <data name="Tailored to your business needs" xml:space="preserve">
+    <value>비즈니스 요구에 맞춤화된</value>
+  </data>
   <data name="Talk to an Architect" xml:space="preserve">
     <value>아키텍트와 상담하기</value>
   </data>
@@ -147,11 +153,5 @@
   <data name="Zero Trust YubiKey Auth" xml:space="preserve">
     <value>제로 트러스트 YubiKey 인증</value>
   </data>
-  <data name="Tailored to your business needs" xml:space="preserve">
-    <value>비즈니스 요구에 맞춤화된</value>
-  </data>
 
-  <data name="Includes everything in Core" xml:space="preserve">
-    <value>Core의 모든 기능 포함</value>
-  </data>
 </root>

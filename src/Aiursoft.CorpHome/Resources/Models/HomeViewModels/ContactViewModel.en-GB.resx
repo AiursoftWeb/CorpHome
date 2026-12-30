@@ -30,11 +30,20 @@
   <data name="First Name" xml:space="preserve">
     <value>First Name</value>
   </data>
+  <data name="How can we help?" xml:space="preserve">
+    <value>How can we help?</value>
+  </data>
   <data name="How do you consume open source?" xml:space="preserve">
     <value>How do you use open source?</value>
   </data>
   <data name="I agree to receive information about Aiursoft&apos;s products and services." xml:space="preserve">
     <value>I agree to receive information about Aiursoft&apos;s products and services.</value>
+  </data>
+  <data name="I agree to receive product updates and news from Aiursoft (optional)." xml:space="preserve">
+    <value>I agree to receive product updates and news from Aiursoft (optional).</value>
+  </data>
+  <data name="Inquiry Topic" xml:space="preserve">
+    <value>Enquiry Topic</value>
   </data>
   <data name="Job Title" xml:space="preserve">
     <value>Job Title</value>
@@ -62,6 +71,9 @@
   </data>
   <data name="What services do you provide?" xml:space="preserve">
     <value>What services do you provide?</value>
+  </data>
+  <data name="Work Email" xml:space="preserve">
+    <value>Work Email</value>
   </data>
 
 </root>

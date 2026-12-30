@@ -18,10 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="The link to the brand&apos;s home page." xml:space="preserve">
-    <value>ब्रांड के होम पेज का लिंक</value>
-  </data>
-  <data name="A dedicated CorpHome application key with create incident permission; email follow-up also requires query and mitigate permissions." xml:space="preserve">
+      <data name="A dedicated CorpHome application key with create incident permission; email follow-up also requires query and mitigate permissions." xml:space="preserve">
     <value>घटना बनाने की अनुमति वाली एक समर्पित CorpHome एप्लिकेशन कुंजी; ईमेल फ़ॉलो-अप के लिए क्वेरी और समाधान की अनुमतियाँ भी आवश्यक हैं।</value>
   </data>
   <data name="A dummy choice for testing." xml:space="preserve">
@@ -167,6 +164,9 @@
   </data>
   <data name="The company name displayed when the page language is Simplified Chinese. Leave empty to use the default brand name." xml:space="preserve">
     <value>जब पृष्ठ भाषा सरलीकृत चीनी हो तो प्रदर्शित होने वाला कंपनी का नाम। डिफ़ॉल्ट ब्रांड नाम का उपयोग करने के लिए इसे खाली छोड़ दें।</value>
+  </data>
+  <data name="The link to the brand&apos;s home page." xml:space="preserve">
+    <value>ब्रांड के होम पेज का लिंक</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
     <value>प्रोजेक्ट का लोगो नेवबार और फुटर में प्रदर्शित किया जाता है। jpg, png, svg समर्थित हैं।</value>

@@ -504,6 +504,9 @@
   <data name="Hands-on tutorials suitable for computer science interns." xml:space="preserve">
     <value>دروس تطبيقية مناسبة لمتدربي علوم الحاسوب.</value>
   </data>
+  <data name="Hardware-Key Authentication" xml:space="preserve">
+    <value>المصادقة بمفتاح الأجهزة</value>
+  </data>
   <data name="Hardware-Level Security" xml:space="preserve">
     <value>الأمان على مستوى الأجهزة</value>
   </data>
@@ -948,11 +951,11 @@
   <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
     <value>لا يحتاج مستخدمو المؤسسة إلى التسجيل بشكل متكرر.</value>
   </data>
-  <data name="Yubikey &amp; TOTP" xml:space="preserve">
-    <value>Yubikey &amp; TOTP</value>
-  </data>
   <data name="YubiKey for Every Client" xml:space="preserve">
     <value>يوبيكاي لجميع العملاء</value>
+  </data>
+  <data name="Yubikey &amp; TOTP" xml:space="preserve">
+    <value>Yubikey &amp; TOTP</value>
   </data>
   <data name="Zero Configuration" xml:space="preserve">
     <value>دون الحاجة إلى إعداد</value>
@@ -985,7 +988,4 @@
     <value>مع البنية التحتية المفتوحة المصدر.</value>
   </data>
 
-  <data name="Hardware-Key Authentication" xml:space="preserve">
-    <value>المصادقة بمفتاح الأجهزة</value>
-  </data>
 </root>

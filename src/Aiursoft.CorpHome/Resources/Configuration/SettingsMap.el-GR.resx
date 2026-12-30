@@ -18,10 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="The link to the brand&apos;s home page." xml:space="preserve">
-    <value>Ο σύνδεσμος προς την αρχική σελίδα της εταιρείας.</value>
-  </data>
-  <data name="A dedicated CorpHome application key with create incident permission; email follow-up also requires query and mitigate permissions." xml:space="preserve">
+      <data name="A dedicated CorpHome application key with create incident permission; email follow-up also requires query and mitigate permissions." xml:space="preserve">
     <value>Ένα αποκλειστικό κλειδί εφαρμογής του CorpHome με δικαίωμα δημιουργίας συμβάντων· η παρακολούθηση μέσω email απαιτεί επίσης δικαιώματα αναζήτησης και μετριασμού.</value>
   </data>
   <data name="A dummy choice for testing." xml:space="preserve">
@@ -167,6 +164,9 @@
   </data>
   <data name="The company name displayed when the page language is Simplified Chinese. Leave empty to use the default brand name." xml:space="preserve">
     <value>Το όνομα της εταιρείας που εμφανίζεται όταν η γλώσσα της σελίδας είναι Απλοποιημένα Κινέζικα. Αφήστε το κενό για να χρησιμοποιήσετε το προεπιλεγμένο όνομα μάρκας.</value>
+  </data>
+  <data name="The link to the brand&apos;s home page." xml:space="preserve">
+    <value>Ο σύνδεσμος προς την αρχική σελίδα της εταιρείας.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
     <value>Το λογότυπο του έργου που εμφανίζεται στη γραμμή πλοήγησης και στο υποσέλιδο. Υποστηρίζει jpg, png, svg.</value>

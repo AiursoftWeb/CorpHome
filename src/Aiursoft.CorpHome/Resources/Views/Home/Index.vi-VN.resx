@@ -504,6 +504,9 @@
   <data name="Hands-on tutorials suitable for computer science interns." xml:space="preserve">
     <value>Các bài hướng dẫn thực hành phù hợp với thực tập sinh ngành khoa học máy tính.</value>
   </data>
+  <data name="Hardware-Key Authentication" xml:space="preserve">
+    <value>Xác thực bằng khóa phần cứng</value>
+  </data>
   <data name="Hardware-Level Security" xml:space="preserve">
     <value>Bảo mật cấp phần cứng</value>
   </data>
@@ -948,11 +951,11 @@
   <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
     <value>Người dùng doanh nghiệp của bạn không cần đăng ký lặp lại.</value>
   </data>
-  <data name="Yubikey &amp; TOTP" xml:space="preserve">
-    <value>Yubikey &amp; TOTP</value>
-  </data>
   <data name="YubiKey for Every Client" xml:space="preserve">
     <value>YubiKey cho Mọi Khách Hàng</value>
+  </data>
+  <data name="Yubikey &amp; TOTP" xml:space="preserve">
+    <value>Yubikey &amp; TOTP</value>
   </data>
   <data name="Zero Configuration" xml:space="preserve">
     <value>Không cấu hình</value>
@@ -985,7 +988,4 @@
     <value>với Cơ sở hạ tầng Mã nguồn mở.</value>
   </data>
 
-  <data name="Hardware-Key Authentication" xml:space="preserve">
-    <value>Xác thực bằng khóa phần cứng</value>
-  </data>
 </root>
