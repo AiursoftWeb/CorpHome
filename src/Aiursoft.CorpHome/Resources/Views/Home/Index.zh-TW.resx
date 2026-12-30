@@ -99,9 +99,6 @@
   <data name="Aiursoft is dedicated to bringing the spirit of Open-source and free software to every enterprise and individual." xml:space="preserve">
     <value>Aiursoft 致力於將開源與自由軟體的精神帶給每一家企業與個人。</value>
   </data>
-  <data name="All Aiursoft servers are sourced from Voxihost. We help clients land on Voxihost infrastructure." xml:space="preserve">
-    <value>所有 Aiursoft 伺服器均來自 Voxihost。我們協助客戶部署於 Voxihost 基礎設施上。</value>
-  </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>所有依賴項都會自動註冊，並始終可透過建構函式注入使用。</value>
   </data>
@@ -900,15 +897,6 @@
   <data name="View on GitHub" xml:space="preserve">
     <value>在 GitHub 上查看</value>
   </data>
-  <data name="Voxihost" xml:space="preserve">
-    <value>Voxihost</value>
-  </data>
-  <data name="Voxihost Cloud Infrastructure" xml:space="preserve">
-    <value>Voxihost 雲端基礎設施</value>
-  </data>
-  <data name="Voxihost offers transparent, cost-effective cloud and generously sponsors Aiursoft&apos;s Open-source work." xml:space="preserve">
-    <value>Voxihost 提供透明、具成本效益的雲端服務，並慷慨資助 Aiursoft 的開源工作。</value>
-  </data>
   <data name="We Take the First Hit." xml:space="preserve">
     <value>我們承受第一波攻擊。</value>
   </data>
@@ -938,9 +926,6 @@
   </data>
   <data name="Win/Lin/Mac" xml:space="preserve">
     <value>Windows/Linux/Mac</value>
-  </data>
-  <data name="With Voxihost, Aiursoft helps enterprises host Email, authentication, cloud drives, employee portals, monitoring, and AI." xml:space="preserve">
-    <value>透過 Voxihost，Aiursoft 協助企業架設電子郵件、驗證、雲端硬碟、員工入口網站、監控與人工智慧。</value>
   </data>
   <data name="With local models and local integrations, inference inputs remain within your deployment. External providers receive the inputs you choose to send." xml:space="preserve">
     <value>使用本機模型與本機整合時，推論輸入會留在您的部署環境中。外部服務提供者只會收到您選擇傳送的輸入。</value>

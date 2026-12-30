@@ -99,9 +99,6 @@
   <data name="Aiursoft is dedicated to bringing the spirit of Open-source and free software to every enterprise and individual." xml:space="preserve">
     <value>Aiursoft, her kurum ve bireye açık kaynak ve serbest yazılım ruhunu getirmeye adanmıştır.</value>
   </data>
-  <data name="All Aiursoft servers are sourced from Voxihost. We help clients land on Voxihost infrastructure." xml:space="preserve">
-    <value>Tüm Aiursoft sunucuları Voxihost&apos;tan temin edilir. Müşterilerimizin Voxihost altyapısına yerleştirilmesine yardımcı oluruz.</value>
-  </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>Tüm bağımlılıklar otomatik olarak kaydedilir ve constructor injection yoluyla her zaman kullanılabilir.</value>
   </data>
@@ -900,15 +897,6 @@
   <data name="View on GitHub" xml:space="preserve">
     <value>GitHub&apos;da Görüntüle</value>
   </data>
-  <data name="Voxihost" xml:space="preserve">
-    <value>Voxihost</value>
-  </data>
-  <data name="Voxihost Cloud Infrastructure" xml:space="preserve">
-    <value>Voxihost Bulut Altyapısı</value>
-  </data>
-  <data name="Voxihost offers transparent, cost-effective cloud and generously sponsors Aiursoft&apos;s Open-source work." xml:space="preserve">
-    <value>Voxihost, şeffaf, maliyet açısından etkili bulut hizmeti sunar ve Aiursoft&apos;un açık kaynak çalışmalarını büyük ölçüde destekler.</value>
-  </data>
   <data name="We Take the First Hit." xml:space="preserve">
     <value>İlk Vuruşu Biz Alıyoruz.</value>
   </data>
@@ -938,9 +926,6 @@
   </data>
   <data name="Win/Lin/Mac" xml:space="preserve">
     <value>Win/Lin/Mac</value>
-  </data>
-  <data name="With Voxihost, Aiursoft helps enterprises host Email, authentication, cloud drives, employee portals, monitoring, and AI." xml:space="preserve">
-    <value>Voxihost ile birlikte, Aiursoft işletmelerin E-posta, kimlik doğrulama, bulut sürücüleri, çalışan portalı, izleme ve Yapay Zeka barındırılmasını sağlar.</value>
   </data>
   <data name="With local models and local integrations, inference inputs remain within your deployment. External providers receive the inputs you choose to send." xml:space="preserve">
     <value>Yerel modeller ve yerel entegrasyonlarla, çıkarım için kullanılan girdiler dağıtımınızın sınırları içinde kalır. Harici sağlayıcılara yalnızca göndermeyi seçtiğiniz girdiler iletilir.</value>

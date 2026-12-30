@@ -99,9 +99,6 @@
   <data name="Aiursoft is dedicated to bringing the spirit of Open-source and free software to every enterprise and individual." xml:space="preserve">
     <value>Η Aiursoft είναι αφιερωμένη στην ανάδειξη του πνεύματος του λογισμικού ανοιχτού κώδικα και του ελεύθερου λογισμικού σε κάθε επιχείρηση και άτομο.</value>
   </data>
-  <data name="All Aiursoft servers are sourced from Voxihost. We help clients land on Voxihost infrastructure." xml:space="preserve">
-    <value>Όλοι οι διακομιστές της Aiursoft προέρχονται από τη Voxihost. Βοηθούμε τους πελάτες μας να εγκατασταθούν στην υποδομή της Voxihost.</value>
-  </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>Όλες οι εξαρτήσεις εγγράφονται αυτόματα και είναι πάντα διαθέσιμες μέσω της εισαγωγής από κατασκευαστή.</value>
   </data>
@@ -900,15 +897,6 @@
   <data name="View on GitHub" xml:space="preserve">
     <value>Προβολή στο GitHub</value>
   </data>
-  <data name="Voxihost" xml:space="preserve">
-    <value>Voxihost</value>
-  </data>
-  <data name="Voxihost Cloud Infrastructure" xml:space="preserve">
-    <value>Υποδομή Cloud της Voxihost</value>
-  </data>
-  <data name="Voxihost offers transparent, cost-effective cloud and generously sponsors Aiursoft&apos;s Open-source work." xml:space="preserve">
-    <value>Το Voxihost προσφέρει διαφανή, οικονομικά αποδοτικό cloud και χορηγεί γενναιόδωρα το έργο ανοιχτού κώδικα της Aiursoft.</value>
-  </data>
   <data name="We Take the First Hit." xml:space="preserve">
     <value>Εμείς δεχόμαστε το πρώτο χτύπημα.</value>
   </data>
@@ -938,9 +926,6 @@
   </data>
   <data name="Win/Lin/Mac" xml:space="preserve">
     <value>Win/Lin/Mac</value>
-  </data>
-  <data name="With Voxihost, Aiursoft helps enterprises host Email, authentication, cloud drives, employee portals, monitoring, and AI." xml:space="preserve">
-    <value>Με τη Voxihost, η Aiursoft βοηθά τις επιχειρήσεις να φιλοξενούν Email, έλεγχο ταυτότητας, cloud drives, πύλες υπαλλήλων, παρακολούθηση και AI.</value>
   </data>
   <data name="With local models and local integrations, inference inputs remain within your deployment. External providers receive the inputs you choose to send." xml:space="preserve">
     <value>Με τοπικά μοντέλα και τοπικές διασυνδέσεις, τα δεδομένα εισόδου για την εξαγωγή συμπερασμάτων παραμένουν εντός της δικής σας εγκατάστασης. Οι εξωτερικοί πάροχοι λαμβάνουν τα δεδομένα εισόδου που επιλέγετε να τους στείλετε.</value>
