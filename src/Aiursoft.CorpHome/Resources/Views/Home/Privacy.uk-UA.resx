@@ -90,14 +90,8 @@
   <data name="Email:" xml:space="preserve">
     <value>Електронна пошта:</value>
   </data>
-  <data name="For Cloud-Hosted Plans (e.g., Aiursoft Substrate S1 Core):" xml:space="preserve">
-    <value>Для хмарних планів (наприклад, Aiursoft Substrate S1 Core):</value>
-  </data>
   <data name="For Cloud-Hosted Plans (e.g., Aiursoft Substratum Core):" xml:space="preserve">
     <value>Для планів із хмарним хостингом (напр., Aiursoft Substratum Core):</value>
-  </data>
-  <data name="For On-Premise Plans (e.g., Aiursoft Substrate S3 Startup &amp; S5 Enterprise):" xml:space="preserve">
-    <value>Для планів локального розгортання (наприклад, Aiursoft Substrate S3 Startup та S5 Enterprise):</value>
   </data>
   <data name="For On-Premises Plans (e.g., Aiursoft Substratum Startup &amp; Enterprise):" xml:space="preserve">
     <value>Для планів On-Premise (наприклад, Aiursoft Substratum Startup та Enterprise):</value>
@@ -123,12 +117,6 @@
   <data name="Last Updated: December 29, 2026" xml:space="preserve">
     <value>Останнє оновлення: 29 грудня 2026 р.</value>
   </data>
-  <data name="Last Updated: March 2026" xml:space="preserve">
-    <value>Останнє оновлення: березень 2026</value>
-  </data>
-  <data name="Last Updated: September 2026" xml:space="preserve">
-    <value>Останнє оновлення: вересень 2026 року</value>
-  </data>
   <data name="Minimal Data Collection:" xml:space="preserve">
     <value>Мінімальний збір даних:</value>
   </data>
@@ -152,9 +140,6 @@
   </data>
   <data name="Right to Access:" xml:space="preserve">
     <value>Право на доступ:</value>
-  </data>
-  <data name="Right to Erasure (The &quot;Right to be Forgotten&quot;):" xml:space="preserve">
-    <value>Право на видалення («Право на забуття»):</value>
   </data>
   <data name="Right to Rectification:" xml:space="preserve">
     <value>Право на виправлення:</value>
@@ -204,9 +189,6 @@
   <data name="We are unequivocally committed to the following principles:" xml:space="preserve">
     <value>Ми беззаперечно зобов'язуємося дотримуватися наступних принципів:</value>
   </data>
-  <data name="We categorically state that your private data, documents, and communications are never used to train our AI models or any third-party Large Language Models (LLMs). Our AI solutions, particularly in the Custom Enterprise tier, are designed to run locally and train exclusively on data you explicitly provide within your secure environment." xml:space="preserve">
-    <value>Ми категорично заявляємо, що ваші приватні дані, документи та комунікації ніколи не використовуються для навчання наших моделей штучного інтелекту або будь-яких сторонніх великих мовних моделей (LLM). Наші рішення зі штучного інтелекту, особливо в рівні Custom Enterprise, розроблені для локального виконання та навчання виключно на даних, які ви явно надаєте у своєму захищеному середовищі.</value>
-  </data>
   <data name="We collect only the absolute minimum data necessary to provide you with secure, reliable, and functional services." xml:space="preserve">
     <value>Ми збираємо лише мінімальну кількість даних, необхідну для надання вам безпечних, надійних та функціональних послуг.</value>
   </data>
@@ -222,9 +204,6 @@
   <data name="We securely retain your account and hosted data for the duration of your active subscription to ensure continuous service delivery." xml:space="preserve">
     <value>Ми безпечно зберігаємо ваш обліковий запис та розміщені дані протягом дії вашої активної підписки для забезпечення безперервного надання послуг.</value>
   </data>
-  <data name="When you elect to deploy our solutions on your own local servers or private cloud environments, You are in absolute control. In these deployments, Aiursoft has Zero Access to your physical servers, networks, files, emails, or locally constructed AI knowledge bases. Because the data physically resides within your perimeter, we cannot collect, view, or process it. Your privacy is guaranteed by physical and network isolation." xml:space="preserve">
-    <value>Якщо ви обираєте розгортання наших рішень на власних локальних серверах або в приватних хмарних середовищах, ви маєте повний контроль. У таких розгортаннях Aiursoft не має жодного доступу до ваших фізичних серверів, мереж, файлів, електронної пошти або локально створених баз знань ШІ. Оскільки дані фізично зберігаються всередині вашого периметра, ми не можемо їх збирати, переглядати чи обробляти. Ваша конфіденційність гарантується фізичною та мережевою ізоляцією.</value>
-  </data>
   <data name="When you register for an Aiursoft commercial account or engage with our sales team, we collect necessary contact details, including your name, your work email address, and your company name. This information is used strictly for account administration and communication." xml:space="preserve">
     <value>Коли ви реєструєте комерційний обліковий запис Aiursoft або встановлюєте зв'язок із нашою командою продажів, ми збираємо необхідні контактні дані, включаючи ваше ім'я, вашу робочу електронну адресу та назву вашої компанії. Ця інформація використовується виключно для адміністрування облікового запису та комунікації.</value>
   </data>
@@ -233,9 +212,6 @@
   </data>
   <data name="When you utilize our cloud-hosted infrastructure (such as Mailcow, Nextcloud, or Authentik instances managed on our servers), AIURSOFT LIMITED acts as a Data Processor. You remain the Data Controller. Infrastructure administrators may have technical access to hosted systems, databases, and backups. We restrict access to authorized personnel and service duties. Access to business content for a support request requires your explicit authorization, is limited to that request, and is revoked when the work ends." xml:space="preserve">
     <value>Коли ви користуєтеся нашою хмарною інфраструктурою (наприклад, екземплярами Mailcow, Nextcloud або Authentik, розміщеними на наших серверах), AIURSOFT LIMITED виступає Обробником даних. Ви залишаєтеся Контролером даних. Адміністратори інфраструктури можуть мати технічний доступ до розміщених систем, баз даних і резервних копій. Ми обмежуємо доступ уповноваженим працівникам і лише для виконання службових обов’язків. Доступ до бізнес-вмісту для виконання запиту до служби підтримки потребує вашого прямого дозволу, обмежується цим запитом і відкликається після завершення робіт.</value>
-  </data>
-  <data name="When you utilize our cloud-hosted infrastructure (such as Mailcow, Nextcloud, or Authentik instances managed on our servers), AIURSOFT LIMITED acts as a Data Processor. You remain the Data Controller. We host and maintain the infrastructure to ensure uptime and security, but our personnel possess absolutely zero access to your underlying business data (e.g., the contents of your emails, your stored files, or your internal chat logs) unless you explicitly grant us temporary, revocable access for the sole purpose of resolving a technical support ticket you have initiated." xml:space="preserve">
-    <value>Коли ви використовуєте нашу хмарну інфраструктуру (наприклад, екземпляри Mailcow, Nextcloud або Authentik, що керуються на наших серверах), AIURSOFT LIMITED виступає як Обробник даних. Ви залишаєтеся Контролером даних. Ми розміщуємо та обслуговуємо інфраструктуру для забезпечення безперебійної роботи та безпеки, але наш персонал не має абсолютно жодного доступу до ваших базових бізнес-даних (наприклад, вмісту ваших електронних листів, збережених файлів або внутрішніх журналів чату), якщо ви явно не надасте нам тимчасовий, відкликаємий доступ виключно з метою вирішення технічного запиту на підтримку, який ви ініціювали.</value>
   </data>
   <data name="When you visit our public-facing websites (e.g., aiursoft.com), our web servers automatically log standard technical information, such as your IP address, browser type, and access times. This data is utilized exclusively for security monitoring (e.g., preventing DDoS attacks), ensuring the stability of our web infrastructure, and basic, anonymized traffic analysis. We do not employ invasive third-party tracking cookies for behavioral advertising." xml:space="preserve">
     <value>Коли ви відвідуєте наші публічні вебсайти (наприклад, aiursoft.com), наші вебсервери автоматично фіксують стандартну технічну інформацію, таку як ваша IP-адреса, тип браузера та час доступу. Ці дані використовуються виключно для моніторингу безпеки (наприклад, запобігання DDoS-атакам), забезпечення стабільності нашої вебінфраструктури та базового аналізу трафіку з анонімізацією. Ми не використовуємо нав'язливі сторонні куки для відстеження поведінки з метою реклами.</value>

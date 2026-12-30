@@ -90,14 +90,8 @@
   <data name="Email:" xml:space="preserve">
     <value>电子邮件：</value>
   </data>
-  <data name="For Cloud-Hosted Plans (e.g., Aiursoft Substrate S1 Core):" xml:space="preserve">
-    <value>对于云托管方案（例如，Aiursoft Substrate S1 Core）：</value>
-  </data>
   <data name="For Cloud-Hosted Plans (e.g., Aiursoft Substratum Core):" xml:space="preserve">
     <value>对于云托管方案（例如 Aiursoft Substratum Core）：</value>
-  </data>
-  <data name="For On-Premise Plans (e.g., Aiursoft Substrate S3 Startup &amp; S5 Enterprise):" xml:space="preserve">
-    <value>对于本地部署方案（例如，Aiursoft Substrate S3 启动版 &amp; S5 企业版）：</value>
   </data>
   <data name="For On-Premises Plans (e.g., Aiursoft Substratum Startup &amp; Enterprise):" xml:space="preserve">
     <value>对于本地部署方案（例如：Aiursoft Substratum Startup &amp; Enterprise）：</value>
@@ -123,12 +117,6 @@
   <data name="Last Updated: December 29, 2026" xml:space="preserve">
     <value>最后更新：2026年12月29日</value>
   </data>
-  <data name="Last Updated: March 2026" xml:space="preserve">
-    <value>最后更新时间：2026年3月</value>
-  </data>
-  <data name="Last Updated: September 2026" xml:space="preserve">
-    <value>最后更新日期：2026年9月</value>
-  </data>
   <data name="Minimal Data Collection:" xml:space="preserve">
     <value>最少数据收集：</value>
   </data>
@@ -152,9 +140,6 @@
   </data>
   <data name="Right to Access:" xml:space="preserve">
     <value>访问权：</value>
-  </data>
-  <data name="Right to Erasure (The &quot;Right to be Forgotten&quot;):" xml:space="preserve">
-    <value>删除权（“被遗忘权”）：</value>
   </data>
   <data name="Right to Rectification:" xml:space="preserve">
     <value>更正权：</value>
@@ -204,9 +189,6 @@
   <data name="We are unequivocally committed to the following principles:" xml:space="preserve">
     <value>我们坚定不移地致力于以下原则：</value>
   </data>
-  <data name="We categorically state that your private data, documents, and communications are never used to train our AI models or any third-party Large Language Models (LLMs). Our AI solutions, particularly in the Custom Enterprise tier, are designed to run locally and train exclusively on data you explicitly provide within your secure environment." xml:space="preserve">
-    <value>我们明确声明，您的私人数据、文档和通信内容绝不会用于训练我们的 AI 模型或任何第三方大语言模型（LLMs）。我们的 AI 解决方案，特别是定制企业版，设计为在本地运行，并且仅使用您在自己的安全环境中明确提供的数据进行训练。</value>
-  </data>
   <data name="We collect only the absolute minimum data necessary to provide you with secure, reliable, and functional services." xml:space="preserve">
     <value>我们仅收集为您提供安全、可靠且功能正常的服务所必需的最少量数据。</value>
   </data>
@@ -222,9 +204,6 @@
   <data name="We securely retain your account and hosted data for the duration of your active subscription to ensure continuous service delivery." xml:space="preserve">
     <value>我们会在您订阅有效期内安全地保留您的账户和托管数据，以确保服务的持续交付。</value>
   </data>
-  <data name="When you elect to deploy our solutions on your own local servers or private cloud environments, You are in absolute control. In these deployments, Aiursoft has Zero Access to your physical servers, networks, files, emails, or locally constructed AI knowledge bases. Because the data physically resides within your perimeter, we cannot collect, view, or process it. Your privacy is guaranteed by physical and network isolation." xml:space="preserve">
-    <value>当您选择在自有本地服务器或私有云环境中部署我们的解决方案时，您将拥有完全控制权。在这些部署中，Aiursoft 对您的物理服务器、网络、文件、电子邮件或本地构建的 AI 知识库均无任何访问权限。由于数据物理上位于您的边界之内，我们无法收集、查看或处理这些数据。您的隐私由物理和网络隔离保障。</value>
-  </data>
   <data name="When you register for an Aiursoft commercial account or engage with our sales team, we collect necessary contact details, including your name, your work email address, and your company name. This information is used strictly for account administration and communication." xml:space="preserve">
     <value>当您注册 Aiursoft 商业账户或与我们的销售团队联系时，我们会收集必要的联系信息，包括您的姓名、工作电子邮件地址以及公司名称。这些信息仅用于账户管理和沟通。</value>
   </data>
@@ -233,9 +212,6 @@
   </data>
   <data name="When you utilize our cloud-hosted infrastructure (such as Mailcow, Nextcloud, or Authentik instances managed on our servers), AIURSOFT LIMITED acts as a Data Processor. You remain the Data Controller. Infrastructure administrators may have technical access to hosted systems, databases, and backups. We restrict access to authorized personnel and service duties. Access to business content for a support request requires your explicit authorization, is limited to that request, and is revoked when the work ends." xml:space="preserve">
     <value>当您使用我们托管于云端的基础设施（例如由我们服务器管理的 Mailcow、Nextcloud 或 Authentik 实例）时，AIURSOFT LIMITED 作为数据处理者。您仍是数据控制者。基础设施管理员可能在技术层面访问托管系统、数据库和备份。我们仅允许经授权的人员出于履行服务职责的需要访问相关内容。对于支持请求，访问业务内容须经您明确授权，且仅限于处理该请求；工作结束后，我们将撤销该访问权限。</value>
-  </data>
-  <data name="When you utilize our cloud-hosted infrastructure (such as Mailcow, Nextcloud, or Authentik instances managed on our servers), AIURSOFT LIMITED acts as a Data Processor. You remain the Data Controller. We host and maintain the infrastructure to ensure uptime and security, but our personnel possess absolutely zero access to your underlying business data (e.g., the contents of your emails, your stored files, or your internal chat logs) unless you explicitly grant us temporary, revocable access for the sole purpose of resolving a technical support ticket you have initiated." xml:space="preserve">
-    <value>当您使用我们的云托管基础设施（例如在我们的服务器上托管和管理的 Mailcow、Nextcloud 或 Authentik 实例）时，AIURSOFT LIMITED 担任数据处理者。您仍为数据控制者。我们负责托管和维护基础设施以确保服务的可用性和安全性，但我们的人员对您的底层业务数据（例如邮件内容、存储的文件或内部聊天记录）拥有绝对零访问权限，除非您明确授予我们临时且可撤销的访问权限，且仅用于解决您发起的技术支持工单这一单一目的。</value>
   </data>
   <data name="When you visit our public-facing websites (e.g., aiursoft.com), our web servers automatically log standard technical information, such as your IP address, browser type, and access times. This data is utilized exclusively for security monitoring (e.g., preventing DDoS attacks), ensuring the stability of our web infrastructure, and basic, anonymized traffic analysis. We do not employ invasive third-party tracking cookies for behavioral advertising." xml:space="preserve">
     <value>当您访问我们的公开网站（例如：aiursoft.com）时，我们的网络服务器会自动记录标准的技术信息，例如您的IP地址、浏览器类型和访问时间。这些数据仅用于安全监控（例如：防止DDoS攻击）、确保我们网络基础设施的稳定性，以及基本的匿名流量分析。我们不会使用侵入性的第三方跟踪Cookie进行行为广告。</value>

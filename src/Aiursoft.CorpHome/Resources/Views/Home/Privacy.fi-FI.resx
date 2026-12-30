@@ -90,14 +90,8 @@
   <data name="Email:" xml:space="preserve">
     <value>Sähköposti:</value>
   </data>
-  <data name="For Cloud-Hosted Plans (e.g., Aiursoft Substrate S1 Core):" xml:space="preserve">
-    <value>Pilvipohjaisille paketeille (esim. Aiursoft Substrate S1 Core):</value>
-  </data>
   <data name="For Cloud-Hosted Plans (e.g., Aiursoft Substratum Core):" xml:space="preserve">
     <value>Pilvipohjaisille paketeille (esim. Aiursoft Substratum Core):</value>
-  </data>
-  <data name="For On-Premise Plans (e.g., Aiursoft Substrate S3 Startup &amp; S5 Enterprise):" xml:space="preserve">
-    <value>Paikallisille paketeille (esim. Aiursoft Substrate S3 Startup &amp; S5 Enterprise):</value>
   </data>
   <data name="For On-Premises Plans (e.g., Aiursoft Substratum Startup &amp; Enterprise):" xml:space="preserve">
     <value>Paikallisen asennuksen suunnitelmille (esim. Aiursoft Substratum Startup &amp; Enterprise):</value>
@@ -123,12 +117,6 @@
   <data name="Last Updated: December 29, 2026" xml:space="preserve">
     <value>Päivitetty viimeksi: 29. joulukuuta 2026</value>
   </data>
-  <data name="Last Updated: March 2026" xml:space="preserve">
-    <value>Viimeksi päivitetty: maaliskuu 2026</value>
-  </data>
-  <data name="Last Updated: September 2026" xml:space="preserve">
-    <value>Päivitetty viimeksi: syyskuu 2026</value>
-  </data>
   <data name="Minimal Data Collection:" xml:space="preserve">
     <value>Vähimmäismäärä tietojen keräämistä:</value>
   </data>
@@ -152,9 +140,6 @@
   </data>
   <data name="Right to Access:" xml:space="preserve">
     <value>Oikeus tietoon:</value>
-  </data>
-  <data name="Right to Erasure (The &quot;Right to be Forgotten&quot;):" xml:space="preserve">
-    <value>Poistamisoikeus ("oikeus unohdettavuuteen"):</value>
   </data>
   <data name="Right to Rectification:" xml:space="preserve">
     <value>Oikeus oikaisuun:</value>
@@ -204,9 +189,6 @@
   <data name="We are unequivocally committed to the following principles:" xml:space="preserve">
     <value>Olemme ehdottomasti sitoutuneet seuraaviin periaatteisiin:</value>
   </data>
-  <data name="We categorically state that your private data, documents, and communications are never used to train our AI models or any third-party Large Language Models (LLMs). Our AI solutions, particularly in the Custom Enterprise tier, are designed to run locally and train exclusively on data you explicitly provide within your secure environment." xml:space="preserve">
-    <value>Vahvistamme ehdottomasti, että yksityisiä tietojasi, asiakirjojasi ja viestintääsi ei koskaan käytetä tekoälymalliemme tai muiden kolmansien osapuolten suurten kielimallien (LLM) koulutukseen. Tekoälyratkaisumme, erityisesti Custom Enterprise -tasolla, on suunniteltu ajamaan paikallisesti ja kouluttautumaan yksinomaan tietoihin, jotka annat nimenomaisesti turvallisessa ympäristössäsi.</value>
-  </data>
   <data name="We collect only the absolute minimum data necessary to provide you with secure, reliable, and functional services." xml:space="preserve">
     <value>Keräämme vain ehdottoman vähimmäismäärän tietoja, jotka ovat välttämättömiä turvallisien, luotettavien ja toimivien palveluiden tarjoamiseksi.</value>
   </data>
@@ -222,9 +204,6 @@
   <data name="We securely retain your account and hosted data for the duration of your active subscription to ensure continuous service delivery." xml:space="preserve">
     <value>Talletamme tilisi ja isännöidyt tietosi turvallisesti aktiivisen tilauksesi ajaksi varmistaaksemme jatkuvan palvelun toimittamisen.</value>
   </data>
-  <data name="When you elect to deploy our solutions on your own local servers or private cloud environments, You are in absolute control. In these deployments, Aiursoft has Zero Access to your physical servers, networks, files, emails, or locally constructed AI knowledge bases. Because the data physically resides within your perimeter, we cannot collect, view, or process it. Your privacy is guaranteed by physical and network isolation." xml:space="preserve">
-    <value>Kun päätät ottaa ratkaisumme käyttöön omilla paikallisilla palvelimillasi tai yksityisissä pilviympäristöissäsi, hallinta on täysin sinulla. Näissä käyttöönotoissa Aiursoftilla ei ole lainkaan pääsyä fyysisiin palvelimiisi, verkkoihisi, tiedostoihisi, sähköposteihisi tai paikallisesti rakennettuihin tekoälytietämyskantoihisi. Koska data sijaitsee fyysisesti oman verkkosi sisällä, emme voi kerätä, tarkastella tai käsitellä sitä. Yksityisyytesi taataan fyysisellä ja verkon eristyksellä.</value>
-  </data>
   <data name="When you register for an Aiursoft commercial account or engage with our sales team, we collect necessary contact details, including your name, your work email address, and your company name. This information is used strictly for account administration and communication." xml:space="preserve">
     <value>Kun rekisteröidyt Aiursoftin kaupalliseen tiliin tai otat yhteyttä myyntitiimiimme, keräämme välttämättömät yhteystietosi, mukaan lukien nimesi, työ sähköpostiosoitteesi ja yrityksesi nimi. Näitä tietoja käytetään ainoastaan tilin hallinnointiin ja viestintään.</value>
   </data>
@@ -233,9 +212,6 @@
   </data>
   <data name="When you utilize our cloud-hosted infrastructure (such as Mailcow, Nextcloud, or Authentik instances managed on our servers), AIURSOFT LIMITED acts as a Data Processor. You remain the Data Controller. Infrastructure administrators may have technical access to hosted systems, databases, and backups. We restrict access to authorized personnel and service duties. Access to business content for a support request requires your explicit authorization, is limited to that request, and is revoked when the work ends." xml:space="preserve">
     <value>Kun käytät pilvipalvelimillamme ylläpidettävää infrastruktuuriamme (kuten Mailcow-, Nextcloud- tai Authentik-instansseja), AIURSOFT LIMITED toimii henkilötietojen käsittelijänä. Sinä olet edelleen rekisterinpitäjä. Infrastruktuurin ylläpitäjillä voi olla tekninen pääsy isännöityihin järjestelmiin, tietokantoihin ja varmuuskopioihin. Rajoitamme pääsyn valtuutetulle henkilöstölle ja työtehtävien edellyttämässä laajuudessa. Pääsy yrityksen sisältöön tukipyynnön käsittelyä varten edellyttää nimenomaista lupaasi, rajoittuu kyseiseen pyyntöön ja peruutetaan työn päätyttyä.</value>
-  </data>
-  <data name="When you utilize our cloud-hosted infrastructure (such as Mailcow, Nextcloud, or Authentik instances managed on our servers), AIURSOFT LIMITED acts as a Data Processor. You remain the Data Controller. We host and maintain the infrastructure to ensure uptime and security, but our personnel possess absolutely zero access to your underlying business data (e.g., the contents of your emails, your stored files, or your internal chat logs) unless you explicitly grant us temporary, revocable access for the sole purpose of resolving a technical support ticket you have initiated." xml:space="preserve">
-    <value>Kun käytät pilvipohjaista infrastruktuuria (kuten palvelimillamme hallittuja Mailcow-, Nextcloud- tai Authentik-tietokantapalveluita), AIURSOFT LIMITED toimii tietojen käsittelijänä. Sinä pysyt tietojen hallitsijana. Isännöimme ja ylläpidämme infrastruktuuria varmistaaksemme käytettävyyden ja turvallisuuden, mutta henkilökunnallamme ei ole lainkaan pääsyä taustalla oleviin liiketoimintatietoihisi (esim. sähköpostisi sisältö, tallennetut tiedostosi tai sisäiset keskustelulokit), ellei sinä nimenomaan myönnä meille väliaikaista ja peruutettavaa pääsyä ainoastaan sinun aloittamasi teknisen tuki-ilmoituksen ratkaisemiseksi.</value>
   </data>
   <data name="When you visit our public-facing websites (e.g., aiursoft.com), our web servers automatically log standard technical information, such as your IP address, browser type, and access times. This data is utilized exclusively for security monitoring (e.g., preventing DDoS attacks), ensuring the stability of our web infrastructure, and basic, anonymized traffic analysis. We do not employ invasive third-party tracking cookies for behavioral advertising." xml:space="preserve">
     <value>Kun vierailet julkisesti saatavilla olevilla verkkosivustoillamme (esim. aiursoft.com), verkkopalvelimemme tallentavat automaattisesti standardin teknistä tietoa, kuten IP-osoitteesi, selaimen tyyppisi ja pääsyn ajankohdat. Tätä tietoa käytetään ainoastaan turvallisuuden valvontaan (esim. DDoS-hyökkäysten ehkäisyyn), verkkoinfrastruktuurimme vakauden varmistamiseen sekä perustavanlaatuiseen, nimettömään liikenteen analysointiin. Emme käytä käyttäytymismarkkinointiin tarkoitettuja tunkeilevia kolmansien osapuolien seurantaevästeitä.</value>

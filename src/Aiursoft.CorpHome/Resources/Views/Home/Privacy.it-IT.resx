@@ -90,14 +90,8 @@
   <data name="Email:" xml:space="preserve">
     <value>E-mail:</value>
   </data>
-  <data name="For Cloud-Hosted Plans (e.g., Aiursoft Substrate S1 Core):" xml:space="preserve">
-    <value>Per i piani ospitati in cloud (ad esempio, Aiursoft Substrate S1 Core):</value>
-  </data>
   <data name="For Cloud-Hosted Plans (e.g., Aiursoft Substratum Core):" xml:space="preserve">
     <value>Per i piani ospitati su cloud (ad esempio, Aiursoft Substratum Core):</value>
-  </data>
-  <data name="For On-Premise Plans (e.g., Aiursoft Substrate S3 Startup &amp; S5 Enterprise):" xml:space="preserve">
-    <value>Per i piani in locale (ad esempio, Aiursoft Substrate S3 Startup &amp; S5 Enterprise):</value>
   </data>
   <data name="For On-Premises Plans (e.g., Aiursoft Substratum Startup &amp; Enterprise):" xml:space="preserve">
     <value>Per i piani On-Premise (ad es. Aiursoft Substratum Startup &amp; Enterprise):</value>
@@ -123,12 +117,6 @@
   <data name="Last Updated: December 29, 2026" xml:space="preserve">
     <value>Ultimo aggiornamento: 29 dicembre 2026</value>
   </data>
-  <data name="Last Updated: March 2026" xml:space="preserve">
-    <value>Ultimo aggiornamento: marzo 2026</value>
-  </data>
-  <data name="Last Updated: September 2026" xml:space="preserve">
-    <value>Ultimo aggiornamento: settembre 2026</value>
-  </data>
   <data name="Minimal Data Collection:" xml:space="preserve">
     <value>Raccolta Dati Minima:</value>
   </data>
@@ -152,9 +140,6 @@
   </data>
   <data name="Right to Access:" xml:space="preserve">
     <value>Diritto di accesso:</value>
-  </data>
-  <data name="Right to Erasure (The &quot;Right to be Forgotten&quot;):" xml:space="preserve">
-    <value>Diritto alla cancellazione (il "diritto all'oblio"):</value>
   </data>
   <data name="Right to Rectification:" xml:space="preserve">
     <value>Diritto alla rettifica:</value>
@@ -204,9 +189,6 @@
   <data name="We are unequivocally committed to the following principles:" xml:space="preserve">
     <value>Siamo fermamente impegnati ai seguenti principi:</value>
   </data>
-  <data name="We categorically state that your private data, documents, and communications are never used to train our AI models or any third-party Large Language Models (LLMs). Our AI solutions, particularly in the Custom Enterprise tier, are designed to run locally and train exclusively on data you explicitly provide within your secure environment." xml:space="preserve">
-    <value>Affermiamo categoricamente che i tuoi dati privati, documenti e comunicazioni non vengono mai utilizzati per addestrare i nostri modelli di intelligenza artificiale o alcun modello linguistico di grandi dimensioni (LLMs) di terze parti. Le nostre soluzioni di intelligenza artificiale, in particolare nella fascia Custom Enterprise, sono progettate per funzionare in locale e addestrarsi esclusivamente sui dati che tu fornisci esplicitamente all'interno del tuo ambiente sicuro.</value>
-  </data>
   <data name="We collect only the absolute minimum data necessary to provide you with secure, reliable, and functional services." xml:space="preserve">
     <value>Raccogliamo unicamente i dati assolutamente minimi necessari per offrirti servizi sicuri, affidabili e funzionali.</value>
   </data>
@@ -222,9 +204,6 @@
   <data name="We securely retain your account and hosted data for the duration of your active subscription to ensure continuous service delivery." xml:space="preserve">
     <value>Conserviamo in modo sicuro il tuo account e i tuoi dati ospitati per la durata della tua sottoscrizione attiva per garantire un'erogazione continua del servizio.</value>
   </data>
-  <data name="When you elect to deploy our solutions on your own local servers or private cloud environments, You are in absolute control. In these deployments, Aiursoft has Zero Access to your physical servers, networks, files, emails, or locally constructed AI knowledge bases. Because the data physically resides within your perimeter, we cannot collect, view, or process it. Your privacy is guaranteed by physical and network isolation." xml:space="preserve">
-    <value>Quando scegli di distribuire le nostre soluzioni sui tuoi server locali o negli ambienti cloud privati, tu hai il controllo assoluto. In queste distribuzioni, Aiursoft non ha accesso alcuno ai tuoi server fisici, reti, file, email o basi di conoscenza AI costruite localmente. Poiché i dati risiedono fisicamente all'interno del tuo perimetro, non possiamo raccoglierli, visualizzarli o elaborarli. La tua privacy è garantita dall'isolamento fisico e di rete.</value>
-  </data>
   <data name="When you register for an Aiursoft commercial account or engage with our sales team, we collect necessary contact details, including your name, your work email address, and your company name. This information is used strictly for account administration and communication." xml:space="preserve">
     <value>Quando ti registri per un account commerciale Aiursoft o ti metti in contatto con il nostro team di vendite, raccogliamo i dati di contatto necessari, inclusi il tuo nome, il tuo indirizzo email professionale e il nome della tua azienda. Queste informazioni vengono utilizzate esclusivamente per la gestione dell'account e la comunicazione.</value>
   </data>
@@ -233,9 +212,6 @@
   </data>
   <data name="When you utilize our cloud-hosted infrastructure (such as Mailcow, Nextcloud, or Authentik instances managed on our servers), AIURSOFT LIMITED acts as a Data Processor. You remain the Data Controller. Infrastructure administrators may have technical access to hosted systems, databases, and backups. We restrict access to authorized personnel and service duties. Access to business content for a support request requires your explicit authorization, is limited to that request, and is revoked when the work ends." xml:space="preserve">
     <value>Quando utilizzate la nostra infrastruttura ospitata nel cloud (come le istanze di Mailcow, Nextcloud o Authentik gestite sui nostri server), AIURSOFT LIMITED agisce in qualità di responsabile del trattamento dei dati. Voi rimanete i titolari del trattamento. Gli amministratori dell’infrastruttura possono avere accesso tecnico ai sistemi ospitati, ai database e ai backup. Limitiamo l’accesso al personale autorizzato e alle attività di servizio. L’accesso ai contenuti aziendali per una richiesta di assistenza richiede la vostra esplicita autorizzazione, è limitato a tale richiesta e viene revocato al termine dell’intervento.</value>
-  </data>
-  <data name="When you utilize our cloud-hosted infrastructure (such as Mailcow, Nextcloud, or Authentik instances managed on our servers), AIURSOFT LIMITED acts as a Data Processor. You remain the Data Controller. We host and maintain the infrastructure to ensure uptime and security, but our personnel possess absolutely zero access to your underlying business data (e.g., the contents of your emails, your stored files, or your internal chat logs) unless you explicitly grant us temporary, revocable access for the sole purpose of resolving a technical support ticket you have initiated." xml:space="preserve">
-    <value>Quando utilizzi la nostra infrastruttura ospitata in cloud (ad esempio istanze di Mailcow, Nextcloud o Authentik gestite sui nostri server), AIURSOFT LIMITED agisce come Responsabile del trattamento dei dati. Tu rimani il Titolare del trattamento. Ospitiamo e manteniamo l'infrastruttura per garantire disponibilità e sicurezza, ma il nostro personale non ha assolutamente alcun accesso ai tuoi dati aziendali sottostanti (ad esempio il contenuto dei tuoi messaggi di posta elettronica, i tuoi file archiviati o i tuoi log di chat interni) a meno che tu non ci conceda esplicitamente un accesso temporaneo e revocabile esclusivamente per risolvere un ticket di supporto tecnico che hai aperto.</value>
   </data>
   <data name="When you visit our public-facing websites (e.g., aiursoft.com), our web servers automatically log standard technical information, such as your IP address, browser type, and access times. This data is utilized exclusively for security monitoring (e.g., preventing DDoS attacks), ensuring the stability of our web infrastructure, and basic, anonymized traffic analysis. We do not employ invasive third-party tracking cookies for behavioral advertising." xml:space="preserve">
     <value>Quando visiti i nostri siti web accessibili al pubblico (ad esempio, aiursoft.com), i nostri server web registrano automaticamente informazioni tecniche standard, come il tuo indirizzo IP, il tipo di browser e i tempi di accesso. Questi dati vengono utilizzati esclusivamente per il monitoraggio della sicurezza (ad esempio, per prevenire attacchi DDoS), per garantire la stabilità della nostra infrastruttura web e per un'analisi di traffico base e anonimizzata. Non utilizziamo cookie di tracciamento di terze parti invasivi per la pubblicità comportamentale.</value>
