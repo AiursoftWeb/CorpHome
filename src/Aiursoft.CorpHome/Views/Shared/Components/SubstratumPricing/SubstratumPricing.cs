@@ -7,13 +7,17 @@ public class SubstratumPricing : ViewComponent
 {
     public IViewComponentResult Invoke()
     {
+        return View(GetPricingForCurrentCulture());
+    }
+
+    public static SubstratumPricingViewModel GetPricingForCurrentCulture()
+    {
         var culture = CultureInfo.CurrentUICulture.Name;
-        SubstratumPricingViewModel model;
 
         if (culture.Equals("zh-HK", StringComparison.OrdinalIgnoreCase) ||
             culture.Equals("zh-Hant-HK", StringComparison.OrdinalIgnoreCase))
         {
-            model = new SubstratumPricingViewModel
+            return new SubstratumPricingViewModel
             {
                 PriceStarter = "HK$18",
                 PriceStartup = "HK$28",
@@ -21,10 +25,11 @@ public class SubstratumPricing : ViewComponent
                 SetupFeeEstimate = "HK$3000"
             };
         }
-        else if (culture.Equals("zh-CN", StringComparison.OrdinalIgnoreCase) ||
-                 culture.Equals("zh-Hans-CN", StringComparison.OrdinalIgnoreCase))
+
+        if (culture.Equals("zh-CN", StringComparison.OrdinalIgnoreCase) ||
+            culture.Equals("zh-Hans-CN", StringComparison.OrdinalIgnoreCase))
         {
-            model = new SubstratumPricingViewModel
+            return new SubstratumPricingViewModel
             {
                 PriceStarter = "¥15",
                 PriceStartup = "¥23",
@@ -32,17 +37,13 @@ public class SubstratumPricing : ViewComponent
                 SetupFeeEstimate = "¥2000"
             };
         }
-        else
-        {
-            model = new SubstratumPricingViewModel
-            {
-                PriceStarter = "$2.49",
-                PriceStartup = "$3.99",
-                PriceCustom = "$6.49",
-                SetupFeeEstimate = "$349"
-            };
-        }
 
-        return View(model);
+        return new SubstratumPricingViewModel
+        {
+            PriceStarter = "$2.49",
+            PriceStartup = "$3.99",
+            PriceCustom = "$6.49",
+            SetupFeeEstimate = "$349"
+        };
     }
 }

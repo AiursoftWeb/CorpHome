@@ -4,11 +4,16 @@ using Aiursoft.CorpHome.Models.HomeViewModels;
 using Aiursoft.CorpHome.Services;
 using Aiursoft.WebTools.Attributes;
 using Microsoft.AspNetCore.Mvc;
+using Microsoft.Extensions.Localization;
 
 namespace Aiursoft.CorpHome.Controllers;
 
 [LimitPerMin]
-public class HomeController(TemplateDbContext dbContext, IContactChallengeService challengeService, GlobalSettingsService globalSettings) : Controller
+public class HomeController(
+    TemplateDbContext dbContext,
+    IContactChallengeService challengeService,
+    GlobalSettingsService globalSettings,
+    IStringLocalizer<HomeController> localizer) : Controller
 {
     public async Task<IActionResult> Index()
     {
@@ -85,12 +90,12 @@ public class HomeController(TemplateDbContext dbContext, IContactChallengeServic
     {
         if (!challengeService.Validate(model.ChallengeToken, model.ChallengeSolution, model.Website))
         {
-            ModelState.AddModelError(string.Empty, "Spam verification could not be completed. Please try submitting again.");
+            ModelState.AddModelError(string.Empty, localizer["Spam verification could not be completed. Please try submitting again."]);
         }
 
         if (!model.AgreeToPrivacy)
         {
-            ModelState.AddModelError(nameof(model.AgreeToPrivacy), "You must agree to the Terms of Service and Privacy Policy to submit this form.");
+            ModelState.AddModelError(nameof(model.AgreeToPrivacy), localizer["You must agree to the Terms of Service and Privacy Policy to submit this form."]);
         }
 
         if (!ModelState.IsValid)
