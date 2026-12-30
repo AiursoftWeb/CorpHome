@@ -87,6 +87,9 @@
   <data name="Includes Collaboration + Email + Identity Gateway" xml:space="preserve">
     <value>包含协作 + 邮件 + 身份网关</value>
   </data>
+  <data name="Includes everything in Core" xml:space="preserve">
+    <value>包含 Core 版的全部功能</value>
+  </data>
   <data name="Includes everything in Starter" xml:space="preserve">
     <value>包含 Starter 版的所有功能</value>
   </data>
@@ -111,11 +114,11 @@
   <data name="Max 1000 accounts" xml:space="preserve">
     <value>最多 1000 个账户</value>
   </data>
-  <data name="On-premises AnduinOS Apkg" xml:space="preserve">
-    <value>本地部署的 AnduinOS Apkg</value>
-  </data>
   <data name="On-premise offline deployment" xml:space="preserve">
     <value>本地离线部署</value>
+  </data>
+  <data name="On-premises AnduinOS Apkg" xml:space="preserve">
+    <value>本地部署的 AnduinOS Apkg</value>
   </data>
   <data name="One-time Setup Fee" xml:space="preserve">
     <value>一次性设置费</value>
@@ -138,6 +141,9 @@
   <data name="Strengthen your business with flexible open-source projects run by Aiursoft." xml:space="preserve">
     <value>通过 Aiursoft 提供的灵活开源项目增强您的业务。</value>
   </data>
+  <data name="Tailored to your business needs" xml:space="preserve">
+    <value>根据您的业务需求量身定制</value>
+  </data>
   <data name="Talk to an Architect" xml:space="preserve">
     <value>联系架构师</value>
   </data>
@@ -147,11 +153,5 @@
   <data name="Zero Trust YubiKey Auth" xml:space="preserve">
     <value>零信任 YubiKey 认证</value>
   </data>
-  <data name="Tailored to your business needs" xml:space="preserve">
-    <value>根据您的业务需求量身定制</value>
-  </data>
 
-  <data name="Includes everything in Core" xml:space="preserve">
-    <value>包含 Core 版的全部功能</value>
-  </data>
 </root>

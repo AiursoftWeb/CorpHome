@@ -111,9 +111,6 @@
   <data name="HR &amp; Org Portal" xml:space="preserve">
     <value>인사 및 조직 포털</value>
   </data>
-  <data name="Source" xml:space="preserve">
-    <value>소스</value>
-  </data>
   <data name="Hardware key enforcement" xml:space="preserve">
     <value>하드웨어 키 강제 실행</value>
   </data>
@@ -224,6 +221,9 @@
   </data>
   <data name="Single-site on-premise" xml:space="preserve">
     <value>단일 사이트 온프레미스</value>
+  </data>
+  <data name="Source" xml:space="preserve">
+    <value>소스</value>
   </data>
   <data name="Source Control &amp; CI/CD" xml:space="preserve">
     <value>소스 제어 및 CI/CD</value>

@@ -108,9 +108,6 @@
   <data name="HR &amp; Org Portal" xml:space="preserve">
     <value>HR- und Organisationsportal</value>
   </data>
-  <data name="Source" xml:space="preserve">
-    <value>Quellcode</value>
-  </data>
   <data name="Hardware key enforcement" xml:space="preserve">
     <value>Hardware-Key-Erzwingung</value>
   </data>
@@ -221,6 +218,9 @@
   </data>
   <data name="Single-site on-premise" xml:space="preserve">
     <value>Einzelstandort-Installation vor Ort</value>
+  </data>
+  <data name="Source" xml:space="preserve">
+    <value>Quellcode</value>
   </data>
   <data name="Source Control &amp; CI/CD" xml:space="preserve">
     <value>Quellcodeverwaltung &amp; CI/CD</value>

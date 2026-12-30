@@ -108,9 +108,6 @@
   <data name="HR &amp; Org Portal" xml:space="preserve">
     <value>HR- och organisationsportal</value>
   </data>
-  <data name="Source" xml:space="preserve">
-    <value>Källkod</value>
-  </data>
   <data name="Hardware key enforcement" xml:space="preserve">
     <value>Krav på hårdvarunyckel</value>
   </data>
@@ -218,6 +215,9 @@
   </data>
   <data name="Single-site on-premise" xml:space="preserve">
     <value>Enskild plats, lokal installation</value>
+  </data>
+  <data name="Source" xml:space="preserve">
+    <value>Källkod</value>
   </data>
   <data name="Source Control &amp; CI/CD" xml:space="preserve">
     <value>Källkodskontroll &amp; CI/CD</value>

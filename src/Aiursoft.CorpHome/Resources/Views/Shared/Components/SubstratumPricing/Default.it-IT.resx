@@ -87,6 +87,9 @@
   <data name="Includes Collaboration + Email + Identity Gateway" xml:space="preserve">
     <value>Include collaborazione + email + gateway di identità</value>
   </data>
+  <data name="Includes everything in Core" xml:space="preserve">
+    <value>Include tutto ciò che è in Core</value>
+  </data>
   <data name="Includes everything in Starter" xml:space="preserve">
     <value>Include tutto ciò che è incluso in Starter</value>
   </data>
@@ -111,11 +114,11 @@
   <data name="Max 1000 accounts" xml:space="preserve">
     <value>Max 1000 account</value>
   </data>
-  <data name="On-premises AnduinOS Apkg" xml:space="preserve">
-    <value>Apkg AnduinOS On-premise</value>
-  </data>
   <data name="On-premise offline deployment" xml:space="preserve">
     <value>Deployment offline on-premise</value>
+  </data>
+  <data name="On-premises AnduinOS Apkg" xml:space="preserve">
+    <value>Apkg AnduinOS On-premise</value>
   </data>
   <data name="One-time Setup Fee" xml:space="preserve">
     <value>Tariffa di configurazione una tantum</value>
@@ -138,6 +141,9 @@
   <data name="Strengthen your business with flexible open-source projects run by Aiursoft." xml:space="preserve">
     <value>Rafforza la tua azienda con progetti Open Source flessibili gestiti da Aiursoft.</value>
   </data>
+  <data name="Tailored to your business needs" xml:space="preserve">
+    <value>personalizzato in base alle esigenze della tua azienda</value>
+  </data>
   <data name="Talk to an Architect" xml:space="preserve">
     <value>Parla con un Architetto</value>
   </data>
@@ -147,11 +153,5 @@
   <data name="Zero Trust YubiKey Auth" xml:space="preserve">
     <value>Autenticazione YubiKey Zero Trust</value>
   </data>
-  <data name="Tailored to your business needs" xml:space="preserve">
-    <value>personalizzato in base alle esigenze della tua azienda</value>
-  </data>
 
-  <data name="Includes everything in Core" xml:space="preserve">
-    <value>Include tutto ciò che è in Core</value>
-  </data>
 </root>

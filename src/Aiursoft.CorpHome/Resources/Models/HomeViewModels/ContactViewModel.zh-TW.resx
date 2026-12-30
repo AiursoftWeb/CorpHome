@@ -30,11 +30,20 @@
   <data name="First Name" xml:space="preserve">
     <value>名字</value>
   </data>
+  <data name="How can we help?" xml:space="preserve">
+    <value>我們如何能協助您？</value>
+  </data>
   <data name="How do you consume open source?" xml:space="preserve">
     <value>您如何使用開源軟體？</value>
   </data>
   <data name="I agree to receive information about Aiursoft&apos;s products and services." xml:space="preserve">
     <value>我同意接收關於 Aiursoft 產品與服務的資訊。</value>
+  </data>
+  <data name="I agree to receive product updates and news from Aiursoft (optional)." xml:space="preserve">
+    <value>我同意接收來自 Aiursoft 的產品更新與新聞（選填）。</value>
+  </data>
+  <data name="Inquiry Topic" xml:space="preserve">
+    <value>諮詢主題</value>
   </data>
   <data name="Job Title" xml:space="preserve">
     <value>職稱</value>
@@ -62,6 +71,9 @@
   </data>
   <data name="What services do you provide?" xml:space="preserve">
     <value>提供哪些服務？</value>
+  </data>
+  <data name="Work Email" xml:space="preserve">
+    <value>工作電子郵件</value>
   </data>
 
 </root>

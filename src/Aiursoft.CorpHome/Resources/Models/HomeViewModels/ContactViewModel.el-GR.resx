@@ -30,11 +30,20 @@
   <data name="First Name" xml:space="preserve">
     <value>Όνομα</value>
   </data>
+  <data name="How can we help?" xml:space="preserve">
+    <value>Πώς μπορούμε να βοηθήσουμε;</value>
+  </data>
   <data name="How do you consume open source?" xml:space="preserve">
     <value>Πώς χρησιμοποιείτε ανοιχτό κώδικα;</value>
   </data>
   <data name="I agree to receive information about Aiursoft&apos;s products and services." xml:space="preserve">
     <value>Συμφωνώ να λαμβάνω πληροφορίες για τα προϊόντα και τις υπηρεσίες της Aiursoft.</value>
+  </data>
+  <data name="I agree to receive product updates and news from Aiursoft (optional)." xml:space="preserve">
+    <value>Συμφωνώ να λαμβάνω ενημερώσεις προϊόντων και ειδήσεις από την Aiursoft (προαιρετικό).</value>
+  </data>
+  <data name="Inquiry Topic" xml:space="preserve">
+    <value>Θέμα Ερωτήματος</value>
   </data>
   <data name="Job Title" xml:space="preserve">
     <value>Θέση Εργασίας</value>
@@ -62,6 +71,9 @@
   </data>
   <data name="What services do you provide?" xml:space="preserve">
     <value>Ποιες υπηρεσίες παρέχετε;</value>
+  </data>
+  <data name="Work Email" xml:space="preserve">
+    <value>Επαγγελματικό Email</value>
   </data>
 
 </root>

@@ -18,10 +18,7 @@
     <resheader name="writer">
         <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
     </resheader>
-      <data name="The link to the brand&apos;s home page." xml:space="preserve">
-    <value>Посилання на головну сторінку бренду.</value>
-  </data>
-  <data name="A dedicated CorpHome application key with create incident permission; email follow-up also requires query and mitigate permissions." xml:space="preserve">
+      <data name="A dedicated CorpHome application key with create incident permission; email follow-up also requires query and mitigate permissions." xml:space="preserve">
     <value>Спеціальний ключ застосунку CorpHome із правом створення інцидентів; для обробки запитів електронною поштою також потрібні права на перегляд і врегулювання інцидентів.</value>
   </data>
   <data name="A dummy choice for testing." xml:space="preserve">
@@ -167,6 +164,9 @@
   </data>
   <data name="The company name displayed when the page language is Simplified Chinese. Leave empty to use the default brand name." xml:space="preserve">
     <value>Назва компанії, що відображається, коли мовою сторінки є спрощена китайська. Залиште порожнім, щоб використовувати назву за замовчуванням.</value>
+  </data>
+  <data name="The link to the brand&apos;s home page." xml:space="preserve">
+    <value>Посилання на головну сторінку бренду.</value>
   </data>
   <data name="The logo of the project displayed in the navbar and footer. Support jpg, png, svg." xml:space="preserve">
     <value>Логотип проекту, який відображається в навбарі та футері. Підтримується jpg, png, svg.</value>

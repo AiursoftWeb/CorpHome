@@ -24,6 +24,9 @@
   <data name="Address" xml:space="preserve">
     <value>العنوان</value>
   </data>
+  <data name="Aiursoft grew out of a global community of open-source contributors who believe software should belong to its users — built on open standards, offline-first by default, and free from vendor lock-in." xml:space="preserve">
+    <value>نشأت Aiursoft عن مجتمع عالمي من المساهمين في المصادر المفتوحة الذين يعتقدون أن البرمجيات يجب أن تنتمي إلى مستخدميها — مبنية على معايير مفتوحة، وتعمل دون اتصال أولاً بشكل افتراضي، وخالية من احتكار الموردين.</value>
+  </data>
   <data name="Aiursoft is built to last a century. We are just getting started. Every decision we make serves a blueprint measured in decades, not quarters. We resist the urge to chase short-term hype or fleeting trends. Our choices are deliberate, steady, and patient — because the work that truly matters takes time, and we intend to be here for all of it." xml:space="preserve">
     <value>تم بناء Aiursoft ليدوم مئة عام. لقد بدأنا للتو. كل قرار نتخذه يخدم خارطة طريق تُقاس بالعقود وليس بالأرباع. نحن نمعن في مقاومة رغبة اللحاق بالموضة المؤقتة أو الاتجاهات الزائلة. خياراتنا متعمدة وهادئة وصبرية — لأن العمل الذي يهم حقًا يأخذ وقتًا، ونحن ننوي البقاء طوال هذه الرحلة.</value>
   </data>
@@ -36,8 +39,17 @@
   <data name="Being busy is not the same as creating value. We expect our people to think strategically about what moves the needle — for our users, for the open-source community, and for the team. Prioritization is a skill we value as much as technical ability." xml:space="preserve">
     <value>الانشغال لا يعني بالضرورة تحقيق قيمة. نتوقع من أعضاء فريقنا التفكير بشكل استراتيجي فيما يُحدث فرقًا حقيقيًا — لمستخدمينا، ولمجتمع المصادر المفتوحة، وللفريق. وتحديد الأولويات مهارة نُقدّرها بقدر تقديرنا للقدرة التقنية.</value>
   </data>
+  <data name="Being busy is not the same as creating value. We prioritize the work that genuinely moves the needle for users and the open-source community." xml:space="preserve">
+    <value>إن الانشغال لا يعني بالضرورة خلق قيمة. نحن نُقدّم أولوية للأعمال التي تُحدث أثرًا حقيقيًا للمستخدمين ومجتمع المصادر المفتوحة.</value>
+  </data>
   <data name="Branch" xml:space="preserve">
     <value>فرع</value>
+  </data>
+  <data name="Bringing the spirit of open-source and free software to every enterprise and individual." xml:space="preserve">
+    <value>ننقل روح البرمجيات مفتوحة المصدر والبرمجيات الحرة إلى كل مؤسسة وفرد.</value>
+  </data>
+  <data name="Built with the open-source community, engineered to last." xml:space="preserve">
+    <value>بُني مع مجتمع المصادر المفتوحة، وصُمِّم ليدوم.</value>
   </data>
   <data name="Clear documentation and thoughtful records are how great teams scale. We expect everyone to capture their decisions, share their learnings, and make their work visible. Good documentation compounds over time into institutional knowledge that benefits the entire team." xml:space="preserve">
     <value>التوثيق الواضح والسجلات الدقيقة هما ما يمكّن الفرق العظيمة من التوسع. نتوقع من الجميع توثيق قراراتهم، ومشاركة ما يتعلمونه، وجعل أعمالهم واضحة للجميع. فالتوثيق الجيد يتراكم مع الوقت ليصبح معرفة مؤسسية تفيد الفريق بأكمله.</value>
@@ -48,6 +60,12 @@
   <data name="Contact us" xml:space="preserve">
     <value>اتصل بنا</value>
   </data>
+  <data name="Corporate Information" xml:space="preserve">
+    <value>المعلومات المؤسسية</value>
+  </data>
+  <data name="Curiosity and hands-on growth come first. We capture decisions and lessons clearly so documentation compounds into lasting team knowledge." xml:space="preserve">
+    <value>الفضول والنمو العملي يأتيان أولاً. نسجّل القرارات والدروس بوضوح حتى تتراكم الوثائق لتصبح معرفة دائمة للفريق.</value>
+  </data>
   <data name="Director" xml:space="preserve">
     <value>المدير</value>
   </data>
@@ -56,6 +74,9 @@
   </data>
   <data name="Entity Code" xml:space="preserve">
     <value>رمز الكيان</value>
+  </data>
+  <data name="Every decision serves a blueprint measured in decades, not quarters. We resist short-term hype in favor of steady, deliberate, maintainable engineering." xml:space="preserve">
+    <value>كل قرار نأخذه يخدم مخططًا يُقاس بالعقود وليس بالأرباع. نرفض الإثارة قصيرة الأجل لصالح هندسة مستقرة ومدروسة وقابلة للصيانة.</value>
   </data>
   <data name="Focus on Impact, Not Just Effort" xml:space="preserve">
     <value>ركّز على الأثر، لا على الجهد فحسب</value>
@@ -75,6 +96,18 @@
   <data name="Headquarters — Hong Kong" xml:space="preserve">
     <value>المقر الرئيسي — هونغ كونغ</value>
   </data>
+  <data name="How we build and work" xml:space="preserve">
+    <value>كيف نبني ونعمل</value>
+  </data>
+  <data name="Impact Over Busywork" xml:space="preserve">
+    <value>الأثر على حساب الانشغال</value>
+  </data>
+  <data name="In 2024, we launched AnduinOS to bring a clean, familiar Linux desktop to everyday PCs. Today, we build and support the entire stack around it — from AnduinOS Community, Pro, and Enterprise to self-hosted infrastructure tools including Substratum, Apkg, and StatHub." xml:space="preserve">
+    <value>في عام 2024، أطلقنا AnduinOS لتقديم سطح مكتب Linux نظيف ومألوف لأجهزة الكمبيوتر اليومية. واليوم نبني وندعم المنظومة بأكملها حوله — من AnduinOS Community وPro وEnterprise إلى أدوات البنية التحتية المستضافة ذاتياً بما في ذلك Substratum وApkg وStatHub.</value>
+  </data>
+  <data name="Learn &amp; Document" xml:space="preserve">
+    <value>التعلّم والتوثيق</value>
+  </data>
   <data name="Learning is at the core of everything we do. Technology evolves rapidly, and we expect every team member to stay curious, explore new ideas, and grow alongside the tools we build. We invest in your growth because your growth is our growth." xml:space="preserve">
     <value>التعلم هو جوهر كل ما نقوم به. تتطور التكنولوجيا بسرعة، ونتوقع من كل عضو في الفريق أن يظل فضوليًا، ويستكشف أفكارًا جديدة، وينمو جنبًا إلى جنب مع الأدوات التي نبنيها. نحن نستثمر في نموك لأن نموك هو نمونا.</value>
   </data>
@@ -84,11 +117,26 @@
   <data name="Long-term" xml:space="preserve">
     <value>المدى الطويل</value>
   </data>
+  <data name="Long-term Craft" xml:space="preserve">
+    <value>الصنعة طويلة الأمد</value>
+  </data>
   <data name="Never Stop Learning" xml:space="preserve">
     <value>لا تتوقف عن التعلم أبدًا</value>
   </data>
+  <data name="Open &amp; Free" xml:space="preserve">
+    <value>مفتوح ومجاني</value>
+  </data>
   <data name="Our Culture" xml:space="preserve">
     <value>ثقافتنا</value>
+  </data>
+  <data name="Our Story" xml:space="preserve">
+    <value>قصتنا</value>
+  </data>
+  <data name="Principles that guide our products, our engineering decisions, and our team." xml:space="preserve">
+    <value>المبادئ التي تُوجّه منتجاتنا، وقراراتنا الهندسية، وفريقنا.</value>
+  </data>
+  <data name="Questions about AnduinOS Enterprise, volume licensing, or self-hosted infrastructure? Reach out anytime." xml:space="preserve">
+    <value>هل لديك أسئلة حول AnduinOS Enterprise أو الترخيص الجماعي أو البنية التحتية المستضافة ذاتيًا؟ تواصل معنا في أي وقت.</value>
   </data>
   <data name="Registered Address" xml:space="preserve">
     <value>العنوان المسجل</value>
@@ -96,11 +144,20 @@
   <data name="Tel" xml:space="preserve">
     <value>هاتف</value>
   </data>
+  <data name="Values &amp; Craft" xml:space="preserve">
+    <value>القيم والحِرفة</value>
+  </data>
+  <data name="We build AnduinOS and the self-hosted, open-source infrastructure behind it." xml:space="preserve">
+    <value>نقوم ببناء AnduinOS والبنية التحتية ذاتية الاستضافة ومفتوحة المصدر التي تقف وراءها.</value>
+  </data>
   <data name="We look for teammates who share our commitment to craftsmanship and continuous improvement." xml:space="preserve">
     <value>نبحث عن زملاء يشاركوننا الالتزام بالإتقان والتحسين المستمر.</value>
   </data>
   <data name="We open-source everything we build. We reject vendor lock-in and ecosystem entrapment. We respect open standards, champion offline-first operation, and believe every right to the code belongs to the customer and the device owner. We build nothing that stands between software users and their freedom to tinker — no barriers, no gatekeeping, no artificial constraints on what a hacker or user can do with the tools we create." xml:space="preserve">
     <value>ننشر مصدر كل ما نبنيه بشكل مفتوح. نرفض الاعتماد على مورد واحد أو الوقوع في فخ أنظمة مغلقة. نحترم المعايير المفتوحة، ونناصر مبدأ العمل الأساسي دون اتصال بالإنترنت، ونؤمن بأن كل الحقوق المتعلقة بالكود تنتمي إلى العميل ومالك الجهاز. لا نبني شيئًا يقف حاجزًا بين مستخدمي البرامج وحريتهم في التجربة والتعديل - لا حواجز، لا رقابة على الوصول، ولا قيود مصطنعة على ما يمكن للهاكر أو المستخدم فعله باستخدام الأدوات التي ننشئها.</value>
+  </data>
+  <data name="We open-source what we build, respect open standards, and champion offline-first operation. Customers own their devices, data, and freedom to tinker." xml:space="preserve">
+    <value>نُصدر ما نبنيه كمصادر مفتوحة، ونحترم المعايير المفتوحة، ونرعى العمل الذي يعطي الأولوية للعمل دون اتصال. العملاء هم مالكو أجهزتهم وبياناتهم وحرية التعديل.</value>
   </data>
   <data name="What We Expect from Our People" xml:space="preserve">
     <value>ما نتوقعه من فريقنا</value>
@@ -108,11 +165,11 @@
   <data name="Where to find us" xml:space="preserve">
     <value>أين تجدنا</value>
   </data>
+  <data name="Work with Aiursoft" xml:space="preserve">
+    <value>تعاون مع Aiursoft</value>
+  </data>
   <data name="苏州艾软科技有限公司" xml:space="preserve">
     <value>شركة سوخو أيرسوفت للتكنولوجيا المحدودة</value>
   </data>
 
-  <data name="In 2024, we launched AnduinOS to bring a clean, familiar Linux desktop to everyday PCs. Today, we build and support the entire stack around it — from AnduinOS Community, Pro, and Enterprise to self-hosted infrastructure tools including Substratum, Apkg, and StatHub." xml:space="preserve">
-    <value>في عام 2024، أطلقنا AnduinOS لتقديم سطح مكتب Linux نظيف ومألوف لأجهزة الكمبيوتر اليومية. واليوم نبني وندعم المنظومة بأكملها حوله — من AnduinOS Community وPro وEnterprise إلى أدوات البنية التحتية المستضافة ذاتياً بما في ذلك Substratum وApkg وStatHub.</value>
-  </data>
 </root>

@@ -42,14 +42,32 @@
   <data name="AnduinOS is a custom Ubuntu-based Linux distribution that offers a familiar and easy-to-use experience for anyone moving to Linux." xml:space="preserve">
     <value>AnduinOS 是一款基于 Ubuntu 的自定义 Linux 发行版，为任何转向 Linux 的用户提供熟悉且易于使用的体验。</value>
   </data>
+  <data name="Announcements, product updates, and stories from the team." xml:space="preserve">
+    <value>来自团队的公告、产品动态与技术文章。</value>
+  </data>
   <data name="Apkg" xml:space="preserve">
     <value>Apkg</value>
+  </data>
+  <data name="Browse all open-source projects on GitHub" xml:space="preserve">
+    <value>在 GitHub 浏览全部开源项目</value>
+  </data>
+  <data name="Case Study: ChopInsight" xml:space="preserve">
+    <value>客户案例：ChopInsight</value>
+  </data>
+  <data name="Case Study: Egret" xml:space="preserve">
+    <value>客户案例：Egret</value>
   </data>
   <data name="Community" xml:space="preserve">
     <value>社区</value>
   </data>
   <data name="Company" xml:space="preserve">
     <value>关于我们</value>
+  </data>
+  <data name="Contact" xml:space="preserve">
+    <value>联系我们</value>
+  </data>
+  <data name="Declarative APT repository platform for signed internal mirrors and .apkg packages." xml:space="preserve">
+    <value>声明式 APT 软件源平台，支持签名内网镜像与 .apkg 软件包分发。</value>
   </data>
   <data name="Declarative APT repository platform. Ship Debian packages, mirror upstream archives, and publish .apkg bundles — fully on-premise." xml:space="preserve">
     <value>声明式 APT 仓库平台。分发 Debian 软件包，镜像上游档案库，并发布 .apkg 软件包——完全支持本地部署。</value>
@@ -72,6 +90,9 @@
   <data name="GitHub" xml:space="preserve">
     <value>GitHub</value>
   </data>
+  <data name="How ChopInsight built an AI-ready private research platform." xml:space="preserve">
+    <value>了解 ChopInsight 如何搭建面向 AI 的私有研究平台。</value>
+  </data>
   <data name="Join our partner ecosystem." xml:space="preserve">
     <value>加入我们的合作伙伴生态系统。</value>
   </data>
@@ -87,11 +108,29 @@
   <data name="Ollama Gateway" xml:space="preserve">
     <value>Ollama 网关</value>
   </data>
+  <data name="Open Source" xml:space="preserve">
+    <value>开源项目</value>
+  </data>
+  <data name="Open-source .NET enterprise web application framework." xml:space="preserve">
+    <value>开源 .NET 企业级 Web 应用开发框架。</value>
+  </data>
+  <data name="Our story, engineering principles, and corporate information." xml:space="preserve">
+    <value>了解我们的故事、工程理念与公司信息。</value>
+  </data>
   <data name="Partners" xml:space="preserve">
     <value>合作伙伴</value>
   </data>
+  <data name="Private enterprise AI gateway with API authentication and request auditing." xml:space="preserve">
+    <value>私有化企业 AI 网关，支持 API 鉴权与请求审计。</value>
+  </data>
   <data name="Products" xml:space="preserve">
     <value>产品</value>
+  </data>
+  <data name="Self-hosted enterprise infrastructure deployed at scale." xml:space="preserve">
+    <value>大规模自托管企业基础设施落地实践。</value>
+  </data>
+  <data name="Self-hosted, real-time server and fleet monitoring dashboard." xml:space="preserve">
+    <value>自托管的实时服务器与集群监控仪表盘。</value>
   </data>
   <data name="Solutions" xml:space="preserve">
     <value>解决方案</value>
@@ -114,6 +153,9 @@
   <data name="Template" xml:space="preserve">
     <value>模板</value>
   </data>
+  <data name="Toggle navigation" xml:space="preserve">
+    <value>切换导航菜单</value>
+  </data>
   <data name="Try the dashboard" xml:space="preserve">
     <value>前往仪表板</value>
   </data>
@@ -124,46 +166,4 @@
     <value>查看合作伙伴</value>
   </data>
 
-  <data name="Toggle navigation" xml:space="preserve">
-    <value>切换导航菜单</value>
-  </data>
-  <data name="Open Source" xml:space="preserve">
-    <value>开源项目</value>
-  </data>
-  <data name="Declarative APT repository platform for signed internal mirrors and .apkg packages." xml:space="preserve">
-    <value>声明式 APT 软件源平台，支持签名内网镜像与 .apkg 软件包分发。</value>
-  </data>
-  <data name="Self-hosted, real-time server and fleet monitoring dashboard." xml:space="preserve">
-    <value>自托管的实时服务器与集群监控仪表盘。</value>
-  </data>
-  <data name="Private enterprise AI gateway with API authentication and request auditing." xml:space="preserve">
-    <value>私有化企业 AI 网关，支持 API 鉴权与请求审计。</value>
-  </data>
-  <data name="Open-source .NET enterprise web application framework." xml:space="preserve">
-    <value>开源 .NET 企业级 Web 应用开发框架。</value>
-  </data>
-  <data name="Browse all open-source projects on GitHub" xml:space="preserve">
-    <value>在 GitHub 浏览全部开源项目</value>
-  </data>
-  <data name="Our story, engineering principles, and corporate information." xml:space="preserve">
-    <value>了解我们的故事、工程理念与公司信息。</value>
-  </data>
-  <data name="Announcements, product updates, and stories from the team." xml:space="preserve">
-    <value>来自团队的公告、产品动态与技术文章。</value>
-  </data>
-  <data name="Case Study: ChopInsight" xml:space="preserve">
-    <value>客户案例：ChopInsight</value>
-  </data>
-  <data name="How ChopInsight built an AI-ready private research platform." xml:space="preserve">
-    <value>了解 ChopInsight 如何搭建面向 AI 的私有研究平台。</value>
-  </data>
-  <data name="Case Study: Egret" xml:space="preserve">
-    <value>客户案例：Egret</value>
-  </data>
-  <data name="Self-hosted enterprise infrastructure deployed at scale." xml:space="preserve">
-    <value>大规模自托管企业基础设施落地实践。</value>
-  </data>
-  <data name="Contact" xml:space="preserve">
-    <value>联系我们</value>
-  </data>
 </root>

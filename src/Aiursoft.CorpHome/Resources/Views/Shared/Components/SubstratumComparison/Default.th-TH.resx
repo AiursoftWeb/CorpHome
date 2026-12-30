@@ -111,9 +111,6 @@
   <data name="HR &amp; Org Portal" xml:space="preserve">
     <value>HR &amp; Org Portal</value>
   </data>
-  <data name="Source" xml:space="preserve">
-    <value>ซอร์สโค้ด</value>
-  </data>
   <data name="Hardware key enforcement" xml:space="preserve">
     <value>การบังคับใช้กุญแจฮาร์ดแวร์</value>
   </data>
@@ -224,6 +221,9 @@
   </data>
   <data name="Single-site on-premise" xml:space="preserve">
     <value>การติดตั้งแบบบนเซิร์ฟเวอร์ในองค์กรเดียว</value>
+  </data>
+  <data name="Source" xml:space="preserve">
+    <value>ซอร์สโค้ด</value>
   </data>
   <data name="Source Control &amp; CI/CD" xml:space="preserve">
     <value>การควบคุมแหล่งที่มาและการส่งมอบอย่างต่อเนื่อง</value>

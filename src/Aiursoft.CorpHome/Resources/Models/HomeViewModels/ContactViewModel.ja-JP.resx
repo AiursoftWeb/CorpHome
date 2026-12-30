@@ -30,11 +30,20 @@
   <data name="First Name" xml:space="preserve">
     <value>名</value>
   </data>
+  <data name="How can we help?" xml:space="preserve">
+    <value>ご用件は何ですか？</value>
+  </data>
   <data name="How do you consume open source?" xml:space="preserve">
     <value>オープンソースはどのように活用されていますか？</value>
   </data>
   <data name="I agree to receive information about Aiursoft&apos;s products and services." xml:space="preserve">
     <value>Aiursoftの製品およびサービスに関する情報を受信することに同意します。</value>
+  </data>
+  <data name="I agree to receive product updates and news from Aiursoft (optional)." xml:space="preserve">
+    <value>Aiursoft からの製品アップデートやニュースを受信することに同意します（任意）。</value>
+  </data>
+  <data name="Inquiry Topic" xml:space="preserve">
+    <value>お問い合わせ内容</value>
   </data>
   <data name="Job Title" xml:space="preserve">
     <value>役職</value>
@@ -62,6 +71,9 @@
   </data>
   <data name="What services do you provide?" xml:space="preserve">
     <value>どのようなサービスを提供していますか？</value>
+  </data>
+  <data name="Work Email" xml:space="preserve">
+    <value>業務用メールアドレス</value>
   </data>
 
 </root>

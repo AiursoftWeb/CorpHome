@@ -504,6 +504,9 @@
   <data name="Hands-on tutorials suitable for computer science interns." xml:space="preserve">
     <value>컴퓨터 과학 인턴을 위한 실습 중심의 튜토리얼</value>
   </data>
+  <data name="Hardware-Key Authentication" xml:space="preserve">
+    <value>하드웨어 키 인증</value>
+  </data>
   <data name="Hardware-Level Security" xml:space="preserve">
     <value>하드웨어 수준의 보안</value>
   </data>
@@ -948,11 +951,11 @@
   <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
     <value>기업 사용자는 반복적으로 등록할 필요가 없습니다.</value>
   </data>
-  <data name="Yubikey &amp; TOTP" xml:space="preserve">
-    <value>Yubikey &amp; TOTP</value>
-  </data>
   <data name="YubiKey for Every Client" xml:space="preserve">
     <value>모든 고객을 위한 YubiKey</value>
+  </data>
+  <data name="Yubikey &amp; TOTP" xml:space="preserve">
+    <value>Yubikey &amp; TOTP</value>
   </data>
   <data name="Zero Configuration" xml:space="preserve">
     <value>제로 구성</value>
@@ -985,7 +988,4 @@
     <value>오픈소스 인프라를 통해</value>
   </data>
 
-  <data name="Hardware-Key Authentication" xml:space="preserve">
-    <value>하드웨어 키 인증</value>
-  </data>
 </root>

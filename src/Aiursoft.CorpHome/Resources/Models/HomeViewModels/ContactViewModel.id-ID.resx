@@ -30,11 +30,20 @@
   <data name="First Name" xml:space="preserve">
     <value>Nama Depan</value>
   </data>
+  <data name="How can we help?" xml:space="preserve">
+    <value>Bagaimana kami bisa membantu?</value>
+  </data>
   <data name="How do you consume open source?" xml:space="preserve">
     <value>Bagaimana Anda menggunakan sumber terbuka?</value>
   </data>
   <data name="I agree to receive information about Aiursoft&apos;s products and services." xml:space="preserve">
     <value>Saya setuju menerima informasi mengenai produk dan layanan Aiursoft.</value>
+  </data>
+  <data name="I agree to receive product updates and news from Aiursoft (optional)." xml:space="preserve">
+    <value>Saya setuju untuk menerima pembaruan produk dan berita dari Aiursoft (opsional).</value>
+  </data>
+  <data name="Inquiry Topic" xml:space="preserve">
+    <value>Topik Pertanyaan</value>
   </data>
   <data name="Job Title" xml:space="preserve">
     <value>Jabatan</value>
@@ -62,6 +71,9 @@
   </data>
   <data name="What services do you provide?" xml:space="preserve">
     <value>Layanan apa saja yang Anda sediakan?</value>
+  </data>
+  <data name="Work Email" xml:space="preserve">
+    <value>Email Kerja</value>
   </data>
 
 </root>

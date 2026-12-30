@@ -504,6 +504,9 @@
   <data name="Hands-on tutorials suitable for computer science interns." xml:space="preserve">
     <value>實作導向的教學文件，適合資工系實習生。</value>
   </data>
+  <data name="Hardware-Key Authentication" xml:space="preserve">
+    <value>硬體金鑰身分驗證</value>
+  </data>
   <data name="Hardware-Level Security" xml:space="preserve">
     <value>硬體層級安全</value>
   </data>
@@ -948,11 +951,11 @@
   <data name="Your enterprise users don&apos;t need to register repeatedly." xml:space="preserve">
     <value>您的企業使用者無需重複註冊。</value>
   </data>
-  <data name="Yubikey &amp; TOTP" xml:space="preserve">
-    <value>Yubikey &amp; TOTP</value>
-  </data>
   <data name="YubiKey for Every Client" xml:space="preserve">
     <value>每名客戶皆可用 YubiKey</value>
+  </data>
+  <data name="Yubikey &amp; TOTP" xml:space="preserve">
+    <value>Yubikey &amp; TOTP</value>
   </data>
   <data name="Zero Configuration" xml:space="preserve">
     <value>零設定</value>
@@ -985,7 +988,4 @@
     <value>與開源基礎設施一同建構。</value>
   </data>
 
-  <data name="Hardware-Key Authentication" xml:space="preserve">
-    <value>硬體金鑰身分驗證</value>
-  </data>
 </root>

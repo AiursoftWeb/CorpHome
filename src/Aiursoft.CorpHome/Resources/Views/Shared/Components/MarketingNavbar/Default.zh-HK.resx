@@ -42,14 +42,32 @@
   <data name="AnduinOS is a custom Ubuntu-based Linux distribution that offers a familiar and easy-to-use experience for anyone moving to Linux." xml:space="preserve">
     <value>AnduinOS 是一套基於 Ubuntu 的自定義 Linux 發行版，為任何轉向 Linux 的用戶提供熟悉且易於使用的體驗。</value>
   </data>
+  <data name="Announcements, product updates, and stories from the team." xml:space="preserve">
+    <value>公告、產品更新及團隊故事。</value>
+  </data>
   <data name="Apkg" xml:space="preserve">
     <value>Apkg</value>
+  </data>
+  <data name="Browse all open-source projects on GitHub" xml:space="preserve">
+    <value>瀏覽 GitHub 上所有開源項目</value>
+  </data>
+  <data name="Case Study: ChopInsight" xml:space="preserve">
+    <value>案例研究：ChopInsight</value>
+  </data>
+  <data name="Case Study: Egret" xml:space="preserve">
+    <value>案例研究：Egret</value>
   </data>
   <data name="Community" xml:space="preserve">
     <value>社群</value>
   </data>
   <data name="Company" xml:space="preserve">
     <value>公司</value>
+  </data>
+  <data name="Contact" xml:space="preserve">
+    <value>聯絡</value>
+  </data>
+  <data name="Declarative APT repository platform for signed internal mirrors and .apkg packages." xml:space="preserve">
+    <value>用於簽名內部鏡像及 .apkg 套件的聲明式 APT 儲存庫平台。</value>
   </data>
   <data name="Declarative APT repository platform. Ship Debian packages, mirror upstream archives, and publish .apkg bundles — fully on-premise." xml:space="preserve">
     <value>聲明式 APT 儲存庫平台。發佈 Debian 套件、鏡像上游檔案庫，以及發布 .apkg 套件 —— 完全私有化部署。</value>
@@ -72,6 +90,9 @@
   <data name="GitHub" xml:space="preserve">
     <value>GitHub</value>
   </data>
+  <data name="How ChopInsight built an AI-ready private research platform." xml:space="preserve">
+    <value>ChopInsight 如何打造一個 AI 就緒的私有研究平台。</value>
+  </data>
   <data name="Join our partner ecosystem." xml:space="preserve">
     <value>加入我們的合作夥伴生態系統。</value>
   </data>
@@ -87,11 +108,29 @@
   <data name="Ollama Gateway" xml:space="preserve">
     <value>Ollama Gateway</value>
   </data>
+  <data name="Open Source" xml:space="preserve">
+    <value>開源</value>
+  </data>
+  <data name="Open-source .NET enterprise web application framework." xml:space="preserve">
+    <value>開源 .NET 企業級 Web 應用程式框架。</value>
+  </data>
+  <data name="Our story, engineering principles, and corporate information." xml:space="preserve">
+    <value>我們的發展歷程、工程原則及企業資訊。</value>
+  </data>
   <data name="Partners" xml:space="preserve">
     <value>合作夥伴</value>
   </data>
+  <data name="Private enterprise AI gateway with API authentication and request auditing." xml:space="preserve">
+    <value>企業級私有 AI 閘道器，支援 API 身份驗證及請求審計。</value>
+  </data>
   <data name="Products" xml:space="preserve">
     <value>產品</value>
+  </data>
+  <data name="Self-hosted enterprise infrastructure deployed at scale." xml:space="preserve">
+    <value>大規模部署的自托管企業基礎設施。</value>
+  </data>
+  <data name="Self-hosted, real-time server and fleet monitoring dashboard." xml:space="preserve">
+    <value>自託管、即時伺服器及機群監控儀表板。</value>
   </data>
   <data name="Solutions" xml:space="preserve">
     <value>解決方案</value>
@@ -113,6 +152,9 @@
   </data>
   <data name="Template" xml:space="preserve">
     <value>模板</value>
+  </data>
+  <data name="Toggle navigation" xml:space="preserve">
+    <value>切換導覽</value>
   </data>
   <data name="Try the dashboard" xml:space="preserve">
     <value>試用控制台</value>

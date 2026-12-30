@@ -42,14 +42,32 @@
   <data name="AnduinOS is a custom Ubuntu-based Linux distribution that offers a familiar and easy-to-use experience for anyone moving to Linux." xml:space="preserve">
     <value>AnduinOSは、Linuxに移行するすべての人に慣れ親しんだ使いやすい体験を提供する、カスタムUbuntuベースのLinuxディストリビューションです。</value>
   </data>
+  <data name="Announcements, product updates, and stories from the team." xml:space="preserve">
+    <value>お知らせ、製品アップデート、チームのストーリー。</value>
+  </data>
   <data name="Apkg" xml:space="preserve">
     <value>Apkg</value>
+  </data>
+  <data name="Browse all open-source projects on GitHub" xml:space="preserve">
+    <value>GitHub上のすべてのオープンソースプロジェクトを閲覧</value>
+  </data>
+  <data name="Case Study: ChopInsight" xml:space="preserve">
+    <value>ケーススタディ: ChopInsight</value>
+  </data>
+  <data name="Case Study: Egret" xml:space="preserve">
+    <value>ケーススタディ: Egret</value>
   </data>
   <data name="Community" xml:space="preserve">
     <value>コミュニティ</value>
   </data>
   <data name="Company" xml:space="preserve">
     <value>会社概要</value>
+  </data>
+  <data name="Contact" xml:space="preserve">
+    <value>お問い合わせ</value>
+  </data>
+  <data name="Declarative APT repository platform for signed internal mirrors and .apkg packages." xml:space="preserve">
+    <value>署名済み内部ミラーおよび .apkg パッケージ向けの宣言型 APT リポジトリプラットフォーム。</value>
   </data>
   <data name="Declarative APT repository platform. Ship Debian packages, mirror upstream archives, and publish .apkg bundles — fully on-premise." xml:space="preserve">
     <value>宣言型APTリポジトリプラットフォーム。Debianパッケージの配布、アップストリームアーカイブのミラーリング、.apkgバンドルの公開を、完全にオンプレミス環境で実現します。</value>
@@ -72,6 +90,9 @@
   <data name="GitHub" xml:space="preserve">
     <value>GitHub</value>
   </data>
+  <data name="How ChopInsight built an AI-ready private research platform." xml:space="preserve">
+    <value>ChopInsightがAI対応のプライベートリサーチプラットフォームを構築した方法。</value>
+  </data>
   <data name="Join our partner ecosystem." xml:space="preserve">
     <value>パートナーエコシステムに参加しましょう。</value>
   </data>
@@ -87,11 +108,29 @@
   <data name="Ollama Gateway" xml:space="preserve">
     <value>Ollama ゲートウェイ</value>
   </data>
+  <data name="Open Source" xml:space="preserve">
+    <value>オープンソース</value>
+  </data>
+  <data name="Open-source .NET enterprise web application framework." xml:space="preserve">
+    <value>オープンソースの .NET エンタープライズ向け Web アプリケーションフレームワーク。</value>
+  </data>
+  <data name="Our story, engineering principles, and corporate information." xml:space="preserve">
+    <value>私たちのストーリー、エンジニアリングの原則、企業情報。</value>
+  </data>
   <data name="Partners" xml:space="preserve">
     <value>パートナー</value>
   </data>
+  <data name="Private enterprise AI gateway with API authentication and request auditing." xml:space="preserve">
+    <value>API認証とリクエスト監査を備えたプライベートエンタープライズAIゲートウェイ。</value>
+  </data>
   <data name="Products" xml:space="preserve">
     <value>製品</value>
+  </data>
+  <data name="Self-hosted enterprise infrastructure deployed at scale." xml:space="preserve">
+    <value>大規模に展開されたセルフホスト型エンタープライズインフラストラクチャ。</value>
+  </data>
+  <data name="Self-hosted, real-time server and fleet monitoring dashboard." xml:space="preserve">
+    <value>セルフホスト型のリアルタイムサーバーおよびフリート監視ダッシュボード。</value>
   </data>
   <data name="Solutions" xml:space="preserve">
     <value>ソリューション</value>
@@ -113,6 +152,9 @@
   </data>
   <data name="Template" xml:space="preserve">
     <value>テンプレート</value>
+  </data>
+  <data name="Toggle navigation" xml:space="preserve">
+    <value>ナビゲーションの切り替え</value>
   </data>
   <data name="Try the dashboard" xml:space="preserve">
     <value>ダッシュボードを試す</value>

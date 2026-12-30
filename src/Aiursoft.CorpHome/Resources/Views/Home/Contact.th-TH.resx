@@ -30,14 +30,65 @@
   <data name="50-249 employees" xml:space="preserve">
     <value>พนักงาน 50-249 คน</value>
   </data>
+  <data name="Aiursoft Substratum" xml:space="preserve">
+    <value>Aiursoft Substratum</value>
+  </data>
+  <data name="AnduinOS Enterprise / OEM" xml:space="preserve">
+    <value>AnduinOS Enterprise / OEM</value>
+  </data>
+  <data name="AnduinOS Pro Volume Licensing" xml:space="preserve">
+    <value>AnduinOS Pro Volume Licensing</value>
+  </data>
+  <data name="Buy Pro in AnduinOS License Center" xml:space="preserve">
+    <value>ซื้อ Pro ใน AnduinOS License Center</value>
+  </data>
+  <data name="Buying AnduinOS 2 Pro?" xml:space="preserve">
+    <value>กำลังซื้อ AnduinOS 2 Pro?</value>
+  </data>
   <data name="Captcha" xml:space="preserve">
     <value>รหัสยืนยัน</value>
+  </data>
+  <data name="Company" xml:space="preserve">
+    <value>บริษัท</value>
   </data>
   <data name="Contact Us" xml:space="preserve">
     <value>ติดต่อเรา</value>
   </data>
+  <data name="Direct email &amp; corporate billing" xml:space="preserve">
+    <value>อีเมลโดยตรงและการเรียกเก็บเงินสำหรับองค์กร</value>
+  </data>
   <data name="Enter code" xml:space="preserve">
     <value>กรอกรหัส</value>
+  </data>
+  <data name="Existing AnduinOS 2 Pro license holders can open private tickets with logs and screenshots." xml:space="preserve">
+    <value>ผู้ถือใบอนุญาต AnduinOS 2 Pro ที่มีอยู่เดิมสามารถเปิดตั๋วสนับสนุนแบบส่วนตัวพร้อมบันทึกเหตุการณ์และภาพหน้าจอได้</value>
+  </data>
+  <data name="General Inquiry" xml:space="preserve">
+    <value>การสอบถามทั่วไป</value>
+  </data>
+  <data name="Individuals can buy a one-time license online for US$29 plus applicable taxes (one user, up to 7 PCs). Teams can purchase one license per user or contact us for volume licensing." xml:space="preserve">
+    <value>ผู้ใช้งานทั่วไปสามารถซื้อสิทธิ์ใช้งานแบบจ่ายครั้งเดียวทางออนไลน์ในราคา US$29 บวกภาษีที่เกี่ยวข้อง (ผู้ใช้ 1 คน สูงสุด 7 เครื่อง) สำหรับทีมงานสามารถซื้อ 1 สิทธิ์ต่อผู้ใช้ หรือติดต่อเราสำหรับสิทธิ์ใช้งานแบบองค์กร</value>
+  </data>
+  <data name="International USD/HKD corporate wire &amp; commercial invoicing via AIURSOFT LIMITED (Hong Kong)." xml:space="preserve">
+    <value>การโอนเงินระหว่างประเทศด้วยสกุลเงิน USD/HKD และการออกใบแจ้งหนี้ทางการค้าผ่าน AIURSOFT LIMITED (ฮ่องกง)</value>
+  </data>
+  <data name="Job Title" xml:space="preserve">
+    <value>ตำแหน่งงาน</value>
+  </data>
+  <data name="Mainland China CNY corporate settlement with VAT invoicing (苏州艾软科技有限公司)." xml:space="preserve">
+    <value>การชำระเงินองค์กรด้วยสกุลเงินหยวน (CNY) ในจีนแผ่นดินใหญ่ พร้อมออกใบกำกับภาษีมูลค่าเพิ่ม (VAT) (บริษัท ซูโจว อ้ายรุ่ย เทคโนโลยี จำกัด)</value>
+  </data>
+  <data name="Need Pro technical support?" xml:space="preserve">
+    <value>ต้องการการสนับสนุนทางเทคนิค Pro หรือไม่?</value>
+  </data>
+  <data name="Open Support Portal" xml:space="preserve">
+    <value>เปิดใช้งานพอร์ทัลสนับสนุน</value>
+  </data>
+  <data name="Organization Size" xml:space="preserve">
+    <value>ขนาดองค์กร</value>
+  </data>
+  <data name="Partnership / Media" xml:space="preserve">
+    <value>พันธมิตร / สื่อ</value>
   </data>
   <data name="Please fill out the form below and our team will get back to you shortly." xml:space="preserve">
     <value>กรุณากรอกแบบฟอร์มด้านล่าง แล้วทีมงานของเราจะติดต่อกลับหาคุณโดยเร็ว</value>
@@ -48,20 +99,29 @@
   <data name="Privacy Policy" xml:space="preserve">
     <value>นโยบายความเป็นส่วนตัว</value>
   </data>
+  <data name="Protected by privacy-first spam verification — no CAPTCHA puzzle required." xml:space="preserve">
+    <value>ได้รับการปกป้องด้วยการตรวจสอบสแปมที่ให้ความสำคัญกับความเป็นส่วนตัว — ไม่ต้องใช้จิ๊กซอว์ CAPTCHA</value>
+  </data>
   <data name="Refresh captcha" xml:space="preserve">
     <value>รีเฟรชรหัสยืนยัน</value>
   </data>
   <data name="Submit" xml:space="preserve">
     <value>ส่งข้อมูล</value>
   </data>
+  <data name="Talk to our team" xml:space="preserve">
+    <value>พูดคุยกับทีมของเรา</value>
+  </data>
+  <data name="Tell us about your team size, deployment goals, or questions..." xml:space="preserve">
+    <value>บอกเราเกี่ยวกับขนาดทีม เป้าหมายการติดตั้ง หรือคำถามของคุณ...</value>
+  </data>
   <data name="Terms of Service" xml:space="preserve">
     <value>ข้อกำหนดในการให้บริการ</value>
   </data>
+  <data name="Verifying..." xml:space="preserve">
+    <value>กำลังตรวจสอบ...</value>
+  </data>
+  <data name="optional" xml:space="preserve">
+    <value>ไม่บังคับ</value>
+  </data>
 
-  <data name="Individuals can buy a one-time license online for US$29 plus applicable taxes (one user, up to 7 PCs). Teams can purchase one license per user or contact us for volume licensing." xml:space="preserve">
-    <value>ผู้ใช้งานทั่วไปสามารถซื้อสิทธิ์ใช้งานแบบจ่ายครั้งเดียวทางออนไลน์ในราคา US$29 บวกภาษีที่เกี่ยวข้อง (ผู้ใช้ 1 คน สูงสุด 7 เครื่อง) สำหรับทีมงานสามารถซื้อ 1 สิทธิ์ต่อผู้ใช้ หรือติดต่อเราสำหรับสิทธิ์ใช้งานแบบองค์กร</value>
-  </data>
-  <data name="Buy Pro in AnduinOS License Center" xml:space="preserve">
-    <value>ซื้อ Pro ใน AnduinOS License Center</value>
-  </data>
 </root>

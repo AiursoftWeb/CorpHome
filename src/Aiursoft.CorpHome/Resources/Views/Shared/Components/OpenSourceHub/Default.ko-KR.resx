@@ -24,6 +24,9 @@
   <data name="Authentik" xml:space="preserve">
     <value>Authentik</value>
   </data>
+  <data name="Build on open-source tools from GitHub and Hugging Face without vendor lock-in." xml:space="preserve">
+    <value>벤더 종속 없이 GitHub와 Hugging Face의 오픈소스 도구로 구축하세요.</value>
+  </data>
   <data name="Combine Open-source tools on GitHub and Hugging Face — no enterprise licenses needed." xml:space="preserve">
     <value>GitHub와 Hugging Face의 오픈소스 도구를 통합하세요. — 엔터프라이즈 라이선스 필요 없음.</value>
   </data>
@@ -57,6 +60,9 @@
   <data name="The Open-source world already has the solutions you need." xml:space="preserve">
     <value>오픈소스 세계에는 이미 필요한 해결책이 있습니다.</value>
   </data>
+  <data name="You don&apos;t need expensive proprietary services. Start small on a modest server and scale as your business grows." xml:space="preserve">
+    <value>값비싼 독점 서비스는 필요하지 않습니다. 소규모 서버로 시작해 비즈니스 성장에 맞춰 확장하세요.</value>
+  </data>
   <data name="You don&apos;t need to purchase expensive monopolistic services. A small $5/month server can rapidly power your business." xml:space="preserve">
     <value>비싸고 독점적인 서비스를 구매할 필요가 없습니다. 월 5달러짜리 작은 서버도 비즈니스를 빠르게 구동할 수 있습니다.</value>
   </data>
@@ -64,10 +70,4 @@
     <value>Zot</value>
   </data>
 
-  <data name="You don&apos;t need expensive proprietary services. Start small on a modest server and scale as your business grows." xml:space="preserve">
-    <value>값비싼 독점 서비스는 필요하지 않습니다. 소규모 서버로 시작해 비즈니스 성장에 맞춰 확장하세요.</value>
-  </data>
-  <data name="Build on open-source tools from GitHub and Hugging Face without vendor lock-in." xml:space="preserve">
-    <value>벤더 종속 없이 GitHub와 Hugging Face의 오픈소스 도구로 구축하세요.</value>
-  </data>
 </root>
