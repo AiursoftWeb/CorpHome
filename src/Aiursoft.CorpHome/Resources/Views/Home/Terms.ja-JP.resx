@@ -105,8 +105,8 @@
   <data name="Enterprise services do not automatically extend an operating-system release&apos;s published security-update lifecycle. AnduinOS 2.0 standard support ends in April 2031. Your service agreement specifies included systems, supported devices, management integrations, maintenance responsibilities, and service duration." xml:space="preserve">
     <value>エンタープライズサービスによって、オペレーティングシステムの各リリースで公表されているセキュリティ更新の提供期間が自動的に延長されることはありません。AnduinOS 2.0の標準サポートは2031年4月に終了します。サービス契約には、対象システム、サポート対象デバイス、管理統合、メンテナンスの責任範囲、およびサービス期間が明記されます。</value>
   </data>
-  <data name="For On-Premises plans requiring a One-Time Setup Fee, this fee covers the manual labor of our architects (e.g., network configuration, Docker deployment, Yubikey integration). Setup fees are strictly non-refundable once the deployment and configuration process has commenced." xml:space="preserve">
-    <value>オンプレミスプランで一時的なセットアップ手数料が必要な場合、この手数料は当社のアーキテクトによる手作業（例：ネットワーク構成、Dockerデプロイ、Yubikey統合）をカバーします。セットアップ手数料は、デプロイおよび構成プロセスが開始されると、いかなる場合でも返金不可です。</value>
+  <data name="For On-Premises plans requiring a One-Time Setup Fee, this fee covers the manual labor of our architects (e.g., network configuration, Docker deployment, YubiKey integration). Setup fees are strictly non-refundable once the deployment and configuration process has commenced." xml:space="preserve">
+    <value>オンプレミスプランで一時的なセットアップ手数料が必要な場合、この手数料は当社のアーキテクトによる手作業（例：ネットワーク構成、Dockerデプロイ、YubiKey統合）をカバーします。セットアップ手数料は、デプロイおよび構成プロセスが開始されると、いかなる場合でも返金不可です。</value>
   </data>
   <data name="For enterprise subscription plans, we do not provide pro-rated refunds or credits for partial billing periods, or for user accounts that were provisioned but remained inactive, except as required by applicable law or stated in your service agreement." xml:space="preserve">
     <value>法人向けサブスクリプションプランについて、適用法令により義務付けられる場合またはサービス契約に別段の定めがある場合を除き、日割りでの返金やクレジット付与、または作成済みで未使用のユーザーアカウントに対する返金は行いません。</value>
