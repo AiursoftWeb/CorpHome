@@ -90,14 +90,8 @@
   <data name="Email:" xml:space="preserve">
     <value>E-mail:</value>
   </data>
-  <data name="For Cloud-Hosted Plans (e.g., Aiursoft Substrate S1 Core):" xml:space="preserve">
-    <value>Voor cloudgehoste plannen (bijv. Aiursoft Substrate S1 Core):</value>
-  </data>
   <data name="For Cloud-Hosted Plans (e.g., Aiursoft Substratum Core):" xml:space="preserve">
     <value>Voor cloud-gehoste abonnementen (bijv. Aiursoft Substratum Core):</value>
-  </data>
-  <data name="For On-Premise Plans (e.g., Aiursoft Substrate S3 Startup &amp; S5 Enterprise):" xml:space="preserve">
-    <value>Voor on-premise plannen (bijv. Aiursoft Substrate S3 Startup &amp; S5 Enterprise):</value>
   </data>
   <data name="For On-Premises Plans (e.g., Aiursoft Substratum Startup &amp; Enterprise):" xml:space="preserve">
     <value>Voor On-Premise-plannen (bijv. Aiursoft Substratum Startup &amp; Enterprise):</value>
@@ -123,12 +117,6 @@
   <data name="Last Updated: December 29, 2026" xml:space="preserve">
     <value>Laatst bijgewerkt: 29 december 2026</value>
   </data>
-  <data name="Last Updated: March 2026" xml:space="preserve">
-    <value>Laatst bijgewerkt: maart 2026</value>
-  </data>
-  <data name="Last Updated: September 2026" xml:space="preserve">
-    <value>Laatst bijgewerkt: september 2026</value>
-  </data>
   <data name="Minimal Data Collection:" xml:space="preserve">
     <value>Minimale gegevensverzameling:</value>
   </data>
@@ -152,9 +140,6 @@
   </data>
   <data name="Right to Access:" xml:space="preserve">
     <value>Recht op toegang:</value>
-  </data>
-  <data name="Right to Erasure (The &quot;Right to be Forgotten&quot;):" xml:space="preserve">
-    <value>Recht op verwijdering (het "recht op vergeten"):</value>
   </data>
   <data name="Right to Rectification:" xml:space="preserve">
     <value>Recht op rectificatie:</value>
@@ -204,9 +189,6 @@
   <data name="We are unequivocally committed to the following principles:" xml:space="preserve">
     <value>Wij zijn onomstotelijk toegewijd aan de volgende principes:</value>
   </data>
-  <data name="We categorically state that your private data, documents, and communications are never used to train our AI models or any third-party Large Language Models (LLMs). Our AI solutions, particularly in the Custom Enterprise tier, are designed to run locally and train exclusively on data you explicitly provide within your secure environment." xml:space="preserve">
-    <value>Wij verklaren uitdrukkelijk dat uw privégegevens, documenten en communicatie nooit worden gebruikt om onze AI-modellen of grote taalmodellen (LLM's) van derden te trainen. Onze AI-oplossingen, met name in het Custom Enterprise-abonnement, zijn ontworpen om lokaal te draaien en uitsluitend te worden getraind met gegevens die u uitdrukkelijk in uw beveiligde omgeving verstrekt.</value>
-  </data>
   <data name="We collect only the absolute minimum data necessary to provide you with secure, reliable, and functional services." xml:space="preserve">
     <value>Wij verzamelen alleen de absoluut minimale hoeveelheid gegevens die nodig is om u veilige, betrouwbare en functionele diensten te bieden.</value>
   </data>
@@ -222,9 +204,6 @@
   <data name="We securely retain your account and hosted data for the duration of your active subscription to ensure continuous service delivery." xml:space="preserve">
     <value>Wij houden uw account en gehoste gegevens veilig voor de duur van uw actieve abonnement om continue servicelevering te waarborgen.</value>
   </data>
-  <data name="When you elect to deploy our solutions on your own local servers or private cloud environments, You are in absolute control. In these deployments, Aiursoft has Zero Access to your physical servers, networks, files, emails, or locally constructed AI knowledge bases. Because the data physically resides within your perimeter, we cannot collect, view, or process it. Your privacy is guaranteed by physical and network isolation." xml:space="preserve">
-    <value>Wanneer u ervoor kiest om onze oplossingen te deployen op uw eigen lokale servers of privé-cloudomgevingen, bent u volledig in controle. Bij deze implementaties heeft Aiursoft geen enkele toegang tot uw fysieke servers, netwerken, bestanden, e-mails of lokaal opgebouwde AI-kennisbases. Omdat de gegevens fysiek binnen uw perimeter resideren, kunnen wij ze niet verzamelen, bekijken of verwerken. Uw privacy wordt gegarandeerd door fysieke en netwerkisolatie.</value>
-  </data>
   <data name="When you register for an Aiursoft commercial account or engage with our sales team, we collect necessary contact details, including your name, your work email address, and your company name. This information is used strictly for account administration and communication." xml:space="preserve">
     <value>Wanneer u zich registreert voor een commercieel Aiursoft-account of contact opneemt met ons verkoopteam, verzamelen we noodzakelijke contactgegevens, waaronder uw naam, uw werk-e-mailadres en de naam van uw bedrijf. Deze informatie wordt uitsluitend gebruikt voor accountbeheer en communicatie.</value>
   </data>
@@ -233,9 +212,6 @@
   </data>
   <data name="When you utilize our cloud-hosted infrastructure (such as Mailcow, Nextcloud, or Authentik instances managed on our servers), AIURSOFT LIMITED acts as a Data Processor. You remain the Data Controller. Infrastructure administrators may have technical access to hosted systems, databases, and backups. We restrict access to authorized personnel and service duties. Access to business content for a support request requires your explicit authorization, is limited to that request, and is revoked when the work ends." xml:space="preserve">
     <value>Wanneer u gebruikmaakt van onze in de cloud gehoste infrastructuur (zoals Mailcow-, Nextcloud- of Authentik-instanties die op onze servers worden beheerd), treedt AIURSOFT LIMITED op als verwerker. U blijft de verwerkingsverantwoordelijke. Infrastructuurbeheerders kunnen technische toegang hebben tot gehoste systemen, databases en back-ups. We beperken de toegang tot bevoegd personeel en wat nodig is voor de dienstverlening. Toegang tot bedrijfsinhoud naar aanleiding van een supportverzoek vereist uw uitdrukkelijke toestemming, is beperkt tot dat verzoek en wordt ingetrokken zodra de werkzaamheden zijn afgerond.</value>
-  </data>
-  <data name="When you utilize our cloud-hosted infrastructure (such as Mailcow, Nextcloud, or Authentik instances managed on our servers), AIURSOFT LIMITED acts as a Data Processor. You remain the Data Controller. We host and maintain the infrastructure to ensure uptime and security, but our personnel possess absolutely zero access to your underlying business data (e.g., the contents of your emails, your stored files, or your internal chat logs) unless you explicitly grant us temporary, revocable access for the sole purpose of resolving a technical support ticket you have initiated." xml:space="preserve">
-    <value>Wanneer u onze cloudgehoste infrastructuur (zoals Mailcow, Nextcloud of Authentik-instanties die op onze servers worden beheerd) gebruikt, fungeert AIURSOFT LIMITED als gegevensverwerker. U blijft de gegevensbeheerder. Wij hosten en onderhouden de infrastructuur om beschikbaarheid en beveiliging te waarborgen, maar onze medewerkers hebben absoluut geen toegang tot uw onderliggende zakelijke gegevens (bijv. de inhoud van uw e-mails, opgeslagen bestanden of interne chatlogboeken), tenzij u ons expliciet tijdelijke, herroepbare toegang verleent voor het enige doel om een technische ondersteuningsticket dat u hebt aangevraagd op te lossen.</value>
   </data>
   <data name="When you visit our public-facing websites (e.g., aiursoft.com), our web servers automatically log standard technical information, such as your IP address, browser type, and access times. This data is utilized exclusively for security monitoring (e.g., preventing DDoS attacks), ensuring the stability of our web infrastructure, and basic, anonymized traffic analysis. We do not employ invasive third-party tracking cookies for behavioral advertising." xml:space="preserve">
     <value>Wanneer u onze openbare websites bezoekt (bijv. aiursoft.com), loggen onze web servers automatisch standaard technische informatie, zoals uw IP-adres, browsertype en toegangstijden. Deze gegevens worden uitsluitend gebruikt voor beveiligingsmonitoring (bijv. het voorkomen van DDoS-aanvallen), het waarborgen van de stabiliteit van onze webinfrastructuur en basis-anonimiseerde verkeersanalyse. Wij gebruiken geen invasieve trackingcookies van derden voor gedragsgerichte reclame.</value>

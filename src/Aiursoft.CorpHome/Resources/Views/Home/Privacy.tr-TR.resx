@@ -90,14 +90,8 @@
   <data name="Email:" xml:space="preserve">
     <value>E-posta:</value>
   </data>
-  <data name="For Cloud-Hosted Plans (e.g., Aiursoft Substrate S1 Core):" xml:space="preserve">
-    <value>Bulut Barındırma Planları İçin (örneğin, Aiursoft Substrate S1 Core):</value>
-  </data>
   <data name="For Cloud-Hosted Plans (e.g., Aiursoft Substratum Core):" xml:space="preserve">
     <value>Bulut Tabanlı Planlar için (ör. Aiursoft Substratum Core):</value>
-  </data>
-  <data name="For On-Premise Plans (e.g., Aiursoft Substrate S3 Startup &amp; S5 Enterprise):" xml:space="preserve">
-    <value>Kurumsal Planlar İçin (örn. Aiursoft Substrate S3 Startup &amp; S5 Enterprise):</value>
   </data>
   <data name="For On-Premises Plans (e.g., Aiursoft Substratum Startup &amp; Enterprise):" xml:space="preserve">
     <value>Yerel Kurulum Planları (örneğin, Aiursoft Substratum Startup &amp; Enterprise) İçin:</value>
@@ -123,12 +117,6 @@
   <data name="Last Updated: December 29, 2026" xml:space="preserve">
     <value>Son Güncelleme: 29 Aralık 2026</value>
   </data>
-  <data name="Last Updated: March 2026" xml:space="preserve">
-    <value>Son Güncelleme: Mart 2026</value>
-  </data>
-  <data name="Last Updated: September 2026" xml:space="preserve">
-    <value>Son güncelleme: Eylül 2026</value>
-  </data>
   <data name="Minimal Data Collection:" xml:space="preserve">
     <value>Minimum Veri Toplama:</value>
   </data>
@@ -152,9 +140,6 @@
   </data>
   <data name="Right to Access:" xml:space="preserve">
     <value>Erişim Hakkı:</value>
-  </data>
-  <data name="Right to Erasure (The &quot;Right to be Forgotten&quot;):" xml:space="preserve">
-    <value>Silme Hakkı ("Unutulma Hakkı"):</value>
   </data>
   <data name="Right to Rectification:" xml:space="preserve">
     <value>Düzeltme Hakkı:</value>
@@ -204,9 +189,6 @@
   <data name="We are unequivocally committed to the following principles:" xml:space="preserve">
     <value>Aşağıdaki ilkeler konusunda kesin bir şekilde taahhüt ediyoruz:</value>
   </data>
-  <data name="We categorically state that your private data, documents, and communications are never used to train our AI models or any third-party Large Language Models (LLMs). Our AI solutions, particularly in the Custom Enterprise tier, are designed to run locally and train exclusively on data you explicitly provide within your secure environment." xml:space="preserve">
-    <value>Özel verilerinizin, belgelerinizin ve iletişimlerinizin asla yapay zeka modellerimizi veya herhangi bir üçüncü taraf Büyük Dil Modeli (LLM)'yi eğitmek için kullanılmadığını kesin bir dille beyan ediyoruz. Yapay zeka çözümlerimiz, özellikle Custom Enterprise katmanında, yerel olarak çalışacak şekilde tasarlanmıştır ve yalnızca güvenli ortamınızda açıkça sağladığınız verilerle eğitilir.</value>
-  </data>
   <data name="We collect only the absolute minimum data necessary to provide you with secure, reliable, and functional services." xml:space="preserve">
     <value>Güvenli, güvenilir ve işlevsel hizmetler sunmak için yalnızca mutlak minimum veriyi topluyoruz.</value>
   </data>
@@ -222,9 +204,6 @@
   <data name="We securely retain your account and hosted data for the duration of your active subscription to ensure continuous service delivery." xml:space="preserve">
     <value>Hizmetin kesintisiz sunulmasını sağlamak amacıyla, aktif aboneliğinizin süresi boyunca hesap ve barındırılan verilerinizi güvenli bir şekilde saklarız.</value>
   </data>
-  <data name="When you elect to deploy our solutions on your own local servers or private cloud environments, You are in absolute control. In these deployments, Aiursoft has Zero Access to your physical servers, networks, files, emails, or locally constructed AI knowledge bases. Because the data physically resides within your perimeter, we cannot collect, view, or process it. Your privacy is guaranteed by physical and network isolation." xml:space="preserve">
-    <value>Çözümlerimizi kendi yerel sunucularınızda veya özel bulut ortamlarınızda dağıtmayı seçtiğinizde, tam kontrol sizdedir. Bu dağıtımlarda, Aiursoft'un fiziksel sunucularınıza, ağlarınıza, dosyalarınıza, e-postalarınıza veya yerel olarak oluşturulan AI bilgi tabanlarınıza Sıfır Erişimi vardır. Veriler fiziksel olarak çevreniz içinde barındığı için bunları toplayamaz, görüntüleyemez veya işleyemeyiz. Gizliliğiniz, fiziksel ve ağ izolasyonu ile garanti altına alınmıştır.</value>
-  </data>
   <data name="When you register for an Aiursoft commercial account or engage with our sales team, we collect necessary contact details, including your name, your work email address, and your company name. This information is used strictly for account administration and communication." xml:space="preserve">
     <value>Bir Aiursoft ticari hesap için kayıt olduğunuzda veya satış ekibimizle iletişime geçtiğinizde, adınız, iş e-posta adresiniz ve şirket adınız dahil olmak üzere gerekli iletişim bilgilerini toplarız. Bu bilgiler yalnızca hesap yönetimi ve iletişim amaçları için kullanılır.</value>
   </data>
@@ -233,9 +212,6 @@
   </data>
   <data name="When you utilize our cloud-hosted infrastructure (such as Mailcow, Nextcloud, or Authentik instances managed on our servers), AIURSOFT LIMITED acts as a Data Processor. You remain the Data Controller. Infrastructure administrators may have technical access to hosted systems, databases, and backups. We restrict access to authorized personnel and service duties. Access to business content for a support request requires your explicit authorization, is limited to that request, and is revoked when the work ends." xml:space="preserve">
     <value>Bulut ortamında barındırılan altyapımızı (sunucularımızda yönetilen Mailcow, Nextcloud veya Authentik örnekleri gibi) kullandığınızda, AIURSOFT LIMITED Veri İşleyen sıfatıyla hareket eder. Veri Sorumlusu olmaya devam edersiniz. Altyapı yöneticileri, barındırılan sistemlere, veritabanlarına ve yedeklere teknik erişime sahip olabilir. Erişimi, yetkili personel ve hizmet görevleriyle sınırlandırırız. Bir destek talebi kapsamında iş içeriğine erişim, açık izninizi gerektirir; yalnızca söz konusu taleple sınırlıdır ve çalışma sona erdiğinde iptal edilir.</value>
-  </data>
-  <data name="When you utilize our cloud-hosted infrastructure (such as Mailcow, Nextcloud, or Authentik instances managed on our servers), AIURSOFT LIMITED acts as a Data Processor. You remain the Data Controller. We host and maintain the infrastructure to ensure uptime and security, but our personnel possess absolutely zero access to your underlying business data (e.g., the contents of your emails, your stored files, or your internal chat logs) unless you explicitly grant us temporary, revocable access for the sole purpose of resolving a technical support ticket you have initiated." xml:space="preserve">
-    <value>Bulut tabanlı altyapımızı (sunucularımızda yönetilen Mailcow, Nextcloud veya Authentik örnekleri gibi) kullandığınızda, AIURSOFT LIMITED bir Veri İşleyicisi olarak hareket eder. Siz Veri Sorumlusu olarak kalırsınız. Sürekliliği ve güvenliği sağlamak amacıyla altyapıyı barındırır ve bakımını yaparız; ancak başlattığınız bir teknik destek talebini çözmek amacıyla bize açıkça geçici ve geri alınabilir erişim izni vermediğiniz sürece, personelimizin altta yatan iş verilerinize (örneğin, e-postalarınızın içeriği, depolanan dosyalarınız veya iç sohbet kayıtlarınız) kesinlikle sıfır erişimi vardır.</value>
   </data>
   <data name="When you visit our public-facing websites (e.g., aiursoft.com), our web servers automatically log standard technical information, such as your IP address, browser type, and access times. This data is utilized exclusively for security monitoring (e.g., preventing DDoS attacks), ensuring the stability of our web infrastructure, and basic, anonymized traffic analysis. We do not employ invasive third-party tracking cookies for behavioral advertising." xml:space="preserve">
     <value>Kamuoyuna açık web sitelerimizi (örneğin, aiursoft.com) ziyaret ettiğinizde, web sunucularımız IP adresiniz, tarayıcı türünüz ve erişim zamanlarınız gibi standart teknik bilgileri otomatik olarak kaydeder. Bu veriler yalnızca güvenlik izleme (örneğin, DDoS saldırılarını önleme), web altyapımızın kararlılığını sağlama ve temel, anonimleştirilmiş trafik analizi amacıyla kullanılır. Davranışsal reklamcılık için saldırgan üçüncü taraf izleme çerezleri kullanmıyoruz.</value>

@@ -90,14 +90,8 @@
   <data name="Email:" xml:space="preserve">
     <value>Thư điện tử:</value>
   </data>
-  <data name="For Cloud-Hosted Plans (e.g., Aiursoft Substrate S1 Core):" xml:space="preserve">
-    <value>Đối với các gói dịch vụ được lưu trữ trên đám mây (ví dụ: Aiursoft Substrate S1 Core):</value>
-  </data>
   <data name="For Cloud-Hosted Plans (e.g., Aiursoft Substratum Core):" xml:space="preserve">
     <value>Đối với các gói lưu trữ trên đám mây (ví dụ: Aiursoft Substratum Core):</value>
-  </data>
-  <data name="For On-Premise Plans (e.g., Aiursoft Substrate S3 Startup &amp; S5 Enterprise):" xml:space="preserve">
-    <value>Đối với các gói triển khai tại chỗ (ví dụ: Aiursoft Substrate S3 Startup &amp; S5 Enterprise):</value>
   </data>
   <data name="For On-Premises Plans (e.g., Aiursoft Substratum Startup &amp; Enterprise):" xml:space="preserve">
     <value>Đối với các Gói triển khai nội bộ (ví dụ: Aiursoft Substratum Startup &amp; Enterprise):</value>
@@ -123,12 +117,6 @@
   <data name="Last Updated: December 29, 2026" xml:space="preserve">
     <value>Cập nhật lần cuối: 29 tháng 12 năm 2026</value>
   </data>
-  <data name="Last Updated: March 2026" xml:space="preserve">
-    <value>Cập nhật lần cuối: Tháng Ba 2026</value>
-  </data>
-  <data name="Last Updated: September 2026" xml:space="preserve">
-    <value>Cập nhật lần cuối: tháng 9 năm 2026</value>
-  </data>
   <data name="Minimal Data Collection:" xml:space="preserve">
     <value>Thu thập Dữ liệu Tối thiểu:</value>
   </data>
@@ -152,9 +140,6 @@
   </data>
   <data name="Right to Access:" xml:space="preserve">
     <value>Quyền truy cập:</value>
-  </data>
-  <data name="Right to Erasure (The &quot;Right to be Forgotten&quot;):" xml:space="preserve">
-    <value>Quyền xóa bỏ (Quyền được quên):</value>
   </data>
   <data name="Right to Rectification:" xml:space="preserve">
     <value>Quyền sửa đổi:</value>
@@ -204,9 +189,6 @@
   <data name="We are unequivocally committed to the following principles:" xml:space="preserve">
     <value>Chúng tôi cam kết một cách rõ ràng và tuyệt đối với các nguyên tắc sau:</value>
   </data>
-  <data name="We categorically state that your private data, documents, and communications are never used to train our AI models or any third-party Large Language Models (LLMs). Our AI solutions, particularly in the Custom Enterprise tier, are designed to run locally and train exclusively on data you explicitly provide within your secure environment." xml:space="preserve">
-    <value>Chúng tôi khẳng định một cách rõ ràng rằng dữ liệu cá nhân, tài liệu và thông tin liên lạc của bạn sẽ không bao giờ được sử dụng để huấn luyện các mô hình AI của chúng tôi hoặc bất kỳ mô hình ngôn ngữ quy mô lớn (LLMs) nào của bên thứ ba. Các giải pháp AI của chúng tôi, đặc biệt là ở cấp độ tùy chỉnh doanh nghiệp, được thiết kế để chạy cục bộ và chỉ huấn luyện trên dữ liệu bạn cung cấp rõ ràng trong môi trường an toàn của bạn.</value>
-  </data>
   <data name="We collect only the absolute minimum data necessary to provide you with secure, reliable, and functional services." xml:space="preserve">
     <value>Chúng tôi chỉ thu thập dữ liệu tối thiểu tuyệt đối cần thiết để cung cấp cho bạn các dịch vụ an toàn, đáng tin cậy và hoạt động trơn tru.</value>
   </data>
@@ -222,9 +204,6 @@
   <data name="We securely retain your account and hosted data for the duration of your active subscription to ensure continuous service delivery." xml:space="preserve">
     <value>Chúng tôi lưu giữ an toàn tài khoản và dữ liệu được lưu trữ của bạn trong suốt thời gian đăng ký hoạt động để đảm bảo cung cấp dịch vụ liên tục.</value>
   </data>
-  <data name="When you elect to deploy our solutions on your own local servers or private cloud environments, You are in absolute control. In these deployments, Aiursoft has Zero Access to your physical servers, networks, files, emails, or locally constructed AI knowledge bases. Because the data physically resides within your perimeter, we cannot collect, view, or process it. Your privacy is guaranteed by physical and network isolation." xml:space="preserve">
-    <value>Khi bạn chọn triển khai các giải pháp của chúng tôi trên các máy chủ cục bộ hoặc môi trường đám mây riêng của bạn, bạn hoàn toàn kiểm soát. Trong các triển khai này, Aiursoft không có quyền truy cập nào vào các máy chủ vật lý, mạng lưới, tập tin, email hoặc các cơ sở tri thức AI được xây dựng cục bộ của bạn. Vì dữ liệu nằm vật lý bên trong biên giới của bạn, chúng tôi không thể thu thập, xem hoặc xử lý nó. Quyền riêng tư của bạn được đảm bảo nhờ sự tách biệt về mặt vật lý và mạng lưới.</value>
-  </data>
   <data name="When you register for an Aiursoft commercial account or engage with our sales team, we collect necessary contact details, including your name, your work email address, and your company name. This information is used strictly for account administration and communication." xml:space="preserve">
     <value>Khi bạn đăng ký tài khoản thương mại của Aiursoft hoặc tương tác với đội ngũ bán hàng của chúng tôi, chúng tôi sẽ thu thập các thông tin liên hệ cần thiết, bao gồm tên của bạn, địa chỉ email công việc và tên công ty của bạn. Thông tin này chỉ được sử dụng cho mục đích quản lý tài khoản và liên lạc.</value>
   </data>
@@ -233,9 +212,6 @@
   </data>
   <data name="When you utilize our cloud-hosted infrastructure (such as Mailcow, Nextcloud, or Authentik instances managed on our servers), AIURSOFT LIMITED acts as a Data Processor. You remain the Data Controller. Infrastructure administrators may have technical access to hosted systems, databases, and backups. We restrict access to authorized personnel and service duties. Access to business content for a support request requires your explicit authorization, is limited to that request, and is revoked when the work ends." xml:space="preserve">
     <value>Khi bạn sử dụng hạ tầng lưu trữ đám mây của chúng tôi (chẳng hạn như các phiên bản Mailcow, Nextcloud hoặc Authentik được quản lý trên máy chủ của chúng tôi), AIURSOFT LIMITED đóng vai trò là Bên xử lý dữ liệu. Bạn vẫn là Bên kiểm soát dữ liệu. Quản trị viên hạ tầng có thể có quyền truy cập kỹ thuật vào các hệ thống, cơ sở dữ liệu và bản sao lưu được lưu trữ. Chúng tôi giới hạn quyền truy cập cho nhân sự được ủy quyền và chỉ phục vụ các nhiệm vụ liên quan đến dịch vụ. Việc truy cập nội dung doanh nghiệp để xử lý yêu cầu hỗ trợ cần có sự cho phép rõ ràng của bạn, chỉ giới hạn trong phạm vi yêu cầu đó và sẽ bị thu hồi khi công việc hoàn tất.</value>
-  </data>
-  <data name="When you utilize our cloud-hosted infrastructure (such as Mailcow, Nextcloud, or Authentik instances managed on our servers), AIURSOFT LIMITED acts as a Data Processor. You remain the Data Controller. We host and maintain the infrastructure to ensure uptime and security, but our personnel possess absolutely zero access to your underlying business data (e.g., the contents of your emails, your stored files, or your internal chat logs) unless you explicitly grant us temporary, revocable access for the sole purpose of resolving a technical support ticket you have initiated." xml:space="preserve">
-    <value>Khi bạn sử dụng cơ sở hạ tầng được lưu trữ trên đám mây của chúng tôi (ví dụ: các instance Mailcow, Nextcloud hoặc Authentik được quản lý trên máy chủ của chúng tôi), AIURSOFT LIMITED sẽ đóng vai trò là Bên Xử lý Dữ liệu. Bạn vẫn là Bên Điều khiển Dữ liệu. Chúng tôi cung cấp và duy trì cơ sở hạ tầng để đảm bảo thời gian hoạt động liên tục và bảo mật, nhưng nhân viên của chúng tôi hoàn toàn không có quyền truy cập vào dữ liệu kinh doanh cốt lõi của bạn (ví dụ: nội dung email của bạn, các tập tin được lưu trữ hoặc nhật ký trò chuyện nội bộ) trừ khi bạn rõ ràng cấp cho chúng tôi quyền truy cập tạm thời, có thể thu hồi, nhằm mục đích duy nhất là giải quyết một yêu cầu hỗ trợ kỹ thuật mà bạn đã khởi tạo.</value>
   </data>
   <data name="When you visit our public-facing websites (e.g., aiursoft.com), our web servers automatically log standard technical information, such as your IP address, browser type, and access times. This data is utilized exclusively for security monitoring (e.g., preventing DDoS attacks), ensuring the stability of our web infrastructure, and basic, anonymized traffic analysis. We do not employ invasive third-party tracking cookies for behavioral advertising." xml:space="preserve">
     <value>Khi bạn truy cập các trang web công khai của chúng tôi (ví dụ: aiursoft.com), máy chủ web của chúng tôi sẽ tự động ghi lại các thông tin kỹ thuật tiêu chuẩn, chẳng hạn như địa chỉ IP, loại trình duyệt và thời gian truy cập của bạn. Dữ liệu này chỉ được sử dụng duy nhất cho mục đích giám sát an ninh (ví dụ: ngăn chặn các cuộc tấn công DDoS), đảm bảo sự ổn định của hạ tầng web của chúng tôi và phân tích lưu lượng cơ bản, được ẩn danh. Chúng tôi không sử dụng các cookie theo dõi bên thứ ba xâm phạm để quảng cáo hành vi.</value>
