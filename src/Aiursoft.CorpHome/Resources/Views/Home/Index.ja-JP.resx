@@ -99,9 +99,6 @@
   <data name="Aiursoft is dedicated to bringing the spirit of Open-source and free software to every enterprise and individual." xml:space="preserve">
     <value>Aiursoftは、オープンソースおよびフリーソフトウェアの精神を、すべての企業および個人に届けることに尽力しています。</value>
   </data>
-  <data name="All Aiursoft servers are sourced from Voxihost. We help clients land on Voxihost infrastructure." xml:space="preserve">
-    <value>すべてのAiursoftサーバーはVoxihostから調達されています。私たちはクライアントがVoxihostのインフラ構造に移行するのを支援しています。</value>
-  </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>すべての依存関係は自動的に登録され、コンストラクタインジェクションを通じて常に利用可能です。</value>
   </data>
@@ -900,15 +897,6 @@
   <data name="View on GitHub" xml:space="preserve">
     <value>GitHubで表示</value>
   </data>
-  <data name="Voxihost" xml:space="preserve">
-    <value>Voxihost</value>
-  </data>
-  <data name="Voxihost Cloud Infrastructure" xml:space="preserve">
-    <value>Voxihost クラウドインフラストラクチャ</value>
-  </data>
-  <data name="Voxihost offers transparent, cost-effective cloud and generously sponsors Aiursoft&apos;s Open-source work." xml:space="preserve">
-    <value>Voxihost は透明性があり、コスト効率の高いクラウドを提供し、Aiursoft のオープンソース作業を広く支援しています。</value>
-  </data>
   <data name="We Take the First Hit." xml:space="preserve">
     <value>私たちが最初の攻撃を受ける。</value>
   </data>
@@ -938,9 +926,6 @@
   </data>
   <data name="Win/Lin/Mac" xml:space="preserve">
     <value>Windows/Linux/Mac</value>
-  </data>
-  <data name="With Voxihost, Aiursoft helps enterprises host Email, authentication, cloud drives, employee portals, monitoring, and AI." xml:space="preserve">
-    <value>Voxihostと提携することで、Aiursoftは企業がメール、認証、クラウドドライブ、従業員ポータル、モニタリング、およびAIをホスティングするのを支援します。</value>
   </data>
   <data name="With local models and local integrations, inference inputs remain within your deployment. External providers receive the inputs you choose to send." xml:space="preserve">
     <value>ローカルモデルとローカル連携を使用する場合、推論に入力されたデータはお客様のデプロイ環境内にとどまります。外部プロバイダーには、お客様が送信を選択した入力データのみが送られます。</value>

@@ -99,9 +99,6 @@
   <data name="Aiursoft is dedicated to bringing the spirit of Open-source and free software to every enterprise and individual." xml:space="preserve">
     <value>Aiursoft हर उद्यम और व्यक्ति को ओपन-सोर्स और मुफ्त सॉफ़्टवेयर के भावना को लाने के लिए समर्पित है।</value>
   </data>
-  <data name="All Aiursoft servers are sourced from Voxihost. We help clients land on Voxihost infrastructure." xml:space="preserve">
-    <value>सभी Aiursoft सर्वर Voxihost से प्राप्त किए जाते हैं। हम ग्राहकों को Voxihost बुनियादी ढांचे पर स्थापित करने में मदद करते हैं।</value>
-  </data>
   <data name="All dependencies are automatically registered and always available via constructor injection." xml:space="preserve">
     <value>सभी निर्भरताएँ स्वचालित रूप से पंजीकृत होती हैं और कंस्ट्रक्टर इंजेक्शन के माध्यम से हमेशा उपलब्ध रहती हैं।</value>
   </data>
@@ -900,15 +897,6 @@
   <data name="View on GitHub" xml:space="preserve">
     <value>GitHub पर देखें</value>
   </data>
-  <data name="Voxihost" xml:space="preserve">
-    <value>Voxihost</value>
-  </data>
-  <data name="Voxihost Cloud Infrastructure" xml:space="preserve">
-    <value>Voxihost क्लाउड इन्फ्रास्ट्रक्चर</value>
-  </data>
-  <data name="Voxihost offers transparent, cost-effective cloud and generously sponsors Aiursoft&apos;s Open-source work." xml:space="preserve">
-    <value>Voxihost पारदर्शी, लागत-प्रभावी क्लाउड प्रदान करता है और Aiursoft के ओपन-सोर्स कार्य का उदारतापूर्वक समर्थन करता है।</value>
-  </data>
   <data name="We Take the First Hit." xml:space="preserve">
     <value>हम पहला झटका झेलते हैं।</value>
   </data>
@@ -938,9 +926,6 @@
   </data>
   <data name="Win/Lin/Mac" xml:space="preserve">
     <value>विंडोज़/लिनक्स/मैक</value>
-  </data>
-  <data name="With Voxihost, Aiursoft helps enterprises host Email, authentication, cloud drives, employee portals, monitoring, and AI." xml:space="preserve">
-    <value>Voxihost के साथ, Aiursoft उद्यमों को ईमेल, प्रमाणीकरण, क्लाउड ड्राइव, कर्मचारी पोर्टल, निगरानी और AI होस्ट करने में मदद करती है।</value>
   </data>
   <data name="With local models and local integrations, inference inputs remain within your deployment. External providers receive the inputs you choose to send." xml:space="preserve">
     <value>स्थानीय मॉडल और स्थानीय इंटीग्रेशन के साथ, अनुमान के लिए दिए गए इनपुट आपके डिप्लॉयमेंट के भीतर ही रहते हैं। बाहरी प्रदाताओं को केवल वही इनपुट मिलते हैं जिन्हें आप भेजना चुनते हैं।</value>

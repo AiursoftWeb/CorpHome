@@ -24,10 +24,8 @@ public class SettingsMap
     public const string AllowUserAdjustNickname = "Allow_User_Adjust_Nickname";
     public const string Icp = "Icp";
     public const string CompanyNameZhCn = "CompanyNameZhCn";
-    public const string ShowVoxihostPartnership = "ShowVoxihostPartnership";
     public const string ShowPartnerMoog = "ShowPartnerMoog";
     public const string ShowPartnerSenparc = "ShowPartnerSenparc";
-    public const string ShowPartnerVoxihost = "ShowPartnerVoxihost";
     public const string ShowPartnerChopinsight = "ShowPartnerChopinsight";
     public const string ShowPartnerEgret = "ShowPartnerEgret";
     public const string ShowPartnerAoji = "ShowPartnerAoji";
@@ -199,14 +197,6 @@ public class SettingsMap
         },
         new GlobalSettingDefinition
         {
-            Key = ShowVoxihostPartnership,
-            Name = Localizer["Show Voxihost Partnership"],
-            Description = Localizer["Show the Voxihost partnership section on the home page."],
-            Type = SettingType.Bool,
-            DefaultValue = "False"
-        },
-        new GlobalSettingDefinition
-        {
             Key = ShowPartnerMoog,
             Name = Localizer["Show Partner: Moog"],
             Description = Localizer["Show Moog in the trusted partners section."],
@@ -218,14 +208,6 @@ public class SettingsMap
             Key = ShowPartnerSenparc,
             Name = Localizer["Show Partner: Senparc"],
             Description = Localizer["Show Senparc in the trusted partners section."],
-            Type = SettingType.Bool,
-            DefaultValue = "False"
-        },
-        new GlobalSettingDefinition
-        {
-            Key = ShowPartnerVoxihost,
-            Name = Localizer["Show Partner: Voxihost"],
-            Description = Localizer["Show Voxihost in the trusted partners section."],
             Type = SettingType.Bool,
             DefaultValue = "False"
         },
