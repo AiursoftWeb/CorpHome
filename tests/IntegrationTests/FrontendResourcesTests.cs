@@ -25,7 +25,7 @@ public class FrontendResourcesTests : TestBase
 
         var body = await response.Content.ReadAsStringAsync();
         Assert.Contains("Contact: https://www.aiursoft.com/Home/Contact", body);
-        Assert.Contains("Contact: mailto:leadership@aiursoft.com", body);
+        Assert.Contains("Contact: mailto:security@aiursoft.com", body);
         Assert.Contains("Canonical: https://www.aiursoft.com/.well-known/security.txt", body);
         Assert.Contains("Expires:", body);
         Assert.Contains("does NOT operate a paid bug bounty program", body);
