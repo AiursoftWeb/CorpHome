@@ -87,6 +87,9 @@
   <data name="Includes Collaboration + Email + Identity Gateway" xml:space="preserve">
     <value>Include colaborare + e-mail + Gateway de identitate</value>
   </data>
+  <data name="Includes everything in Core" xml:space="preserve">
+    <value>Include tot ce este în Core</value>
+  </data>
   <data name="Includes everything in Starter" xml:space="preserve">
     <value>Include tot ce este inclus în Starter</value>
   </data>
@@ -111,11 +114,11 @@
   <data name="Max 1000 accounts" xml:space="preserve">
     <value>Max 1000 conturi</value>
   </data>
-  <data name="On-premises AnduinOS Apkg" xml:space="preserve">
-    <value>AnduinOS Apkg on-premise</value>
-  </data>
   <data name="On-premise offline deployment" xml:space="preserve">
     <value>Implementare offline pe propriile servere</value>
+  </data>
+  <data name="On-premises AnduinOS Apkg" xml:space="preserve">
+    <value>AnduinOS Apkg on-premise</value>
   </data>
   <data name="One-time Setup Fee" xml:space="preserve">
     <value>Taxă de configurare unică</value>
@@ -138,6 +141,9 @@
   <data name="Strengthen your business with flexible open-source projects run by Aiursoft." xml:space="preserve">
     <value>Întărește-ți afacerea cu proiecte flexibile Open Source gestionate de Aiursoft.</value>
   </data>
+  <data name="Tailored to your business needs" xml:space="preserve">
+    <value>personalizat pentru nevoile afacerii tale</value>
+  </data>
   <data name="Talk to an Architect" xml:space="preserve">
     <value>Discutați cu un Arhitect</value>
   </data>
@@ -147,11 +153,5 @@
   <data name="Zero Trust YubiKey Auth" xml:space="preserve">
     <value>Autentificare Zero Trust cu YubiKey</value>
   </data>
-  <data name="Tailored to your business needs" xml:space="preserve">
-    <value>personalizat pentru nevoile afacerii tale</value>
-  </data>
 
-  <data name="Includes everything in Core" xml:space="preserve">
-    <value>Include tot ce este în Core</value>
-  </data>
 </root>

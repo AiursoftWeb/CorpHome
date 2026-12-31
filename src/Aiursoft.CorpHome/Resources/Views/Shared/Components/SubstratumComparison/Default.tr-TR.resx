@@ -108,9 +108,6 @@
   <data name="HR &amp; Org Portal" xml:space="preserve">
     <value>İnsan Kaynakları ve Organizasyon Portalı</value>
   </data>
-  <data name="Source" xml:space="preserve">
-    <value>Kaynak kod</value>
-  </data>
   <data name="Hardware key enforcement" xml:space="preserve">
     <value>Donanım anahtar zorlaması</value>
   </data>
@@ -218,6 +215,9 @@
   </data>
   <data name="Single-site on-premise" xml:space="preserve">
     <value>Tek lokasyon yerel kurulum</value>
+  </data>
+  <data name="Source" xml:space="preserve">
+    <value>Kaynak kod</value>
   </data>
   <data name="Source Control &amp; CI/CD" xml:space="preserve">
     <value>Kaynak Kontrolü &amp; CI/CD</value>

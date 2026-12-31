@@ -70,13 +70,13 @@
     <value>Startup/Enterprise planları için yerel sunucularınıza yetkisiz erişim.</value>
   </data>
   <data name="Attempt to bypass or compromise any security measure implemented by Aiursoft on Cloud-Hosted plans." xml:space="preserve">
-    <value>Aiursoft'un Bulut Tabanlı planlarda uyguladığı herhangi bir güvenlik önlemini aşmaya veya ihlal etmeye çalışmak.</value>
+    <value>Aiursoft&apos;un Bulut Tabanlı planlarda uyguladığı herhangi bir güvenlik önlemini aşmaya veya ihlal etmeye çalışmak.</value>
   </data>
   <data name="Billing and payment terms depend on the product or service you purchase:" xml:space="preserve">
     <value>Faturalandırma ve ödeme koşulları satın aldığınız ürün veya hizmete göre değişiklik gösterir:</value>
   </data>
   <data name="Certain features, such as offline AI Knowledge Base construction or hardware-based Zero Trust authentication, may require physical hardware (e.g., NVIDIA GPUs, YubiKeys). Unless explicitly stated in a custom enterprise contract, you are responsible for procuring this hardware directly from the respective manufacturers. Aiursoft acts solely as the software integration provider." xml:space="preserve">
-    <value>Çevrimdışı Yapay Zeka Bilgi Tabanı oluşturma veya donanıma dayalı Sıfır Güvenlik (Zero Trust) kimlik doğrulama gibi belirli özellikler, fiziksel donanım gerektirebilir (örneğin, NVIDIA GPU'lar, YubiKeys). Özel bir kurumsal sözleşmede açıkça belirtilmedikçe, bu donanımı ilgili üreticilerden doğrudan temin etmekten siz sorumlusunuz. Aiursoft yalnızca yazılım entegrasyon sağlayıcısı olarak hareket eder.</value>
+    <value>Çevrimdışı Yapay Zeka Bilgi Tabanı oluşturma veya donanıma dayalı Sıfır Güvenlik (Zero Trust) kimlik doğrulama gibi belirli özellikler, fiziksel donanım gerektirebilir (örneğin, NVIDIA GPU&apos;lar, YubiKeys). Özel bir kurumsal sözleşmede açıkça belirtilmedikçe, bu donanımı ilgili üreticilerden doğrudan temin etmekten siz sorumlusunuz. Aiursoft yalnızca yazılım entegrasyon sağlayıcısı olarak hareket eder.</value>
   </data>
   <data name="Certain standalone products and services operated by AIURSOFT LIMITED—such as AnduinOS and AnduinOS 2 Pro—are governed by their own dedicated Terms of Service and Refund Policy, which prevail for those products to the extent of any difference." xml:space="preserve">
     <value>AIURSOFT LIMITED tarafından işletilen AnduinOS ve AnduinOS 2 Pro gibi belirli bağımsız ürün ve hizmetler kendi Hizmet Koşullarına ve İade Politikasına tabidir; herhangi bir farklılık durumunda ilgili ürünler için bu özel koşullar geçerli olur.</value>
@@ -103,7 +103,7 @@
     <value>Kurumsal Abonelik Faturalandırması:</value>
   </data>
   <data name="Enterprise services do not automatically extend an operating-system release&apos;s published security-update lifecycle. AnduinOS 2.0 standard support ends in April 2031. Your service agreement specifies included systems, supported devices, management integrations, maintenance responsibilities, and service duration." xml:space="preserve">
-    <value>Kurumsal hizmetler, bir işletim sistemi sürümünün yayımlanmış güvenlik güncellemesi yaşam döngüsünü otomatik olarak uzatmaz. AnduinOS 2.0 için standart destek Nisan 2031'de sona erer. Hizmet sözleşmenizde kapsama dahil sistemler, desteklenen cihazlar, yönetim entegrasyonları, bakım sorumlulukları ve hizmet süresi belirtilir.</value>
+    <value>Kurumsal hizmetler, bir işletim sistemi sürümünün yayımlanmış güvenlik güncellemesi yaşam döngüsünü otomatik olarak uzatmaz. AnduinOS 2.0 için standart destek Nisan 2031&apos;de sona erer. Hizmet sözleşmenizde kapsama dahil sistemler, desteklenen cihazlar, yönetim entegrasyonları, bakım sorumlulukları ve hizmet süresi belirtilir.</value>
   </data>
   <data name="For On-Premises plans requiring a One-Time Setup Fee, this fee covers the manual labor of our architects (e.g., network configuration, Docker deployment, YubiKey integration). Setup fees are strictly non-refundable once the deployment and configuration process has commenced." xml:space="preserve">
     <value>Tek Seferlik Kurulum Ücreti gerektiren Yerel Kurulum (On-Premise) planları için bu ücret, mimarlarımızın manuel emeğini (örneğin ağ yapılandırması, Docker dağıtımı, YubiKey entegrasyonu) kapsar. Dağıtım ve yapılandırma süreci başladıktan sonra kurulum ücretleri kesinlikle iade edilmez.</value>
@@ -112,7 +112,7 @@
     <value>Kurumsal abonelik planlarında, yürürlükteki yasalar gerektirmedikçe veya hizmet sözleşmenizde belirtilmedikçe kısmi fatura dönemleri ya da oluşturulmuş ancak aktif kullanılmamış kullanıcı hesapları için kıstelyevm iade veya kredi sağlamayız.</value>
   </data>
   <data name="For enterprise subscriptions, you may cancel by notifying our team in writing in accordance with your service agreement. For online purchases processed through Paddle (such as AnduinOS 2 Pro), cancellations, statutory withdrawals, and refund requests are handled under Paddle&apos;s Refund Policy and Buyer Terms via the &quot;Manage transaction&quot; link in your Paddle receipt email or through the Paddle buyer portal." xml:space="preserve">
-    <value>Kurumsal abonelikleri, hizmet sözleşmenize uygun şekilde ekibimize yazılı bildirim göndererek iptal edebilirsiniz. Paddle üzerinden işlenen çevrimiçi satın alımlarda (ör. AnduinOS 2 Pro) iptaller, yasal cayma hakları ve iade talepleri Paddle makbuz e-postanızdaki "Manage transaction" bağlantısı veya Paddle alıcı portalı aracılığıyla Paddle İade Politikası ve Alıcı Koşulları kapsamında işlenir.</value>
+    <value>Kurumsal abonelikleri, hizmet sözleşmenize uygun şekilde ekibimize yazılı bildirim göndererek iptal edebilirsiniz. Paddle üzerinden işlenen çevrimiçi satın alımlarda (ör. AnduinOS 2 Pro) iptaller, yasal cayma hakları ve iade talepleri Paddle makbuz e-postanızdaki &quot;Manage transaction&quot; bağlantısı veya Paddle alıcı portalı aracılığıyla Paddle İade Politikası ve Alıcı Koşulları kapsamında işlenir.</value>
   </data>
   <data name="For hosted or managed enterprise subscription plans (such as Aiursoft Substratum), fees are calculated based on the scope and active user count specified in your service agreement or order form." xml:space="preserve">
     <value>Barındırılan veya yönetilen kurumsal abonelik planları için (ör. Aiursoft Substratum), ücretler hizmet sözleşmenizde veya sipariş formunuzda belirtilen kapsam ve aktif kullanıcı sayısına göre hesaplanır.</value>
@@ -130,7 +130,7 @@
     <value>Bu Şartlar hakkında herhangi bir sorunuz varsa, lütfen yöneticilerimizle şu adresten iletişime geçin:</value>
   </data>
   <data name="In no event shall Aiursoft&apos;s aggregate liability for all claims related to the services exceed the total amount paid by you to Aiursoft for the specific service in the twelve (12) months preceding the claim." xml:space="preserve">
-    <value>Hiçbir durumda, hizmetlerle ilgili tüm iddialar için Aiursoft'un toplam sorumluluğu, iddiadan önceki on iki (12) ay içinde sizin Aiursoft'a söz konusu hizmet için ödediğiniz toplam tutarı aşamaz.</value>
+    <value>Hiçbir durumda, hizmetlerle ilgili tüm iddialar için Aiursoft&apos;un toplam sorumluluğu, iddiadan önceki on iki (12) ay içinde sizin Aiursoft&apos;a söz konusu hizmet için ödediğiniz toplam tutarı aşamaz.</value>
   </data>
   <data name="Last Updated: December 29, 2026" xml:space="preserve">
     <value>Son Güncelleme: 29 Aralık 2026</value>
@@ -142,7 +142,7 @@
     <value>Son Güncelleme: Eylül 2026</value>
   </data>
   <data name="Listed fees are exclusive of applicable taxes, levies, or duties unless otherwise stated. For purchases processed through Paddle as Merchant of Record, applicable VAT, GST, or sales taxes are calculated and collected at checkout based on your billing location." xml:space="preserve">
-    <value>Aksi belirtilmedikçe listelenen ücretlere geçerli vergiler, harçlar veya gümrük vergileri dahil değildir. Paddle'ın Merchant of Record olarak işlediği satın alımlarda geçerli KDV (VAT), GST veya satış vergileri fatura konumunuza göre ödeme sırasında hesaplanır ve tahsil edilir.</value>
+    <value>Aksi belirtilmedikçe listelenen ücretlere geçerli vergiler, harçlar veya gümrük vergileri dahil değildir. Paddle&apos;ın Merchant of Record olarak işlediği satın alımlarda geçerli KDV (VAT), GST veya satış vergileri fatura konumunuza göre ödeme sırasında hesaplanır ve tahsil edilir.</value>
   </data>
   <data name="No Pro-Rated Refunds:" xml:space="preserve">
     <value>Oransal İade Yok:</value>
@@ -172,7 +172,7 @@
     <value>Hizmet Şartları ve Abonelik Sözleşmesi</value>
   </data>
   <data name="The Aiursoft brand, logos, website design, and proprietary deployment scripts (e.g., Aiursoft Template orchestrations) are the intellectual property of AIURSOFT LIMITED. The underlying open-source software remains the property of their respective creators and is provided to you under their specific open-source licenses." xml:space="preserve">
-    <value>Aiursoft markası, logolar, web sitesi tasarımı ve tescilli dağıtım betikleri (örneğin, Aiursoft Template orkestrasyonları) AIURSOFT LIMITED'in fikri mülkiyetidir. Altta yatan açık kaynaklı yazılım, ilgili yaratıcıların mülkiyetinde kalmaya devam eder ve size kendi özel açık kaynak lisansları kapsamında sağlanır.</value>
+    <value>Aiursoft markası, logolar, web sitesi tasarımı ve tescilli dağıtım betikleri (örneğin, Aiursoft Template orkestrasyonları) AIURSOFT LIMITED&apos;in fikri mülkiyetidir. Altta yatan açık kaynaklı yazılım, ilgili yaratıcıların mülkiyetinde kalmaya devam eder ve size kendi özel açık kaynak lisansları kapsamında sağlanır.</value>
   </data>
   <data name="The Service is Commercial:" xml:space="preserve">
     <value>Hizmet Ticari:</value>
@@ -181,16 +181,16 @@
     <value>Yazılım Ücretsizdir:</value>
   </data>
   <data name="The software is deployed on your local servers or private cloud. You retain absolute physical control and ownership of your data (&quot;Own Your Data&quot;). Consequently, you are solely responsible for your underlying hardware, local network security, physical access control, and disaster recovery backups. Aiursoft&apos;s responsibility is limited to software-level maintenance, container updates, and technical support as defined in your plan." xml:space="preserve">
-    <value>Yazılım, yerel sunucularınıza veya özel bulutunuza dağıtılır. Verilerinizin fiziksel kontrolü ve mülkiyeti tamamen sizde kalır ("Verilerinizi Kendiniz Sahiplen"). Bu nedenle, alt donanımınız, yerel ağ güvenliğiniz, fiziksel erişim kontrolü ve felaket kurtarma yedeklemeleri için tamamen siz sorumlusunuz. Aiursoft'un sorumluluğu, planınızda tanımlandığı üzere yazılım düzeyinde bakım, konteyner güncellemeleri ve teknik destekle sınırlıdır.</value>
+    <value>Yazılım, yerel sunucularınıza veya özel bulutunuza dağıtılır. Verilerinizin fiziksel kontrolü ve mülkiyeti tamamen sizde kalır (&quot;Verilerinizi Kendiniz Sahiplen&quot;). Bu nedenle, alt donanımınız, yerel ağ güvenliğiniz, fiziksel erişim kontrolü ve felaket kurtarma yedeklemeleri için tamamen siz sorumlusunuz. Aiursoft&apos;un sorumluluğu, planınızda tanımlandığı üzere yazılım düzeyinde bakım, konteyner güncellemeleri ve teknik destekle sınırlıdır.</value>
   </data>
   <data name="The underlying open-source codes are subject to their respective licenses (e.g., MIT, GPL). You are free to inspect, modify, and distribute the code as permitted by those licenses." xml:space="preserve">
     <value>Altta yatan açık kaynak kodlar, ilgili lisanslarına (örneğin MIT, GPL) tabidir. Bu lisansların izin verdiği şekilde kodu incelemek, değiştirmek ve dağıtmak özgürsünüz.</value>
   </data>
   <data name="These Terms of Service (&quot;Terms&quot;) govern your access to and use of the Aiursoft website, products, and subscription services, including but not limited to Aiursoft Substrate (Core, Startup, and Enterprise plans) (collectively, the &quot;Services&quot;). By registering for an account or purchasing a subscription, you agree to be bound by these Terms." xml:space="preserve">
-    <value>Bu Hizmet Şartları ("Şartlar"), Aiursoft web sitesine, ürünlerine ve abonelik hizmetlerine (Aiursoft Substrate (Core, Startup ve Enterprise planları dahil ancak bunlarla sınırlı olmamak üzere) erişiminizi ve kullanımınızı düzenler (toplamda "Hizmetler"). Bir hesap oluşturarak veya bir abonelik satın alarak, bu Şartlara bağlı kalmayı kabul etmiş olursunuz.</value>
+    <value>Bu Hizmet Şartları (&quot;Şartlar&quot;), Aiursoft web sitesine, ürünlerine ve abonelik hizmetlerine (Aiursoft Substrate (Core, Startup ve Enterprise planları dahil ancak bunlarla sınırlı olmamak üzere) erişiminizi ve kullanımınızı düzenler (toplamda &quot;Hizmetler&quot;). Bir hesap oluşturarak veya bir abonelik satın alarak, bu Şartlara bağlı kalmayı kabul etmiş olursunuz.</value>
   </data>
   <data name="These Terms of Service (&quot;Terms&quot;) govern your access to and use of the Aiursoft website, products, and subscription services, including but not limited to Aiursoft Substratum (Core, Startup, and Enterprise plans) (collectively, the &quot;Services&quot;). By registering for an account or purchasing a subscription, you agree to be bound by these Terms." xml:space="preserve">
-    <value>Bu Hizmet Şartları ("Şartlar"), Aiursoft Substratum (Core, Startup ve Enterprise planları) dahil ancak bunlarla sınırlı olmamak üzere, Aiursoft web sitesine, ürünlerine ve abonelik hizmetlerinize erişiminizi ve kullanımınızı düzenler (toplamda "Hizmetler"). Bir hesap oluşturarak veya bir abonelik satın alarak, bu Şartlar'a tabi olacağınızı kabul edersiniz.</value>
+    <value>Bu Hizmet Şartları (&quot;Şartlar&quot;), Aiursoft Substratum (Core, Startup ve Enterprise planları) dahil ancak bunlarla sınırlı olmamak üzere, Aiursoft web sitesine, ürünlerine ve abonelik hizmetlerinize erişiminizi ve kullanımınızı düzenler (toplamda &quot;Hizmetler&quot;). Bir hesap oluşturarak veya bir abonelik satın alarak, bu Şartlar&apos;a tabi olacağınızı kabul edersiniz.</value>
   </data>
   <data name="These Terms shall be governed by and construed in accordance with the laws of the Hong Kong Special Administrative Region, without regard to its conflict of law provisions." xml:space="preserve">
     <value>Bu Şartlar, çekişmeli hukuk hükümleri göz ardı edilerek, Hong Kong Özel İdari Bölgesi yasalarına tabi olacak ve bu yasalar çerçevesinde yorumlanacaktır.</value>
@@ -214,10 +214,10 @@
     <value>İş ihtiyaçlarınıza uygun farklı dağıtım katmanları sunuyoruz:</value>
   </data>
   <data name="Welcome to Aiursoft. We are dedicated to bringing the spirit of open-source and free software to every enterprise and individual." xml:space="preserve">
-    <value>Aiursoft'a hoş geldiniz. Açık kaynak ve ücretsiz yazılım ruhunu her işletme ve bireye taşımaya adanmışızdır.</value>
+    <value>Aiursoft&apos;a hoş geldiniz. Açık kaynak ve ücretsiz yazılım ruhunu her işletme ve bireye taşımaya adanmışızdır.</value>
   </data>
   <data name="What you are purchasing from Aiursoft is the hosting, automated deployment, maintenance, priority support, and enterprise integration of these tools." xml:space="preserve">
-    <value>Aiursoft'tan satın aldığınız, bu araçların barındırılması, otomatik dağıtımı, bakımı, öncelikli desteği ve kurumsal entegrasyonudur.</value>
+    <value>Aiursoft&apos;tan satın aldığınız, bu araçların barındırılması, otomatik dağıtımı, bakımı, öncelikli desteği ve kurumsal entegrasyonudur.</value>
   </data>
   <data name="Where a plan includes 7×24 on-call support, this means incident intake and escalation. The service agreement defines incident severity, response targets, support channels, maintenance windows, and exclusions. It does not guarantee immediate resolution or uninterrupted availability." xml:space="preserve">
     <value>Bir plan 7×24 nöbetçi desteği içeriyorsa bu, olayların alınması ve üst seviyeye aktarılması anlamına gelir. Hizmet sözleşmesinde olay önem dereceleri, yanıt hedefleri, destek kanalları, bakım zaman aralıkları ve kapsam dışı durumlar tanımlanır. Bu destek, sorunların derhâl çözüleceğini veya hizmetin kesintisiz sunulacağını garanti etmez.</value>

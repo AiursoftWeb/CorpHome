@@ -108,9 +108,6 @@
   <data name="HR &amp; Org Portal" xml:space="preserve">
     <value>Portal SDM &amp; Organisasi</value>
   </data>
-  <data name="Source" xml:space="preserve">
-    <value>Kode sumber</value>
-  </data>
   <data name="Hardware key enforcement" xml:space="preserve">
     <value>Penegakan kunci perangkat keras</value>
   </data>
@@ -218,6 +215,9 @@
   </data>
   <data name="Single-site on-premise" xml:space="preserve">
     <value>On-premise satu lokasi</value>
+  </data>
+  <data name="Source" xml:space="preserve">
+    <value>Kode sumber</value>
   </data>
   <data name="Source Control &amp; CI/CD" xml:space="preserve">
     <value>Pengendalian Sumber &amp; CI/CD</value>

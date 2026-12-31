@@ -24,6 +24,9 @@
   <data name="Address" xml:space="preserve">
     <value>Adres</value>
   </data>
+  <data name="Aiursoft grew out of a global community of open-source contributors who believe software should belong to its users — built on open standards, offline-first by default, and free from vendor lock-in." xml:space="preserve">
+    <value>Aiursoft, yazılımın kullanıcılarına ait olduğuna inanan küresel bir açık kaynak katkıcılar topluluğundan doğmuştur — açık standartların üzerine inşa edilmiş, varsayılan olarak çevrimdışı öncelikli ve tedarikçi kilidinden bağımsızdır.</value>
+  </data>
   <data name="Aiursoft is built to last a century. We are just getting started. Every decision we make serves a blueprint measured in decades, not quarters. We resist the urge to chase short-term hype or fleeting trends. Our choices are deliberate, steady, and patient — because the work that truly matters takes time, and we intend to be here for all of it." xml:space="preserve">
     <value>Aiursoft bir asır boyu dayanacak şekilde tasarlandı. Henüz yolun başındayız. Verdiğimiz her karar, çeyrekler yerine on yıllarla ölçülen bir plana hizmet eder. Kısa vadeli abartılara veya geçici trendlere kapılma dürtüsüne karşı duruyoruz. Seçimlerimiz bilinçli, istikrarlı ve sabırlıdır — çünkü gerçekten önemli olan işler zaman alır ve biz tüm bu sürecin içinde yer almaya niyetliyiz.</value>
   </data>
@@ -31,13 +34,22 @@
     <value>Aiursoft, açık kaynak ve özgür yazılım ruhunu her işletmeye ve bireye ulaştırmaya kendini adamıştır.</value>
   </data>
   <data name="Aiursoft&apos;s story is closely linked to the communities that shape us, including the global community of open source contributors and enthusiasts who are part of our team. Since 2025, we have built an operating system called AnduinOS — designed to be clean, simple, and accessible to everyone." xml:space="preserve">
-    <value>Aiursoft'un hikayesi, ekibimizin bir parçası olan açık kaynak katkıda bulunanların ve meraklıların küresel topluluğu da dahil olmak üzere bizi şekillendiren topluluklarla yakından bağlantılıdır. 2025'ten beri, temiz, basit ve herkes için erişilebilir olacak şekilde tasarlanan AnduinOS adlı bir işletim sistemi geliştirdik.</value>
+    <value>Aiursoft&apos;un hikayesi, ekibimizin bir parçası olan açık kaynak katkıda bulunanların ve meraklıların küresel topluluğu da dahil olmak üzere bizi şekillendiren topluluklarla yakından bağlantılıdır. 2025&apos;ten beri, temiz, basit ve herkes için erişilebilir olacak şekilde tasarlanan AnduinOS adlı bir işletim sistemi geliştirdik.</value>
   </data>
   <data name="Being busy is not the same as creating value. We expect our people to think strategically about what moves the needle — for our users, for the open-source community, and for the team. Prioritization is a skill we value as much as technical ability." xml:space="preserve">
     <value>Meşgul olmak değer üretmekle aynı şey değildir. Çalışanlarımızın kullanıcılarımız, açık kaynak topluluğu ve ekibimiz için gerçekten fark yaratan konular hakkında stratejik düşünmesini bekleriz. Önceliklendirme, teknik yetkinlik kadar değer verdiğimiz bir beceridir.</value>
   </data>
+  <data name="Being busy is not the same as creating value. We prioritize the work that genuinely moves the needle for users and the open-source community." xml:space="preserve">
+    <value>Meşgul olmak, değer yaratmakla aynı şey değildir. Kullanıcılar ve açık kaynak topluluğu için gerçek bir fark yaratan işleri önceliklendiriyoruz.</value>
+  </data>
   <data name="Branch" xml:space="preserve">
     <value>Şube</value>
+  </data>
+  <data name="Bringing the spirit of open-source and free software to every enterprise and individual." xml:space="preserve">
+    <value>Açık kaynak ve özgür yazılım ruhunu her kuruluşa ve bireye ulaştırıyoruz.</value>
+  </data>
+  <data name="Built with the open-source community, engineered to last." xml:space="preserve">
+    <value>Açık kaynak topluluğuyla birlikte geliştirildi, uzun ömürlü olacak şekilde tasarlandı.</value>
   </data>
   <data name="Clear documentation and thoughtful records are how great teams scale. We expect everyone to capture their decisions, share their learnings, and make their work visible. Good documentation compounds over time into institutional knowledge that benefits the entire team." xml:space="preserve">
     <value>Açık dokümantasyon ve özenli kayıtlar, güçlü ekiplerin ölçeklenmesini sağlar. Herkesin kararlarını kaydetmesini, öğrendiklerini paylaşmasını ve çalışmalarını görünür kılmasını bekleriz. İyi bir dokümantasyon zamanla birikerek tüm ekibe fayda sağlayan kurumsal bilgiye dönüşür.</value>
@@ -48,6 +60,12 @@
   <data name="Contact us" xml:space="preserve">
     <value>Bize Ulaşın</value>
   </data>
+  <data name="Corporate Information" xml:space="preserve">
+    <value>Kurumsal Bilgiler</value>
+  </data>
+  <data name="Curiosity and hands-on growth come first. We capture decisions and lessons clearly so documentation compounds into lasting team knowledge." xml:space="preserve">
+    <value>Merak ve uygulamalı gelişim önceliklidir. Kararları ve dersleri net bir şekilde belgeleriz, böylece dokümantasyon kalıcı ekip bilgisi birikimine dönüşür.</value>
+  </data>
   <data name="Director" xml:space="preserve">
     <value>Yönetici</value>
   </data>
@@ -56,6 +74,9 @@
   </data>
   <data name="Entity Code" xml:space="preserve">
     <value>Vergi Kimlik No</value>
+  </data>
+  <data name="Every decision serves a blueprint measured in decades, not quarters. We resist short-term hype in favor of steady, deliberate, maintainable engineering." xml:space="preserve">
+    <value>Her karar, çeyrekler değil on yıllarla ölçülen bir planın hizmetindedir. Kısa vadeli heveslere direnerek istikrarlı, bilinçli ve sürdürülebilir mühendisliği tercih ediyoruz.</value>
   </data>
   <data name="Focus on Impact, Not Just Effort" xml:space="preserve">
     <value>Yalnızca Çabaya Değil, Etkiye Odaklanın</value>
@@ -75,6 +96,18 @@
   <data name="Headquarters — Hong Kong" xml:space="preserve">
     <value>Merkez — Hong Kong</value>
   </data>
+  <data name="How we build and work" xml:space="preserve">
+    <value>Nasıl Geliştiriyor ve Çalışıyoruz</value>
+  </data>
+  <data name="Impact Over Busywork" xml:space="preserve">
+    <value>Meşguliyet Değil Etki</value>
+  </data>
+  <data name="In 2024, we launched AnduinOS to bring a clean, familiar Linux desktop to everyday PCs. Today, we build and support the entire stack around it — from AnduinOS Community, Pro, and Enterprise to self-hosted infrastructure tools including Substratum, Apkg, and StatHub." xml:space="preserve">
+    <value>2024 yılında günlük bilgisayarlara temiz ve tanıdık bir Linux masaüstü sunmak için AnduinOS&apos;i başlattık. Bugün AnduinOS Community, Pro ve Enterprise&apos;dan Substratum, Apkg ve StatHub gibi kendi sunucunuzda barındırabileceğiniz altyapı araçlarına kadar tüm yığını geliştiriyor ve destekliyoruz.</value>
+  </data>
+  <data name="Learn &amp; Document" xml:space="preserve">
+    <value>Öğren &amp; Belgele</value>
+  </data>
   <data name="Learning is at the core of everything we do. Technology evolves rapidly, and we expect every team member to stay curious, explore new ideas, and grow alongside the tools we build. We invest in your growth because your growth is our growth." xml:space="preserve">
     <value>Öğrenme, yaptığımız her şeyin merkezindedir. Teknoloji hızla gelişir ve her ekip üyesinin meraklı kalmasını, yeni fikirler keşfetmesini ve geliştirdiğimiz araçlarla birlikte büyümesini bekleriz. Sizin gelişiminize yatırım yapıyoruz çünkü sizin gelişiminiz bizim gelişimimizdir.</value>
   </data>
@@ -84,11 +117,26 @@
   <data name="Long-term" xml:space="preserve">
     <value>Uzun vadeli</value>
   </data>
+  <data name="Long-term Craft" xml:space="preserve">
+    <value>Uzun Vadeli Ustalık</value>
+  </data>
   <data name="Never Stop Learning" xml:space="preserve">
     <value>Öğrenmeyi Asla Bırakmayın</value>
   </data>
+  <data name="Open &amp; Free" xml:space="preserve">
+    <value>Açık ve Ücretsiz</value>
+  </data>
   <data name="Our Culture" xml:space="preserve">
     <value>Kültürümüz</value>
+  </data>
+  <data name="Our Story" xml:space="preserve">
+    <value>Hikâyemiz</value>
+  </data>
+  <data name="Principles that guide our products, our engineering decisions, and our team." xml:space="preserve">
+    <value>Ürünlerimizi, mühendislik kararlarımızı ve ekibimizi yönlendiren ilkeler.</value>
+  </data>
+  <data name="Questions about AnduinOS Enterprise, volume licensing, or self-hosted infrastructure? Reach out anytime." xml:space="preserve">
+    <value>AnduinOS Enterprise, toplu lisanslama veya kendi altyapınızı barındırma (self-hosted) hakkında sorularınız mı var? Her zaman bize ulaşabilirsiniz.</value>
   </data>
   <data name="Registered Address" xml:space="preserve">
     <value>Tescilli Adres</value>
@@ -96,11 +144,20 @@
   <data name="Tel" xml:space="preserve">
     <value>Tel.</value>
   </data>
+  <data name="Values &amp; Craft" xml:space="preserve">
+    <value>Değerler &amp; Zanaat</value>
+  </data>
+  <data name="We build AnduinOS and the self-hosted, open-source infrastructure behind it." xml:space="preserve">
+    <value>AnduinOS ve arkasındaki kendi barındırılan, açık kaynak altyapıyı geliştiriyoruz.</value>
+  </data>
   <data name="We look for teammates who share our commitment to craftsmanship and continuous improvement." xml:space="preserve">
     <value>Ustalığa ve sürekli gelişime olan bağlılığımızı paylaşan ekip arkadaşları arıyoruz.</value>
   </data>
   <data name="We open-source everything we build. We reject vendor lock-in and ecosystem entrapment. We respect open standards, champion offline-first operation, and believe every right to the code belongs to the customer and the device owner. We build nothing that stands between software users and their freedom to tinker — no barriers, no gatekeeping, no artificial constraints on what a hacker or user can do with the tools we create." xml:space="preserve">
     <value>Geliştirdiğimiz her şeyi açık kaynaklı yapıyoruz. Tedarikçi kilidine ve ekosistem tuzağına karşı çıkıyoruz. Açık standartlara saygı duyuyor, çevrimdışı öncelikli çalışmayı savunuyoruz ve kodla ilgili her türlü hakkın müşteriye ve cihaz sahibine ait olduğuna inanıyoruz. Yazılım kullanıcıları ile kodla oynamak hürriyeti arasında duracak hiçbir şey üretmiyoruz — engeller yok, kapı bekçiliği yok, geliştiricilerin veya kullanıcıların oluşturduğumuz araçlarla neler yapabileceğine dair yapay kısıtlamalar da yok.</value>
+  </data>
+  <data name="We open-source what we build, respect open standards, and champion offline-first operation. Customers own their devices, data, and freedom to tinker." xml:space="preserve">
+    <value>Ürettiklerimizi açık kaynak olarak sunar, açık standartlara saygı gösterir ve çevrimdışı öncelikli çalışmayı savunuruz. Müşteriler, cihazlarının, verilerinin ve deneme özgürlüğünün sahibi olur.</value>
   </data>
   <data name="What We Expect from Our People" xml:space="preserve">
     <value>Çalışanlarımızdan Beklentilerimiz</value>
@@ -108,11 +165,11 @@
   <data name="Where to find us" xml:space="preserve">
     <value>Bizi nerede bulabilirsiniz</value>
   </data>
+  <data name="Work with Aiursoft" xml:space="preserve">
+    <value>Aiursoft ile Çalışın</value>
+  </data>
   <data name="苏州艾软科技有限公司" xml:space="preserve">
     <value>Suzhou Aiursoft Teknoloji Ltd. Şti.</value>
   </data>
 
-  <data name="In 2024, we launched AnduinOS to bring a clean, familiar Linux desktop to everyday PCs. Today, we build and support the entire stack around it — from AnduinOS Community, Pro, and Enterprise to self-hosted infrastructure tools including Substratum, Apkg, and StatHub." xml:space="preserve">
-    <value>2024 yılında günlük bilgisayarlara temiz ve tanıdık bir Linux masaüstü sunmak için AnduinOS&#x27;i başlattık. Bugün AnduinOS Community, Pro ve Enterprise&#x27;dan Substratum, Apkg ve StatHub gibi kendi sunucunuzda barındırabileceğiniz altyapı araçlarına kadar tüm yığını geliştiriyor ve destekliyoruz.</value>
-  </data>
 </root>

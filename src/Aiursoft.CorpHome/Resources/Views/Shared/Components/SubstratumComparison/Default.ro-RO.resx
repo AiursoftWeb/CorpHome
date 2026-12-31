@@ -108,9 +108,6 @@
   <data name="HR &amp; Org Portal" xml:space="preserve">
     <value>Portal HR &amp; Organizațional</value>
   </data>
-  <data name="Source" xml:space="preserve">
-    <value>Cod sursă</value>
-  </data>
   <data name="Hardware key enforcement" xml:space="preserve">
     <value>Aplicarea cheii hardware</value>
   </data>
@@ -218,6 +215,9 @@
   </data>
   <data name="Single-site on-premise" xml:space="preserve">
     <value>Implementare on-premise pe un singur site</value>
+  </data>
+  <data name="Source" xml:space="preserve">
+    <value>Cod sursă</value>
   </data>
   <data name="Source Control &amp; CI/CD" xml:space="preserve">
     <value>Control sursă &amp; CI/CD</value>

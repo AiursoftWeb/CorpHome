@@ -21,11 +21,23 @@
       <data name=".aosproj replaces a dozen arcane Debian files with a single declarative manifest. If you know .csproj, you know packaging." xml:space="preserve">
     <value>.aosproj menggantikan selusin file Debian yang rumit dengan satu manifest deklaratif tunggal. Jika Anda mengenal .csproj, Anda sudah memahami pengemasan.</value>
   </data>
+  <data name="2.0 LTS Support Until" xml:space="preserve">
+    <value>Dukungan 2.0 LTS Hingga</value>
+  </data>
   <data name="27 inch" xml:space="preserve">
     <value>27 inci</value>
   </data>
+  <data name="7×24 on-call incident support" xml:space="preserve">
+    <value>Dukungan insiden siaga 24/7</value>
+  </data>
+  <data name="A familiar, Ubuntu-based Linux desktop for x86_64 and ARM64 — free for everyone, with Pro protection and enterprise fleet support." xml:space="preserve">
+    <value>Desktop Linux berbasis Ubuntu yang familier untuk x86_64 dan ARM64 — gratis untuk semua orang, dengan perlindungan Pro dan dukungan armada enterprise.</value>
+  </data>
   <data name="ARM64 Support" xml:space="preserve">
     <value>Dukungan ARM64</value>
+  </data>
+  <data name="Active Series" xml:space="preserve">
+    <value>Seri Aktif</value>
   </data>
   <data name="Add to Management Cloud and go live" xml:space="preserve">
     <value>Tambahkan ke Management Cloud dan mulai gunakan</value>
@@ -39,8 +51,20 @@
   <data name="All the power of open-source, backed by enterprise-grade support, management tools, and customisation capabilities." xml:space="preserve">
     <value>Seluruh kekuatan open-source, didukung oleh dukungan kelas enterprise, alat manajemen, dan kemampuan kustomisasi.</value>
   </data>
+  <data name="AnduinOS 2 Pro" xml:space="preserve">
+    <value>AnduinOS 2 Pro</value>
+  </data>
+  <data name="AnduinOS 2 Pro ($29)" xml:space="preserve">
+    <value>AnduinOS 2 Pro ($29)</value>
+  </data>
+  <data name="AnduinOS 2.0 LTS standard support ends in April 2031. Enterprise agreements define service scope and duration without extending the release&apos;s base security lifecycle." xml:space="preserve">
+    <value>Dukungan standar AnduinOS 2.0 LTS berakhir pada April 2031. Perjanjian Enterprise menentukan cakupan dan durasi layanan tanpa memperpanjang siklus hidup keamanan dasar rilis tersebut.</value>
+  </data>
   <data name="AnduinOS 2.0 standard support ends in April 2031, as for the community edition. Enterprise services do not extend this release&apos;s security-update lifecycle. Service scope and subscription duration are specified in your agreement." xml:space="preserve">
     <value>Dukungan standar AnduinOS 2.0 berakhir pada April 2031, seperti halnya edisi komunitas. Layanan perusahaan tidak memperpanjang masa dukungan pembaruan keamanan untuk rilis ini. Cakupan layanan dan durasi langganan tercantum dalam perjanjian Anda.</value>
+  </data>
+  <data name="AnduinOS Desktop Screenshot" xml:space="preserve">
+    <value>Tangkapan Layar Desktop AnduinOS</value>
   </data>
   <data name="AnduinOS Enterprise" xml:space="preserve">
     <value>AnduinOS Enterprise</value>
@@ -84,6 +108,9 @@
   <data name="April" xml:space="preserve">
     <value>April</value>
   </data>
+  <data name="April 2031" xml:space="preserve">
+    <value>April 2031</value>
+  </data>
   <data name="Architecture" xml:space="preserve">
     <value>Arsitektur</value>
   </data>
@@ -105,8 +132,17 @@
   <data name="Brand Customisation" xml:space="preserve">
     <value>Kustomisasi Merek</value>
   </data>
+  <data name="Btrfs snapshots &amp; Secure Boot" xml:space="preserve">
+    <value>Snapshot Btrfs &amp; Secure Boot</value>
+  </data>
+  <data name="Built for air-gapped and managed deployments — agree device scope, integrations, and SLA before rollout." xml:space="preserve">
+    <value>Dirancang untuk deployment yang terisolasi (air-gapped) dan terkelola — sepakati cakupan perangkat, integrasi, dan SLA sebelum diluncurkan.</value>
+  </data>
   <data name="Built for business. Air-gapped by design." xml:space="preserve">
     <value>Dirancang untuk bisnis. Terisolasi secara fisik dari awal.</value>
+  </data>
+  <data name="Built for security, recovery, and scale" xml:space="preserve">
+    <value>Dibangun untuk keamanan, pemulihan, dan skala</value>
   </data>
   <data name="Built on a rock-solid foundation. Designed for the enterprise." xml:space="preserve">
     <value>Dibangun di atas fondasi yang kokoh. Dirancang untuk perusahaan.</value>
@@ -120,8 +156,26 @@
   <data name="Bulk operations for supported devices and integrations" xml:space="preserve">
     <value>Operasi massal untuk perangkat dan integrasi yang didukung</value>
   </data>
+  <data name="Buy Pro ($29)" xml:space="preserve">
+    <value>Beli Pro ($29)</value>
+  </data>
+  <data name="Capabilities" xml:space="preserve">
+    <value>Kemampuan</value>
+  </data>
+  <data name="Choose the right edition" xml:space="preserve">
+    <value>Pilih edisi yang tepat</value>
+  </data>
+  <data name="Community" xml:space="preserve">
+    <value>Komunitas</value>
+  </data>
   <data name="Community Site" xml:space="preserve">
     <value>Situs Komunitas</value>
+  </data>
+  <data name="Community support" xml:space="preserve">
+    <value>Dukungan komunitas</value>
+  </data>
+  <data name="Compact ~2.4 GB live ISO with a modern GTK 4 installer for x86_64 and ARM64." xml:space="preserve">
+    <value>ISO live ringkas ~2,4 GB dengan penginstal GTK 4 modern untuk x86_64 dan ARM64.</value>
   </data>
   <data name="Compatible with most x86 PCs and ARM64 UEFI devices." xml:space="preserve">
     <value>Kompatibel dengan sebagian besar PC x86 dan perangkat UEFI ARM64.</value>
@@ -150,11 +204,26 @@
   <data name="Control, customize, and secure thousands of devices with enterprise tools built for scale." xml:space="preserve">
     <value>Kendalikan, sesuaikan, dan amankan ribuan perangkat dengan alat perusahaan yang dirancang untuk skala besar.</value>
   </data>
+  <data name="Corporate billing: USD/HKD via AIURSOFT LIMITED (Hong Kong) · CNY with VAT invoice (Mainland China)." xml:space="preserve">
+    <value>Penagihan korporat: USD/HKD melalui AIURSOFT LIMITED (Hong Kong) · CNY dengan faktur PPN (Tiongkok Daratan).</value>
+  </data>
+  <data name="Covers the 2.x series with no subscription. GPLv3 rights remain intact and licenses never lock your drive. Pro checkout via Paddle (Merchant of Record)." xml:space="preserve">
+    <value>Mencakup seri 2.x tanpa langganan. Hak GPLv3 tetap utuh dan lisensi tidak pernah mengunci drive Anda. Pembayaran Pro melalui Paddle (Merchant of Record).</value>
+  </data>
   <data name="Curated internal software catalog" xml:space="preserve">
     <value>Katalog perangkat lunak internal yang dikurasi</value>
   </data>
+  <data name="Custom" xml:space="preserve">
+    <value>Kustom</value>
+  </data>
   <data name="Custom default wallpaper and themes" xml:space="preserve">
     <value>Layar belakang dan tema default kustom</value>
+  </data>
+  <data name="Custom logo, boot splash, and default themes" xml:space="preserve">
+    <value>Logo kustom, boot splash, dan tema bawaan</value>
+  </data>
+  <data name="Customize, distribute, and monitor at scale" xml:space="preserve">
+    <value>Sesuaikan, distribusikan, dan pantau dalam skala besar</value>
   </data>
   <data name="Data stays on your servers. Authentication and authorization ensure only your team can access your metrics." xml:space="preserve">
     <value>Data tetap di server Anda. Autentikasi dan otorisasi memastikan hanya tim Anda yang dapat mengakses metrik Anda.</value>
@@ -164,6 +233,12 @@
   </data>
   <data name="Declarative Packaging" xml:space="preserve">
     <value>Pembungkusan Deklaratif</value>
+  </data>
+  <data name="Declarative, reproducible image builds" xml:space="preserve">
+    <value>Pembangunan citra yang deklaratif dan dapat direproduksi</value>
+  </data>
+  <data name="Dedicated LVGL recovery partition (Pro) rolls back Btrfs snapshots while keeping user files." xml:space="preserve">
+    <value>Partisi pemulihan LVGL khusus (Pro) mengembalikan snapshot Btrfs sambil mempertahankan file pengguna.</value>
   </data>
   <data name="Default Browser" xml:space="preserve">
     <value>Browser Bawaan</value>
@@ -186,8 +261,14 @@
   <data name="Device Management Integrations" xml:space="preserve">
     <value>Integrasi Manajemen Perangkat</value>
   </data>
+  <data name="Disk Encryption" xml:space="preserve">
+    <value>Enkripsi Disk</value>
+  </data>
   <data name="Disk Space" xml:space="preserve">
     <value>Ruang Disk</value>
+  </data>
+  <data name="Display" xml:space="preserve">
+    <value>Tampilan</value>
   </data>
   <data name="Display Server" xml:space="preserve">
     <value>Server Tampilan</value>
@@ -204,11 +285,17 @@
   <data name="Download AnduinOS" xml:space="preserve">
     <value>Unduh AnduinOS</value>
   </data>
+  <data name="Download Free" xml:space="preserve">
+    <value>Unduh Gratis</value>
+  </data>
   <data name="Ecological perfection" xml:space="preserve">
     <value>Ekosistem yang Sempurna</value>
   </data>
   <data name="Edge AI" xml:space="preserve">
     <value>AI Tepi</value>
+  </data>
+  <data name="Editions" xml:space="preserve">
+    <value>Edisi</value>
   </data>
   <data name="End of Standard Support" xml:space="preserve">
     <value>Akhir Dukungan Standar</value>
@@ -228,8 +315,17 @@
   <data name="Enterprise Package Control" xml:space="preserve">
     <value>Kendali Paket Perusahaan</value>
   </data>
+  <data name="Enterprise Sales" xml:space="preserve">
+    <value>Penjualan Korporat</value>
+  </data>
   <data name="Enterprise Services" xml:space="preserve">
     <value>Layanan Perusahaan</value>
+  </data>
+  <data name="Enterprise Stack" xml:space="preserve">
+    <value>Tumpukan Enterprise</value>
+  </data>
+  <data name="Enterprise support covers the services and devices defined in your agreement, with optional 7×24 on-call incident escalation." xml:space="preserve">
+    <value>Dukungan perusahaan mencakup layanan dan perangkat yang ditentukan dalam perjanjian Anda, dengan opsi eskalasi insiden on-call 7×24.</value>
   </data>
   <data name="Enterprise support covers the services and devices listed in your agreement. Where purchased, 7×24 on-call support provides incident intake and escalation; severity levels, response targets, maintenance windows, and exclusions are defined in the service agreement." xml:space="preserve">
     <value>Dukungan enterprise mencakup layanan dan perangkat yang tercantum dalam perjanjian Anda. Jika dibeli, dukungan siaga 7×24 menyediakan penerimaan dan eskalasi insiden; tingkat keparahan, target waktu respons, jendela pemeliharaan, dan pengecualian ditetapkan dalam perjanjian layanan.</value>
@@ -243,17 +339,29 @@
   <data name="Explore Apkg" xml:space="preserve">
     <value>Jelajahi Apkg</value>
   </data>
+  <data name="Explore Pro &amp; Preview" xml:space="preserve">
+    <value>Jelajahi Pro &amp; Pratinjau</value>
+  </data>
   <data name="Explore StatHub" xml:space="preserve">
     <value>Jelajahi StatHub</value>
   </data>
+  <data name="Familiar &amp; Resilient" xml:space="preserve">
+    <value>Akrab &amp; Tangguh</value>
+  </data>
   <data name="Familiar UX" xml:space="preserve">
     <value>UX yang familiar</value>
+  </data>
+  <data name="Fast Deployment" xml:space="preserve">
+    <value>Penerapan Cepat</value>
   </data>
   <data name="Firmware" xml:space="preserve">
     <value>Firmware</value>
   </data>
   <data name="Flash" xml:space="preserve">
     <value>Flash</value>
+  </data>
+  <data name="Fleet &amp; OEM · SLA" xml:space="preserve">
+    <value>Fleet &amp; OEM · SLA</value>
   </data>
   <data name="Free" xml:space="preserve">
     <value>Gratis</value>
@@ -264,11 +372,23 @@
   <data name="Friendly interface" xml:space="preserve">
     <value>Antarmuka Ramah</value>
   </data>
+  <data name="Full-disk encryption (Pro) with Secure Boot MOK signing keeps stolen drives unreadable." xml:space="preserve">
+    <value>Enkripsi disk penuh (Pro) dengan penandatanganan MOK Secure Boot menjaga drive yang dicuri tetap tidak terbaca.</value>
+  </data>
   <data name="Fully On-Premise" xml:space="preserve">
     <value>Sepenuhnya On-Premise</value>
   </data>
+  <data name="GNOME desktop &amp; GTK 4 installer" xml:space="preserve">
+    <value>Instaler desktop GNOME &amp; GTK 4</value>
+  </data>
   <data name="GPL-v3 License" xml:space="preserve">
     <value>Lisensi GPL-v3</value>
+  </data>
+  <data name="GPLv3 with Ubuntu package compatibility and Flatpak isolation — zero vendor lock-in." xml:space="preserve">
+    <value>GPLv3 dengan kompatibilitas paket Ubuntu dan isolasi Flatpak — tanpa penguncian vendor.</value>
+  </data>
+  <data name="GPLv3 · Open Source" xml:space="preserve">
+    <value>GPLv3 · Sumber Terbuka</value>
   </data>
   <data name="Get the AnduinOS image from our site" xml:space="preserve">
     <value>Unduh gambar AnduinOS dari situs kami</value>
@@ -282,6 +402,9 @@
   <data name="HDR Support" xml:space="preserve">
     <value>Dukungan HDR</value>
   </data>
+  <data name="Host signed internal APT repositories behind your firewall with declarative .aosproj packaging and atomic snapshots." xml:space="preserve">
+    <value>Jalankan repositori APT internal yang ditandatangani di balik firewall Anda dengan pengemasan .aosproj deklaratif dan snapshot atomik.</value>
+  </data>
   <data name="Host your own internal Apkg repository behind your firewall. Distribute approved updates and in-house software across your local network. Isolated deployments require package updates to be imported into the internal repository." xml:space="preserve">
     <value>Host repositori Apkg internal Anda sendiri di balik firewall. Distribusikan pembaruan yang telah disetujui dan perangkat lunak internal melalui jaringan lokal Anda. Untuk penerapan yang terisolasi, pembaruan paket harus diimpor ke repositori internal.</value>
   </data>
@@ -291,11 +414,26 @@
   <data name="Image Size" xml:space="preserve">
     <value>Ukuran Image</value>
   </data>
+  <data name="Independent LVGL Partition (Pro)" xml:space="preserve">
+    <value>Partisi LVGL Independen (Pro)</value>
+  </data>
+  <data name="Independent Recovery" xml:space="preserve">
+    <value>Pemulihan Independen</value>
+  </data>
+  <data name="Independent recovery (AOS_RECOVERY)" xml:space="preserve">
+    <value>Pemulihan mandiri (AOS_RECOVERY)</value>
+  </data>
   <data name="Init System" xml:space="preserve">
     <value>Sistem Inisialisasi</value>
   </data>
+  <data name="Install Media" xml:space="preserve">
+    <value>Media Instalasi</value>
+  </data>
   <data name="Install on supported hardware, configure security and update policies, and enroll devices in the management services included in your deployment." xml:space="preserve">
     <value>Instal pada perangkat keras yang didukung, konfigurasikan kebijakan keamanan dan pembaruan, lalu daftarkan perangkat ke layanan manajemen yang disertakan dalam penerapan Anda.</value>
+  </data>
+  <data name="Installer &amp; UI Toolkit" xml:space="preserve">
+    <value>Instaler &amp; Peralatan UI</value>
   </data>
   <data name="Internal package distribution via apt" xml:space="preserve">
     <value>Distribusi paket internal melalui apt</value>
@@ -306,8 +444,17 @@
   <data name="Internet access" xml:space="preserve">
     <value>Koneksi Internet</value>
   </data>
+  <data name="Internet or offline .atgz / Apkg" xml:space="preserve">
+    <value>Internet atau offline .atgz / Apkg</value>
+  </data>
+  <data name="Intuitive GNOME desktop with built-in resource protection and automatic Btrfs snapshots." xml:space="preserve">
+    <value>Desktop GNOME intuitif dengan perlindungan sumber daya bawaan dan snapshot Btrfs otomatis.</value>
+  </data>
   <data name="Kiosk &amp; Digital Signage" xml:space="preserve">
     <value>Kios &amp; Papan Informasi Digital</value>
+  </data>
+  <data name="Kiosk &amp; signage lock-down" xml:space="preserve">
+    <value>Kios &amp; papan tanda terkunci</value>
   </data>
   <data name="Kiosk mode prevents unauthorized access. Users can only interact with your approved application, keeping your deployment secure." xml:space="preserve">
     <value>Mode kios mencegah akses tidak sah. Pengguna hanya dapat berinteraksi dengan aplikasi yang Anda setujui, menjaga keamanan penyebaran Anda.</value>
@@ -315,14 +462,38 @@
   <data name="LTS Support" xml:space="preserve">
     <value>Dukungan LTS</value>
   </data>
+  <data name="LUKS2 Encryption &amp; Secure Boot" xml:space="preserve">
+    <value>Enkripsi LUKS2 &amp; Secure Boot</value>
+  </data>
+  <data name="LUKS2 FDE (Pro)" xml:space="preserve">
+    <value>LUKS2 FDE (Pro)</value>
+  </data>
+  <data name="LUKS2 Full-Disk Encryption (Pro)" xml:space="preserve">
+    <value>Enkripsi Penuh Disk LUKS2 (Pro)</value>
+  </data>
+  <data name="LUKS2 full-disk encryption" xml:space="preserve">
+    <value>LUKS2 enkripsi disk penuh</value>
+  </data>
+  <data name="LVGL Recovery (Pro)" xml:space="preserve">
+    <value>LVGL Recovery (Pro)</value>
+  </data>
+  <data name="Latest builds" xml:space="preserve">
+    <value>Build terbaru</value>
+  </data>
   <data name="Lightweight Agents" xml:space="preserve">
     <value>Agen Ringan</value>
+  </data>
+  <data name="Lightweight agents with full on-prem data ownership" xml:space="preserve">
+    <value>Agen ringan dengan kepemilikan data on-prem penuh</value>
   </data>
   <data name="Linux Kernel" xml:space="preserve">
     <value>Kernel Linux</value>
   </data>
   <data name="Live Boot" xml:space="preserve">
     <value>Boot Langsung</value>
+  </data>
+  <data name="Live CPU, memory, disk, and network telemetry" xml:space="preserve">
+    <value>Telemetri CPU, memori, disk, dan jaringan secara langsung</value>
   </data>
   <data name="Locked-down &amp; tamper-proof" xml:space="preserve">
     <value>Dikunci &amp; tahan banting</value>
@@ -335,6 +506,9 @@
   </data>
   <data name="Managed Update Rollouts" xml:space="preserve">
     <value>Peluncuran Pembaruan Terkelola</value>
+  </data>
+  <data name="Memory &amp; Browser" xml:space="preserve">
+    <value>Memori &amp; Browser</value>
   </data>
   <data name="Memory Compression" xml:space="preserve">
     <value>Kompresi Memori</value>
@@ -366,14 +540,38 @@
   <data name="NVIDIA Graphics Support" xml:space="preserve">
     <value>Dukungan Grafis NVIDIA</value>
   </data>
+  <data name="Network" xml:space="preserve">
+    <value>Jaringan</value>
+  </data>
+  <data name="OEM Brand Customization" xml:space="preserve">
+    <value>Kustomisasi Merek OEM</value>
+  </data>
+  <data name="OEM branding &amp; custom images" xml:space="preserve">
+    <value>Branding OEM &amp; gambar kustom</value>
+  </data>
+  <data name="Offline Updates" xml:space="preserve">
+    <value>Pembaruan Luring</value>
+  </data>
+  <data name="Offline Updates (.atgz)" xml:space="preserve">
+    <value>Pembaruan Offline (.atgz)</value>
+  </data>
   <data name="Offline repository mirrors for air-gapped networks" xml:space="preserve">
     <value>Cermin repositori offline untuk jaringan yang terisolasi</value>
   </data>
   <data name="On-premises Apkg" xml:space="preserve">
     <value>Apkg On-Premises</value>
   </data>
+  <data name="On-premises Apkg &amp; StatHub" xml:space="preserve">
+    <value>Apkg &amp; StatHub On-premises</value>
+  </data>
+  <data name="One-time · + applicable taxes" xml:space="preserve">
+    <value>Sekali · + pajak yang berlaku</value>
+  </data>
   <data name="Open Source" xml:space="preserve">
     <value>Sumber Terbuka</value>
+  </data>
+  <data name="Open Source Base" xml:space="preserve">
+    <value>Dasar Sumber Terbuka</value>
   </data>
   <data name="Package Distribution" xml:space="preserve">
     <value>Distribusi Paket</value>
@@ -393,6 +591,9 @@
   <data name="Ports" xml:space="preserve">
     <value>Port</value>
   </data>
+  <data name="Pre-bundled internal apps and certificates" xml:space="preserve">
+    <value>Aplikasi internal dan sertifikat yang sudah dibundel sebelumnya</value>
+  </data>
   <data name="Pre-install company software packages" xml:space="preserve">
     <value>Pra-install paket perangkat lunak perusahaan</value>
   </data>
@@ -402,11 +603,17 @@
   <data name="Privacy is no longer optional. It&apos;s essential. AnduinOS is designed to gather nothing from you. We don&apos;t track you. We don&apos;t profile you. We don&apos;t target you. You remain anonymous to the system." xml:space="preserve">
     <value>Privasi bukan lagi pilihan. Itu esensial. AnduinOS dirancang untuk tidak mengambil apa pun dari Anda. Kami tidak melacak Anda. Kami tidak membuat profil Anda. Kami tidak menargetkan Anda. Anda tetap anonim bagi sistem.</value>
   </data>
+  <data name="Pro $29" xml:space="preserve">
+    <value>Pro $29</value>
+  </data>
   <data name="Processor" xml:space="preserve">
     <value>Prosesor</value>
   </data>
   <data name="RAM" xml:space="preserve">
     <value>RAM</value>
+  </data>
+  <data name="Ready for work, Pro, and enterprise." xml:space="preserve">
+    <value>Siap untuk bekerja, Pro, dan enterprise.</value>
   </data>
   <data name="Ready to use" xml:space="preserve">
     <value>Siap digunakan</value>
@@ -423,6 +630,9 @@
   <data name="Recommended" xml:space="preserve">
     <value>Direkomendasikan</value>
   </data>
+  <data name="Recovery Environment" xml:space="preserve">
+    <value>Lingkungan Pemulihan</value>
+  </data>
   <data name="Release Date" xml:space="preserve">
     <value>Tanggal Rilis</value>
   </data>
@@ -434,6 +644,9 @@
   </data>
   <data name="Remote content management" xml:space="preserve">
     <value>Manajemen konten jarak jauh</value>
+  </data>
+  <data name="Remote content updates where connected" xml:space="preserve">
+    <value>Pembaruan konten jarak jauh saat terhubung</value>
   </data>
   <data name="Replace system logo and boot screen" xml:space="preserve">
     <value>Ganti logo sistem dan layar boot</value>
@@ -453,6 +666,9 @@
   <data name="Runs smoothly on older devices. Extends hardware lifespan by being resource-efficient, so you don&apos;t need to buy new machines." xml:space="preserve">
     <value>Berjalan lancar pada perangkat lama. Memperpanjang masa pakai perangkat keras dengan efisiensi sumber daya, sehingga Anda tidak perlu membeli mesin baru.</value>
   </data>
+  <data name="Same free ISO. Add Pro protection or enterprise fleet services anytime." xml:space="preserve">
+    <value>ISO gratis yang sama. Tambahkan perlindungan Pro atau layanan armada perusahaan kapan saja.</value>
+  </data>
   <data name="Screen" xml:space="preserve">
     <value>Layar</value>
   </data>
@@ -465,11 +681,17 @@
   <data name="Secure Boot" xml:space="preserve">
     <value>Boot Aman</value>
   </data>
+  <data name="Self-hosted, real-time monitoring for thousands of AnduinOS endpoints from a single dashboard." xml:space="preserve">
+    <value>Pemantauan real-time yang di-host sendiri untuk ribuan endpoint AnduinOS dari satu dasbor.</value>
+  </data>
   <data name="Serve packages internally using standard apt. Isolated networks require upstream packages and updates to be imported into the local repository." xml:space="preserve">
     <value>Sajikan paket secara internal menggunakan apt standar. Jaringan terisolasi mengharuskan paket dari repositori hulu dan pembaruan diimpor ke repositori lokal.</value>
   </data>
   <data name="Set up your system in under 5 minutes" xml:space="preserve">
     <value>Siapkan sistem Anda dalam waktu kurang dari 5 menit</value>
+  </data>
+  <data name="Ship AnduinOS under your own brand with pre-installed software and compliance-ready defaults." xml:space="preserve">
+    <value>Distribusikan AnduinOS dengan merek Anda sendiri, lengkap dengan perangkat lunak pra-terpasang dan pengaturan bawaan yang siap patuh.</value>
   </data>
   <data name="Ship software to every" xml:space="preserve">
     <value>Kirim perangkat lunak ke setiap</value>
@@ -477,8 +699,20 @@
   <data name="Ship software to every AnduinOS device with Apkg" xml:space="preserve">
     <value>Distribusikan perangkat lunak ke setiap perangkat AnduinOS dengan Apkg</value>
   </data>
+  <data name="Signed .atgz Bundles (Pro) / Apkg" xml:space="preserve">
+    <value>Bundel .atgz Bertanda Tangan (Pro) / Apkg</value>
+  </data>
+  <data name="Signed .atgz bundles (Pro) for isolated PCs, or internal Apkg APT mirrors for large fleets." xml:space="preserve">
+    <value>Bundle .atgz bertanda tangan (Pro) untuk PC terisolasi, atau mirror Apkg APT internal untuk armada besar.</value>
+  </data>
+  <data name="Signed offline updates (.atgz)" xml:space="preserve">
+    <value>Pembaruan offline bertanda tangan (.atgz)</value>
+  </data>
   <data name="Simple, user-friendly. Broad compatibility with virtually all PC hardware." xml:space="preserve">
     <value>Sederhana, mudah digunakan. Kompatibilitas luas dengan hampir semua perangkat keras PC.</value>
+  </data>
+  <data name="Single-app locked-down kiosk mode" xml:space="preserve">
+    <value>Mode kios terkunci aplikasi tunggal</value>
   </data>
   <data name="Smaller image, friendly interface, unbeatable performance, safe and secure." xml:space="preserve">
     <value>Citra lebih kecil, antarmuka ramah, performa tak tertandingi, aman dan terjamin.</value>
@@ -486,14 +720,26 @@
   <data name="Source Code" xml:space="preserve">
     <value>Kode Sumber</value>
   </data>
+  <data name="Specifications" xml:space="preserve">
+    <value>Spesifikasi</value>
+  </data>
   <data name="Speedy Makeover" xml:space="preserve">
     <value>Perombakan Cepat</value>
   </data>
   <data name="Stable &amp; Modern" xml:space="preserve">
     <value>Stabil &amp; Modern</value>
   </data>
+  <data name="Standard apt update &amp; install across air-gapped LANs" xml:space="preserve">
+    <value>Pembaruan &amp; instalasi apt standar di seluruh LAN terisolasi (air-gapped)</value>
+  </data>
+  <data name="Standard x86_64 and ARM64 hardware" xml:space="preserve">
+    <value>Perangkat keras standar x86_64 dan ARM64</value>
+  </data>
   <data name="StatHub Dashboard Screenshot" xml:space="preserve">
     <value>Tangkapan Layar Dasbor StatHub</value>
+  </data>
+  <data name="StatHub Fleet Monitoring" xml:space="preserve">
+    <value>StatHub Pemantauan Armada</value>
   </data>
   <data name="StatHub is a simple, real-time server monitoring system designed for local deployment. Keep an eye on your entire AnduinOS infrastructure with intuitive dashboards and detailed metrics — all from a single pane of glass." xml:space="preserve">
     <value>StatHub adalah sistem pemantauan server real-time yang sederhana dan dirancang untuk penyebaran lokal. Pantau seluruh infrastruktur AnduinOS Anda dengan dasbor yang intuitif dan metrik yang terperinci — semuanya dari satu tampilan terpadu.</value>
@@ -509,6 +755,9 @@
   </data>
   <data name="Technical Specifications" xml:space="preserve">
     <value>Spesifikasi Teknis</value>
+  </data>
+  <data name="Technical overview" xml:space="preserve">
+    <value>Ikhtisar Teknis</value>
   </data>
   <data name="The GNOME-based desktop environment has beautiful interfaces and human-computer interactions that fit user habits, allowing you to quickly get started with AnduinOS without too much learning cost." xml:space="preserve">
     <value>Lingkungan desktop berbasis GNOME memiliki antarmuka yang indah dan interaksi manusia-komputer yang sesuai dengan kebiasaan pengguna, memungkinkan Anda memulai menggunakan AnduinOS dengan cepat tanpa biaya pembelajaran yang berlebihan.</value>
@@ -534,11 +783,17 @@
   <data name="Turn any screen into a kiosk" xml:space="preserve">
     <value>Ubah layar apa pun menjadi kios</value>
   </data>
+  <data name="Turn standard PCs into locked-down kiosks, information displays, and self-service terminals." xml:space="preserve">
+    <value>Ubah PC standar menjadi kios terkunci, tampilan informasi, dan terminal layanan mandiri.</value>
+  </data>
   <data name="UI Toolkit" xml:space="preserve">
     <value>Peralatan UI</value>
   </data>
   <data name="Ubuntu Base" xml:space="preserve">
     <value>Basis Ubuntu</value>
+  </data>
+  <data name="Up to 7 PCs · 1-year official support" xml:space="preserve">
+    <value>Hingga 7 PC · Dukungan resmi 1 tahun</value>
   </data>
   <data name="Update and restart policies are configured for your deployment. Test releases before rollout and schedule maintenance for changes that require downtime." xml:space="preserve">
     <value>Kebijakan pembaruan dan mulai ulang telah dikonfigurasi untuk penerapan Anda. Uji rilis sebelum peluncuran dan jadwalkan pemeliharaan untuk perubahan yang memerlukan waktu henti.</value>
@@ -548,6 +803,9 @@
   </data>
   <data name="Version pinning and controlled rollouts" xml:space="preserve">
     <value>Penguncian versi dan peluncuran terkendali</value>
+  </data>
+  <data name="Version pinning and staged fleet rollouts" xml:space="preserve">
+    <value>Penguncian versi dan penggelaran armada bertahap</value>
   </data>
   <data name="Visit Community Site" xml:space="preserve">
     <value>Kunjungi Situs Komunitas</value>
@@ -594,8 +852,8 @@
   <data name="with StatHub" xml:space="preserve">
     <value>dengan StatHub</value>
   </data>
-
-  <data name="April 2031" xml:space="preserve">
-    <value>April 2031</value>
+  <data name="x86_64 &amp; ARM64 (~2.4 GB)" xml:space="preserve">
+    <value>x86_64 &amp; ARM64 (~2,4 GB)</value>
   </data>
+
 </root>
