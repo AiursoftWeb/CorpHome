@@ -102,9 +102,6 @@
   <data name="HR &amp; Org Portal" xml:space="preserve">
     <value>HR i organizacijski portal</value>
   </data>
-  <data name="Source" xml:space="preserve">
-    <value>Izvorni kod</value>
-  </data>
   <data name="Hardware key enforcement" xml:space="preserve">
     <value>Obvezna uporaba hardverskih ključeva</value>
   </data>
@@ -206,6 +203,9 @@
   </data>
   <data name="Single-site on-premise" xml:space="preserve">
     <value>Lokalno na jednoj lokaciji</value>
+  </data>
+  <data name="Source" xml:space="preserve">
+    <value>Izvorni kod</value>
   </data>
   <data name="Source Control &amp; CI/CD" xml:space="preserve">
     <value>Upravljanje izvornim kodom &amp; CI/CD</value>

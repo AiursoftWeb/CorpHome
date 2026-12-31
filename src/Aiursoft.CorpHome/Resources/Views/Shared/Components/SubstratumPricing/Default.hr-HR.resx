@@ -72,11 +72,17 @@
   <data name="Get a public cloud-like experience while hosting your applications on your own server." xml:space="preserve">
     <value>Uživajte u iskustvu sličnom javnom oblaku dok vaše aplikacije hostirate na vlastitom poslužitelju.</value>
   </data>
+  <data name="GitLab, Ollama Gateway" xml:space="preserve">
+    <value>GitLab, Ollama Gateway</value>
+  </data>
   <data name="Hosted by Aiursoft" xml:space="preserve">
     <value>Hosta: Aiursoft</value>
   </data>
   <data name="Includes Collaboration + Email + Identity Gateway" xml:space="preserve">
     <value>Uključuje suradnju + e-poštu + identitetni gateway</value>
+  </data>
+  <data name="Includes everything in Core" xml:space="preserve">
+    <value>Uključuje sve iz paketa Core</value>
   </data>
   <data name="Includes everything in Starter" xml:space="preserve">
     <value>Uključuje sve iz Startera</value>
@@ -99,11 +105,11 @@
   <data name="Max 1000 accounts" xml:space="preserve">
     <value>Maks. 1000 računa</value>
   </data>
-  <data name="On-premises AnduinOS Apkg" xml:space="preserve">
-    <value>On-premise AnduinOS Apkg</value>
-  </data>
   <data name="On-premise offline deployment" xml:space="preserve">
     <value>Lokalna offline implementacija</value>
+  </data>
+  <data name="On-premises AnduinOS Apkg" xml:space="preserve">
+    <value>On-premise AnduinOS Apkg</value>
   </data>
   <data name="One-time Setup Fee" xml:space="preserve">
     <value>Jednokratna naknada za postavljanje</value>
@@ -126,6 +132,9 @@
   <data name="Strengthen your business with flexible open-source projects run by Aiursoft." xml:space="preserve">
     <value>Ojačajte svoj posao s fleksibilnim Open Source projektima koje pokreće Aiursoft.</value>
   </data>
+  <data name="Tailored to your business needs" xml:space="preserve">
+    <value>prilagođeno potrebama vašeg poslovanja</value>
+  </data>
   <data name="Talk to an Architect" xml:space="preserve">
     <value>Razgovarajte s arhitektom</value>
   </data>
@@ -135,14 +144,5 @@
   <data name="Zero Trust YubiKey Auth" xml:space="preserve">
     <value>Zero Trust YubiKey autentikacija</value>
   </data>
-  <data name="Tailored to your business needs" xml:space="preserve">
-    <value>prilagođeno potrebama vašeg poslovanja</value>
-  </data>
 
-  <data name="Includes everything in Core" xml:space="preserve">
-    <value>Uključuje sve iz paketa Core</value>
-  </data>
-  <data name="GitLab, Ollama Gateway" xml:space="preserve">
-    <value>GitLab, Ollama Gateway</value>
-  </data>
 </root>

@@ -21,11 +21,23 @@
       <data name=".aosproj replaces a dozen arcane Debian files with a single declarative manifest. If you know .csproj, you know packaging." xml:space="preserve">
     <value>Το .aosproj αντικαθιστά μια δέσμη αινιγματικών αρχείων Debian με μια ενιαία δηλωτική ενδεικτική λίστα. Αν γνωρίζετε το .csproj, γνωρίζετε τη συσκευασία.</value>
   </data>
+  <data name="2.0 LTS Support Until" xml:space="preserve">
+    <value>Υποστήριξη 2.0 LTS έως</value>
+  </data>
   <data name="27 inch" xml:space="preserve">
     <value>27 ίντσες</value>
   </data>
+  <data name="7×24 on-call incident support" xml:space="preserve">
+    <value>Υποστήριξη συμβάντων 24/7 σε ετοιμότητα</value>
+  </data>
+  <data name="A familiar, Ubuntu-based Linux desktop for x86_64 and ARM64 — free for everyone, with Pro protection and enterprise fleet support." xml:space="preserve">
+    <value>Ένα οικείο, βασισμένο στο Ubuntu γραφικό περιβάλλον Linux για x86_64 και ARM64 — δωρεάν για όλους, με προστασία Pro και υποστήριξη επιχείρησης για ολόκληρο τον στόλο.</value>
+  </data>
   <data name="ARM64 Support" xml:space="preserve">
     <value>Υποστήριξη ARM64</value>
+  </data>
+  <data name="Active Series" xml:space="preserve">
+    <value>Ενεργές σειρές</value>
   </data>
   <data name="Add to Management Cloud and go live" xml:space="preserve">
     <value>Προσθήκη στο Management Cloud και ενεργοποίηση</value>
@@ -39,8 +51,20 @@
   <data name="All the power of open-source, backed by enterprise-grade support, management tools, and customisation capabilities." xml:space="preserve">
     <value>Όλη η ισχύς του ανοιχτού κώδικα, υποστηριζόμενη από υποστήριξη, εργαλεία διαχείρισης και δυνατότητες προσαρμογής επιπέδου enterprise.</value>
   </data>
+  <data name="AnduinOS 2 Pro" xml:space="preserve">
+    <value>AnduinOS 2 Pro</value>
+  </data>
+  <data name="AnduinOS 2 Pro ($29)" xml:space="preserve">
+    <value>AnduinOS 2 Pro (29 $)</value>
+  </data>
+  <data name="AnduinOS 2.0 LTS standard support ends in April 2031. Enterprise agreements define service scope and duration without extending the release&apos;s base security lifecycle." xml:space="preserve">
+    <value>Η τυπική υποστήριξη του AnduinOS 2.0 LTS λήγει τον Απρίλιο του 2031. Οι συμβάσεις Enterprise ορίζουν το πεδίο και τη διάρκεια των υπηρεσιών χωρίς να επεκτείνουν τον βασικό κύκλο ζωής ασφαλείας της έκδοσης.</value>
+  </data>
   <data name="AnduinOS 2.0 standard support ends in April 2031, as for the community edition. Enterprise services do not extend this release&apos;s security-update lifecycle. Service scope and subscription duration are specified in your agreement." xml:space="preserve">
     <value>Η τυπική υποστήριξη του AnduinOS 2.0 λήγει τον Απρίλιο του 2031, όπως και στην έκδοση της κοινότητας. Οι υπηρεσίες για επιχειρήσεις δεν παρατείνουν τον κύκλο ζωής των ενημερώσεων ασφαλείας αυτής της έκδοσης. Το εύρος των υπηρεσιών και η διάρκεια της συνδρομής καθορίζονται στη συμφωνία σας.</value>
+  </data>
+  <data name="AnduinOS Desktop Screenshot" xml:space="preserve">
+    <value>AnduinOS Στιγμιότυπο Οθόνης</value>
   </data>
   <data name="AnduinOS Enterprise" xml:space="preserve">
     <value>AnduinOS Enterprise</value>
@@ -84,6 +108,9 @@
   <data name="April" xml:space="preserve">
     <value>Απρίλιο</value>
   </data>
+  <data name="April 2031" xml:space="preserve">
+    <value>Απρίλιος 2031</value>
+  </data>
   <data name="Architecture" xml:space="preserve">
     <value>Αρχιτεκτονική</value>
   </data>
@@ -105,8 +132,17 @@
   <data name="Brand Customisation" xml:space="preserve">
     <value>Εξατομίκευση Εμπορικού Σήματος</value>
   </data>
+  <data name="Btrfs snapshots &amp; Secure Boot" xml:space="preserve">
+    <value>Στιγμιότυπα Btrfs &amp; Ασφαλής Εκκίνηση</value>
+  </data>
+  <data name="Built for air-gapped and managed deployments — agree device scope, integrations, and SLA before rollout." xml:space="preserve">
+    <value>Σχεδιασμένο για απομονωμένες και διαχειριζόμενες καταστάσεις — συμφωνήστε το πεδίο εφαρμογής των συσκευών, τις ενσωματώσεις και τη συμφωνία επιπέδου υπηρεσιών (SLA) πριν από την ανάπτυξη.</value>
+  </data>
   <data name="Built for business. Air-gapped by design." xml:space="preserve">
     <value>Σχεδιασμένο για επιχειρήσεις. Απομονωμένο από το δίκτυο εκ κατασκευής.</value>
+  </data>
+  <data name="Built for security, recovery, and scale" xml:space="preserve">
+    <value>Σχεδιασμένο για ασφάλεια, ανάκτηση και κλίμακα</value>
   </data>
   <data name="Built on a rock-solid foundation. Designed for the enterprise." xml:space="preserve">
     <value>Δημιουργημένο πάνω σε μια αξεπέραστη βάση. Σχεδιασμένο για τις επιχειρήσεις.</value>
@@ -120,8 +156,26 @@
   <data name="Bulk operations for supported devices and integrations" xml:space="preserve">
     <value>Μαζικές ενέργειες για υποστηριζόμενες συσκευές και ενσωματώσεις</value>
   </data>
+  <data name="Buy Pro ($29)" xml:space="preserve">
+    <value>Αγορά Pro (29 $)</value>
+  </data>
+  <data name="Capabilities" xml:space="preserve">
+    <value>Δυνατότητες</value>
+  </data>
+  <data name="Choose the right edition" xml:space="preserve">
+    <value>Επιλέξτε τη σωστή έκδοση</value>
+  </data>
+  <data name="Community" xml:space="preserve">
+    <value>Κοινότητα</value>
+  </data>
   <data name="Community Site" xml:space="preserve">
     <value>Ιστοσελίδα Κοινότητας</value>
+  </data>
+  <data name="Community support" xml:space="preserve">
+    <value>Υποστήριξη κοινότητας</value>
+  </data>
+  <data name="Compact ~2.4 GB live ISO with a modern GTK 4 installer for x86_64 and ARM64." xml:space="preserve">
+    <value>Συμπαγές live ISO ~2,4 GB με σύγχρονο εγκαταστάτη GTK 4 για x86_64 και ARM64.</value>
   </data>
   <data name="Compatible with most x86 PCs and ARM64 UEFI devices." xml:space="preserve">
     <value>Συμβατό με τους περισσότερους υπολογιστές x86 και συσκευές ARM64 UEFI.</value>
@@ -150,11 +204,26 @@
   <data name="Control, customize, and secure thousands of devices with enterprise tools built for scale." xml:space="preserve">
     <value>Διαχειριστείτε, προσαρμόστε και ασφαλίστε χιλιάδες συσκευές με εργαλεία επιχειρήσεων που έχουν δημιουργηθεί για κλιμάκωση.</value>
   </data>
+  <data name="Corporate billing: USD/HKD via AIURSOFT LIMITED (Hong Kong) · CNY with VAT invoice (Mainland China)." xml:space="preserve">
+    <value>Εταιρική χρέωση: USD/HKD μέσω AIURSOFT LIMITED (Χονγκ Κονγκ) · CNY με τιμολόγιο ΦΠΑ (Κεντρική Κίνα).</value>
+  </data>
+  <data name="Covers the 2.x series with no subscription. GPLv3 rights remain intact and licenses never lock your drive. Pro checkout via Paddle (Merchant of Record)." xml:space="preserve">
+    <value>Καλύπτει τη σειρά 2.x χωρίς συνδρομή. Τα δικαιώματα GPLv3 παραμένουν αμετάβλητα και οι άδειες δεν κλειδώνουν ποτέ τον δίσκο σας. Πληρωμή Pro μέσω Paddle (Μέρος της Συμβάσεως).</value>
+  </data>
   <data name="Curated internal software catalog" xml:space="preserve">
     <value>Καθορισμένος εσωτερικός καταλόγος λογισμικού</value>
   </data>
+  <data name="Custom" xml:space="preserve">
+    <value>Κατ&apos; εξατομίκευση</value>
+  </data>
   <data name="Custom default wallpaper and themes" xml:space="preserve">
     <value>Εξατομικευμένα προεπιλεγμένα φόντα οθόνης και θέματα</value>
+  </data>
+  <data name="Custom logo, boot splash, and default themes" xml:space="preserve">
+    <value>Προσαρμοσμένο λογότυπο, εικόνα εκκίνησης και προεπιλεγμένα θέματα</value>
+  </data>
+  <data name="Customize, distribute, and monitor at scale" xml:space="preserve">
+    <value>Προσαρμόστε, διανείμετε και παρακολουθείστε σε μεγάλη κλίμακα</value>
   </data>
   <data name="Data stays on your servers. Authentication and authorization ensure only your team can access your metrics." xml:space="preserve">
     <value>Τα δεδομένα παραμένουν στους διακομιστές σας. Η πιστοποίηση και η εξουσιοδότηση διασφαλίζουν ότι μόνο η ομάδα σας μπορεί να αποκτήσει πρόσβαση στις μετρήσεις σας.</value>
@@ -164,6 +233,12 @@
   </data>
   <data name="Declarative Packaging" xml:space="preserve">
     <value>Δηλωτική Συσκευασία</value>
+  </data>
+  <data name="Declarative, reproducible image builds" xml:space="preserve">
+    <value>Δηλωματικές, αναπαραγώγιμες κατασκευές εικόνων</value>
+  </data>
+  <data name="Dedicated LVGL recovery partition (Pro) rolls back Btrfs snapshots while keeping user files." xml:space="preserve">
+    <value>Αποκλεισμένο τμήμα επαναφοράς LVGL (Pro) που επιστρέφει σε στιγμιότυπα Btrfs διατηρώντας τα αρχεία του χρήστη.</value>
   </data>
   <data name="Default Browser" xml:space="preserve">
     <value>Προεπιλεγμένος περιηγητής</value>
@@ -186,8 +261,14 @@
   <data name="Device Management Integrations" xml:space="preserve">
     <value>Ενσωματώσεις διαχείρισης συσκευών</value>
   </data>
+  <data name="Disk Encryption" xml:space="preserve">
+    <value>Κρυπτογράφηση Δίσκου</value>
+  </data>
   <data name="Disk Space" xml:space="preserve">
     <value>Χώρος δίσκου</value>
+  </data>
+  <data name="Display" xml:space="preserve">
+    <value>Εμφάνιση</value>
   </data>
   <data name="Display Server" xml:space="preserve">
     <value>Διακομιστής Προβολής</value>
@@ -204,11 +285,17 @@
   <data name="Download AnduinOS" xml:space="preserve">
     <value>Λήψη του AnduinOS</value>
   </data>
+  <data name="Download Free" xml:space="preserve">
+    <value>Λήψη δωρεάν</value>
+  </data>
   <data name="Ecological perfection" xml:space="preserve">
     <value>Οικολογική τελειότητα</value>
   </data>
   <data name="Edge AI" xml:space="preserve">
     <value>Τεχνητή Νοημοσύνη στην Περιφέρεια</value>
+  </data>
+  <data name="Editions" xml:space="preserve">
+    <value>Εκδόσεις</value>
   </data>
   <data name="End of Standard Support" xml:space="preserve">
     <value>Λήξη της τυπικής υποστήριξης</value>
@@ -228,8 +315,17 @@
   <data name="Enterprise Package Control" xml:space="preserve">
     <value>Έλεγχος Πακέτων Επιχειρήσεων</value>
   </data>
+  <data name="Enterprise Sales" xml:space="preserve">
+    <value>Επιχειρηματικές Πωλήσεις</value>
+  </data>
   <data name="Enterprise Services" xml:space="preserve">
     <value>Επιχειρησιακές Υπηρεσίες</value>
+  </data>
+  <data name="Enterprise Stack" xml:space="preserve">
+    <value>Επιχειρηματικό Stack</value>
+  </data>
+  <data name="Enterprise support covers the services and devices defined in your agreement, with optional 7×24 on-call incident escalation." xml:space="preserve">
+    <value>Η υποστήριξη Enterprise καλύπτει τις υπηρεσίες και τις συσκευές που ορίζονται στη συμφωνία σας, με προαιρετική κλιμάκωση περιστατικών σε καθεστώς εφημερίας 7×24.</value>
   </data>
   <data name="Enterprise support covers the services and devices listed in your agreement. Where purchased, 7×24 on-call support provides incident intake and escalation; severity levels, response targets, maintenance windows, and exclusions are defined in the service agreement." xml:space="preserve">
     <value>Η εταιρική υποστήριξη καλύπτει τις υπηρεσίες και τις συσκευές που αναφέρονται στη σύμβασή σας. Εφόσον έχει αγοραστεί, η υποστήριξη ετοιμότητας 7×24 δέχεται και κλιμακώνει περιστατικά· τα επίπεδα σοβαρότητας, οι χρόνοι απόκρισης, τα χρονικά διαστήματα συντήρησης και οι εξαιρέσεις ορίζονται στη σύμβαση παροχής υπηρεσιών.</value>
@@ -243,17 +339,29 @@
   <data name="Explore Apkg" xml:space="preserve">
     <value>Εξερευνήστε το Apkg</value>
   </data>
+  <data name="Explore Pro &amp; Preview" xml:space="preserve">
+    <value>Εξερευνήστε το Pro &amp; Προεπισκόπηση</value>
+  </data>
   <data name="Explore StatHub" xml:space="preserve">
     <value>Εξερευνήστε το StatHub</value>
   </data>
+  <data name="Familiar &amp; Resilient" xml:space="preserve">
+    <value>Εξοικειωτικό &amp; Ανθεκτικό</value>
+  </data>
   <data name="Familiar UX" xml:space="preserve">
     <value>Ξεκάθαρο περιβάλλον χρήστη</value>
+  </data>
+  <data name="Fast Deployment" xml:space="preserve">
+    <value>Γρήγορη Εγκατάσταση</value>
   </data>
   <data name="Firmware" xml:space="preserve">
     <value>Υλικολογισμικό (Firmware)</value>
   </data>
   <data name="Flash" xml:space="preserve">
     <value>Εγγραφή</value>
+  </data>
+  <data name="Fleet &amp; OEM · SLA" xml:space="preserve">
+    <value>Ομάδα &amp; OEM · SLA</value>
   </data>
   <data name="Free" xml:space="preserve">
     <value>Δωρεάν</value>
@@ -264,11 +372,23 @@
   <data name="Friendly interface" xml:space="preserve">
     <value>Φιλικό περιβάλλον</value>
   </data>
+  <data name="Full-disk encryption (Pro) with Secure Boot MOK signing keeps stolen drives unreadable." xml:space="preserve">
+    <value>Κρυπτογράφηση ολόκληρου του δίσκου (Pro) με υπογραφή MOK για Secure Boot διασφαλίζει ότι οι κλεμμένοι δίσκοι παραμένουν αναγνώσιμοι.</value>
+  </data>
   <data name="Fully On-Premise" xml:space="preserve">
     <value>Πλήρως On-Premise</value>
   </data>
+  <data name="GNOME desktop &amp; GTK 4 installer" xml:space="preserve">
+    <value>Επιτραπέζιο περιβάλλον GNOME &amp; εγκαταστάτης GTK 4</value>
+  </data>
   <data name="GPL-v3 License" xml:space="preserve">
     <value>Άδεια GPL-v3</value>
+  </data>
+  <data name="GPLv3 with Ubuntu package compatibility and Flatpak isolation — zero vendor lock-in." xml:space="preserve">
+    <value>GPLv3 με συμβατότητα πακέτων Ubuntu και απομόνωση Flatpak — μηδενική εξάρτηση από προμηθευτή.</value>
+  </data>
+  <data name="GPLv3 · Open Source" xml:space="preserve">
+    <value>GPLv3 · Κώδικας ανοιχτής πηγής</value>
   </data>
   <data name="Get the AnduinOS image from our site" xml:space="preserve">
     <value>Λήψη της εικόνας AnduinOS από την ιστοσελίδα μας</value>
@@ -282,6 +402,9 @@
   <data name="HDR Support" xml:space="preserve">
     <value>Υποστήριξη HDR</value>
   </data>
+  <data name="Host signed internal APT repositories behind your firewall with declarative .aosproj packaging and atomic snapshots." xml:space="preserve">
+    <value>Φιξάρετε υπογραμμένους εσωτερικούς αποθετήριους APT πίσω από το τείχος προστασίας σας με δηλωτική συσκευασία .aosproj και ατομικά στιγμιότυπα.</value>
+  </data>
   <data name="Host your own internal Apkg repository behind your firewall. Distribute approved updates and in-house software across your local network. Isolated deployments require package updates to be imported into the internal repository." xml:space="preserve">
     <value>Φιλοξενήστε το δικό σας εσωτερικό αποθετήριο Apkg πίσω από το τείχος προστασίας σας. Διανείμετε εγκεκριμένες ενημερώσεις και λογισμικό που αναπτύσσεται εσωτερικά στο τοπικό σας δίκτυο. Σε απομονωμένες εγκαταστάσεις, οι ενημερώσεις πακέτων πρέπει να εισάγονται στο εσωτερικό αποθετήριο.</value>
   </data>
@@ -291,11 +414,26 @@
   <data name="Image Size" xml:space="preserve">
     <value>Μέγεθος εικόνας</value>
   </data>
+  <data name="Independent LVGL Partition (Pro)" xml:space="preserve">
+    <value>Ανεξάρτητο τμήμα LVGL (Pro)</value>
+  </data>
+  <data name="Independent Recovery" xml:space="preserve">
+    <value>Ανεξάρτητη Ανάκτηση</value>
+  </data>
+  <data name="Independent recovery (AOS_RECOVERY)" xml:space="preserve">
+    <value>Ανεξάρτητη ανάκτηση (AOS_RECOVERY)</value>
+  </data>
   <data name="Init System" xml:space="preserve">
     <value>Σύστημα Εκκίνησης</value>
   </data>
+  <data name="Install Media" xml:space="preserve">
+    <value>Μέσο εγκατάστασης</value>
+  </data>
   <data name="Install on supported hardware, configure security and update policies, and enroll devices in the management services included in your deployment." xml:space="preserve">
     <value>Εγκαταστήστε σε υποστηριζόμενο υλικό, διαμορφώστε τις πολιτικές ασφάλειας και ενημερώσεων και εγγράψτε τις συσκευές στις υπηρεσίες διαχείρισης που περιλαμβάνονται στην ανάπτυξή σας.</value>
+  </data>
+  <data name="Installer &amp; UI Toolkit" xml:space="preserve">
+    <value>Εγκαταστάτης &amp; Εργαλείο UI</value>
   </data>
   <data name="Internal package distribution via apt" xml:space="preserve">
     <value>Εσωτερική διανομή πακέτων μέσω apt</value>
@@ -306,8 +444,17 @@
   <data name="Internet access" xml:space="preserve">
     <value>Πρόσβαση στο Διαδίκτυο</value>
   </data>
+  <data name="Internet or offline .atgz / Apkg" xml:space="preserve">
+    <value>Internet ή offline .atgz / Apkg</value>
+  </data>
+  <data name="Intuitive GNOME desktop with built-in resource protection and automatic Btrfs snapshots." xml:space="preserve">
+    <value>Διαισθητικό γραφικό περιβάλλον GNOME με ενσωματωμένη προστασία πόρων και αυτόματες λήψεις στιγμιοτύπων Btrfs.</value>
+  </data>
   <data name="Kiosk &amp; Digital Signage" xml:space="preserve">
     <value>Kiosk &amp; Ψηφιακή Σήμανση</value>
+  </data>
+  <data name="Kiosk &amp; signage lock-down" xml:space="preserve">
+    <value>Κλειδωμός κιόσκ και πινακίδων</value>
   </data>
   <data name="Kiosk mode prevents unauthorized access. Users can only interact with your approved application, keeping your deployment secure." xml:space="preserve">
     <value>Η λειτουργία Kiosk αποτρέπει την μη εξουσιοδοτημένη πρόσβαση. Οι χρήστες μπορούν να αλληλεπιδράσουν μόνο με την έγκριτη εφαρμογή σας, διατηρώντας ασφαλή την εγκατάστασή σας.</value>
@@ -315,14 +462,38 @@
   <data name="LTS Support" xml:space="preserve">
     <value>Υποστήριξη LTS</value>
   </data>
+  <data name="LUKS2 Encryption &amp; Secure Boot" xml:space="preserve">
+    <value>Κρυπτογράφηση LUKS2 &amp; Ασφαλής Εκκίνηση</value>
+  </data>
+  <data name="LUKS2 FDE (Pro)" xml:space="preserve">
+    <value>LUKS2 FDE (Pro)</value>
+  </data>
+  <data name="LUKS2 Full-Disk Encryption (Pro)" xml:space="preserve">
+    <value>Κρυπτογράφηση ολόκληρου του δίσκου LUKS2 (Pro)</value>
+  </data>
+  <data name="LUKS2 full-disk encryption" xml:space="preserve">
+    <value>Κρυπτογράφηση ολόκληρου του δίσκου LUKS2</value>
+  </data>
+  <data name="LVGL Recovery (Pro)" xml:space="preserve">
+    <value>LVGL Ανάκτηση (Pro)</value>
+  </data>
+  <data name="Latest builds" xml:space="preserve">
+    <value>Τελευταίες εκδόσεις</value>
+  </data>
   <data name="Lightweight Agents" xml:space="preserve">
     <value>Ελαφριοί Πράκτορες</value>
+  </data>
+  <data name="Lightweight agents with full on-prem data ownership" xml:space="preserve">
+    <value>Ελαφριά agents με πλήρη κυριότητα δεδομένων on-prem</value>
   </data>
   <data name="Linux Kernel" xml:space="preserve">
     <value>Πυρήνας Linux</value>
   </data>
   <data name="Live Boot" xml:space="preserve">
     <value>Άμεση Εκκίνηση</value>
+  </data>
+  <data name="Live CPU, memory, disk, and network telemetry" xml:space="preserve">
+    <value>Ζωντανή τηλεμετρία CPU, μνήμης, δίσκου και δικτύου</value>
   </data>
   <data name="Locked-down &amp; tamper-proof" xml:space="preserve">
     <value>Ασφαλής και ανθεκτική</value>
@@ -335,6 +506,9 @@
   </data>
   <data name="Managed Update Rollouts" xml:space="preserve">
     <value>Ελεγχόμενη διάθεση ενημερώσεων</value>
+  </data>
+  <data name="Memory &amp; Browser" xml:space="preserve">
+    <value>Μνήμη &amp; Περιηγητής</value>
   </data>
   <data name="Memory Compression" xml:space="preserve">
     <value>Συμπίεση Μνήμης</value>
@@ -366,14 +540,38 @@
   <data name="NVIDIA Graphics Support" xml:space="preserve">
     <value>Υποστήριξη γραφικών NVIDIA</value>
   </data>
+  <data name="Network" xml:space="preserve">
+    <value>Δίκτυο</value>
+  </data>
+  <data name="OEM Brand Customization" xml:space="preserve">
+    <value>Προσαρμογή Σήματος OEM</value>
+  </data>
+  <data name="OEM branding &amp; custom images" xml:space="preserve">
+    <value>Σήμανση OEM &amp; προσαρμοσμένες εικόνες</value>
+  </data>
+  <data name="Offline Updates" xml:space="preserve">
+    <value>Ενημερώσεις εκτός σύνδεσης</value>
+  </data>
+  <data name="Offline Updates (.atgz)" xml:space="preserve">
+    <value>Εκτός γραμμής ενημερώσεις (.atgz)</value>
+  </data>
   <data name="Offline repository mirrors for air-gapped networks" xml:space="preserve">
     <value>Εκτός σύνδεσης καθρέφτες αποθετηρίων για δίκτυα air-gapped</value>
   </data>
   <data name="On-premises Apkg" xml:space="preserve">
     <value>Τοπικό Apkg</value>
   </data>
+  <data name="On-premises Apkg &amp; StatHub" xml:space="preserve">
+    <value>On-premises Apkg &amp; StatHub</value>
+  </data>
+  <data name="One-time · + applicable taxes" xml:space="preserve">
+    <value>Μονοπρόσθιμη · + εφαρμοζόμενοι φόροι</value>
+  </data>
   <data name="Open Source" xml:space="preserve">
     <value>Ανοικτού Κώδικα</value>
+  </data>
+  <data name="Open Source Base" xml:space="preserve">
+    <value>Βάση με Ανοιχτό Κώδικα</value>
   </data>
   <data name="Package Distribution" xml:space="preserve">
     <value>Κατανομή Πακέτων</value>
@@ -393,6 +591,9 @@
   <data name="Ports" xml:space="preserve">
     <value>Θύρες</value>
   </data>
+  <data name="Pre-bundled internal apps and certificates" xml:space="preserve">
+    <value>Προενσωματωμένες εσωτερικές εφαρμογές και πιστοποιητικά</value>
+  </data>
   <data name="Pre-install company software packages" xml:space="preserve">
     <value>Προεγκατάσταση πακέτων λογισμικού της εταιρείας</value>
   </data>
@@ -402,11 +603,17 @@
   <data name="Privacy is no longer optional. It&apos;s essential. AnduinOS is designed to gather nothing from you. We don&apos;t track you. We don&apos;t profile you. We don&apos;t target you. You remain anonymous to the system." xml:space="preserve">
     <value>Η ιδιωτικότητα δεν είναι πλέον επιλογή. Είναι απαραίτητη. Το AnduinOS έχει σχεδιαστεί να μην συλλέγει τίποτα από εσάς. Δεν σας παρακολουθούμε. Δεν δημιουργούμε προφίλ για εσάς. Δεν στοχεύουμε εσάς. Παραμένετε ανώνυμοι για το σύστημα.</value>
   </data>
+  <data name="Pro $29" xml:space="preserve">
+    <value>Pro $29</value>
+  </data>
   <data name="Processor" xml:space="preserve">
     <value>Επεξεργαστής</value>
   </data>
   <data name="RAM" xml:space="preserve">
     <value>Μνήμη RAM</value>
+  </data>
+  <data name="Ready for work, Pro, and enterprise." xml:space="preserve">
+    <value>Έτοιμο για εργασία, Pro και επιχείρηση.</value>
   </data>
   <data name="Ready to use" xml:space="preserve">
     <value>Έτοιμο για χρήση</value>
@@ -423,6 +630,9 @@
   <data name="Recommended" xml:space="preserve">
     <value>Συνιστάται</value>
   </data>
+  <data name="Recovery Environment" xml:space="preserve">
+    <value>Περιβάλλον Ανάκτησης</value>
+  </data>
   <data name="Release Date" xml:space="preserve">
     <value>Ημερομηνία Κυκλοφορίας</value>
   </data>
@@ -434,6 +644,9 @@
   </data>
   <data name="Remote content management" xml:space="preserve">
     <value>Απομακρυσμένη διαχείριση περιεχομένου</value>
+  </data>
+  <data name="Remote content updates where connected" xml:space="preserve">
+    <value>Απομακρυσμένες ενημερώσεις περιεχομένου όπου υπάρχει σύνδεση</value>
   </data>
   <data name="Replace system logo and boot screen" xml:space="preserve">
     <value>Αντικατάσταση λογότυπου συστήματος και οθόνης εκκίνησης</value>
@@ -453,6 +666,9 @@
   <data name="Runs smoothly on older devices. Extends hardware lifespan by being resource-efficient, so you don&apos;t need to buy new machines." xml:space="preserve">
     <value>Λειτουργεί ομαλά σε παλαιότερες συσκευές. Αποδίδει μεγαλύτερη διάρκεια ζωής στο υλικό, καθώς είναι αποδοτικό ως προς τους πόρους, ώστε να μην χρειάζεται να αγοράσετε καινούργιες μηχανές.</value>
   </data>
+  <data name="Same free ISO. Add Pro protection or enterprise fleet services anytime." xml:space="preserve">
+    <value>Ίδιο δωρεάν ISO. Προσθέστε προστασία Pro ή υπηρεσίες οχήματος επιχείρησης οποιαδήποτε στιγμή.</value>
+  </data>
   <data name="Screen" xml:space="preserve">
     <value>Οθόνη</value>
   </data>
@@ -465,11 +681,17 @@
   <data name="Secure Boot" xml:space="preserve">
     <value>Ασφαλής Εκκίνηση</value>
   </data>
+  <data name="Self-hosted, real-time monitoring for thousands of AnduinOS endpoints from a single dashboard." xml:space="preserve">
+    <value>Αυτοξενούμενη, παρακολούθηση σε πραγματικό χρόνο για χιλιάδες τελικά σημεία AnduinOS από ένα ενιαίο ταμπλό.</value>
+  </data>
   <data name="Serve packages internally using standard apt. Isolated networks require upstream packages and updates to be imported into the local repository." xml:space="preserve">
     <value>Διαθέστε πακέτα εσωτερικά χρησιμοποιώντας το τυπικό apt. Σε απομονωμένα δίκτυα, απαιτείται η εισαγωγή των πακέτων από ανάντη πηγές και των ενημερώσεων στο τοπικό αποθετήριο.</value>
   </data>
   <data name="Set up your system in under 5 minutes" xml:space="preserve">
     <value>Ρυθμίστε το σύστημά σας σε λιγότερο από 5 λεπτά</value>
+  </data>
+  <data name="Ship AnduinOS under your own brand with pre-installed software and compliance-ready defaults." xml:space="preserve">
+    <value>Διανομή του AnduinOS με το δικό σας σήμα, με προεγκατεστημένο λογισμικό και προεπιλογές έτοιμες για συμμόρφωση.</value>
   </data>
   <data name="Ship software to every" xml:space="preserve">
     <value>Διανέμεις λογισμικό σε κάθε</value>
@@ -477,8 +699,20 @@
   <data name="Ship software to every AnduinOS device with Apkg" xml:space="preserve">
     <value>Διανείμετε λογισμικό σε κάθε συσκευή AnduinOS με το Apkg</value>
   </data>
+  <data name="Signed .atgz Bundles (Pro) / Apkg" xml:space="preserve">
+    <value>Υπογεγραμμένα .atgz Bundles (Pro) / Apkg</value>
+  </data>
+  <data name="Signed .atgz bundles (Pro) for isolated PCs, or internal Apkg APT mirrors for large fleets." xml:space="preserve">
+    <value>Υπογεγραμμένα bundles .atgz (Pro) για απομονωμένους υπολογιστές ή εσωτερικοί καθρέπτες Apkg APT για μεγάλες υποδομές.</value>
+  </data>
+  <data name="Signed offline updates (.atgz)" xml:space="preserve">
+    <value>Υπογεγραμμένες εκτός σύνδεσης ενημερώσεις (.atgz)</value>
+  </data>
   <data name="Simple, user-friendly. Broad compatibility with virtually all PC hardware." xml:space="preserve">
     <value>Απλό, φιλικό προς τον χρήστη. Ευρεία συμβατότητα με σχεδόν όλο το υλικό PC.</value>
+  </data>
+  <data name="Single-app locked-down kiosk mode" xml:space="preserve">
+    <value>Λειτουργία κλειστού κιόσκου με ενιαία εφαρμογή</value>
   </data>
   <data name="Smaller image, friendly interface, unbeatable performance, safe and secure." xml:space="preserve">
     <value>Μικρότερη εικόνα, φιλικό περιβάλλον, απαράμιλλη απόδοση, ασφαλές και αξιόπιστο.</value>
@@ -486,14 +720,26 @@
   <data name="Source Code" xml:space="preserve">
     <value>Πηγαίος Κώδικας</value>
   </data>
+  <data name="Specifications" xml:space="preserve">
+    <value>Προδιαγραφές</value>
+  </data>
   <data name="Speedy Makeover" xml:space="preserve">
     <value>Γρήγορη Μεταμόρφωση</value>
   </data>
   <data name="Stable &amp; Modern" xml:space="preserve">
     <value>Σταθερό &amp; Σύγχρονο</value>
   </data>
+  <data name="Standard apt update &amp; install across air-gapped LANs" xml:space="preserve">
+    <value>Κανονικό apt update &amp; install σε απομονωμένα LAN</value>
+  </data>
+  <data name="Standard x86_64 and ARM64 hardware" xml:space="preserve">
+    <value>Στανταρτ υλικό x86_64 και ARM64</value>
+  </data>
   <data name="StatHub Dashboard Screenshot" xml:space="preserve">
     <value>Εικόνα οθόνης πίνακα ελέγχου StatHub</value>
+  </data>
+  <data name="StatHub Fleet Monitoring" xml:space="preserve">
+    <value>Παρακολούθηση στόλου StatHub</value>
   </data>
   <data name="StatHub is a simple, real-time server monitoring system designed for local deployment. Keep an eye on your entire AnduinOS infrastructure with intuitive dashboards and detailed metrics — all from a single pane of glass." xml:space="preserve">
     <value>Το StatHub είναι ένα απλό σύστημα παρακολούθησης διακομιστών σε πραγματικό χρόνο, σχεδιασμένο για τοπική εγκατάσταση. Παρακολουθήστε ολόκληρη την υποδομή AnduinOS σας με διαισθητικούς πίνακες ελέγχου και αναλυτικές μετρικές — όλα από ένα ενιαίο σημείο ελέγχου.</value>
@@ -509,6 +755,9 @@
   </data>
   <data name="Technical Specifications" xml:space="preserve">
     <value>Τεχνικά Χαρακτηριστικά</value>
+  </data>
+  <data name="Technical overview" xml:space="preserve">
+    <value>Τεχνική επισκόπηση</value>
   </data>
   <data name="The GNOME-based desktop environment has beautiful interfaces and human-computer interactions that fit user habits, allowing you to quickly get started with AnduinOS without too much learning cost." xml:space="preserve">
     <value>Το περιβάλλον εργασίας βασισμένο στο GNOME διαθέτει όμορφες διεπαφές και αλληλεπιδράσεις ανθρώπου-υπολογιστή που ταιριάζουν στις συνήθειες των χρηστών, επιτρέποντάς σας να ξεκινήσετε γρήγορα με το AnduinOS χωρίς μεγάλο κόστος εκμάθησης.</value>
@@ -534,11 +783,17 @@
   <data name="Turn any screen into a kiosk" xml:space="preserve">
     <value>Μετατρέψτε οποιαδήποτε οθόνη σε κέντρο εξυπηρέτησης</value>
   </data>
+  <data name="Turn standard PCs into locked-down kiosks, information displays, and self-service terminals." xml:space="preserve">
+    <value>Μετατρέψτε συνηθισμένους υπολογιστές σε κλειστές κεντρικές μονάδες, οθόνες πληροφοριών και τερματικά αυτοεξυπηρέτησης.</value>
+  </data>
   <data name="UI Toolkit" xml:space="preserve">
     <value>Σύνολο εργαλείων διεπαφής χρήστη</value>
   </data>
   <data name="Ubuntu Base" xml:space="preserve">
     <value>Βάση Ubuntu</value>
+  </data>
+  <data name="Up to 7 PCs · 1-year official support" xml:space="preserve">
+    <value>Έως 7 υπολογιστές · Επίσημη υποστήριξη 1 έτους</value>
   </data>
   <data name="Update and restart policies are configured for your deployment. Test releases before rollout and schedule maintenance for changes that require downtime." xml:space="preserve">
     <value>Οι πολιτικές ενημέρωσης και επανεκκίνησης έχουν ρυθμιστεί για την εγκατάστασή σας. Δοκιμάστε τις εκδόσεις πριν από τη διάθεσή τους και προγραμματίστε συντήρηση για αλλαγές που απαιτούν διακοπή λειτουργίας.</value>
@@ -548,6 +803,9 @@
   </data>
   <data name="Version pinning and controlled rollouts" xml:space="preserve">
     <value>Κλείδωμα έκδοσης και ελεγχόμενες διαθέσεις</value>
+  </data>
+  <data name="Version pinning and staged fleet rollouts" xml:space="preserve">
+    <value>Συγκράτηση εκδόσεων και σταδιακές αναβαθμίσεις ολόκληρου του στόλου</value>
   </data>
   <data name="Visit Community Site" xml:space="preserve">
     <value>Επισκεφθείτε την Ιστοσελίδα της Κοινότητας</value>
@@ -594,8 +852,8 @@
   <data name="with StatHub" xml:space="preserve">
     <value>με το StatHub</value>
   </data>
-
-  <data name="April 2031" xml:space="preserve">
-    <value>Απρίλιος 2031</value>
+  <data name="x86_64 &amp; ARM64 (~2.4 GB)" xml:space="preserve">
+    <value>x86_64 &amp; ARM64 (~2,4 GB)</value>
   </data>
+
 </root>

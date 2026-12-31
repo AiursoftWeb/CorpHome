@@ -87,6 +87,9 @@
   <data name="Includes Collaboration + Email + Identity Gateway" xml:space="preserve">
     <value>Περιλαμβάνει συνεργασία + Email + Gateway Ταυτότητας</value>
   </data>
+  <data name="Includes everything in Core" xml:space="preserve">
+    <value>Περιλαμβάνει όλα όσα υπάρχουν στο Core</value>
+  </data>
   <data name="Includes everything in Starter" xml:space="preserve">
     <value>Περιλαμβάνει όλα όσα περιλαμβάνονται στο Starter</value>
   </data>
@@ -111,11 +114,11 @@
   <data name="Max 1000 accounts" xml:space="preserve">
     <value>Μέγιστο 1000 λογαριασμοί</value>
   </data>
-  <data name="On-premises AnduinOS Apkg" xml:space="preserve">
-    <value>On-premise AnduinOS Apkg</value>
-  </data>
   <data name="On-premise offline deployment" xml:space="preserve">
     <value>Εγκατάσταση εκτός σύνδεσης τοπικά</value>
+  </data>
+  <data name="On-premises AnduinOS Apkg" xml:space="preserve">
+    <value>On-premise AnduinOS Apkg</value>
   </data>
   <data name="One-time Setup Fee" xml:space="preserve">
     <value>Μια φορά πληρωτέα χρέωση εγκατάστασης</value>
@@ -138,6 +141,9 @@
   <data name="Strengthen your business with flexible open-source projects run by Aiursoft." xml:space="preserve">
     <value>Δυναμώστε την επιχείρησή σας με ευέλικτα έργα ανοιχτού κώδικα που εκτελούνται από την Aiursoft.</value>
   </data>
+  <data name="Tailored to your business needs" xml:space="preserve">
+    <value>προσαρμοσμένο στις ανάγκες της επιχείρησής σας</value>
+  </data>
   <data name="Talk to an Architect" xml:space="preserve">
     <value>Μιλήστε με έναν Αρχιτέκτονα</value>
   </data>
@@ -147,11 +153,5 @@
   <data name="Zero Trust YubiKey Auth" xml:space="preserve">
     <value>Zero Trust YubiKey Auth</value>
   </data>
-  <data name="Tailored to your business needs" xml:space="preserve">
-    <value>προσαρμοσμένο στις ανάγκες της επιχείρησής σας</value>
-  </data>
 
-  <data name="Includes everything in Core" xml:space="preserve">
-    <value>Περιλαμβάνει όλα όσα υπάρχουν στο Core</value>
-  </data>
 </root>
