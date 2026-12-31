@@ -38,7 +38,11 @@ public class ContactsControllerTests : TestBase
     {
         var contact = await AddContactAsync();
         await LoginAsAdmin();
-        using var cultureResponse = await Http.GetAsync($"/Culture/Set?culture={culture}&returnUrl=/");
+        using var cultureResponse = await Http.PostAsync("/Culture/Set", new FormUrlEncodedContent(new Dictionary<string, string>
+        {
+            ["culture"] = culture,
+            ["returnUrl"] = "/"
+        }));
         Assert.AreEqual(HttpStatusCode.Found, cultureResponse.StatusCode);
 
         var details = WebUtility.HtmlDecode(await Http.GetStringAsync($"/Contacts/Details/{contact.Id}"));

@@ -5,33 +5,45 @@ namespace Aiursoft.CorpHome.Tests.IntegrationTests;
 [TestClass]
 public class CultureControllerTests : TestBase
 {
+    private Task<HttpResponseMessage> PostSetCultureAsync(string culture, string returnUrl = "/") =>
+        Http.PostAsync("/Culture/Set", new FormUrlEncodedContent(new Dictionary<string, string>
+        {
+            ["culture"] = culture,
+            ["returnUrl"] = returnUrl
+        }));
+
+    [TestMethod]
+    public async Task SetCultureGetIsRejectedWithMethodNotAllowed()
+    {
+        var response = await Http.GetAsync("/Culture/Set?culture=en&returnUrl=/");
+
+        Assert.AreEqual(HttpStatusCode.MethodNotAllowed, response.StatusCode);
+        Assert.IsFalse(response.Headers.Contains("Set-Cookie"));
+    }
+
     [TestMethod]
     public async Task SetCulture()
     {
-        var url = "/Culture/Set?culture=en&returnUrl=/";
-        var response = await Http.GetAsync(url);
-        
-        // Assert
+        var response = await PostSetCultureAsync("en");
+
         Assert.AreEqual(HttpStatusCode.Found, response.StatusCode);
+        Assert.IsTrue(response.Headers.TryGetValues("Set-Cookie", out var cookies) &&
+                      cookies.Any(c => c.Contains(".AspNetCore.Culture")));
     }
 
     [TestMethod]
     public async Task SetCultureEmpty()
     {
-        var url = "/Culture/Set?culture=&returnUrl=/";
-        var response = await Http.GetAsync(url);
-        
-        // Assert
+        var response = await PostSetCultureAsync(string.Empty);
+
         Assert.AreEqual(HttpStatusCode.BadRequest, response.StatusCode);
     }
 
     [TestMethod]
     public async Task SetCultureNonLocalReturn()
     {
-        var url = "/Culture/Set?culture=en&returnUrl=https://google.com";
-        var response = await Http.GetAsync(url);
-        
-        // Assert
+        var response = await PostSetCultureAsync("en", "https://google.com");
+
         Assert.AreEqual(HttpStatusCode.Found, response.StatusCode);
         Assert.AreEqual("/", response.Headers.Location?.OriginalString);
     }
@@ -40,7 +52,7 @@ public class CultureControllerTests : TestBase
     [DataRow("zh-CN")]
     public async Task SimplifiedChineseUsesSuzhouCompanyBrand(string culture)
     {
-        var cultureResponse = await Http.GetAsync($"/Culture/Set?culture={culture}&returnUrl=/");
+        var cultureResponse = await PostSetCultureAsync(culture);
         Assert.AreEqual(HttpStatusCode.Found, cultureResponse.StatusCode);
 
         var response = await Http.GetAsync("/");
@@ -57,7 +69,7 @@ public class CultureControllerTests : TestBase
     [DataRow("zh-TW")]
     public async Task NonChineseCulturesUseInternationalBrand(string culture)
     {
-        var cultureResponse = await Http.GetAsync($"/Culture/Set?culture={culture}&returnUrl=/");
+        var cultureResponse = await PostSetCultureAsync(culture);
         Assert.AreEqual(HttpStatusCode.Found, cultureResponse.StatusCode);
 
         var response = await Http.GetAsync("/");
@@ -71,7 +83,7 @@ public class CultureControllerTests : TestBase
     [TestMethod]
     public async Task KnowUsShowsOnlyDomesticEntityForSimplifiedChinese()
     {
-        var cultureResponse = await Http.GetAsync("/Culture/Set?culture=zh-CN&returnUrl=/know-us");
+        var cultureResponse = await PostSetCultureAsync("zh-CN", "/know-us");
         Assert.AreEqual(HttpStatusCode.Found, cultureResponse.StatusCode);
 
         var response = await Http.GetAsync("/know-us");
@@ -98,7 +110,7 @@ public class CultureControllerTests : TestBase
     [DataRow("zh-TW")]
     public async Task KnowUsShowsOnlyGlobalEntityForNonSimplifiedChinese(string culture)
     {
-        var cultureResponse = await Http.GetAsync($"/Culture/Set?culture={culture}&returnUrl=/know-us");
+        var cultureResponse = await PostSetCultureAsync(culture, "/know-us");
         Assert.AreEqual(HttpStatusCode.Found, cultureResponse.StatusCode);
 
         var response = await Http.GetAsync("/know-us");
@@ -121,10 +133,31 @@ public class CultureControllerTests : TestBase
     [DataRow("not/a/culture")]
     public async Task SetCultureInvalid(string culture)
     {
-        var response = await Http.GetAsync($"/Culture/Set?culture={Uri.EscapeDataString(culture)}&returnUrl=/");
+        var response = await PostSetCultureAsync(culture);
 
         Assert.AreEqual(HttpStatusCode.BadRequest, response.StatusCode);
         Assert.IsFalse(response.Headers.Contains("Set-Cookie"));
     }
 
+    [TestMethod]
+    public async Task RobotsTxtDisallowsCultureSet()
+    {
+        var response = await Http.GetAsync("/robots.txt");
+        response.EnsureSuccessStatusCode();
+        var text = await response.Content.ReadAsStringAsync();
+
+        Assert.Contains("User-agent: *", text);
+        Assert.Contains("Disallow: /Culture/", text);
+    }
+
+    [TestMethod]
+    public async Task PagesDoNotEmitCrawlableCultureSetLinks()
+    {
+        var homeResponse = await Http.GetAsync("/");
+        homeResponse.EnsureSuccessStatusCode();
+        var homeHtml = await homeResponse.Content.ReadAsStringAsync();
+        Assert.IsFalse(homeHtml.Contains("href=\"/Culture/Set", StringComparison.OrdinalIgnoreCase),
+            "Home page must not contain crawlable GET links to /Culture/Set.");
+        Assert.Contains("action=\"/Culture/Set", homeHtml);
+    }
 }
