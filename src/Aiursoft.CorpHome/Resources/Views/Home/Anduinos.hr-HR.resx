@@ -21,11 +21,23 @@
       <data name=".aosproj replaces a dozen arcane Debian files with a single declarative manifest. If you know .csproj, you know packaging." xml:space="preserve">
     <value>.aosproj zamjenjuje desetine misterioznih Debian datoteka s jednim deklarativnim manifestom. Ako znate .csproj, znate i pakiranje.</value>
   </data>
+  <data name="2.0 LTS Support Until" xml:space="preserve">
+    <value>Podrška za 2.0 LTS do</value>
+  </data>
   <data name="27 inch" xml:space="preserve">
     <value>27 inča</value>
   </data>
+  <data name="7×24 on-call incident support" xml:space="preserve">
+    <value>Podrška pri incidentima 24/7 na poziv</value>
+  </data>
+  <data name="A familiar, Ubuntu-based Linux desktop for x86_64 and ARM64 — free for everyone, with Pro protection and enterprise fleet support." xml:space="preserve">
+    <value>Prepoznatljiva Linux radna površina na bazi Ubuntua za x86_64 i ARM64 — besplatna za sve, s Pro zaštitom i podrškom za poduzeća s velikim brojem uređaja.</value>
+  </data>
   <data name="ARM64 Support" xml:space="preserve">
     <value>Podrška za ARM64</value>
+  </data>
+  <data name="Active Series" xml:space="preserve">
+    <value>Aktivna serija</value>
   </data>
   <data name="Advanced" xml:space="preserve">
     <value>Napredno</value>
@@ -36,8 +48,20 @@
   <data name="All the power of open-source, backed by enterprise-grade support, management tools, and customisation capabilities." xml:space="preserve">
     <value>Sva snaga otvorenog koda, uz poslovnu podršku, alate za upravljanje i mogućnosti prilagodbe.</value>
   </data>
+  <data name="AnduinOS 2 Pro" xml:space="preserve">
+    <value>AnduinOS 2 Pro</value>
+  </data>
+  <data name="AnduinOS 2 Pro ($29)" xml:space="preserve">
+    <value>AnduinOS 2 Pro (29 USD)</value>
+  </data>
+  <data name="AnduinOS 2.0 LTS standard support ends in April 2031. Enterprise agreements define service scope and duration without extending the release&apos;s base security lifecycle." xml:space="preserve">
+    <value>Standardna podrška za AnduinOS 2.0 LTS završava u travnju 2031. Poduzeća ugovorima definiraju opseg i trajanje usluge bez produžavanja osnovnog životnog ciklusa sigurnosti izdanja.</value>
+  </data>
   <data name="AnduinOS 2.0 standard support ends in April 2031, as for the community edition. Enterprise services do not extend this release&apos;s security-update lifecycle. Service scope and subscription duration are specified in your agreement." xml:space="preserve">
     <value>Standardna podrška za AnduinOS 2.0 završava u travnju 2031., kao i za izdanje zajednice. Enterprise usluge ne produljuju životni ciklus sigurnosnih ažuriranja za ovo izdanje. Opseg usluga i trajanje pretplate navedeni su u vašem ugovoru.</value>
+  </data>
+  <data name="AnduinOS Desktop Screenshot" xml:space="preserve">
+    <value>AnduinOS Desktop Screenshot</value>
   </data>
   <data name="AnduinOS Enterprise" xml:space="preserve">
     <value>AnduinOS Enterprise</value>
@@ -72,6 +96,9 @@
   <data name="April" xml:space="preserve">
     <value>travanj</value>
   </data>
+  <data name="April 2031" xml:space="preserve">
+    <value>Travanj 2031.</value>
+  </data>
   <data name="Architecture" xml:space="preserve">
     <value>Arhitektura</value>
   </data>
@@ -90,8 +117,17 @@
   <data name="Brand Customisation" xml:space="preserve">
     <value>Prilagodba brenda</value>
   </data>
+  <data name="Btrfs snapshots &amp; Secure Boot" xml:space="preserve">
+    <value>Btrfs snimke &amp; Secure Boot</value>
+  </data>
+  <data name="Built for air-gapped and managed deployments — agree device scope, integrations, and SLA before rollout." xml:space="preserve">
+    <value>Namijenjeno za zračno odvojene i upravljane implementacije — dogovorite opseg uređaja, integracije i SLA prije uvođenja.</value>
+  </data>
   <data name="Built for business. Air-gapped by design." xml:space="preserve">
     <value>Izgrađeno za posao. Air-gapped po dizajnu.</value>
+  </data>
+  <data name="Built for security, recovery, and scale" xml:space="preserve">
+    <value>Izgrađeno za sigurnost, oporavak i skalabilnost</value>
   </data>
   <data name="Built on a rock-solid foundation. Designed for the enterprise." xml:space="preserve">
     <value>Izgrađen na čvrstom temelju. Dizajniran za poslovni sektor.</value>
@@ -102,8 +138,26 @@
   <data name="Bulk operations for supported devices and integrations" xml:space="preserve">
     <value>Masovne operacije za podržane uređaje i integracije</value>
   </data>
+  <data name="Buy Pro ($29)" xml:space="preserve">
+    <value>Kupi Pro ($29)</value>
+  </data>
+  <data name="Capabilities" xml:space="preserve">
+    <value>Mogućnosti</value>
+  </data>
+  <data name="Choose the right edition" xml:space="preserve">
+    <value>Odaberite pravu izdanje</value>
+  </data>
+  <data name="Community" xml:space="preserve">
+    <value>Zajednica</value>
+  </data>
   <data name="Community Site" xml:space="preserve">
     <value>Stranica zajednice</value>
+  </data>
+  <data name="Community support" xml:space="preserve">
+    <value>Podrška zajednice</value>
+  </data>
+  <data name="Compact ~2.4 GB live ISO with a modern GTK 4 installer for x86_64 and ARM64." xml:space="preserve">
+    <value>Kompaktna ISO s oko 2,4 GB za pokretanje uživo s modernim GTK 4 instalaterom za x86_64 i ARM64.</value>
   </data>
   <data name="Compatible with most x86 PCs and ARM64 UEFI devices." xml:space="preserve">
     <value>Kompatibilno s većinom x86 PC-ova i ARM64 UEFI uređaja.</value>
@@ -123,11 +177,26 @@
   <data name="Content updates and device monitoring use the management service selected for your deployment. Cloud management requires connectivity; some maintenance may require on-site access." xml:space="preserve">
     <value>Ažuriranja sadržaja i praćenje uređaja koriste upravljačku uslugu odabranu za vašu implementaciju. Upravljanje u oblaku zahtijeva povezanost; neki radovi na održavanju mogu zahtijevati pristup na lokaciji.</value>
   </data>
+  <data name="Corporate billing: USD/HKD via AIURSOFT LIMITED (Hong Kong) · CNY with VAT invoice (Mainland China)." xml:space="preserve">
+    <value>Poduzećko naplata: USD/HKD putem AIURSOFT LIMITED (Hong Kong) · CNY s PDV računom (Kontinentalna Kina).</value>
+  </data>
+  <data name="Covers the 2.x series with no subscription. GPLv3 rights remain intact and licenses never lock your drive. Pro checkout via Paddle (Merchant of Record)." xml:space="preserve">
+    <value>Obuhvaća 2.x seriju bez pretplate. GPLv3 prava ostaju netaknuta, a licence nikada ne zaključavaju vaš pogon. Pro naplata putem Paddlea (posrednik u evidenciji).</value>
+  </data>
   <data name="Curated internal software catalog" xml:space="preserve">
     <value>Kurirani interni katalog softvera</value>
   </data>
+  <data name="Custom" xml:space="preserve">
+    <value>Po mjeri</value>
+  </data>
   <data name="Custom default wallpaper and themes" xml:space="preserve">
     <value>Prilagođene zadane pozadine i teme</value>
+  </data>
+  <data name="Custom logo, boot splash, and default themes" xml:space="preserve">
+    <value>Prilagođeni logotip, boot ekran i zadane teme</value>
+  </data>
+  <data name="Customize, distribute, and monitor at scale" xml:space="preserve">
+    <value>Prilagodite, distribuirajte i nadzirajte u velikim razmjerima</value>
   </data>
   <data name="Data stays on your servers. Authentication and authorization ensure only your team can access your metrics." xml:space="preserve">
     <value>Podaci ostaju na vašim poslužiteljima. Autentifikacija i autorizacija osiguravaju da samo vaš tim može pristupiti vašim metrikama.</value>
@@ -137,6 +206,12 @@
   </data>
   <data name="Declarative Packaging" xml:space="preserve">
     <value>Deklarativno pakiranje</value>
+  </data>
+  <data name="Declarative, reproducible image builds" xml:space="preserve">
+    <value>Deklarativno, reproducibilno izgradnje slika</value>
+  </data>
+  <data name="Dedicated LVGL recovery partition (Pro) rolls back Btrfs snapshots while keeping user files." xml:space="preserve">
+    <value>Posvećena LVGL particija za oporavak (Pro) vraća Btrfs trenutke stanja uz zadržavanje korisničkih datoteka.</value>
   </data>
   <data name="Default Browser" xml:space="preserve">
     <value>Zadani preglednik</value>
@@ -159,8 +234,14 @@
   <data name="Device Management Integrations" xml:space="preserve">
     <value>Integracije za upravljanje uređajima</value>
   </data>
+  <data name="Disk Encryption" xml:space="preserve">
+    <value>Šifriranje diska</value>
+  </data>
   <data name="Disk Space" xml:space="preserve">
     <value>Prostor na disku</value>
+  </data>
+  <data name="Display" xml:space="preserve">
+    <value>Prikaz</value>
   </data>
   <data name="Display Server" xml:space="preserve">
     <value>Poslužitelj prikaza</value>
@@ -177,11 +258,17 @@
   <data name="Download AnduinOS" xml:space="preserve">
     <value>Preuzmi AnduinOS</value>
   </data>
+  <data name="Download Free" xml:space="preserve">
+    <value>Preuzmi besplatno</value>
+  </data>
   <data name="Ecological perfection" xml:space="preserve">
     <value>Ekološka savršenost</value>
   </data>
   <data name="Edge AI" xml:space="preserve">
     <value>Edge AI</value>
+  </data>
+  <data name="Editions" xml:space="preserve">
+    <value>Izdanja</value>
   </data>
   <data name="End of Standard Support" xml:space="preserve">
     <value>Kraj standardne podrške</value>
@@ -198,8 +285,17 @@
   <data name="Enterprise Package Control" xml:space="preserve">
     <value>Enterprise kontrola paketa</value>
   </data>
+  <data name="Enterprise Sales" xml:space="preserve">
+    <value>Podrška za poduzeća</value>
+  </data>
   <data name="Enterprise Services" xml:space="preserve">
     <value>Enterprise usluge</value>
+  </data>
+  <data name="Enterprise Stack" xml:space="preserve">
+    <value>Poduzećki stack</value>
+  </data>
+  <data name="Enterprise support covers the services and devices defined in your agreement, with optional 7×24 on-call incident escalation." xml:space="preserve">
+    <value>Podrška za poduzeća obuhvaća usluge i uređaje definirane u vašem ugovoru, s opcijom eskalacije incidenta dostupnom 7×24.</value>
   </data>
   <data name="Enterprise support covers the services and devices listed in your agreement. Where purchased, 7×24 on-call support provides incident intake and escalation; severity levels, response targets, maintenance windows, and exclusions are defined in the service agreement." xml:space="preserve">
     <value>Podrška za poduzeća obuhvaća usluge i uređaje navedene u vašem ugovoru. Ako je kupljena, podrška dostupna 24 sata dnevno, 7 dana u tjednu, osigurava prijem i eskalaciju incidenata; razine ozbiljnosti, ciljevi odgovora, vremenski okviri za održavanje i isključenja definirani su u ugovoru o usluzi.</value>
@@ -213,17 +309,29 @@
   <data name="Explore Apkg" xml:space="preserve">
     <value>Istražite Apkg</value>
   </data>
+  <data name="Explore Pro &amp; Preview" xml:space="preserve">
+    <value>Istražite Pro &amp; Preview</value>
+  </data>
   <data name="Explore StatHub" xml:space="preserve">
     <value>Istražite StatHub</value>
   </data>
+  <data name="Familiar &amp; Resilient" xml:space="preserve">
+    <value>Prepoznatljivo i otporno</value>
+  </data>
   <data name="Familiar UX" xml:space="preserve">
     <value>Prepoznatljivo sučelje</value>
+  </data>
+  <data name="Fast Deployment" xml:space="preserve">
+    <value>Brzo razmještavanje</value>
   </data>
   <data name="Firmware" xml:space="preserve">
     <value>Firmware</value>
   </data>
   <data name="Flash" xml:space="preserve">
     <value>Flash</value>
+  </data>
+  <data name="Fleet &amp; OEM · SLA" xml:space="preserve">
+    <value>Fleet &amp; OEM · SLA</value>
   </data>
   <data name="Free" xml:space="preserve">
     <value>Besplatno</value>
@@ -234,11 +342,23 @@
   <data name="Friendly interface" xml:space="preserve">
     <value>Prijateljsko sučelje</value>
   </data>
+  <data name="Full-disk encryption (Pro) with Secure Boot MOK signing keeps stolen drives unreadable." xml:space="preserve">
+    <value>Šifriranje cijelog diska (Pro) s potpisivanjem MOK sigurnog pokretanja čini ukradene diskove nečitljivima.</value>
+  </data>
   <data name="Fully On-Premise" xml:space="preserve">
     <value>U potpunosti on-premise</value>
   </data>
+  <data name="GNOME desktop &amp; GTK 4 installer" xml:space="preserve">
+    <value>Instalater GNOME radne površine i GTK 4</value>
+  </data>
   <data name="GPL-v3 License" xml:space="preserve">
     <value>GPL-v3 licenca</value>
+  </data>
+  <data name="GPLv3 with Ubuntu package compatibility and Flatpak isolation — zero vendor lock-in." xml:space="preserve">
+    <value>GPLv3 s kompatibilnošću s Ubuntu paketima i Flatpak izolacijom — nula ovisnosti o dobavljaču.</value>
+  </data>
+  <data name="GPLv3 · Open Source" xml:space="preserve">
+    <value>GPLv3 · Otvoreni izvor</value>
   </data>
   <data name="Get the AnduinOS image from our site" xml:space="preserve">
     <value>Preuzmite AnduinOS sliku s naše web stranice</value>
@@ -252,17 +372,35 @@
   <data name="HDR Support" xml:space="preserve">
     <value>Podrška za HDR</value>
   </data>
+  <data name="Host signed internal APT repositories behind your firewall with declarative .aosproj packaging and atomic snapshots." xml:space="preserve">
+    <value>Postavite potpisane interne APT repozitorije iza vašeg firewalla uz deklarativno .aosproj pakiranje i atomske snapshotove.</value>
+  </data>
   <data name="Host your own internal Apkg repository behind your firewall. Distribute approved updates and in-house software across your local network. Isolated deployments require package updates to be imported into the internal repository." xml:space="preserve">
     <value>Hostajte vlastiti interni Apkg repozitorij iza svog vatrozida. Distribuirajte odobrena ažuriranja i interni softver putem lokalne mreže. Izolirane implementacije zahtijevaju uvoz ažuriranja paketa u interni repozitorij.</value>
   </data>
   <data name="Image Size" xml:space="preserve">
     <value>Veličina slike</value>
   </data>
+  <data name="Independent LVGL Partition (Pro)" xml:space="preserve">
+    <value>Nezavisna LVGL particija (Pro)</value>
+  </data>
+  <data name="Independent Recovery" xml:space="preserve">
+    <value>Neovisovno oporavak</value>
+  </data>
+  <data name="Independent recovery (AOS_RECOVERY)" xml:space="preserve">
+    <value>Neovisovno oporavak (AOS_RECOVERY)</value>
+  </data>
   <data name="Init System" xml:space="preserve">
     <value>Sustav inicijalizacije</value>
   </data>
+  <data name="Install Media" xml:space="preserve">
+    <value>Medij za instalaciju</value>
+  </data>
   <data name="Install on supported hardware, configure security and update policies, and enroll devices in the management services included in your deployment." xml:space="preserve">
     <value>Instalirajte na podržanu hardversku opremu, konfigurirajte politike sigurnosti i ažuriranja te registrirajte uređaje u usluge upravljanja uključene u vašu implementaciju.</value>
+  </data>
+  <data name="Installer &amp; UI Toolkit" xml:space="preserve">
+    <value>Instaler i UI alatni set</value>
   </data>
   <data name="Internal package distribution via apt" xml:space="preserve">
     <value>Interna distribucija paketa putem apta</value>
@@ -273,8 +411,17 @@
   <data name="Internet access" xml:space="preserve">
     <value>Internet pristup</value>
   </data>
+  <data name="Internet or offline .atgz / Apkg" xml:space="preserve">
+    <value>Internet ili offline .atgz / Apkg</value>
+  </data>
+  <data name="Intuitive GNOME desktop with built-in resource protection and automatic Btrfs snapshots." xml:space="preserve">
+    <value>Intuitivna GNOME radna površina s ugrađenom zaštitom resursa i automatskim Btrfs pregledima stanja.</value>
+  </data>
   <data name="Kiosk &amp; Digital Signage" xml:space="preserve">
     <value>Kiosk i digitalna signalizacija</value>
+  </data>
+  <data name="Kiosk &amp; signage lock-down" xml:space="preserve">
+    <value>Zaključavanje kioska i natpisnih ploča</value>
   </data>
   <data name="Kiosk mode prevents unauthorized access. Users can only interact with your approved application, keeping your deployment secure." xml:space="preserve">
     <value>Kiosk način sprječava neovlašten pristup. Korisnici mogu interagirati samo s vašom odobrenom aplikacijom, čime se osigurava sigurnost vaše implementacije.</value>
@@ -282,14 +429,38 @@
   <data name="LTS Support" xml:space="preserve">
     <value>LTS podrška</value>
   </data>
+  <data name="LUKS2 Encryption &amp; Secure Boot" xml:space="preserve">
+    <value>LUKS2 šifriranje i sigurno pokretanje</value>
+  </data>
+  <data name="LUKS2 FDE (Pro)" xml:space="preserve">
+    <value>LUKS2 FDE (Pro)</value>
+  </data>
+  <data name="LUKS2 Full-Disk Encryption (Pro)" xml:space="preserve">
+    <value>LUKS2 šifriranje cijelog diska (Pro)</value>
+  </data>
+  <data name="LUKS2 full-disk encryption" xml:space="preserve">
+    <value>LUKS2 šifriranje cijelog diska</value>
+  </data>
+  <data name="LVGL Recovery (Pro)" xml:space="preserve">
+    <value>LVGL Recovery (Pro)</value>
+  </data>
+  <data name="Latest builds" xml:space="preserve">
+    <value>Najnovije izdanja</value>
+  </data>
   <data name="Lightweight Agents" xml:space="preserve">
     <value>Lagani agenti</value>
+  </data>
+  <data name="Lightweight agents with full on-prem data ownership" xml:space="preserve">
+    <value>Lagani agenti s potpunom vlasništvom nad podacima na lokalnoj infrastrukturi</value>
   </data>
   <data name="Linux Kernel" xml:space="preserve">
     <value>Linux kernel</value>
   </data>
   <data name="Live Boot" xml:space="preserve">
     <value>Live Boot</value>
+  </data>
+  <data name="Live CPU, memory, disk, and network telemetry" xml:space="preserve">
+    <value>Uvremena telemetrija procesora, memorije, diska i mreže</value>
   </data>
   <data name="Locked-down &amp; tamper-proof" xml:space="preserve">
     <value>Zaključano i zaštićeno od manipulacije</value>
@@ -302,6 +473,9 @@
   </data>
   <data name="Managed Update Rollouts" xml:space="preserve">
     <value>Upravljanje distribucijom ažuriranja</value>
+  </data>
+  <data name="Memory &amp; Browser" xml:space="preserve">
+    <value>Memorija i preglednik</value>
   </data>
   <data name="Memory Compression" xml:space="preserve">
     <value>Kompresija memorije</value>
@@ -333,14 +507,38 @@
   <data name="NVIDIA Graphics Support" xml:space="preserve">
     <value>NVIDIA podrška za grafičke kartice</value>
   </data>
+  <data name="Network" xml:space="preserve">
+    <value>Mreža</value>
+  </data>
+  <data name="OEM Brand Customization" xml:space="preserve">
+    <value>OEM prilagodba brenda</value>
+  </data>
+  <data name="OEM branding &amp; custom images" xml:space="preserve">
+    <value>OEM brendiranje i prilagođene slike</value>
+  </data>
+  <data name="Offline Updates" xml:space="preserve">
+    <value>Izvanmrežna ažuriranja</value>
+  </data>
+  <data name="Offline Updates (.atgz)" xml:space="preserve">
+    <value>Ispodvukao nadogradnje (.atgz)</value>
+  </data>
   <data name="Offline repository mirrors for air-gapped networks" xml:space="preserve">
     <value>Zrcala offline repozitorija za izolirane mreže</value>
   </data>
   <data name="On-premises Apkg" xml:space="preserve">
     <value>Apkg na poslužitelju</value>
   </data>
+  <data name="On-premises Apkg &amp; StatHub" xml:space="preserve">
+    <value>On-premises Apkg &amp; StatHub</value>
+  </data>
+  <data name="One-time · + applicable taxes" xml:space="preserve">
+    <value>Jednokratno · + primjenjivi porezi</value>
+  </data>
   <data name="Open Source" xml:space="preserve">
     <value>Otvoreni izvor</value>
+  </data>
+  <data name="Open Source Base" xml:space="preserve">
+    <value>Otvoreni izvorni temelj</value>
   </data>
   <data name="Package Distribution" xml:space="preserve">
     <value>Distribucija paketa</value>
@@ -360,17 +558,26 @@
   <data name="Ports" xml:space="preserve">
     <value>Priključci</value>
   </data>
+  <data name="Pre-bundled internal apps and certificates" xml:space="preserve">
+    <value>Unaprijed uključene interne aplikacije i certifikati</value>
+  </data>
   <data name="Pre-install company software packages" xml:space="preserve">
     <value>Predinstalacija softverskih paketa tvrtke</value>
   </data>
   <data name="Pricing" xml:space="preserve">
     <value>Cjenik</value>
   </data>
+  <data name="Pro $29" xml:space="preserve">
+    <value>Pro 29 USD</value>
+  </data>
   <data name="Processor" xml:space="preserve">
     <value>Procesor</value>
   </data>
   <data name="RAM" xml:space="preserve">
     <value>RAM</value>
+  </data>
+  <data name="Ready for work, Pro, and enterprise." xml:space="preserve">
+    <value>Spremno za rad, Pro i enterprise.</value>
   </data>
   <data name="Ready to use" xml:space="preserve">
     <value>Spreman za upotrebu</value>
@@ -387,6 +594,9 @@
   <data name="Recommended" xml:space="preserve">
     <value>Preporučeno</value>
   </data>
+  <data name="Recovery Environment" xml:space="preserve">
+    <value>Okolje za oporavak</value>
+  </data>
   <data name="Release Date" xml:space="preserve">
     <value>Datum izdanja</value>
   </data>
@@ -395,6 +605,9 @@
   </data>
   <data name="Remote content management" xml:space="preserve">
     <value>Upravljanje sadržajem na daljinu</value>
+  </data>
+  <data name="Remote content updates where connected" xml:space="preserve">
+    <value>Udaljena ažuriranja sadržaja kada je povezano</value>
   </data>
   <data name="Replace system logo and boot screen" xml:space="preserve">
     <value>Zamjena logotipa sustava i zaslona pri pokretanju</value>
@@ -408,6 +621,9 @@
   <data name="Runs smoothly on older devices. Extends hardware lifespan by being resource-efficient, so you don&apos;t need to buy new machines." xml:space="preserve">
     <value>Radi glatko na starijim uređajima. Produljuje vijek trajanja hardvera jer je učinkovit u korištenju resursa, pa vam nije potrebno kupovati nove uređaje.</value>
   </data>
+  <data name="Same free ISO. Add Pro protection or enterprise fleet services anytime." xml:space="preserve">
+    <value>Ista besplatna ISO. Dodajte Pro zaštitu ili poduzećke usluge za flotu u bilo kojem trenutku.</value>
+  </data>
   <data name="Screen" xml:space="preserve">
     <value>Ekran</value>
   </data>
@@ -420,8 +636,14 @@
   <data name="Secure Boot" xml:space="preserve">
     <value>Secure Boot</value>
   </data>
+  <data name="Self-hosted, real-time monitoring for thousands of AnduinOS endpoints from a single dashboard." xml:space="preserve">
+    <value>Samostalni, nadzor u stvarnom vremenu za tisuće AnduinOS krajnjih točaka s jedne nadzorne ploče.</value>
+  </data>
   <data name="Serve packages internally using standard apt. Isolated networks require upstream packages and updates to be imported into the local repository." xml:space="preserve">
     <value>Poslužujte pakete interno koristeći standardni apt. Izolirane mreže zahtijevaju uvoz upstream paketa i ažuriranja u lokalni repozitorij.</value>
+  </data>
+  <data name="Ship AnduinOS under your own brand with pre-installed software and compliance-ready defaults." xml:space="preserve">
+    <value>Distribuirajte AnduinOS pod vlastitom brendom s preinstaliranim softverom i podrazumijevanim postavkama spremnima za usklađenost.</value>
   </data>
   <data name="Ship software to every" xml:space="preserve">
     <value>Dostavite softver na svaki</value>
@@ -429,8 +651,20 @@
   <data name="Ship software to every AnduinOS device with Apkg" xml:space="preserve">
     <value>Isporučite softver na svaki AnduinOS uređaj pomoću Apkg-a</value>
   </data>
+  <data name="Signed .atgz Bundles (Pro) / Apkg" xml:space="preserve">
+    <value>Potpisani .atgz paketi (Pro) / Apkg</value>
+  </data>
+  <data name="Signed .atgz bundles (Pro) for isolated PCs, or internal Apkg APT mirrors for large fleets." xml:space="preserve">
+    <value>Potpisani .atgz snopovi (Pro) za izolirane računale ili interni Apkg APT ogledala za velike flote.</value>
+  </data>
+  <data name="Signed offline updates (.atgz)" xml:space="preserve">
+    <value>Potpisani offline ažuriranja (.atgz)</value>
+  </data>
   <data name="Simple, user-friendly. Broad compatibility with virtually all PC hardware." xml:space="preserve">
     <value>Jednostavno i korisniku prilagođeno. Široka kompatibilnost s gotovo svim PC hardverom.</value>
+  </data>
+  <data name="Single-app locked-down kiosk mode" xml:space="preserve">
+    <value>Kiosk način rada s zaključanim jednim aplikacijom</value>
   </data>
   <data name="Smaller image, friendly interface, unbeatable performance, safe and secure." xml:space="preserve">
     <value>Manja slika, korisničko sučelje, neusporediva izvedba, sigurno i pouzdano.</value>
@@ -438,14 +672,26 @@
   <data name="Source Code" xml:space="preserve">
     <value>Izvorni kod</value>
   </data>
+  <data name="Specifications" xml:space="preserve">
+    <value>Specifikacije</value>
+  </data>
   <data name="Speedy Makeover" xml:space="preserve">
     <value>Brzi makeover</value>
   </data>
   <data name="Stable &amp; Modern" xml:space="preserve">
     <value>Stabilno i moderno</value>
   </data>
+  <data name="Standard apt update &amp; install across air-gapped LANs" xml:space="preserve">
+    <value>Standardni apt update i install na zrakopraznim LAN mrežama</value>
+  </data>
+  <data name="Standard x86_64 and ARM64 hardware" xml:space="preserve">
+    <value>Standardna x86_64 i ARM64 hardverska oprema</value>
+  </data>
   <data name="StatHub Dashboard Screenshot" xml:space="preserve">
     <value>StatHub Slika nadzorne ploče</value>
+  </data>
+  <data name="StatHub Fleet Monitoring" xml:space="preserve">
+    <value>StatHub nadzor flote</value>
   </data>
   <data name="StatHub is a simple, real-time server monitoring system designed for local deployment. Keep an eye on your entire AnduinOS infrastructure with intuitive dashboards and detailed metrics — all from a single pane of glass." xml:space="preserve">
     <value>StatHub je jednostavan sustav za praćenje poslužitelja u stvarnom vremenu, dizajniran za lokalno razmještavanje. Pratite cijelu svoju AnduinOS infrastrukturu pomoću intuitivnih nadzornih ploča i detaljnih metrika — sve s jednog mjesta.</value>
@@ -458,6 +704,9 @@
   </data>
   <data name="Technical Specifications" xml:space="preserve">
     <value>Tehničke specifikacije</value>
+  </data>
+  <data name="Technical overview" xml:space="preserve">
+    <value>Tehnički pregled</value>
   </data>
   <data name="The GNOME-based desktop environment has beautiful interfaces and human-computer interactions that fit user habits, allowing you to quickly get started with AnduinOS without too much learning cost." xml:space="preserve">
     <value>Radna okruženja temeljena na GNOME-u imaju prelijepa sučelja i interakcije između korisnika i računala koje odgovaraju navikama korisnika, što vam omogućuje brzo započinjanje rada s AnduinOS-om bez prevelikih troškova učenja.</value>
@@ -480,17 +729,26 @@
   <data name="Turn any screen into a kiosk" xml:space="preserve">
     <value>Pretvorite bilo koji zaslon u kiosk</value>
   </data>
+  <data name="Turn standard PCs into locked-down kiosks, information displays, and self-service terminals." xml:space="preserve">
+    <value>Pretvorite standardne PC-je u zaključane kioske, informativne ekrane i terminale za samoposluživanje.</value>
+  </data>
   <data name="UI Toolkit" xml:space="preserve">
     <value>UI alat</value>
   </data>
   <data name="Ubuntu Base" xml:space="preserve">
     <value>Baza Ubuntu</value>
   </data>
+  <data name="Up to 7 PCs · 1-year official support" xml:space="preserve">
+    <value>Do 7 računala · 1-godišnja službena podrška</value>
+  </data>
   <data name="Update and restart policies are configured for your deployment. Test releases before rollout and schedule maintenance for changes that require downtime." xml:space="preserve">
     <value>Politike ažuriranja i ponovnog pokretanja konfigurirane su za vašu implementaciju. Testirajte izdanja prije uvođenja i planirajte održavanje za promjene koje zahtijevaju prekid rada.</value>
   </data>
   <data name="Version pinning and controlled rollouts" xml:space="preserve">
     <value>Fiksiranje verzija i kontrolirano postavljanje</value>
+  </data>
+  <data name="Version pinning and staged fleet rollouts" xml:space="preserve">
+    <value>Pripinovanje verzija i postupno razvrstavanje flote</value>
   </data>
   <data name="Visit Community Site" xml:space="preserve">
     <value>Posjetite web mjesto zajednice</value>
@@ -531,8 +789,8 @@
   <data name="with StatHub" xml:space="preserve">
     <value>uz StatHub</value>
   </data>
-
-  <data name="April 2031" xml:space="preserve">
-    <value>Travanj 2031.</value>
+  <data name="x86_64 &amp; ARM64 (~2.4 GB)" xml:space="preserve">
+    <value>x86_64 i ARM64 (~2,4 GB)</value>
   </data>
+
 </root>

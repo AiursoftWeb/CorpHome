@@ -42,14 +42,32 @@
   <data name="AnduinOS is a custom Ubuntu-based Linux distribution that offers a familiar and easy-to-use experience for anyone moving to Linux." xml:space="preserve">
     <value>Το AnduinOS είναι μια προσαρμοσμένη διανομή Linux βασισμένη στο Ubuntu, που προσφέρει μια οικεία και εύχρηστη εμπειρία σε όποιον μεταπηδά στο Linux.</value>
   </data>
+  <data name="Announcements, product updates, and stories from the team." xml:space="preserve">
+    <value>Διαγγελίες, ενημερώσεις προϊόντων και ιστορίες από την ομάδα.</value>
+  </data>
   <data name="Apkg" xml:space="preserve">
     <value>Apkg</value>
+  </data>
+  <data name="Browse all open-source projects on GitHub" xml:space="preserve">
+    <value>Περιηγηθείτε σε όλα τα έργα ανοιχτού κώδικα στο GitHub</value>
+  </data>
+  <data name="Case Study: ChopInsight" xml:space="preserve">
+    <value>Μελέτη Περίπτωσης: ChopInsight</value>
+  </data>
+  <data name="Case Study: Egret" xml:space="preserve">
+    <value>Μελέτη Περίπτωσης: Egret</value>
   </data>
   <data name="Community" xml:space="preserve">
     <value>Κοινότητα</value>
   </data>
   <data name="Company" xml:space="preserve">
     <value>Εταιρεία</value>
+  </data>
+  <data name="Contact" xml:space="preserve">
+    <value>Επικοινωνία</value>
+  </data>
+  <data name="Declarative APT repository platform for signed internal mirrors and .apkg packages." xml:space="preserve">
+    <value>Δηλωτικό πλατφόρμα αποθετηρίου APT για υπογεγραμμένους εσωτερικούς καθρέφτες και πακέτα .apkg.</value>
   </data>
   <data name="Declarative APT repository platform. Ship Debian packages, mirror upstream archives, and publish .apkg bundles — fully on-premise." xml:space="preserve">
     <value>Πλατφόρμα δηλωτικών αποθετηρίων APT. Διανείμετε πακέτα Debian, καθρεπτίστε αρχεία upstream και δημοσιεύστε πακέτα .apkg — πλήρως on-premise.</value>
@@ -72,6 +90,9 @@
   <data name="GitHub" xml:space="preserve">
     <value>GitHub</value>
   </data>
+  <data name="How ChopInsight built an AI-ready private research platform." xml:space="preserve">
+    <value>Πώς το ChopInsight δημιούργησε μια ιδιωτική πλατφόρμα έρευνας έτοιμη για Τεχνητή Νοημοσύνη.</value>
+  </data>
   <data name="Join our partner ecosystem." xml:space="preserve">
     <value>Γίνετε μέλος του συνεργατικού μας οικοσυστήματος.</value>
   </data>
@@ -87,11 +108,29 @@
   <data name="Ollama Gateway" xml:space="preserve">
     <value>Πύλη Ollama</value>
   </data>
+  <data name="Open Source" xml:space="preserve">
+    <value>Ανοιχτό Κώδικα</value>
+  </data>
+  <data name="Open-source .NET enterprise web application framework." xml:space="preserve">
+    <value>Πλαίσιο (framework) εφαρμογών ιστού για επιχειρήσεις .NET με ανοιχτό κώδικα.</value>
+  </data>
+  <data name="Our story, engineering principles, and corporate information." xml:space="preserve">
+    <value>Η ιστορία μας, τα αρχιτεκτονικά μας αρχές και οι εταιρικές πληροφορίες.</value>
+  </data>
   <data name="Partners" xml:space="preserve">
     <value>Συνεργάτες</value>
   </data>
+  <data name="Private enterprise AI gateway with API authentication and request auditing." xml:space="preserve">
+    <value>Ιδιωτική εταιρική πύλη Τεχνητής Νοημοσύνης με ελέγχους ταυτότητας API και έλεγχο αιτημάτων.</value>
+  </data>
   <data name="Products" xml:space="preserve">
     <value>Προϊόντα</value>
+  </data>
+  <data name="Self-hosted enterprise infrastructure deployed at scale." xml:space="preserve">
+    <value>Αυτοξενούμενη υποδομή επιχειρήσεων που αναπτύχθηκε σε μεγάλη κλίμακα.</value>
+  </data>
+  <data name="Self-hosted, real-time server and fleet monitoring dashboard." xml:space="preserve">
+    <value>Πίνακας παρακολούθησης διακομιστών και οχήματος σε πραγματικό χρόνο, φιλοξενούμενος ιδιωτικά.</value>
   </data>
   <data name="Solutions" xml:space="preserve">
     <value>Λύσεις</value>
@@ -113,6 +152,9 @@
   </data>
   <data name="Template" xml:space="preserve">
     <value>Πρότυπο</value>
+  </data>
+  <data name="Toggle navigation" xml:space="preserve">
+    <value>Εναλλαγή πλοήγησης</value>
   </data>
   <data name="Try the dashboard" xml:space="preserve">
     <value>Δοκιμάστε τον πίνακα ελέγχου</value>
