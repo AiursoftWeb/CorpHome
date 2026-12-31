@@ -21,11 +21,23 @@
       <data name=".aosproj replaces a dozen arcane Debian files with a single declarative manifest. If you know .csproj, you know packaging." xml:space="preserve">
     <value>.aosproj înlocuiește o duzină de fișiere Debian obscure cu un singur manifest declarativ. Dacă știți .csproj, știți și împachetarea.</value>
   </data>
+  <data name="2.0 LTS Support Until" xml:space="preserve">
+    <value>Suport pentru 2.0 LTS până la</value>
+  </data>
   <data name="27 inch" xml:space="preserve">
     <value>27 inchi</value>
   </data>
+  <data name="7×24 on-call incident support" xml:space="preserve">
+    <value>Suport de incidente on-call 7×24</value>
+  </data>
+  <data name="A familiar, Ubuntu-based Linux desktop for x86_64 and ARM64 — free for everyone, with Pro protection and enterprise fleet support." xml:space="preserve">
+    <value>Un desktop Linux cunoscut, bazat pe Ubuntu, pentru x86_64 și ARM64 — gratuit pentru toată lumea, cu protecție Pro și suport pentru parcuri de mașini enterprise.</value>
+  </data>
   <data name="ARM64 Support" xml:space="preserve">
     <value>Suport ARM64</value>
+  </data>
+  <data name="Active Series" xml:space="preserve">
+    <value>Serii active</value>
   </data>
   <data name="Add to Management Cloud and go live" xml:space="preserve">
     <value>Adăugați în Management Cloud și porniți</value>
@@ -39,8 +51,20 @@
   <data name="All the power of open-source, backed by enterprise-grade support, management tools, and customisation capabilities." xml:space="preserve">
     <value>Toată puterea open-source, sprijinită de suport de nivel enterprise, instrumente de gestionare și capacități de personalizare.</value>
   </data>
+  <data name="AnduinOS 2 Pro" xml:space="preserve">
+    <value>AnduinOS 2 Pro</value>
+  </data>
+  <data name="AnduinOS 2 Pro ($29)" xml:space="preserve">
+    <value>AnduinOS 2 Pro (29 $)</value>
+  </data>
+  <data name="AnduinOS 2.0 LTS standard support ends in April 2031. Enterprise agreements define service scope and duration without extending the release&apos;s base security lifecycle." xml:space="preserve">
+    <value>Suportul standard pentru AnduinOS 2.0 LTS se încheie în aprilie 2031. Acordurile Enterprise definesc domeniul și durata serviciilor, fără a prelungi ciclul de viață de bază al securității versiunii.</value>
+  </data>
   <data name="AnduinOS 2.0 standard support ends in April 2031, as for the community edition. Enterprise services do not extend this release&apos;s security-update lifecycle. Service scope and subscription duration are specified in your agreement." xml:space="preserve">
     <value>Suportul standard pentru AnduinOS 2.0 se încheie în aprilie 2031, la fel ca în cazul ediției Community. Serviciile Enterprise nu prelungesc ciclul de viață al actualizărilor de securitate pentru această versiune. Domeniul serviciilor și durata abonamentului sunt specificate în contractul dumneavoastră.</value>
+  </data>
+  <data name="AnduinOS Desktop Screenshot" xml:space="preserve">
+    <value>Captură de ecran AnduinOS Desktop</value>
   </data>
   <data name="AnduinOS Enterprise" xml:space="preserve">
     <value>AnduinOS Enterprise</value>
@@ -84,6 +108,9 @@
   <data name="April" xml:space="preserve">
     <value>aprilie</value>
   </data>
+  <data name="April 2031" xml:space="preserve">
+    <value>Aprilie 2031</value>
+  </data>
   <data name="Architecture" xml:space="preserve">
     <value>Arhitectură</value>
   </data>
@@ -105,8 +132,17 @@
   <data name="Brand Customisation" xml:space="preserve">
     <value>Personalizare brand</value>
   </data>
+  <data name="Btrfs snapshots &amp; Secure Boot" xml:space="preserve">
+    <value>Instantanee Btrfs &amp; Secure Boot</value>
+  </data>
+  <data name="Built for air-gapped and managed deployments — agree device scope, integrations, and SLA before rollout." xml:space="preserve">
+    <value>Conceput pentru implementări izolate și gestionate — stabiliți domeniul dispozitivelor, integrările și SLA înainte de lansare.</value>
+  </data>
   <data name="Built for business. Air-gapped by design." xml:space="preserve">
     <value>Construit pentru afaceri. Izolat fizic prin design.</value>
+  </data>
+  <data name="Built for security, recovery, and scale" xml:space="preserve">
+    <value>Construit pentru securitate, recuperare și scalabilitate</value>
   </data>
   <data name="Built on a rock-solid foundation. Designed for the enterprise." xml:space="preserve">
     <value>Construit pe o fundație de neclintit. Creat pentru întreprinderi.</value>
@@ -120,8 +156,26 @@
   <data name="Bulk operations for supported devices and integrations" xml:space="preserve">
     <value>Operațiuni în masă pentru dispozitivele și integrările acceptate</value>
   </data>
+  <data name="Buy Pro ($29)" xml:space="preserve">
+    <value>Cumpără Pro ($29)</value>
+  </data>
+  <data name="Capabilities" xml:space="preserve">
+    <value>Capacități</value>
+  </data>
+  <data name="Choose the right edition" xml:space="preserve">
+    <value>Alegeți ediția potrivită</value>
+  </data>
+  <data name="Community" xml:space="preserve">
+    <value>Comunitate</value>
+  </data>
   <data name="Community Site" xml:space="preserve">
     <value>Site-ul Comunității</value>
+  </data>
+  <data name="Community support" xml:space="preserve">
+    <value>Suport de comunitate</value>
+  </data>
+  <data name="Compact ~2.4 GB live ISO with a modern GTK 4 installer for x86_64 and ARM64." xml:space="preserve">
+    <value>ISO live compact de ~2,4 GB cu un instalator modern GTK 4 pentru x86_64 și ARM64.</value>
   </data>
   <data name="Compatible with most x86 PCs and ARM64 UEFI devices." xml:space="preserve">
     <value>Compatibil cu majoritatea PC-urilor x86 și dispozitivelor ARM64 UEFI.</value>
@@ -150,11 +204,26 @@
   <data name="Control, customize, and secure thousands of devices with enterprise tools built for scale." xml:space="preserve">
     <value>Controlați, personalizați și securizați mii de dispozitive cu instrumente enterprise concepute pentru scalare.</value>
   </data>
+  <data name="Corporate billing: USD/HKD via AIURSOFT LIMITED (Hong Kong) · CNY with VAT invoice (Mainland China)." xml:space="preserve">
+    <value>Facturare corporativă: USD/HKD prin AIURSOFT LIMITED (Hong Kong) · CNY cu factură TVA (China continentală).</value>
+  </data>
+  <data name="Covers the 2.x series with no subscription. GPLv3 rights remain intact and licenses never lock your drive. Pro checkout via Paddle (Merchant of Record)." xml:space="preserve">
+    <value>Acoperă seria 2.x fără abonament. Drepturile GPLv3 rămân intacte, iar licențele nu vă blochează niciodată unitatea. Plata Pro prin Paddle (Merchant of Record).</value>
+  </data>
   <data name="Curated internal software catalog" xml:space="preserve">
     <value>Catalog de software intern selecționat</value>
   </data>
+  <data name="Custom" xml:space="preserve">
+    <value>Personalizat</value>
+  </data>
   <data name="Custom default wallpaper and themes" xml:space="preserve">
     <value>Fond de ecran implicit și teme personalizate</value>
+  </data>
+  <data name="Custom logo, boot splash, and default themes" xml:space="preserve">
+    <value>Logo personalizat, ecran de pornire și teme implicite</value>
+  </data>
+  <data name="Customize, distribute, and monitor at scale" xml:space="preserve">
+    <value>Personalizați, distribuiți și monitorizați la scară</value>
   </data>
   <data name="Data stays on your servers. Authentication and authorization ensure only your team can access your metrics." xml:space="preserve">
     <value>Datele rămân pe serverele dvs. Autentificarea și autorizarea asigură faptul că doar echipa dvs. poate accesa metricile dvs.</value>
@@ -164,6 +233,12 @@
   </data>
   <data name="Declarative Packaging" xml:space="preserve">
     <value>Împachetare declarativă</value>
+  </data>
+  <data name="Declarative, reproducible image builds" xml:space="preserve">
+    <value>Construcții declarative și reproductibile ale imaginilor</value>
+  </data>
+  <data name="Dedicated LVGL recovery partition (Pro) rolls back Btrfs snapshots while keeping user files." xml:space="preserve">
+    <value>Partiția dedicată de recuperare LVGL (Pro) revine la instantaneele Btrfs, păstrând fișierele utilizatorului.</value>
   </data>
   <data name="Default Browser" xml:space="preserve">
     <value>Browser implicit</value>
@@ -186,8 +261,14 @@
   <data name="Device Management Integrations" xml:space="preserve">
     <value>Integrări pentru gestionarea dispozitivelor</value>
   </data>
+  <data name="Disk Encryption" xml:space="preserve">
+    <value>Criptarea discului</value>
+  </data>
   <data name="Disk Space" xml:space="preserve">
     <value>Spațiu pe disc</value>
+  </data>
+  <data name="Display" xml:space="preserve">
+    <value>Ecran</value>
   </data>
   <data name="Display Server" xml:space="preserve">
     <value>Server grafic</value>
@@ -204,11 +285,17 @@
   <data name="Download AnduinOS" xml:space="preserve">
     <value>Descarcă AnduinOS</value>
   </data>
+  <data name="Download Free" xml:space="preserve">
+    <value>Descarcă gratuit</value>
+  </data>
   <data name="Ecological perfection" xml:space="preserve">
     <value>Echilibru ecologic</value>
   </data>
   <data name="Edge AI" xml:space="preserve">
     <value>Edge AI</value>
+  </data>
+  <data name="Editions" xml:space="preserve">
+    <value>Ediții</value>
   </data>
   <data name="End of Standard Support" xml:space="preserve">
     <value>Sfârșitul perioadei de asistență standard</value>
@@ -228,8 +315,17 @@
   <data name="Enterprise Package Control" xml:space="preserve">
     <value>Controlul pachetelor Enterprise</value>
   </data>
+  <data name="Enterprise Sales" xml:space="preserve">
+    <value>Vânzări pentru întreprinderi</value>
+  </data>
   <data name="Enterprise Services" xml:space="preserve">
     <value>Servicii pentru întreprinderi</value>
+  </data>
+  <data name="Enterprise Stack" xml:space="preserve">
+    <value>Stack Enterprise</value>
+  </data>
+  <data name="Enterprise support covers the services and devices defined in your agreement, with optional 7×24 on-call incident escalation." xml:space="preserve">
+    <value>Suportul de tip enterprise acoperă serviciile și dispozitivele definite în acordul dumneavoastră, cu opțiunea de escaladare a incidentelor la cerere, 24/7.</value>
   </data>
   <data name="Enterprise support covers the services and devices listed in your agreement. Where purchased, 7×24 on-call support provides incident intake and escalation; severity levels, response targets, maintenance windows, and exclusions are defined in the service agreement." xml:space="preserve">
     <value>Asistența pentru companii acoperă serviciile și dispozitivele menționate în contractul dumneavoastră. Dacă a fost achiziționat, serviciul de asistență telefonică 24/7 permite preluarea și escaladarea incidentelor; nivelurile de severitate, timpii de răspuns vizați, intervalele de mentenanță și excluderile sunt definite în acordul de servicii.</value>
@@ -243,17 +339,29 @@
   <data name="Explore Apkg" xml:space="preserve">
     <value>Explorați Apkg</value>
   </data>
+  <data name="Explore Pro &amp; Preview" xml:space="preserve">
+    <value>Explorează Pro &amp; Previzualizare</value>
+  </data>
   <data name="Explore StatHub" xml:space="preserve">
     <value>Explorați StatHub</value>
   </data>
+  <data name="Familiar &amp; Resilient" xml:space="preserve">
+    <value>Familiar și rezilient</value>
+  </data>
   <data name="Familiar UX" xml:space="preserve">
     <value>Interfață familiară</value>
+  </data>
+  <data name="Fast Deployment" xml:space="preserve">
+    <value>Implementare rapidă</value>
   </data>
   <data name="Firmware" xml:space="preserve">
     <value>Firmware</value>
   </data>
   <data name="Flash" xml:space="preserve">
     <value>Scriere pe USB</value>
+  </data>
+  <data name="Fleet &amp; OEM · SLA" xml:space="preserve">
+    <value>Flota &amp; OEM · SLA</value>
   </data>
   <data name="Free" xml:space="preserve">
     <value>Gratuit</value>
@@ -264,11 +372,23 @@
   <data name="Friendly interface" xml:space="preserve">
     <value>Interfață prietenoasă</value>
   </data>
+  <data name="Full-disk encryption (Pro) with Secure Boot MOK signing keeps stolen drives unreadable." xml:space="preserve">
+    <value>Criptarea completă a discului (Pro) cu semnare MOK pentru Secure Boot menține discurile furate ilegibile.</value>
+  </data>
   <data name="Fully On-Premise" xml:space="preserve">
     <value>Complet On-Premise</value>
   </data>
+  <data name="GNOME desktop &amp; GTK 4 installer" xml:space="preserve">
+    <value>Desktop GNOME &amp; instalator GTK 4</value>
+  </data>
   <data name="GPL-v3 License" xml:space="preserve">
     <value>Licență GPL-v3</value>
+  </data>
+  <data name="GPLv3 with Ubuntu package compatibility and Flatpak isolation — zero vendor lock-in." xml:space="preserve">
+    <value>GPLv3 cu compatibilitate pentru pachete Ubuntu și izolare Flatpak — zero legare de furnizor.</value>
+  </data>
+  <data name="GPLv3 · Open Source" xml:space="preserve">
+    <value>GPLv3 · Open Source</value>
   </data>
   <data name="Get the AnduinOS image from our site" xml:space="preserve">
     <value>Descărcați imaginea AnduinOS de pe site-ul nostru</value>
@@ -282,6 +402,9 @@
   <data name="HDR Support" xml:space="preserve">
     <value>Suport HDR</value>
   </data>
+  <data name="Host signed internal APT repositories behind your firewall with declarative .aosproj packaging and atomic snapshots." xml:space="preserve">
+    <value>Găzduiți depozite APT interne semnate în spatele firewall-ului dvs. cu ambalare declarativă .aosproj și instantanee atomice.</value>
+  </data>
   <data name="Host your own internal Apkg repository behind your firewall. Distribute approved updates and in-house software across your local network. Isolated deployments require package updates to be imported into the internal repository." xml:space="preserve">
     <value>Găzduiți propriul depozit intern Apkg în spatele firewallului. Distribuiți actualizările aprobate și software-ul dezvoltat intern prin rețeaua locală. În cazul implementărilor izolate, actualizările pachetelor trebuie importate în depozitul intern.</value>
   </data>
@@ -291,11 +414,26 @@
   <data name="Image Size" xml:space="preserve">
     <value>Dimensiunea imaginii</value>
   </data>
+  <data name="Independent LVGL Partition (Pro)" xml:space="preserve">
+    <value>Partiție LVGL independentă (Pro)</value>
+  </data>
+  <data name="Independent Recovery" xml:space="preserve">
+    <value>Recuperare independentă</value>
+  </data>
+  <data name="Independent recovery (AOS_RECOVERY)" xml:space="preserve">
+    <value>Recuperare independentă (AOS_RECOVERY)</value>
+  </data>
   <data name="Init System" xml:space="preserve">
     <value>Sistem de inițializare</value>
   </data>
+  <data name="Install Media" xml:space="preserve">
+    <value>Mediu de instalare</value>
+  </data>
   <data name="Install on supported hardware, configure security and update policies, and enroll devices in the management services included in your deployment." xml:space="preserve">
     <value>Instalați pe hardware compatibil, configurați politicile de securitate și de actualizare și înscrieți dispozitivele în serviciile de management incluse în implementarea dvs.</value>
+  </data>
+  <data name="Installer &amp; UI Toolkit" xml:space="preserve">
+    <value>Instalator &amp; Kit de instrumente UI</value>
   </data>
   <data name="Internal package distribution via apt" xml:space="preserve">
     <value>Distribuția internă a pachetelor prin apt</value>
@@ -306,8 +444,17 @@
   <data name="Internet access" xml:space="preserve">
     <value>Acces la Internet</value>
   </data>
+  <data name="Internet or offline .atgz / Apkg" xml:space="preserve">
+    <value>Internet sau offline .atgz / Apkg</value>
+  </data>
+  <data name="Intuitive GNOME desktop with built-in resource protection and automatic Btrfs snapshots." xml:space="preserve">
+    <value>Desktop GNOME intuitiv cu protecție integrată a resurselor și instantanee Btrfs automate.</value>
+  </data>
   <data name="Kiosk &amp; Digital Signage" xml:space="preserve">
     <value>Kiosk și panouri electronice</value>
+  </data>
+  <data name="Kiosk &amp; signage lock-down" xml:space="preserve">
+    <value>Blocare pentru chioșc și afișaj</value>
   </data>
   <data name="Kiosk mode prevents unauthorized access. Users can only interact with your approved application, keeping your deployment secure." xml:space="preserve">
     <value>Modul kiosk previne accesul neautorizat. Utilizatorii pot interacționa doar cu aplicația aprobată de dumneavoastră, menținând deployment-ul sigur.</value>
@@ -315,14 +462,38 @@
   <data name="LTS Support" xml:space="preserve">
     <value>Suport LTS</value>
   </data>
+  <data name="LUKS2 Encryption &amp; Secure Boot" xml:space="preserve">
+    <value>Criptare LUKS2 și Secure Boot</value>
+  </data>
+  <data name="LUKS2 FDE (Pro)" xml:space="preserve">
+    <value>LUKS2 FDE (Pro)</value>
+  </data>
+  <data name="LUKS2 Full-Disk Encryption (Pro)" xml:space="preserve">
+    <value>Criptare completă a discului LUKS2 (Pro)</value>
+  </data>
+  <data name="LUKS2 full-disk encryption" xml:space="preserve">
+    <value>Criptare completă a discului LUKS2</value>
+  </data>
+  <data name="LVGL Recovery (Pro)" xml:space="preserve">
+    <value>LVGL Recovery (Pro)</value>
+  </data>
+  <data name="Latest builds" xml:space="preserve">
+    <value>Cele mai recente versiuni</value>
+  </data>
   <data name="Lightweight Agents" xml:space="preserve">
     <value>Agenți ușori</value>
+  </data>
+  <data name="Lightweight agents with full on-prem data ownership" xml:space="preserve">
+    <value>Agenți ușori cu deținere completă a datelor on-prem</value>
   </data>
   <data name="Linux Kernel" xml:space="preserve">
     <value>Nucleu Linux</value>
   </data>
   <data name="Live Boot" xml:space="preserve">
     <value>Pornire Live</value>
+  </data>
+  <data name="Live CPU, memory, disk, and network telemetry" xml:space="preserve">
+    <value>Telemetrie live pentru CPU, memorie, disc și rețea</value>
   </data>
   <data name="Locked-down &amp; tamper-proof" xml:space="preserve">
     <value>Blocat și rezistent la manipulări</value>
@@ -335,6 +506,9 @@
   </data>
   <data name="Managed Update Rollouts" xml:space="preserve">
     <value>Implementarea controlată a actualizărilor</value>
+  </data>
+  <data name="Memory &amp; Browser" xml:space="preserve">
+    <value>Memorie &amp; Browser</value>
   </data>
   <data name="Memory Compression" xml:space="preserve">
     <value>Comprimarea memoriei</value>
@@ -366,14 +540,38 @@
   <data name="NVIDIA Graphics Support" xml:space="preserve">
     <value>Suport grafice NVIDIA</value>
   </data>
+  <data name="Network" xml:space="preserve">
+    <value>Rețea</value>
+  </data>
+  <data name="OEM Brand Customization" xml:space="preserve">
+    <value>Personalizare OEM</value>
+  </data>
+  <data name="OEM branding &amp; custom images" xml:space="preserve">
+    <value>Branding OEM și imagini personalizate</value>
+  </data>
+  <data name="Offline Updates" xml:space="preserve">
+    <value>Actualizări offline</value>
+  </data>
+  <data name="Offline Updates (.atgz)" xml:space="preserve">
+    <value>Actualizări offline (.atgz)</value>
+  </data>
   <data name="Offline repository mirrors for air-gapped networks" xml:space="preserve">
     <value>Oglindiri ale depozitelor offline pentru rețele izolate</value>
   </data>
   <data name="On-premises Apkg" xml:space="preserve">
     <value>Apkg on-premises</value>
   </data>
+  <data name="On-premises Apkg &amp; StatHub" xml:space="preserve">
+    <value>Apkg &amp; StatHub on-premises</value>
+  </data>
+  <data name="One-time · + applicable taxes" xml:space="preserve">
+    <value>Plată unică · + taxe aplicabile</value>
+  </data>
   <data name="Open Source" xml:space="preserve">
     <value>Open Source</value>
+  </data>
+  <data name="Open Source Base" xml:space="preserve">
+    <value>Bază open source</value>
   </data>
   <data name="Package Distribution" xml:space="preserve">
     <value>Distribuția pachetelor</value>
@@ -393,6 +591,9 @@
   <data name="Ports" xml:space="preserve">
     <value>Porturi</value>
   </data>
+  <data name="Pre-bundled internal apps and certificates" xml:space="preserve">
+    <value>Aplicații și certificate interne preîmbunătățite</value>
+  </data>
   <data name="Pre-install company software packages" xml:space="preserve">
     <value>Instalare anticipată a pachetelor software ale companiei</value>
   </data>
@@ -402,11 +603,17 @@
   <data name="Privacy is no longer optional. It&apos;s essential. AnduinOS is designed to gather nothing from you. We don&apos;t track you. We don&apos;t profile you. We don&apos;t target you. You remain anonymous to the system." xml:space="preserve">
     <value>Confidențialitatea nu mai este opțională. Este esențială. AnduinOS este conceput să nu colecteze nimic de la tine. Nu te urmărim. Nu te profilăm. Nu te vizăm cu reclame. Rămâi anonim pentru sistem.</value>
   </data>
+  <data name="Pro $29" xml:space="preserve">
+    <value>Pro 29 $</value>
+  </data>
   <data name="Processor" xml:space="preserve">
     <value>Procesor</value>
   </data>
   <data name="RAM" xml:space="preserve">
     <value>RAM</value>
+  </data>
+  <data name="Ready for work, Pro, and enterprise." xml:space="preserve">
+    <value>Gata de muncă, Pro și enterprise.</value>
   </data>
   <data name="Ready to use" xml:space="preserve">
     <value>Gata de utilizare</value>
@@ -423,6 +630,9 @@
   <data name="Recommended" xml:space="preserve">
     <value>Recomandat</value>
   </data>
+  <data name="Recovery Environment" xml:space="preserve">
+    <value>Mediu de recuperare</value>
+  </data>
   <data name="Release Date" xml:space="preserve">
     <value>Data lansării</value>
   </data>
@@ -434,6 +644,9 @@
   </data>
   <data name="Remote content management" xml:space="preserve">
     <value>Administrare la distanță a conținutului</value>
+  </data>
+  <data name="Remote content updates where connected" xml:space="preserve">
+    <value>Actualizări de conținut la distanță atunci când este conectat</value>
   </data>
   <data name="Replace system logo and boot screen" xml:space="preserve">
     <value>Înlocuirea logo-ului sistemului și a ecranului de pornire</value>
@@ -453,6 +666,9 @@
   <data name="Runs smoothly on older devices. Extends hardware lifespan by being resource-efficient, so you don&apos;t need to buy new machines." xml:space="preserve">
     <value>Rulează fără probleme pe dispozitive mai vechi. Prelungește durata de viață a hardware-ului datorită eficienței în utilizarea resurselor, astfel încât nu veți fi nevoiți să cumpărați echipamente noi.</value>
   </data>
+  <data name="Same free ISO. Add Pro protection or enterprise fleet services anytime." xml:space="preserve">
+    <value>Același ISO gratuit. Adăugați protecția Pro sau serviciile de flotă pentru întreprinderi oricând.</value>
+  </data>
   <data name="Screen" xml:space="preserve">
     <value>Ecran</value>
   </data>
@@ -465,11 +681,17 @@
   <data name="Secure Boot" xml:space="preserve">
     <value>Pornire sigură</value>
   </data>
+  <data name="Self-hosted, real-time monitoring for thousands of AnduinOS endpoints from a single dashboard." xml:space="preserve">
+    <value>Monitorizare în timp real, găzduită pe propria infrastructură, pentru mii de puncte finale AnduinOS dintr-un singur panou de control.</value>
+  </data>
   <data name="Serve packages internally using standard apt. Isolated networks require upstream packages and updates to be imported into the local repository." xml:space="preserve">
     <value>Distribuiți pachetele în rețeaua internă folosind apt standard. În rețelele izolate, pachetele din sursele externe și actualizările trebuie importate în depozitul local.</value>
   </data>
   <data name="Set up your system in under 5 minutes" xml:space="preserve">
     <value>Configurați-vă sistemul în mai puțin de 5 minute</value>
+  </data>
+  <data name="Ship AnduinOS under your own brand with pre-installed software and compliance-ready defaults." xml:space="preserve">
+    <value>Lansați AnduinOS sub propria marcă, cu software preinstalat și setări implicite conforme cu cerințele de conformitate.</value>
   </data>
   <data name="Ship software to every" xml:space="preserve">
     <value>Lansați software pe fiecare</value>
@@ -477,8 +699,20 @@
   <data name="Ship software to every AnduinOS device with Apkg" xml:space="preserve">
     <value>Distribuiți software pe fiecare dispozitiv AnduinOS cu Apkg</value>
   </data>
+  <data name="Signed .atgz Bundles (Pro) / Apkg" xml:space="preserve">
+    <value>Pachete .atgz semnate (Pro) / Apkg</value>
+  </data>
+  <data name="Signed .atgz bundles (Pro) for isolated PCs, or internal Apkg APT mirrors for large fleets." xml:space="preserve">
+    <value>Bundluri .atgz semnate (Pro) pentru PC-uri izolate, sau oglinzi APT interne Apkg pentru flote mari.</value>
+  </data>
+  <data name="Signed offline updates (.atgz)" xml:space="preserve">
+    <value>Actualizări offline semnate (.atgz)</value>
+  </data>
   <data name="Simple, user-friendly. Broad compatibility with virtually all PC hardware." xml:space="preserve">
     <value>Simplu, ușor de utilizat. Compatibilitate largă cu practic toate hardware-urile PC.</value>
+  </data>
+  <data name="Single-app locked-down kiosk mode" xml:space="preserve">
+    <value>Mod de kiosk blocat cu aplicație unică</value>
   </data>
   <data name="Smaller image, friendly interface, unbeatable performance, safe and secure." xml:space="preserve">
     <value>Imagine mai mică, interfață prietenoasă, performanță inegalabilă, sigur și securizat.</value>
@@ -486,14 +720,26 @@
   <data name="Source Code" xml:space="preserve">
     <value>Cod sursă</value>
   </data>
+  <data name="Specifications" xml:space="preserve">
+    <value>Specificații</value>
+  </data>
   <data name="Speedy Makeover" xml:space="preserve">
     <value>Reînnoire Rapidă</value>
   </data>
   <data name="Stable &amp; Modern" xml:space="preserve">
     <value>Stabil și modern</value>
   </data>
+  <data name="Standard apt update &amp; install across air-gapped LANs" xml:space="preserve">
+    <value>Comenzi standard apt update și install pe rețele LAN izolate</value>
+  </data>
+  <data name="Standard x86_64 and ARM64 hardware" xml:space="preserve">
+    <value>Hardware standard x86_64 și ARM64</value>
+  </data>
   <data name="StatHub Dashboard Screenshot" xml:space="preserve">
     <value>Captură de ecran a panoului de control StatHub</value>
+  </data>
+  <data name="StatHub Fleet Monitoring" xml:space="preserve">
+    <value>StatHub – Monitorizare flotă</value>
   </data>
   <data name="StatHub is a simple, real-time server monitoring system designed for local deployment. Keep an eye on your entire AnduinOS infrastructure with intuitive dashboards and detailed metrics — all from a single pane of glass." xml:space="preserve">
     <value>StatHub este un sistem simplu de monitorizare a serverelor în timp real, conceput pentru implementare locală. Păstrați un ochi pe întreaga infrastructură AnduinOS cu panouri de control intuitive și metrici detaliate — totul dintr-o singură interfață.</value>
@@ -509,6 +755,9 @@
   </data>
   <data name="Technical Specifications" xml:space="preserve">
     <value>Specificații tehnice</value>
+  </data>
+  <data name="Technical overview" xml:space="preserve">
+    <value>Prezentare generală tehnică</value>
   </data>
   <data name="The GNOME-based desktop environment has beautiful interfaces and human-computer interactions that fit user habits, allowing you to quickly get started with AnduinOS without too much learning cost." xml:space="preserve">
     <value>Mediul desktop bazat pe GNOME are interfețe frumoase și interacțiuni om-calculator adaptate obiceiurilor utilizatorilor, permițându-vă să începeți rapid utilizarea AnduinOS fără un efort prea mare de învățare.</value>
@@ -534,11 +783,17 @@
   <data name="Turn any screen into a kiosk" xml:space="preserve">
     <value>Transformați orice ecran într-un chioșc</value>
   </data>
+  <data name="Turn standard PCs into locked-down kiosks, information displays, and self-service terminals." xml:space="preserve">
+    <value>Transforma PC-urile standard în chioșcuri cu acces restricționat, ecrane de informare și terminale de autoservire.</value>
+  </data>
   <data name="UI Toolkit" xml:space="preserve">
     <value>Pachet de instrumente UI</value>
   </data>
   <data name="Ubuntu Base" xml:space="preserve">
     <value>Bază Ubuntu</value>
+  </data>
+  <data name="Up to 7 PCs · 1-year official support" xml:space="preserve">
+    <value>Până la 7 PC-uri · suport oficial de 1 an</value>
   </data>
   <data name="Update and restart policies are configured for your deployment. Test releases before rollout and schedule maintenance for changes that require downtime." xml:space="preserve">
     <value>Politicile de actualizare și repornire sunt configurate pentru implementarea dvs. Testați versiunile înainte de lansare și programați lucrările de mentenanță pentru modificările care necesită întreruperea serviciului.</value>
@@ -548,6 +803,9 @@
   </data>
   <data name="Version pinning and controlled rollouts" xml:space="preserve">
     <value>Fixarea versiunilor și distribuții controlate</value>
+  </data>
+  <data name="Version pinning and staged fleet rollouts" xml:space="preserve">
+    <value>Fixare de versiune și rulări treptate pe flota de dispozitive</value>
   </data>
   <data name="Visit Community Site" xml:space="preserve">
     <value>Vizitați site-ul comunității</value>
@@ -594,8 +852,8 @@
   <data name="with StatHub" xml:space="preserve">
     <value>cu StatHub</value>
   </data>
-
-  <data name="April 2031" xml:space="preserve">
-    <value>Aprilie 2031</value>
+  <data name="x86_64 &amp; ARM64 (~2.4 GB)" xml:space="preserve">
+    <value>x86_64 &amp; ARM64 (~2,4 GB)</value>
   </data>
+
 </root>

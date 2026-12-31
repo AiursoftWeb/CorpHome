@@ -21,11 +21,23 @@
       <data name=".aosproj replaces a dozen arcane Debian files with a single declarative manifest. If you know .csproj, you know packaging." xml:space="preserve">
     <value>.aosproj замінює десяток заплутаних файлів Debian одним декларативним маніфестом. Якщо ви знайомі з .csproj, ви зрозумієте пакування пакетів.</value>
   </data>
+  <data name="2.0 LTS Support Until" xml:space="preserve">
+    <value>Підтримка 2.0 LTS до</value>
+  </data>
   <data name="27 inch" xml:space="preserve">
     <value>27 дюймів</value>
   </data>
+  <data name="7×24 on-call incident support" xml:space="preserve">
+    <value>Круглосуточна підтримка інцидентів (7×24)</value>
+  </data>
+  <data name="A familiar, Ubuntu-based Linux desktop for x86_64 and ARM64 — free for everyone, with Pro protection and enterprise fleet support." xml:space="preserve">
+    <value>Знайомий робочий стіл Linux на базі Ubuntu для x86_64 та ARM64 — безкоштовний для всіх, з захистом Pro та підтримкою корпоративних парку.</value>
+  </data>
   <data name="ARM64 Support" xml:space="preserve">
     <value>Підтримка ARM64</value>
+  </data>
+  <data name="Active Series" xml:space="preserve">
+    <value>Активна серія</value>
   </data>
   <data name="Add to Management Cloud and go live" xml:space="preserve">
     <value>Додайте до Management Cloud і працюйте</value>
@@ -39,8 +51,20 @@
   <data name="All the power of open-source, backed by enterprise-grade support, management tools, and customisation capabilities." xml:space="preserve">
     <value>Вся потужність відкритого коду, підкріплена корпоративною підтримкою, інструментами управління та можливостями налаштування.</value>
   </data>
+  <data name="AnduinOS 2 Pro" xml:space="preserve">
+    <value>AnduinOS 2 Pro</value>
+  </data>
+  <data name="AnduinOS 2 Pro ($29)" xml:space="preserve">
+    <value>AnduinOS 2 Pro ($29)</value>
+  </data>
+  <data name="AnduinOS 2.0 LTS standard support ends in April 2031. Enterprise agreements define service scope and duration without extending the release&apos;s base security lifecycle." xml:space="preserve">
+    <value>Стандартна підтримка AnduinOS 2.0 LTS закінчується у квітні 2031 року. Корпоративні угоди визначають обсяг та тривалість послуг без подовження базового життєвого циклу безпеки релізу.</value>
+  </data>
   <data name="AnduinOS 2.0 standard support ends in April 2031, as for the community edition. Enterprise services do not extend this release&apos;s security-update lifecycle. Service scope and subscription duration are specified in your agreement." xml:space="preserve">
     <value>Стандартна підтримка AnduinOS 2.0 завершується у квітні 2031 року, як і для редакції для спільноти. Корпоративні послуги не подовжують період отримання оновлень безпеки для цього випуску. Обсяг послуг і тривалість підписки визначені у вашій угоді.</value>
+  </data>
+  <data name="AnduinOS Desktop Screenshot" xml:space="preserve">
+    <value>Скріншот робочого столу AnduinOS</value>
   </data>
   <data name="AnduinOS Enterprise" xml:space="preserve">
     <value>AnduinOS Enterprise</value>
@@ -84,6 +108,9 @@
   <data name="April" xml:space="preserve">
     <value>квітня</value>
   </data>
+  <data name="April 2031" xml:space="preserve">
+    <value>Квітень 2031 р.</value>
+  </data>
   <data name="Architecture" xml:space="preserve">
     <value>Архітектура</value>
   </data>
@@ -105,8 +132,17 @@
   <data name="Brand Customisation" xml:space="preserve">
     <value>Налаштування брендування</value>
   </data>
+  <data name="Btrfs snapshots &amp; Secure Boot" xml:space="preserve">
+    <value>Миттєві знімки Btrfs та Secure Boot</value>
+  </data>
+  <data name="Built for air-gapped and managed deployments — agree device scope, integrations, and SLA before rollout." xml:space="preserve">
+    <value>Розроблено для ізольованих та керованих розгортань — узгодьте діапазон пристроїв, інтеграції та SLA перед впровадженням.</value>
+  </data>
   <data name="Built for business. Air-gapped by design." xml:space="preserve">
     <value>Створено для бізнесу. Ізольовано за замовчуванням.</value>
+  </data>
+  <data name="Built for security, recovery, and scale" xml:space="preserve">
+    <value>Створено для безпеки, відновлення та масштабованості</value>
   </data>
   <data name="Built on a rock-solid foundation. Designed for the enterprise." xml:space="preserve">
     <value>Побудований на міцній основі. Розроблений для підприємств.</value>
@@ -120,8 +156,26 @@
   <data name="Bulk operations for supported devices and integrations" xml:space="preserve">
     <value>Масові операції для підтримуваних пристроїв та інтеграцій</value>
   </data>
+  <data name="Buy Pro ($29)" xml:space="preserve">
+    <value>Купити Pro ($29)</value>
+  </data>
+  <data name="Capabilities" xml:space="preserve">
+    <value>Можливості</value>
+  </data>
+  <data name="Choose the right edition" xml:space="preserve">
+    <value>Оберіть правильну версію</value>
+  </data>
+  <data name="Community" xml:space="preserve">
+    <value>Спільнота</value>
+  </data>
   <data name="Community Site" xml:space="preserve">
     <value>Сайт спільноти</value>
+  </data>
+  <data name="Community support" xml:space="preserve">
+    <value>Підтримка спільноти</value>
+  </data>
+  <data name="Compact ~2.4 GB live ISO with a modern GTK 4 installer for x86_64 and ARM64." xml:space="preserve">
+    <value>Компактний live ISO-образ (~2,4 ГБ) із сучасним інсталятором GTK 4 для x86_64 та ARM64.</value>
   </data>
   <data name="Compatible with most x86 PCs and ARM64 UEFI devices." xml:space="preserve">
     <value>Сумісний із більшістю ПК на архітектурі x86 та пристроями ARM64 з підтримкою UEFI.</value>
@@ -150,11 +204,26 @@
   <data name="Control, customize, and secure thousands of devices with enterprise tools built for scale." xml:space="preserve">
     <value>Керуйте, налаштовуйте та захищайте тисячі пристроїв за допомогою корпоративних інструментів, розроблених для масштабованості.</value>
   </data>
+  <data name="Corporate billing: USD/HKD via AIURSOFT LIMITED (Hong Kong) · CNY with VAT invoice (Mainland China)." xml:space="preserve">
+    <value>Корпоративне облікове обслуговування: USD/HKD через AIURSOFT LIMITED (Гонконг) · CNY з рахунком-фактурою ПДВ (Материковий Китай).</value>
+  </data>
+  <data name="Covers the 2.x series with no subscription. GPLv3 rights remain intact and licenses never lock your drive. Pro checkout via Paddle (Merchant of Record)." xml:space="preserve">
+    <value>Покриває серію 2.x без підписки. Права GPLv3 залишаються незмінними, а ліцензії ніколи не блокують ваш диск. Оформлення Pro через Paddle (Мерчант оф Рекорд).</value>
+  </data>
   <data name="Curated internal software catalog" xml:space="preserve">
     <value>Відібраний внутрішній каталог програмного забезпечення</value>
   </data>
+  <data name="Custom" xml:space="preserve">
+    <value>Індивідуально</value>
+  </data>
   <data name="Custom default wallpaper and themes" xml:space="preserve">
     <value>Налаштування за замовчуванням шпалер та тем</value>
+  </data>
+  <data name="Custom logo, boot splash, and default themes" xml:space="preserve">
+    <value>Корпоративне логотип, завантажувальний заставний екран та теми за замовчуванням</value>
+  </data>
+  <data name="Customize, distribute, and monitor at scale" xml:space="preserve">
+    <value>Налаштуйте, розгортайте та моніторьте в масштабі</value>
   </data>
   <data name="Data stays on your servers. Authentication and authorization ensure only your team can access your metrics." xml:space="preserve">
     <value>Дані залишаються на ваших серверах. Аутентифікація та авторизація гарантують, що доступ до ваших метрик матиме лише ваша команда.</value>
@@ -164,6 +233,12 @@
   </data>
   <data name="Declarative Packaging" xml:space="preserve">
     <value>Декларативна упаковка</value>
+  </data>
+  <data name="Declarative, reproducible image builds" xml:space="preserve">
+    <value>Декларативна, відтворювана збірка образів</value>
+  </data>
+  <data name="Dedicated LVGL recovery partition (Pro) rolls back Btrfs snapshots while keeping user files." xml:space="preserve">
+    <value>Відокремлений розділ відновлення LVGL (Pro) відкатує знімки Btrfs, зберігаючи файли користувача.</value>
   </data>
   <data name="Default Browser" xml:space="preserve">
     <value>Браузер за замовчуванням</value>
@@ -186,8 +261,14 @@
   <data name="Device Management Integrations" xml:space="preserve">
     <value>Інтеграції для керування пристроями</value>
   </data>
+  <data name="Disk Encryption" xml:space="preserve">
+    <value>Шифрування диска</value>
+  </data>
   <data name="Disk Space" xml:space="preserve">
     <value>Місце на диску</value>
+  </data>
+  <data name="Display" xml:space="preserve">
+    <value>Дисплей</value>
   </data>
   <data name="Display Server" xml:space="preserve">
     <value>Сервер відображення</value>
@@ -204,11 +285,17 @@
   <data name="Download AnduinOS" xml:space="preserve">
     <value>Завантажити AnduinOS</value>
   </data>
+  <data name="Download Free" xml:space="preserve">
+    <value>Завантажити безкоштовно</value>
+  </data>
   <data name="Ecological perfection" xml:space="preserve">
     <value>Екологічна досконалість</value>
   </data>
   <data name="Edge AI" xml:space="preserve">
     <value>Штучний інтелект на кінцевих пристроях</value>
+  </data>
+  <data name="Editions" xml:space="preserve">
+    <value>Редакції</value>
   </data>
   <data name="End of Standard Support" xml:space="preserve">
     <value>Завершення стандартної підтримки</value>
@@ -228,8 +315,17 @@
   <data name="Enterprise Package Control" xml:space="preserve">
     <value>Корпоративне управління пакетами</value>
   </data>
+  <data name="Enterprise Sales" xml:space="preserve">
+    <value>Корпоративні продажі</value>
+  </data>
   <data name="Enterprise Services" xml:space="preserve">
     <value>Корпоративні послуги</value>
+  </data>
+  <data name="Enterprise Stack" xml:space="preserve">
+    <value>Корпоративний стек</value>
+  </data>
+  <data name="Enterprise support covers the services and devices defined in your agreement, with optional 7×24 on-call incident escalation." xml:space="preserve">
+    <value>Корпоративна підтримка охоплює сервіси та пристрої, визначені у вашій угоді, з опційним ескалаційним реагуванням на інциденти 24/7.</value>
   </data>
   <data name="Enterprise support covers the services and devices listed in your agreement. Where purchased, 7×24 on-call support provides incident intake and escalation; severity levels, response targets, maintenance windows, and exclusions are defined in the service agreement." xml:space="preserve">
     <value>Підтримка для корпоративних клієнтів охоплює послуги й пристрої, зазначені у вашій угоді. Якщо придбано, цілодобова підтримка за викликом приймає звернення щодо інцидентів і передає їх на вищий рівень; рівні критичності, цільові строки реагування, вікна технічного обслуговування та винятки визначені в угоді про надання послуг.</value>
@@ -243,17 +339,29 @@
   <data name="Explore Apkg" xml:space="preserve">
     <value>Дослідити Apkg</value>
   </data>
+  <data name="Explore Pro &amp; Preview" xml:space="preserve">
+    <value>Ознайомитися з Pro та переглядом</value>
+  </data>
   <data name="Explore StatHub" xml:space="preserve">
     <value>Дослідити StatHub</value>
   </data>
+  <data name="Familiar &amp; Resilient" xml:space="preserve">
+    <value>Знайомий і надійний</value>
+  </data>
   <data name="Familiar UX" xml:space="preserve">
     <value>Зрозумілий інтерфейс</value>
+  </data>
+  <data name="Fast Deployment" xml:space="preserve">
+    <value>Швидке розгортання</value>
   </data>
   <data name="Firmware" xml:space="preserve">
     <value>Прошивка</value>
   </data>
   <data name="Flash" xml:space="preserve">
     <value>Запис</value>
+  </data>
+  <data name="Fleet &amp; OEM · SLA" xml:space="preserve">
+    <value>Fleet &amp; OEM · SLA</value>
   </data>
   <data name="Free" xml:space="preserve">
     <value>Безкоштовно</value>
@@ -264,11 +372,23 @@
   <data name="Friendly interface" xml:space="preserve">
     <value>Зручний інтерфейс</value>
   </data>
+  <data name="Full-disk encryption (Pro) with Secure Boot MOK signing keeps stolen drives unreadable." xml:space="preserve">
+    <value>Повне шифрування диска (Pro) із підписуванням MOK для Secure Boot робить викрадені диски нечитаними.</value>
+  </data>
   <data name="Fully On-Premise" xml:space="preserve">
     <value>Повністю локально</value>
   </data>
+  <data name="GNOME desktop &amp; GTK 4 installer" xml:space="preserve">
+    <value>Інсталятор GNOME desktop та GTK 4</value>
+  </data>
   <data name="GPL-v3 License" xml:space="preserve">
     <value>Ліцензія GPL-v3</value>
+  </data>
+  <data name="GPLv3 with Ubuntu package compatibility and Flatpak isolation — zero vendor lock-in." xml:space="preserve">
+    <value>GPLv3 із сумісністю пакетів Ubuntu та ізоляцією Flatpak — нульова прив&apos;язка до постачальника.</value>
+  </data>
+  <data name="GPLv3 · Open Source" xml:space="preserve">
+    <value>GPLv3 · Відкритий код</value>
   </data>
   <data name="Get the AnduinOS image from our site" xml:space="preserve">
     <value>Завантажте образ AnduinOS з нашого сайту</value>
@@ -282,6 +402,9 @@
   <data name="HDR Support" xml:space="preserve">
     <value>Підтримка HDR</value>
   </data>
+  <data name="Host signed internal APT repositories behind your firewall with declarative .aosproj packaging and atomic snapshots." xml:space="preserve">
+    <value>Розміщуйте підписані внутрішні репозиторії APT за вашим брандмауером із декларативним пакуванням .aosproj та атомарними мітками.</value>
+  </data>
   <data name="Host your own internal Apkg repository behind your firewall. Distribute approved updates and in-house software across your local network. Isolated deployments require package updates to be imported into the internal repository." xml:space="preserve">
     <value>Розгорніть власний внутрішній репозиторій Apkg за міжмережевим екраном. Розповсюджуйте схвалені оновлення та внутрішнє програмне забезпечення у своїй локальній мережі. Для ізольованих розгортань оновлення пакунків потрібно імпортувати до внутрішнього репозиторію.</value>
   </data>
@@ -291,11 +414,26 @@
   <data name="Image Size" xml:space="preserve">
     <value>Розмір образу</value>
   </data>
+  <data name="Independent LVGL Partition (Pro)" xml:space="preserve">
+    <value>Незалежний розділ LVGL (Pro)</value>
+  </data>
+  <data name="Independent Recovery" xml:space="preserve">
+    <value>Незалежне відновлення</value>
+  </data>
+  <data name="Independent recovery (AOS_RECOVERY)" xml:space="preserve">
+    <value>Незалежне відновлення (AOS_RECOVERY)</value>
+  </data>
   <data name="Init System" xml:space="preserve">
     <value>Система ініціалізації</value>
   </data>
+  <data name="Install Media" xml:space="preserve">
+    <value>Носій встановлення</value>
+  </data>
   <data name="Install on supported hardware, configure security and update policies, and enroll devices in the management services included in your deployment." xml:space="preserve">
     <value>Установіть систему на підтримуване обладнання, налаштуйте політики безпеки й оновлень та зареєструйте пристрої в службах керування, передбачених вашим розгортанням.</value>
+  </data>
+  <data name="Installer &amp; UI Toolkit" xml:space="preserve">
+    <value>Інсталятор і набір інструментів інтерфейсу</value>
   </data>
   <data name="Internal package distribution via apt" xml:space="preserve">
     <value>Внутрішнє розповсюдження пакетів через apt</value>
@@ -306,8 +444,17 @@
   <data name="Internet access" xml:space="preserve">
     <value>Доступ до Інтернету</value>
   </data>
+  <data name="Internet or offline .atgz / Apkg" xml:space="preserve">
+    <value>Інтернет або офлайн .atgz / Apkg</value>
+  </data>
+  <data name="Intuitive GNOME desktop with built-in resource protection and automatic Btrfs snapshots." xml:space="preserve">
+    <value>Інтуїтивний робочий стіл GNOME з вбудованим захистом ресурсів та автоматичними знімками Btrfs.</value>
+  </data>
   <data name="Kiosk &amp; Digital Signage" xml:space="preserve">
     <value>Режим кіоска та цифрова інформаційна панель</value>
+  </data>
+  <data name="Kiosk &amp; signage lock-down" xml:space="preserve">
+    <value>Кіоск та вивісний режим</value>
   </data>
   <data name="Kiosk mode prevents unauthorized access. Users can only interact with your approved application, keeping your deployment secure." xml:space="preserve">
     <value>Режим кіоску запобігає несанкціонованому доступу. Користувачі можуть взаємодіяти лише з вашим затвердженим додатком, що забезпечує безпеку розгортання.</value>
@@ -315,14 +462,38 @@
   <data name="LTS Support" xml:space="preserve">
     <value>Довгострокова підтримка</value>
   </data>
+  <data name="LUKS2 Encryption &amp; Secure Boot" xml:space="preserve">
+    <value>Шифрування LUKS2 і безпечний завантажувач</value>
+  </data>
+  <data name="LUKS2 FDE (Pro)" xml:space="preserve">
+    <value>LUKS2 FDE (Pro)</value>
+  </data>
+  <data name="LUKS2 Full-Disk Encryption (Pro)" xml:space="preserve">
+    <value>Шифрування всього диска LUKS2 (Pro)</value>
+  </data>
+  <data name="LUKS2 full-disk encryption" xml:space="preserve">
+    <value>Шифрування всього диска LUKS2</value>
+  </data>
+  <data name="LVGL Recovery (Pro)" xml:space="preserve">
+    <value>LVGL Recovery (Pro)</value>
+  </data>
+  <data name="Latest builds" xml:space="preserve">
+    <value>Останні збірки</value>
+  </data>
   <data name="Lightweight Agents" xml:space="preserve">
     <value>Легкі агенти</value>
+  </data>
+  <data name="Lightweight agents with full on-prem data ownership" xml:space="preserve">
+    <value>Легкі агенти з повною власністю на дані в локальній інфраструктурі</value>
   </data>
   <data name="Linux Kernel" xml:space="preserve">
     <value>Ядро Linux</value>
   </data>
   <data name="Live Boot" xml:space="preserve">
     <value>Живий завантажувач</value>
+  </data>
+  <data name="Live CPU, memory, disk, and network telemetry" xml:space="preserve">
+    <value>Жива телеметрія CPU, пам’яті, диска та мережі</value>
   </data>
   <data name="Locked-down &amp; tamper-proof" xml:space="preserve">
     <value>Блокування та захист від втручання</value>
@@ -335,6 +506,9 @@
   </data>
   <data name="Managed Update Rollouts" xml:space="preserve">
     <value>Кероване розгортання оновлень</value>
+  </data>
+  <data name="Memory &amp; Browser" xml:space="preserve">
+    <value>Пам&apos;ять і браузер</value>
   </data>
   <data name="Memory Compression" xml:space="preserve">
     <value>Стиснення пам&apos;яті</value>
@@ -366,14 +540,38 @@
   <data name="NVIDIA Graphics Support" xml:space="preserve">
     <value>Підтримка графіки NVIDIA</value>
   </data>
+  <data name="Network" xml:space="preserve">
+    <value>Мережа</value>
+  </data>
+  <data name="OEM Brand Customization" xml:space="preserve">
+    <value>Кастомізація OEM-бренду</value>
+  </data>
+  <data name="OEM branding &amp; custom images" xml:space="preserve">
+    <value>OEM-брендування та кастомні образи</value>
+  </data>
+  <data name="Offline Updates" xml:space="preserve">
+    <value>Офлайн-оновлення</value>
+  </data>
+  <data name="Offline Updates (.atgz)" xml:space="preserve">
+    <value>Офлайн-оновлення (.atgz)</value>
+  </data>
   <data name="Offline repository mirrors for air-gapped networks" xml:space="preserve">
     <value>Офлайн-дзеркала сховищ для ізольованих мереж</value>
   </data>
   <data name="On-premises Apkg" xml:space="preserve">
     <value>Локальний Apkg</value>
   </data>
+  <data name="On-premises Apkg &amp; StatHub" xml:space="preserve">
+    <value>Локальні Apkg та StatHub</value>
+  </data>
+  <data name="One-time · + applicable taxes" xml:space="preserve">
+    <value>Разовий платіж · + застосовні податки</value>
+  </data>
   <data name="Open Source" xml:space="preserve">
     <value>З відкритим вихідним кодом</value>
+  </data>
+  <data name="Open Source Base" xml:space="preserve">
+    <value>Відкритий код</value>
   </data>
   <data name="Package Distribution" xml:space="preserve">
     <value>Розподіл пакетів</value>
@@ -393,6 +591,9 @@
   <data name="Ports" xml:space="preserve">
     <value>Порти</value>
   </data>
+  <data name="Pre-bundled internal apps and certificates" xml:space="preserve">
+    <value>Вбудовані заздалегідь внутрішні застосунки та сертифікати</value>
+  </data>
   <data name="Pre-install company software packages" xml:space="preserve">
     <value>Попереднє встановлення програмних пакетів компанії</value>
   </data>
@@ -402,11 +603,17 @@
   <data name="Privacy is no longer optional. It&apos;s essential. AnduinOS is designed to gather nothing from you. We don&apos;t track you. We don&apos;t profile you. We don&apos;t target you. You remain anonymous to the system." xml:space="preserve">
     <value>Конфіденційність більше не є опцією. Це необхідність. AnduinOS розроблено так, щоб не збирати від вас жодних даних. Ми не відстежуємо вас. Ми не формуємо ваші профілі. Ми не спрямовуємо рекламу саме на вас. Ви залишаєтеся анонімними для системи.</value>
   </data>
+  <data name="Pro $29" xml:space="preserve">
+    <value>Pro $29</value>
+  </data>
   <data name="Processor" xml:space="preserve">
     <value>Процесор</value>
   </data>
   <data name="RAM" xml:space="preserve">
     <value>Оперативна пам&apos;ять</value>
+  </data>
+  <data name="Ready for work, Pro, and enterprise." xml:space="preserve">
+    <value>Готовий до роботи, Pro та бізнес-рішення.</value>
   </data>
   <data name="Ready to use" xml:space="preserve">
     <value>Готовий до використання</value>
@@ -423,6 +630,9 @@
   <data name="Recommended" xml:space="preserve">
     <value>Рекомендовано</value>
   </data>
+  <data name="Recovery Environment" xml:space="preserve">
+    <value>Середовища відновлення</value>
+  </data>
   <data name="Release Date" xml:space="preserve">
     <value>Дата випуску</value>
   </data>
@@ -434,6 +644,9 @@
   </data>
   <data name="Remote content management" xml:space="preserve">
     <value>Дистанційне управління вмістом</value>
+  </data>
+  <data name="Remote content updates where connected" xml:space="preserve">
+    <value>Віддалене оновлення контенту при наявності з’єднання</value>
   </data>
   <data name="Replace system logo and boot screen" xml:space="preserve">
     <value>Замінити логотип системи та екран завантаження</value>
@@ -453,6 +666,9 @@
   <data name="Runs smoothly on older devices. Extends hardware lifespan by being resource-efficient, so you don&apos;t need to buy new machines." xml:space="preserve">
     <value>Плавна робота на старих пристроях. Економічне споживання ресурсів продовжує термін служби обладнання, тому вам не потрібно купувати нові комп’ютери.</value>
   </data>
+  <data name="Same free ISO. Add Pro protection or enterprise fleet services anytime." xml:space="preserve">
+    <value>Та сама безкоштовна ISO. Додайте захист Pro або корпоративні фліт-сервіси будь-коли.</value>
+  </data>
   <data name="Screen" xml:space="preserve">
     <value>Екран</value>
   </data>
@@ -465,11 +681,17 @@
   <data name="Secure Boot" xml:space="preserve">
     <value>Безпечне завантаження</value>
   </data>
+  <data name="Self-hosted, real-time monitoring for thousands of AnduinOS endpoints from a single dashboard." xml:space="preserve">
+    <value>Самохостингований моніторинг у реальному часі для тисяч кінцевих точок AnduinOS з єдиної панелі керування.</value>
+  </data>
   <data name="Serve packages internally using standard apt. Isolated networks require upstream packages and updates to be imported into the local repository." xml:space="preserve">
     <value>Розміщуйте пакети у внутрішньому репозиторії за допомогою стандартного apt. Для ізольованих мереж потрібно імпортувати пакети з upstream-репозиторіїв і оновлення до локального репозиторію.</value>
   </data>
   <data name="Set up your system in under 5 minutes" xml:space="preserve">
     <value>Налаштуйте свою систему менше ніж за 5 хвилин</value>
+  </data>
+  <data name="Ship AnduinOS under your own brand with pre-installed software and compliance-ready defaults." xml:space="preserve">
+    <value>Розгортайте AnduinOS під власним брендом із попередньо встановленим програмним забезпеченням та налаштуваннями, що відповідають вимогам відповідності.</value>
   </data>
   <data name="Ship software to every" xml:space="preserve">
     <value>Розгортайте програмне забезпечення на кожному</value>
@@ -477,8 +699,20 @@
   <data name="Ship software to every AnduinOS device with Apkg" xml:space="preserve">
     <value>Доставляйте ПЗ на кожен пристрій AnduinOS за допомогою Apkg</value>
   </data>
+  <data name="Signed .atgz Bundles (Pro) / Apkg" xml:space="preserve">
+    <value>Підписані .atgz-збірки (Pro) / Apkg</value>
+  </data>
+  <data name="Signed .atgz bundles (Pro) for isolated PCs, or internal Apkg APT mirrors for large fleets." xml:space="preserve">
+    <value>Підписані пакети .atgz (Pro) для ізольованих ПК або внутрішні дзеркала Apkg APT для великих парків обладнання.</value>
+  </data>
+  <data name="Signed offline updates (.atgz)" xml:space="preserve">
+    <value>Підписані офлайн-оновлення (.atgz)</value>
+  </data>
   <data name="Simple, user-friendly. Broad compatibility with virtually all PC hardware." xml:space="preserve">
     <value>Просто, зручно. Широка сумісність з майже будь-яким апаратним забезпеченням ПК.</value>
+  </data>
+  <data name="Single-app locked-down kiosk mode" xml:space="preserve">
+    <value>Режим кіоску з одним застосунком у захищеному середовищі</value>
   </data>
   <data name="Smaller image, friendly interface, unbeatable performance, safe and secure." xml:space="preserve">
     <value>Компактний образ, зрозумілий інтерфейс, неперевершена продуктивність, надійність і безпека.</value>
@@ -486,14 +720,26 @@
   <data name="Source Code" xml:space="preserve">
     <value>Вихідний код</value>
   </data>
+  <data name="Specifications" xml:space="preserve">
+    <value>Характеристики</value>
+  </data>
   <data name="Speedy Makeover" xml:space="preserve">
     <value>Миттєве оновлення продуктивності</value>
   </data>
   <data name="Stable &amp; Modern" xml:space="preserve">
     <value>Стабільний та сучасний</value>
   </data>
+  <data name="Standard apt update &amp; install across air-gapped LANs" xml:space="preserve">
+    <value>Стандартне оновлення та встановлення через apt у ізольованих LAN</value>
+  </data>
+  <data name="Standard x86_64 and ARM64 hardware" xml:space="preserve">
+    <value>Стандартне апаратне забезпечення x86_64 та ARM64</value>
+  </data>
   <data name="StatHub Dashboard Screenshot" xml:space="preserve">
     <value>Знімок екрана панелі StatHub</value>
+  </data>
+  <data name="StatHub Fleet Monitoring" xml:space="preserve">
+    <value>Моніторинг флоту StatHub</value>
   </data>
   <data name="StatHub is a simple, real-time server monitoring system designed for local deployment. Keep an eye on your entire AnduinOS infrastructure with intuitive dashboards and detailed metrics — all from a single pane of glass." xml:space="preserve">
     <value>StatHub — це проста система моніторингу серверів у реальному часі, розроблена для локального розгортання. Контролюйте всю свою інфраструктуру AnduinOS за допомогою зрозумілих панелей та детальних метрик — все з одного вікна.</value>
@@ -509,6 +755,9 @@
   </data>
   <data name="Technical Specifications" xml:space="preserve">
     <value>Технічні характеристики</value>
+  </data>
+  <data name="Technical overview" xml:space="preserve">
+    <value>Технічний огляд</value>
   </data>
   <data name="The GNOME-based desktop environment has beautiful interfaces and human-computer interactions that fit user habits, allowing you to quickly get started with AnduinOS without too much learning cost." xml:space="preserve">
     <value>Графічне середовище GNOME пропонує красивий інтерфейс та взаємодію «людина-комп’ютер», що відповідає звичкам користувачів, що дозволяє вам швидко розпочати роботу з AnduinOS без зайвих труднощів у навчанні.</value>
@@ -534,11 +783,17 @@
   <data name="Turn any screen into a kiosk" xml:space="preserve">
     <value>Перетворіть будь-який екран на кіоск</value>
   </data>
+  <data name="Turn standard PCs into locked-down kiosks, information displays, and self-service terminals." xml:space="preserve">
+    <value>Перетворіть стандартні ПК на захищені кіоски, інформаційні дисплеї та термінали самообслуговування.</value>
+  </data>
   <data name="UI Toolkit" xml:space="preserve">
     <value>Інструменти UI</value>
   </data>
   <data name="Ubuntu Base" xml:space="preserve">
     <value>Базовий Ubuntu</value>
+  </data>
+  <data name="Up to 7 PCs · 1-year official support" xml:space="preserve">
+    <value>До 7 ПК · 1 рік офіційної підтримки</value>
   </data>
   <data name="Update and restart policies are configured for your deployment. Test releases before rollout and schedule maintenance for changes that require downtime." xml:space="preserve">
     <value>Для вашого розгортання налаштовано політики оновлення та перезавантаження. Перевіряйте випуски перед розгортанням і плануйте технічне обслуговування для змін, які потребують простою.</value>
@@ -548,6 +803,9 @@
   </data>
   <data name="Version pinning and controlled rollouts" xml:space="preserve">
     <value>Фіксація версій та контрольоване розгортання</value>
+  </data>
+  <data name="Version pinning and staged fleet rollouts" xml:space="preserve">
+    <value>Фіксація версій та поетапне розгортання на парку пристроїв</value>
   </data>
   <data name="Visit Community Site" xml:space="preserve">
     <value>Відвідайте спільноту</value>
@@ -594,8 +852,8 @@
   <data name="with StatHub" xml:space="preserve">
     <value>за допомогою StatHub</value>
   </data>
-
-  <data name="April 2031" xml:space="preserve">
-    <value>Квітень 2031 р.</value>
+  <data name="x86_64 &amp; ARM64 (~2.4 GB)" xml:space="preserve">
+    <value>x86_64 та ARM64 (~2,4 ГБ)</value>
   </data>
+
 </root>

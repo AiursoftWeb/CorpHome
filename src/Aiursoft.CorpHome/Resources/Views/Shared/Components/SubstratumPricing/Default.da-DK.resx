@@ -87,6 +87,9 @@
   <data name="Includes Collaboration + Email + Identity Gateway" xml:space="preserve">
     <value>Indeholder Collaboration + Email + Identity Gateway</value>
   </data>
+  <data name="Includes everything in Core" xml:space="preserve">
+    <value>Inkluderer alt i Core</value>
+  </data>
   <data name="Includes everything in Starter" xml:space="preserve">
     <value>Indeholder alt i Starter</value>
   </data>
@@ -111,11 +114,11 @@
   <data name="Max 1000 accounts" xml:space="preserve">
     <value>Maks 1000 konti</value>
   </data>
-  <data name="On-premises AnduinOS Apkg" xml:space="preserve">
-    <value>Lokal AnduinOS Apkg</value>
-  </data>
   <data name="On-premise offline deployment" xml:space="preserve">
     <value>Offline installation på egen infrastruktur</value>
+  </data>
+  <data name="On-premises AnduinOS Apkg" xml:space="preserve">
+    <value>Lokal AnduinOS Apkg</value>
   </data>
   <data name="One-time Setup Fee" xml:space="preserve">
     <value>Engangsopsætningsgebyr</value>
@@ -138,6 +141,9 @@
   <data name="Strengthen your business with flexible open-source projects run by Aiursoft." xml:space="preserve">
     <value>Styrk din virksomhed med fleksible Open Source-projekter, der drives af Aiursoft.</value>
   </data>
+  <data name="Tailored to your business needs" xml:space="preserve">
+    <value>tilpasset dine forretningsbehov</value>
+  </data>
   <data name="Talk to an Architect" xml:space="preserve">
     <value>Tal med en arkitekt</value>
   </data>
@@ -147,11 +153,5 @@
   <data name="Zero Trust YubiKey Auth" xml:space="preserve">
     <value>Zero Trust YubiKey Auth</value>
   </data>
-  <data name="Tailored to your business needs" xml:space="preserve">
-    <value>tilpasset dine forretningsbehov</value>
-  </data>
 
-  <data name="Includes everything in Core" xml:space="preserve">
-    <value>Inkluderer alt i Core</value>
-  </data>
 </root>

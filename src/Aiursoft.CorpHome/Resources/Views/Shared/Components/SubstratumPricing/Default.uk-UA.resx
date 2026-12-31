@@ -87,6 +87,9 @@
   <data name="Includes Collaboration + Email + Identity Gateway" xml:space="preserve">
     <value>Включає спільну роботу + електронна пошта + шлюз ідентифікації</value>
   </data>
+  <data name="Includes everything in Core" xml:space="preserve">
+    <value>Включає все з тарифу Core</value>
+  </data>
   <data name="Includes everything in Starter" xml:space="preserve">
     <value>Включає все, що є в базовій версії</value>
   </data>
@@ -111,11 +114,11 @@
   <data name="Max 1000 accounts" xml:space="preserve">
     <value>Максимум 1000 облікових записів</value>
   </data>
-  <data name="On-premises AnduinOS Apkg" xml:space="preserve">
-    <value>Локальний AnduinOS Apkg</value>
-  </data>
   <data name="On-premise offline deployment" xml:space="preserve">
     <value>Он-преміс офлайн-розгортання</value>
+  </data>
+  <data name="On-premises AnduinOS Apkg" xml:space="preserve">
+    <value>Локальний AnduinOS Apkg</value>
   </data>
   <data name="One-time Setup Fee" xml:space="preserve">
     <value>Одноразова плата за налаштування</value>
@@ -138,6 +141,9 @@
   <data name="Strengthen your business with flexible open-source projects run by Aiursoft." xml:space="preserve">
     <value>Посильте свій бізнес завдяки гнучким проєктам з відкритим вихідним кодом, які обслуговує Aiursoft.</value>
   </data>
+  <data name="Tailored to your business needs" xml:space="preserve">
+    <value>адаптовано до потреб вашого бізнесу</value>
+  </data>
   <data name="Talk to an Architect" xml:space="preserve">
     <value>Поговоріть з архітектором</value>
   </data>
@@ -147,11 +153,5 @@
   <data name="Zero Trust YubiKey Auth" xml:space="preserve">
     <value>Zero Trust YubiKey Auth</value>
   </data>
-  <data name="Tailored to your business needs" xml:space="preserve">
-    <value>адаптовано до потреб вашого бізнесу</value>
-  </data>
 
-  <data name="Includes everything in Core" xml:space="preserve">
-    <value>Включає все з тарифу Core</value>
-  </data>
 </root>
