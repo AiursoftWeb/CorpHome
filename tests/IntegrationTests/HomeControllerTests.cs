@@ -86,6 +86,7 @@ public class HomeControllerTests : TestBase
         Assert.Contains("Public Websites & Optional AI Assistants:", html);
         Assert.Contains("Cloudflare, Inc.:", html);
         Assert.Contains("https://www.anduinos.com/privacy.html", html);
+        Assert.Contains("<!--email_off--><a href=\"mailto:privacy@aiursoft.com\">privacy@aiursoft.com</a><!--/email_off-->", html);
     }
 
     [TestMethod]
